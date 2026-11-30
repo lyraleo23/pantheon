@@ -51,7 +51,21 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
 
 `countBy` is optional and defaults to `"trophy"` (levels count trophies earned). Use `"game"` when the challenge is about variety ("one trophy in each of N different games"): the levels then count distinct games with at least one pool trophy earned, so size them against the number of games in the pool, not the trophies.
 
-`start` is the first day of the month and `end` the last. Write the file with exactly these keys; do not touch anything else in the repo.
+When no catalog game fits the player's theme, do not stretch it: report that and offer alternatives. If the player chooses to keep the theme anyway, write `"pool": []` plus an optional `suggestions` block of cheap games to buy, each with prices verified on the web (never invented) and the date they were checked:
+
+```json
+"suggestions": {
+  "checkedAt": "2026-11-29",
+  "games": [
+    { "title": "…", "genre": "…", "why": "One sentence in Portuguese",
+      "prices": [{ "store": "Nintendo eShop (BR)", "brl": 37.49, "regularBrl": 74.99, "url": "https://…" }] }
+  ]
+}
+```
+
+`regularBrl` only when `brl` is a sale price. The build accepts an empty pool only with suggestions, and skips the `divino <= pool size` check then. Once a suggested game enters the catalog, its trophies go into the pool.
+
+`start` is the first day of the month and `end` the last. Write the file with exactly these keys (and `suggestions` only as above); do not touch anything else in the repo.
 
 ## Report
 
