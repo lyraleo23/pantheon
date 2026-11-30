@@ -1,7 +1,13 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { loadCatalog, loadChallenges, loadGame } from '../data/catalog'
-import type { Challenge, ChallengeLevel, Trophy, TrophyList } from '../data/types'
+import type {
+  Challenge,
+  ChallengeLevel,
+  ChallengeSuggestions,
+  Trophy,
+  TrophyList,
+} from '../data/types'
 import { useAsync } from '../hooks/useAsync'
 import {
   EMPTY_GAME,
@@ -129,6 +135,61 @@ function LevelTrack({ challenge, done }: { challenge: Challenge; done: number })
   )
 }
 
+const BRL = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })
+
+/** AAAA-MM-DD → DD/MM/AAAA, sem passar por Date para não escorregar de fuso. */
+function dayBR(day: string) {
+  const [y, m, d] = day.split('-')
+  return `${d}/${m}/${y}`
+}
+
+/**
+ * Jogos fora do catálogo indicados para o tema, do mais barato ao mais caro.
+ * Preço muda: a data da conferência fica à vista.
+ */
+function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
+  const cheapest = (g: ChallengeSuggestions['games'][number]) =>
+    Math.min(...g.prices.map((p) => p.brl), Infinity)
+  const games = [...suggestions.games].sort((a, b) => cheapest(a) - cheapest(b))
+  return (
+    <div className="stack" style={{ gap: 8 }}>
+      <h3 className="section-title" style={{ margin: 0 }}>
+        Jogos sugeridos
+      </h3>
+      <p className="hint" style={{ margin: 0 }}>
+        Preços conferidos em {dayBR(suggestions.checkedAt)}; podem ter mudado.
+      </p>
+      {games.map((g) => (
+        <div key={g.title} className="card" style={{ padding: 12 }}>
+          <b>{g.title}</b>
+          {g.genre && <span className="hint"> · {g.genre}</span>}
+          {g.why && (
+            <p className="hint" style={{ margin: '4px 0 0' }}>
+              {g.why}
+            </p>
+          )}
+          <div className="chip-grid" style={{ marginTop: 8 }}>
+            {g.prices.map((p) => (
+              <a
+                key={p.store}
+                className="chip-option"
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {p.store} · {BRL.format(p.brl)}
+                {p.regularBrl !== undefined && p.regularBrl > p.brl && (
+                  <s className="hint"> {BRL.format(p.regularBrl)}</s>
+                )}
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
 export function ChallengesPage() {
   const progress = useProgress()
   const { data, error, loading } = useAsync(
@@ -233,6 +294,11 @@ export function ChallengesPage() {
             <p className="hint" style={{ margin: '4px 0 0' }}>
               {c.condition} · começa em {c.start}
             </p>
+            {c.suggestions && (
+              <div style={{ marginTop: 12 }}>
+                <Suggestions suggestions={c.suggestions} />
+              </div>
+            )}
           </div>
         ))}
 
@@ -324,8 +390,10 @@ function CurrentChallenge({
             </p>
           )}
           <p className="hint" style={{ margin: '4px 0 0' }}>
-            {shown} troféus em {kept.length} {kept.length === 1 ? 'jogo ativo' : 'jogos ativos'} ·{' '}
-            {daysLeft} {daysLeft === 1 ? 'dia restante' : 'dias restantes'}
+            {challenge.pool.length
+              ? `${shown} troféus em ${kept.length} ${kept.length === 1 ? 'jogo ativo' : 'jogos ativos'}`
+              : 'Nenhum jogo do catálogo ainda'}{' '}
+            · {daysLeft} {daysLeft === 1 ? 'dia restante' : 'dias restantes'}
           </p>
         </div>
         <LevelTrack challenge={challenge} done={done} />
@@ -345,6 +413,7 @@ function CurrentChallenge({
       )}
 
       {groups.length === 0 &&
+        challenge.pool.length > 0 &&
         (skipped > 0 ? (
           <div className="empty">
             <div className="empty__icon">🙈</div>
@@ -446,6 +515,15 @@ function CurrentChallenge({
           })}
         </div>
       )}
+
+      {challenge.pool.length === 0 && !challenge.suggestions && (
+        <div className="empty">
+          <div className="empty__icon">📭</div>
+          <p className="empty__title">Nenhum jogo do catálogo cabe neste desafio ainda</p>
+        </div>
+      )}
+
+      {challenge.suggestions && <Suggestions suggestions={challenge.suggestions} />}
     </section>
   )
 }

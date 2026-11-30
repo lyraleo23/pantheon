@@ -179,7 +179,24 @@ function buildChallenges(ids) {
     }
     if (c.start.slice(0, 7) !== month) fail(`start ${c.start} is outside ${month}`);
     if (c.end < c.start) fail("end is before start");
-    if (!c.pool?.length) fail("pool is empty");
+    // An empty pool is allowed only when the challenge suggests games to buy:
+    // the theme has no game in the catalog yet, so the page shows the
+    // suggestions instead, and the pool is filled once one of them is added.
+    if (!Array.isArray(c.pool)) fail("pool must be an array");
+    const suggested = c.suggestions?.games ?? [];
+    if (c.suggestions) {
+      if (!DAY.test(c.suggestions.checkedAt ?? "")) fail("suggestions.checkedAt must be YYYY-MM-DD");
+      if (!suggested.length) fail("suggestions.games is empty");
+      for (const g of suggested) {
+        if (!g.title || !Array.isArray(g.prices)) fail("each suggestion needs title and prices");
+        for (const p of g.prices) {
+          if (!p.store || !(p.brl >= 0) || !/^https?:\/\//.test(p.url ?? "")) {
+            fail(`suggestion "${g.title}": each price needs store, brl and an http(s) url`);
+          }
+        }
+      }
+    }
+    if (!c.pool.length && !suggested.length) fail("pool is empty (add suggestions if no catalog game fits)");
     const bad = c.pool.filter((p) => !ids.get(p.slug)?.has(p.trophyId));
     if (bad.length) fail(`unknown trophies: ${bad.map((p) => `${p.slug}/${p.trophyId}`).join(", ")}`);
 
@@ -190,13 +207,15 @@ function buildChallenges(ids) {
     const games = new Set(c.pool.map((p) => p.slug)).size;
     const cap = countBy === "game" ? games : c.pool.length;
     const { mortal, heroi, divino } = c.levels ?? {};
-    if (!(0 < mortal && mortal < heroi && heroi < divino && divino <= cap)) {
+    // With an empty pool there is nothing to cap against yet.
+    if (!(0 < mortal && mortal < heroi && heroi < divino && (!c.pool.length || divino <= cap))) {
       fail(`levels must satisfy 0 < mortal < heroi < divino <= ${countBy === "game" ? "games" : "pool size"} (${cap})`);
     }
 
     challenges.push(c);
     const unit = countBy === "game" ? `, counted by game (${games} games)` : "";
-    console.log(`  🎯 ${c.id} — ${c.title}, ${c.pool.length} trophies${unit}`);
+    const tips = suggested.length ? `, ${suggested.length} suggested games` : "";
+    console.log(`  🎯 ${c.id} — ${c.title}, ${c.pool.length} trophies${unit}${tips}`);
   }
 
   // Newest month first; inside a month, in slot order.

@@ -115,7 +115,28 @@ export interface Challenge {
    * `game`: cada jogo distinto com ao menos um troféu do pool obtido.
    */
   countBy?: 'trophy' | 'game'
+  /** Pode ser vazio quando nenhum jogo do catálogo cabe no tema; aí há `suggestions`. */
   pool: { slug: string; trophyId: string }[]
+  /** Jogos fora do catálogo indicados para comprar, com preço conferido em `checkedAt`. */
+  suggestions?: ChallengeSuggestions
+}
+
+export interface ChallengeSuggestions {
+  /** AAAA-MM-DD: quando os preços foram conferidos. */
+  checkedAt: string
+  games: {
+    title: string
+    genre?: string
+    why?: string
+    prices: {
+      store: string
+      /** Preço atual em reais. */
+      brl: number
+      /** Preço cheio, só quando `brl` é promoção. */
+      regularBrl?: number
+      url: string
+    }[]
+  }[]
 }
 
 export type ChallengeLevel = 'mortal' | 'heroi' | 'divino'

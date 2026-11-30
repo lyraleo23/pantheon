@@ -27,11 +27,11 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
    - Combinations: "gold trophies from games you have not touched", "story trophies starting with S".
    If the player's idea yields a pool that is too small or touches only one game, say so in your report and widen it in the spirit of the idea (e.g. letter S → S or T).
 4. **Build the pool**: every trophy that fits, as `{ "slug", "trophyId" }`. Aim for at least 2 games and, ideally, 15+ trophies. Judgment beats mechanics: a text match that only fits by accident (a number inside an ID) does not count.
-5. **Size the levels** so a month is enough. Weigh the pool size and how hard the trophies are (tier, `estimatedHours`, missable, postgame). As a starting point:
-   - `mortal`: an evening or two of play, roughly 5 to 10% of the pool, at least 1.
-   - `heroi`: a solid month with some focus, roughly 15 to 25%.
-   - `divino`: a dedicated month, roughly 30 to 45%, and never more than the pool.
-   Lean lower when the pool is heavy on gold or long trophies. With siblings in the month the player splits the month between them, so stay at the low end of each range. Must satisfy `0 < mortal < heroi < divino <= pool size`.
+5. **Size the levels low**: the goal is a nudge to play, not a grind, and the player prefers short targets. Use small fixed numbers, not percentages of the pool; a large pool does not raise the targets. As a starting point:
+   - `mortal`: an evening of play, about 3 (at least 1).
+   - `heroi`: about 5.
+   - `divino`: about 8, rarely more than 10.
+   Lean lower (e.g. 2 / 3 / 5) when the pool is small or heavy on gold, long, missable or postgame trophies, or when the month has siblings. Must satisfy `0 < mortal < heroi < divino <= pool size`.
    The app only suggests trophies from games the player has on the main list, not the backlog, and hides those earned before the month began. You cannot see that progress, so a large pool spread over many games is the safety margin: do not narrow it to fit a guess about what the player is playing.
 6. **Write** `challenges/<AAAA-MM>-<N>.json`:
 
@@ -43,7 +43,7 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
   "rationale": "One sentence in Portuguese: why this month, which games it brings back",
   "start": "2026-12-01",
   "end": "2026-12-31",
-  "levels": { "mortal": 3, "heroi": 7, "divino": 12 },
+  "levels": { "mortal": 3, "heroi": 5, "divino": 8 },
   "countBy": "trophy",
   "pool": [{ "slug": "gta-iii-definitive", "trophyId": "GTA3DE-004" }]
 }
@@ -51,7 +51,21 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
 
 `countBy` is optional and defaults to `"trophy"` (levels count trophies earned). Use `"game"` when the challenge is about variety ("one trophy in each of N different games"): the levels then count distinct games with at least one pool trophy earned, so size them against the number of games in the pool, not the trophies.
 
-`start` is the first day of the month and `end` the last. Write the file with exactly these keys; do not touch anything else in the repo.
+When no catalog game fits the player's theme, do not stretch it: report that and offer alternatives. If the player chooses to keep the theme anyway, write `"pool": []` plus an optional `suggestions` block of cheap games to buy, each with prices verified on the web (never invented) and the date they were checked:
+
+```json
+"suggestions": {
+  "checkedAt": "2026-11-29",
+  "games": [
+    { "title": "…", "genre": "…", "why": "One sentence in Portuguese",
+      "prices": [{ "store": "Nintendo eShop (BR)", "brl": 37.49, "regularBrl": 74.99, "url": "https://…" }] }
+  ]
+}
+```
+
+`regularBrl` only when `brl` is a sale price. The build accepts an empty pool only with suggestions, and skips the `divino <= pool size` check then. Once a suggested game enters the catalog, its trophies go into the pool.
+
+`start` is the first day of the month and `end` the last. Write the file with exactly these keys (and `suggestions` only as above); do not touch anything else in the repo.
 
 ## Report
 
