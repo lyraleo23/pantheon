@@ -189,6 +189,12 @@ function buildChallenges(ids) {
       if (!suggested.length) fail("suggestions.games is empty");
       for (const g of suggested) {
         if (!g.title || !Array.isArray(g.prices)) fail("each suggestion needs title and prices");
+        if (g.metacritic !== undefined) {
+          const { score, url } = g.metacritic;
+          if (!Number.isInteger(score) || score < 0 || score > 100 || !/^https?:\/\//.test(url ?? "")) {
+            fail(`suggestion "${g.title}": metacritic needs an integer score 0-100 and an http(s) url`);
+          }
+        }
         for (const p of g.prices) {
           if (!p.store || !(p.brl >= 0) || !/^https?:\/\//.test(p.url ?? "")) {
             fail(`suggestion "${g.title}": each price needs store, brl and an http(s) url`);
