@@ -128,6 +128,8 @@ export interface ChallengeSuggestions {
     title: string
     genre?: string
     why?: string
+    /** Metascore (crítica) da versão de Switch, ou da plataforma principal; ausente se não houver. */
+    metacritic?: { score: number; url: string }
     prices: {
       store: string
       /** Preço atual em reais. */

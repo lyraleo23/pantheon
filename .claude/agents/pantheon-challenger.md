@@ -58,12 +58,13 @@ When no catalog game fits the player's theme, do not stretch it: report that and
   "checkedAt": "2026-11-29",
   "games": [
     { "title": "…", "genre": "…", "why": "One sentence in Portuguese",
+      "metacritic": { "score": 82, "url": "https://www.metacritic.com/game/…" },
       "prices": [{ "store": "Nintendo eShop (BR)", "brl": 37.49, "regularBrl": 74.99, "url": "https://…" }] }
   ]
 }
 ```
 
-`regularBrl` only when `brl` is a sale price. The build accepts an empty pool only with suggestions, and skips the `divino <= pool size` check then. Once a suggested game enters the catalog, its trophies go into the pool.
+`regularBrl` only when `brl` is a sale price. `metacritic` is the critics' Metascore (Switch version when it has one, otherwise the main platform), verified on the web; omit it when the game has none. The build accepts an empty pool only with suggestions, and skips the `divino <= pool size` check then. Once a suggested game enters the catalog, its trophies go into the pool.
 
 `start` is the first day of the month and `end` the last. Write the file with exactly these keys (and `suggestions` only as above); do not touch anything else in the repo.
 

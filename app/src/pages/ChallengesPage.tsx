@@ -163,6 +163,20 @@ function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
         <div key={g.title} className="card" style={{ padding: 12 }}>
           <b>{g.title}</b>
           {g.genre && <span className="hint"> · {g.genre}</span>}
+          {g.metacritic && (
+            <>
+              <span className="hint"> · </span>
+              <a
+                className="hint"
+                href={g.metacritic.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Nota da crítica no Metacritic"
+              >
+                Metacritic {g.metacritic.score}
+              </a>
+            </>
+          )}
           {g.why && (
             <p className="hint" style={{ margin: '4px 0 0' }}>
               {g.why}
