@@ -384,6 +384,24 @@ function CurrentChallenge({
     return { list, game, rows }
   })
 
+  // Referência, à parte das indicações: jogos do backlog com troféus do pool ainda
+  // por fazer. Não entram na contagem nem nos grupos acima; servem para escolher
+  // o próximo jogo a puxar para a lista principal. Jogo que já valeu no mês
+  // (contando por jogo) não ajuda mais e fica de fora.
+  const reserve = lists
+    .map((list) => {
+      const slug = list.game.slug
+      const game = progress.games[slug] ?? EMPTY_GAME
+      if (!onBacklog(list, game) || counted.has(slug)) return undefined
+      const ids = new Set(challenge.pool.filter((p) => p.slug === slug).map((p) => p.trophyId))
+      const trophies = [...list.trophies, ...(list.dlc ?? []).flatMap((p) => p.trophies)].filter(
+        (t) => ids.has(t.id) && game.earned[t.id] === undefined,
+      )
+      return trophies.length > 0 ? { list, game, trophies } : undefined
+    })
+    .filter((g) => g !== undefined)
+    .sort((a, b) => b.trophies.length - a.trophies.length)
+
   const kept = all.filter((g) => g.rows.some((r) => !r.skipped))
   const shown = kept.reduce((sum, g) => sum + g.rows.filter((r) => !r.skipped).length, 0)
   const skipped = all.reduce((sum, g) => sum + g.rows.filter((r) => r.skipped).length, 0)
@@ -530,6 +548,8 @@ function CurrentChallenge({
         </div>
       )}
 
+      {reserve.length > 0 && <Reserve challengeId={challenge.id} games={reserve} />}
+
       {challenge.pool.length === 0 && !challenge.suggestions && (
         <div className="empty">
           <div className="empty__icon">📭</div>
@@ -539,5 +559,98 @@ function CurrentChallenge({
 
       {challenge.suggestions && <Suggestions suggestions={challenge.suggestions} />}
     </section>
+  )
+}
+
+/**
+ * Jogos do backlog que servem para o desafio, recolhidos atrás de um botão.
+ * É só consulta: o que está aqui não conta como indicação, e para valer o jogo
+ * tem de ir para a lista principal.
+ */
+function Reserve({
+  challengeId,
+  games,
+}: {
+  challengeId: string
+  games: { list: TrophyList; game: GameProgress; trophies: Trophy[] }[]
+}) {
+  const [show, setShow] = useState(false)
+  const [expanded, setExpanded] = useState<string[]>([])
+  const total = games.reduce((sum, g) => sum + g.trophies.length, 0)
+
+  return (
+    <div className="stack" style={{ gap: 8 }}>
+      <div className="chip-grid">
+        <button
+          type="button"
+          className={show ? 'chip-option is-active' : 'chip-option'}
+          onClick={() => setShow(!show)}
+          aria-pressed={show}
+          aria-controls={`reserve-${challengeId}`}
+        >
+          📚 No backlog · {games.length} {games.length === 1 ? 'jogo' : 'jogos'} · {total}{' '}
+          {total === 1 ? 'troféu' : 'troféus'}
+        </button>
+      </div>
+
+      {show && (
+        <div id={`reserve-${challengeId}`} className="stack" style={{ gap: 8 }}>
+          <p className="hint" style={{ margin: 0 }}>
+            Só referência: estes jogos não estão ativos. Para valer, abra um e toque em “Adicionar à
+            lista principal”.
+          </p>
+          <div className="game-groups">
+            {games.map(({ list, game, trophies }) => {
+              const slug = list.game.slug
+              const isOpen = expanded.includes(slug)
+              return (
+                <div key={slug} className={isOpen ? 'game-group is-open' : 'game-group'}>
+                  <div className="game-group__head">
+                    <button
+                      type="button"
+                      className="game-group__toggle"
+                      onClick={() =>
+                        setExpanded((open) =>
+                          open.includes(slug) ? open.filter((s) => s !== slug) : [...open, slug],
+                        )
+                      }
+                      aria-expanded={isOpen}
+                    >
+                      <ChevronDownIcon className="game-group__chevron" width={18} height={18} />
+                      <span className="game-group__title">{list.game.title}</span>
+                      <span className="game-group__count">
+                        {trophies.length} {trophies.length === 1 ? 'troféu' : 'troféus'}
+                      </span>
+                    </button>
+                    <Link
+                      to={`/jogo/${slug}`}
+                      className="game-group__link"
+                      aria-label={`Abrir ${list.game.title}`}
+                      title="Abrir o jogo"
+                    >
+                      <ArrowUpRightIcon width={18} height={18} />
+                    </Link>
+                  </div>
+
+                  {isOpen && (
+                    <div className="trophy-list">
+                      {trophies.map((t) => (
+                        <TrophyRow
+                          key={t.id}
+                          trophy={t}
+                          reveal={game.revealSecrets ?? false}
+                          muted
+                          onToggle={() => toggleTrophy(slug, t.id)}
+                        />
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )
+            })}
+          </div>
+        </div>
+      )}
+    </div>
   )
 }
