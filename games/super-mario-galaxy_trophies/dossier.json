@@ -1,0 +1,39 @@
+{
+  "game": "Super Mario Galaxy (Nintendo Switch, 2025)",
+  "platform": "Nintendo Switch / Nintendo Switch 2 (free Switch 2 update v1.2.0+)",
+  "mode": "genesis",
+  "scoutSources": ["dossier_scout_a.json (campaign)", "dossier_scout_b.json (collectibles/side content)", "dossier_scout_c.json (systems/version)"],
+  "entryGate": "No achievements on Wii, Super Mario 3D All-Stars or the 2025 Switch release (low-medium confidence; no platform with achievements ever got the game).",
+  "summary": {
+    "structure": "Comet Observatory hub with domes Terrace, Fountain, Kitchen, Bedroom, Engine Room, Garden (+ Gate: Gateway Galaxy, Boo's Boneyard). ~42 galaxies (Wikipedia). Grand Stars from Bowser/Bowser Jr. fights open domes; exact dome star thresholds unconfirmed.",
+    "finale": "Bowser's Galaxy Reactor needs 60 Power Stars + clearing Bowser's Dark Matter Plant; final mission 'The Fate of the Universe'. In-game countdown of stars remaining shown (medium-high).",
+    "bosses": "Dino Piranha, King Kaliente, Mandibug Stack, Bugaboom, Megaleg, Kamella, Tarantox, Topmaniac, Bouldergeist, Major Burrows, Baron Brrr, Undergrunt Gunner, Kingfin, Fiery Dino Piranha, Bowser Jr. (Airship Armadas / Bowser Jr.'s Robot Reactor etc.), Bowser x3 (Star Reactor, Dark Matter Plant, Galaxy Reactor) (medium).",
+    "stars": "120 Power Stars per character + 121st in Grand Finale Galaxy (100 Purple Coins in 'The Star Festival'). Luigi unlocks after Mario's 120 + beating the final battle.",
+    "greenStars": "3 Green Stars (Battlerock, Buoy Base, Dusty Dune) unlock the Planet of Trials: Rolling Gizmo, Bubble Blast, Loopdeeswoop (1 star each).",
+    "comets": "Prankster Comets: Speedy, Purple (Purple Coins), Cosmic (race Cosmic Mario), Daredevil (1 HP), Fast Foe. Comet Luma relocates a comet for 20 Star Bits.",
+    "hungryLumas": "14: 7 create galaxies (Sweet Sweet 400, Sling Pod 400, Drip Drop 600, Bigmouth 800, Sand Spiral 1000, Boo's Boneyard 1200, Snow Cap 1600), 7 create planets (20-100).",
+    "starBits": "50 = 1-Up; HUD shows up to 999.",
+    "minigames": "Ray surfing (Surfing 101 / Loopdeeloop), Boo race 'Racing the Spooky Speedster' (Boo's Boneyard).",
+    "storybook": "Rosalina's Storybook: 9 original chapters + Switch-exclusive 'Epilogue: Good Night', unlocked by clearing any Purple Comet mission (Gateway's Purple Coins don't count).",
+    "switchChanges": "Assist Mode, autosave after stars, Life Mushroom at full health -> 1-Up, pointer via R / gyro / touch, amiibo, soundtrack menu, 4K + Joy-Con 2 mouse in Co-Star on Switch 2. No paid DLC."
+  },
+  "trackableStats": [
+    { "stat": "Power Star total", "where": "Star count on the HUD / Comet Observatory (exact screens unconfirmed); 60-star countdown to Galaxy Reactor", "confidence": "medium" },
+    { "stat": "Stars per galaxy", "where": "Galaxy select screen (unconfirmed)", "confidence": "low" },
+    { "stat": "Star Bits", "where": "HUD", "confidence": "medium" },
+    { "stat": "Storybook chapters", "where": "Library (Rosalina's Storybook)", "confidence": "medium" }
+  ],
+  "missables": ["None found."],
+  "conflicts": [
+    "121st star condition: 120 stars as Luigi (scout B) vs replaying the final fight with 120 as both Mario and Luigi (scout C).",
+    "Combined total: 242 (arithmetic, one source) vs 'more like 241'.",
+    "Whether the 3 Green Stars count inside the 120: one guide says yes; mariowiki silent.",
+    "Grand Star count: 7 (mariowiki) vs 5 powering the Observatory.",
+    "Garden dome threshold 48 vs 50."
+  ],
+  "gaps": [
+    "Exact in-game display of per-galaxy star lists and comet/hidden-star marks.",
+    "Whether file select shows gold/silver marks or crowns for completion.",
+    "Comet Medals: believed Galaxy 2 only."
+  ]
+}

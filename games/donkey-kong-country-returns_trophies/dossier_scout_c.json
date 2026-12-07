@@ -1,0 +1,38 @@
+{
+  "beat": "systems",
+  "game": "Donkey Kong Country Returns HD",
+  "platform": "Nintendo Switch (also Switch 2)",
+  "findings": [
+    {"category": "completion", "name": "200% completion rules", "detail": "100% = clear every level incl. Cloud/Golden Temple + all KONG letters. Extra 100% = clear every level in Mirror Mode. Puzzle pieces and Time Attack do NOT count toward the percentage (Mario Wiki, TV Tropes). Gamereactor claims puzzle pieces in Original and Mirror Mode are needed for 200% but also says they don't count toward 100% - conflicts; treat piece requirement as unconfirmed. Mirror-mode KONG letters: Mario Wiki 3D page says collecting them swaps red star to blue but does not raise % past 200%.", "trackable": "Percentage shown on file (not confirmed where/how in HD). KONG letters mark per level.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns", "https://www.gamereactor.eu/donkey-kong-country-returns-hd-a-guide-to-200-completion-of-the-game-1485933/", "https://nintendoeverything.com/donkey-kong-country-returns-hd-100-completion-checklist/", "https://www.mariowiki.com/Donkey_Kong_Country_Returns_3D"]},
+    {"category": "mode", "name": "Mirror Mode", "detail": "Unlocked by the mirror (Golden Temple treasure, after credits/all KONG-letter levels cleared). Mirrored layouts, no Diddy (so no co-op), no inventory items, no recovery hearts. Heart count: Mario Wiki original says 1 hit point; 3DS page says DK has 2 hearts in New Mode Mirror. HD heart count unconfirmed. Present in HD per Gamereactor/Nintendo Everything/Play Nintendo.", "trackable": "Per-level mirror clear and KONG star (red/blue) - unverified in HD.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns", "https://www.gamereactor.eu/donkey-kong-country-returns-hd-a-guide-to-200-completion-of-the-game-1485933/"]},
+    {"category": "mode", "name": "Modern Mode vs Original Mode", "detail": "Modern (renamed from 3DS New Mode): extra heart (3 hearts per Kong vs 2), carry up to 9 items instead of 3, Crash Guard / DK Barrel in Cranky's shop. Original = Wii rules. Nothing found saying either affects completion % or rewards.", "trackable": "Chosen at file creation; unconfirmed whether switchable.", "missable": false, "confidence": "medium", "sources": ["https://play.nintendo.com/news-tips/tips-tricks/donkey-kong-country-returns-hd-tips-tricks/", "https://www.mariowiki.com/Donkey_Kong_Country_Returns_HD", "https://nintendoeverything.com/donkey-kong-country-returns-hd-100-completion-checklist/"]},
+    {"category": "assist", "name": "Super Guide (Super Kong)", "detail": "Offered by Tutorial Pig after repeated deaths in a level (8 lives lost in Wii/Original; 3DS New Mode: 5). HD Modern Mode threshold unconfirmed. Super Kong auto-plays the level; items not added to inventory; no rewards. Level stays red on map until DK/Diddy clear it themselves (turns blue) - so using it does not block completion, but you must clear it yourself.", "trackable": "Red vs blue level marker on overworld.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns", "https://www.mariowiki.com/Donkey_Kong_Country_Returns_3D", "https://play.nintendo.com/news-tips/tips-tricks/donkey-kong-country-returns-hd-tips-tricks/"]},
+    {"category": "time attack", "name": "Time Attack medals", "detail": "Bronze, silver, gold, shiny gold. Mario Wiki says thresholds are not shown in game. Does not affect completion %. Long loading (~15s per retry per NE). Boss-level timer stops after boss defeat (3D/HD).", "trackable": "Medal per level (per Prompt expectation); threshold display not shown - confirmed only by one source.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns", "https://nintendoeverything.com/donkey-kong-country-returns-hd-100-completion-checklist/"]},
+    {"category": "mode", "name": "Turbo Attack (added in Ver. 1.1.0, 20 Jan 2026)", "detail": "Faster versions of previously cleared stages beaten under a time limit; earns a turbo medal. Course appears after clearing it normally.", "trackable": "Turbo medal per course.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns_HD"]},
+    {"category": "coop", "name": "Co-op and Dixie Kong (Ver. 1.1.0)", "detail": "P2 plays Diddy; P2 can ride/pick up DK. Update 1.1.0 added Dixie Kong (P2 can switch Diddy/Dixie on the map), DD/DX Barrels, Local GameShare (Switch 2 only), shorter loading.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns_HD"]},
+    {"category": "content", "name": "Cloud world (from 3DS)", "detail": "Included in HD: levels 9-1 to 9-8, Golden Temple as 9-9 (map entry renamed Cloud Gateway in 3DS). Mario Wiki HD page lists '9-1a/9-9b' oddly; ignore. Unlock condition same as Golden Temple (3DS page).", "trackable": "Unconfirmed", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns_HD", "https://www.mariowiki.com/Donkey_Kong_Country_Returns_3D"]},
+    {"category": "content", "name": "Golden Temple / Rare Orbs", "detail": "Per Mario Wiki: appears after credits; access needs all Rare Orbs from the eight Kong Temples (Key Temple stages). Conflicts with GameSpot claim that all KONG letters opens it.", "missable": false, "confidence": "low", "sources": ["https://www.mariowiki.com/Donkey_Kong_Country_Returns", "https://gamespot.com/games/donkey-kong-country-returns/cheats/"]}
+  ],
+  "trackableStats": [
+    {"stat": "Completion percentage (up to 200%)", "where": "Not confirmed in HD where displayed (file select in Wii/3DS per recollection)", "confidence": "low"},
+    {"stat": "Level KONG letters / puzzle pieces / Time Attack medals", "where": "Level select/map markers - not verified in HD", "confidence": "low"},
+    {"stat": "Super Guide red/blue level marker", "where": "Overworld map", "confidence": "medium"}
+  ],
+  "versionNotes": [
+    {"note": "HD is a Unity-built port, 60fps; Switch 2 4K in TV mode via 1.1.0. Motion optional, alt controls scheme removed.", "confidence": "medium"},
+    {"note": "HD includes 3DS Cloud world and Modern Mode (ex-New Mode).", "confidence": "medium"},
+    {"note": "Ver 1.1.0 (Jan 20 2026) added Dixie Kong, Turbo Attack, GameShare (Switch 2), shorter load.", "confidence": "medium"},
+    {"note": "Switch games have no platform achievements system; no HD in-game achievements found.", "confidence": "low"}
+  ],
+  "gaps": [
+    "Where completion % displays in HD (file select?) and exact max display unconfirmed.",
+    "Whether HD level select shows KONG/puzzle/medal icons not verified.",
+    "Whether Time Attack medal thresholds are shown in HD unconfirmed; one source says not shown.",
+    "Whether puzzle pieces are required for 200% conflicts between sources.",
+    "Mirror Mode heart count in HD and Modern/Original Super Guide threshold in HD unconfirmed.",
+    "Whether Modern/Original can be changed after file creation unconfirmed.",
+    "Missables: none found, not explicitly verified.",
+    "Whether Dixie Kong/Turbo Attack affect completion % unknown.",
+    "Total level count and exact Golden Temple unlock condition in HD unconfirmed."
+  ]
+}

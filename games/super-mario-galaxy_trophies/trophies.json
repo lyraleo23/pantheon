@@ -1,0 +1,318 @@
+{
+  "game": {
+    "title": "Super Mario Galaxy",
+    "slug": "super-mario-galaxy",
+    "code": "SMG",
+    "targetPlatform": "Nintendo Switch / Nintendo Switch 2",
+    "mode": "genesis",
+    "developer": "Nintendo EAD Tokyo",
+    "publisher": "Nintendo",
+    "genre": "3D platformer",
+    "releaseYear": 2007,
+    "estimatedDifficulty": 4,
+    "estimatedHours": "20-25h for the base list (Mario), +20h for the Luigi block",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "approved",
+    "notes": "Genesis Mode. No version of Super Mario Galaxy (Wii, Super Mario 3D All-Stars, or the 2025 Switch release) has native achievements. Target is the 2025 Switch release (standalone or in the Galaxy + Galaxy 2 bundle), including its Switch-only Storybook epilogue 'Good Night'. The Switch 2 upgrade is free (v1.2.0+) and adds no content. At the checkpoint the player chose to move the Luigi playthrough (a second 120 stars across the same galaxies) into its own block under dlc, so it never gates the base Platinum (Rule 20: repeated content). Grand Finale Galaxy (the 121st star) needs Luigi's run (it needs 120 stars with both brothers), so it lives in that block too. Sources disagree on whether the 3 Green Stars count toward the 120, on the Grand Star count, and on the exact dome thresholds, so no trophy depends on any of those numbers. The Luigi block has only 4 trophies on purpose: it is a player-chosen split of base content, not paid DLC. Nothing is missable. Audit round 1: boss trophies are limited to the Grand Star fights (Megaleg and Bowser x3); smaller bosses are part of the 120-star collection. Power-up and Co-Star trophies were added, and the redundant first-Hungry-Luma and Dino Piranha trophies were removed. Audit round 2 approved; its minor verification-wording findings were applied."
+  },
+  "trophies": [
+    {
+      "id": "SMG-001",
+      "name": "Starbound",
+      "description": "Collect your first Power Star.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "The Power Star cutscene plays for the first time.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-002",
+      "name": "Leg Day",
+      "description": "Defeat Megaleg.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The battle ends with the Grand Star cutscene.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-003",
+      "name": "Reactor Meltdown",
+      "description": "Defeat Bowser in Bowser's Star Reactor.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The battle ends with the Grand Star cutscene.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-004",
+      "name": "Dark Matters",
+      "description": "Defeat Bowser in Bowser's Dark Matter Plant.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The battle ends with the Grand Star cutscene.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-005",
+      "name": "The Fate of the Universe",
+      "description": "Defeat Bowser in Bowser's Galaxy Reactor and watch the ending.",
+      "tier": "gold",
+      "type": "story",
+      "verification": "The ending and credits roll after 'The Fate of the Universe'.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-006",
+      "name": "Observatory Restored",
+      "description": "Restore every dome of the Comet Observatory.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "Every dome on the Comet Observatory is lit and open from the hub.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-007",
+      "name": "Buzz Worthy",
+      "description": "Transform into Bee Mario and take flight.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Mario changes into the Bee suit on screen after touching a Bee Mushroom.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-008",
+      "name": "Boo-tiful",
+      "description": "Transform into Boo Mario.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Mario changes into the Boo suit on screen after touching a Boo Mushroom.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-009",
+      "name": "Spring Loaded",
+      "description": "Transform into Spring Mario.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Mario changes into the Spring form on screen after touching a Spring Mushroom.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-010",
+      "name": "Taste the Rainbow",
+      "description": "Transform into Rainbow Mario.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Mario flashes rainbow-colored and becomes invincible after touching a Rainbow Star.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-011",
+      "name": "Co-Stars",
+      "description": "Collect a Power Star with a second player helping in Co-Star Mode.",
+      "tier": "bronze",
+      "type": "multiplayer",
+      "verification": "The Power Star is collected with the Co-Star Luma pointer active on screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Local only. On Switch 2, the second player can aim with a Joy-Con 2 mouse."
+    },
+    {
+      "id": "SMG-012",
+      "name": "Green With Envy",
+      "description": "Collect all three Green Stars.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The three Green Stars are collected and the Planet of Trials appears on the Comet Observatory.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-013",
+      "name": "Trial by Fire",
+      "description": "Clear all three trial galaxies: Rolling Gizmo, Bubble Blast and Loopdeeswoop.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "Each trial galaxy's Power Star is collected, with its Power Star cutscene shown.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-014",
+      "name": "Luma Banquet",
+      "description": "Feed all seven Hungry Lumas that create galaxies: Sweet Sweet, Sling Pod, Drip Drop, Bigmouth, Sand Spiral, Boo's Boneyard and Snow Cap.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "All seven of those galaxies appear on their domes' galaxy maps.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-015",
+      "name": "Comet Chaser",
+      "description": "Clear a Prankster Comet mission.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The comet mission's Power Star is collected while the comet is in orbit.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-016",
+      "name": "Daredevil",
+      "description": "Clear a Daredevil Comet mission with only one health point.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Daredevil Comet's Power Star is collected.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-017",
+      "name": "Good Night",
+      "description": "After the ending, clear a Purple Comet mission and unlock the Storybook epilogue 'Good Night'.",
+      "tier": "silver",
+      "type": "sidequest",
+      "verification": "The Purple Coin Power Star is collected and the new epilogue appears in Rosalina's Storybook in the Library.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Gateway Galaxy's Purple Coin mission does not count."
+    },
+    {
+      "id": "SMG-018",
+      "name": "Cosmic Rivalry",
+      "description": "Beat Cosmic Mario in a Cosmic Comet race.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The race ends with the Power Star awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-019",
+      "name": "Surf's Up",
+      "description": "Earn a Power Star by surfing on a Ray.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The Ray surfing mission ends with a Power Star awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-020",
+      "name": "Spooky Speedster",
+      "description": "Win the race in 'Racing the Spooky Speedster' in Boo's Boneyard.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The race ends with the Power Star awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-021",
+      "name": "Star Collector",
+      "description": "Collect all 120 Power Stars as Mario.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The star count on the file select screen / Comet Observatory shows all 120 Power Stars collected with Mario.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SMG-022",
+      "name": "Master of the Galaxy",
+      "description": "Earn every other trophy in Super Mario Galaxy.",
+      "tier": "platinum",
+      "type": "story",
+      "verification": "Every other base-game trophy is earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Luigi's Journey",
+      "trophies": [
+        {
+          "id": "SMGLU-001",
+          "name": "Green Light",
+          "description": "Unlock Luigi and start a run as him.",
+          "tier": "bronze",
+          "type": "story",
+          "verification": "Luigi is the active character when entering a galaxy.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Unlocks after Mario collects 120 stars and beats the final battle."
+        },
+        {
+          "id": "SMGLU-002",
+          "name": "Player Two's Fate",
+          "description": "Defeat Bowser in Bowser's Galaxy Reactor as Luigi.",
+          "tier": "silver",
+          "type": "story",
+          "verification": "The ending plays with Luigi as the active character.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "SMGLU-003",
+          "name": "Luigi's Galaxy",
+          "description": "Collect all 120 Power Stars as Luigi.",
+          "tier": "gold",
+          "type": "collection",
+          "verification": "The star count on the file select screen / Comet Observatory shows all 120 Power Stars collected with Luigi.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "SMGLU-004",
+          "name": "The Star Festival",
+          "description": "Collect the 100 Purple Coins in Grand Finale Galaxy and earn the 121st Power Star.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The Power Star cutscene plays for the 121st star after the Purple Coin counter on screen reaches 100.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Grand Finale Galaxy opens after collecting 120 stars with both Mario and Luigi and then clearing 'The Fate of the Universe' a second time. It is reached through the Planet of Trials."
+        }
+      ]
+    }
+  ]
+}
