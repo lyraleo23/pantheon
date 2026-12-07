@@ -1,0 +1,64 @@
+{
+  "beat": "port-source",
+  "game": "PRAGMATA",
+  "platform": "Nintendo Switch 2 (port; source list = PS5)",
+  "findings": [
+    {"category": "summary", "name": "PS5 trophy count", "detail": "36 total: 1 Platinum, 5 Gold, 9 Silver, 21 Bronze. Tiers come from PowerPyx only (Insider Gaming gives no tiers). Platinum needs no DLC. No DLC, online or photo-mode trophies seen. Requires 2 playthroughs (Unknown Signal mode and Lunatic difficulty). One gfinity article says 45 total; contradicted by all others.", "trackable": "unknown", "missable": true, "confidence": "medium", "sources": ["https://www.powerpyx.com/pragmata-trophy-guide-roadmap/", "https://insider-gaming.com/complete-pragmata-trophy-list-how-to-get-all-achievements-trophies/"]},
+    {"category": "trophy", "name": "You're Not Getting Away That Easy", "detail": "Defeat a Sweeper bot. PowerPyx flags as the only missable trophy.", "missable": true, "confidence": "medium", "sources": ["https://www.powerpyx.com/pragmata-trophy-guide-roadmap/"]},
+    {"category": "trophy", "name": "Who Needs Guns!?", "detail": "CONFLICT: PowerPyx says 3000 hacking damage in a single hack; Insider Gaming says 2000. Verify.", "missable": false, "confidence": "low", "sources": ["https://www.powerpyx.com/pragmata-trophy-guide-roadmap/", "https://insider-gaming.com/complete-pragmata-trophy-list-how-to-get-all-achievements-trophies/"]},
+    {"category": "trophy", "name": "Courage in Desperation", "detail": "CONFLICT on area name spelling: Lunum Mines (PowerPyx) vs Linum Mines (Insider Gaming). Likely Lunum; unverified.", "missable": false, "confidence": "low", "sources": ["same as above"]}
+  ],
+  "nativeList": [
+    {"name": "Pragmata", "description": "Obtain all trophies", "tier": "platinum", "hidden": null},
+    {"name": "Our Promise", "description": "Complete the game on any difficulty", "tier": "gold", "hidden": null},
+    {"name": "The Right Man for the Job", "description": "Complete Unknown Signal", "tier": "gold", "hidden": null},
+    {"name": "Lunar Supremacy", "description": "Complete the game on Lunatic difficulty", "tier": "gold", "hidden": null},
+    {"name": "Master of the Simulator", "description": "Complete the main objective in every Training Sim", "tier": "gold", "hidden": null},
+    {"name": "Mini-Hunter Supreme", "description": "Shoot every Mini Cabin", "tier": "gold", "hidden": null},
+    {"name": "Blackout!", "description": "Complete a Cabin Stamp Board", "tier": "silver", "hidden": null},
+    {"name": "Red-Zoned and Loving It", "description": "Secure a Red Zone", "tier": "silver", "hidden": null},
+    {"name": "Can't Stop, Won't Stop", "description": "Print all obtainable weapons, hacking nodes, and abilities during the main story", "tier": "silver", "hidden": null},
+    {"name": "Round 'Em Up", "description": "Defeat three enemies at the same time with the Lim Recycler", "tier": "silver", "hidden": null},
+    {"name": "Courage in Desperation", "description": "Repel the LunaDigger while progressing through the Lunum Mines (spelling Linum/Lunum conflicts)", "tier": "silver", "hidden": null},
+    {"name": "Can I Borrow That?", "description": "Confuse a certain enemy and borrow its shield", "tier": "silver", "hidden": null},
+    {"name": "Clean Up on Aisle Three", "description": "Cleanse three or more enemies at the same time", "tier": "silver", "hidden": null},
+    {"name": "IT'S OVER 6000!", "description": "Deal 6000 gunshot damage in one second", "tier": "silver", "hidden": null},
+    {"name": "Who Needs Guns!?", "description": "Deal 3000 (or 2000, sources conflict) hacking damage in a single hack", "tier": "silver", "hidden": null},
+    {"name": "Rendezvous", "description": "Make it to the Shelter", "tier": "bronze", "hidden": null},
+    {"name": "Power Trip", "description": "Restore power", "tier": "bronze", "hidden": null},
+    {"name": "The Purr-fect Guide", "description": "Reach the Comms Tower", "tier": "bronze", "hidden": null},
+    {"name": "Another Pragmata", "description": "Meet the trapped girl", "tier": "bronze", "hidden": null},
+    {"name": "Entrusted Memory", "description": "Get the stop code", "tier": "bronze", "hidden": null},
+    {"name": "Mission Unveiled", "description": "Make it to Nexus Tower", "tier": "bronze", "hidden": null},
+    {"name": "Awakening", "description": "Fix up Diana", "tier": "bronze", "hidden": null},
+    {"name": "Sentinel Breach", "description": "Take down the Sentinel", "tier": "bronze", "hidden": null},
+    {"name": "Small Talk", "description": "Talk to Diana in the Shelter", "tier": "bronze", "hidden": null},
+    {"name": "Thanks for Everything!", "description": "Receive a picture as a present", "tier": "bronze", "hidden": null},
+    {"name": "Peekaboo", "description": "Win at hide-and-seek", "tier": "bronze", "hidden": null},
+    {"name": "For Me?", "description": "Give an REM as a present", "tier": "bronze", "hidden": null},
+    {"name": "Replicating Extraordinaire!", "description": "Complete an REM series", "tier": "bronze", "hidden": null},
+    {"name": "Mister Simulator", "description": "Complete the main objective in a Training Sim", "tier": "bronze", "hidden": null},
+    {"name": "You're Not Getting Away That Easy", "description": "Defeat a Sweeper bot", "tier": "bronze", "hidden": null},
+    {"name": "Wall? What Wall?", "description": "Find a Holo-Wall", "tier": "bronze", "hidden": null},
+    {"name": "Well Spotted!", "description": "Shoot a Mini Cabin", "tier": "bronze", "hidden": null},
+    {"name": "Top-Shelf Item", "description": "Upgrade a weapon using Pure Lunum", "tier": "bronze", "hidden": null},
+    {"name": "Cradle Surveyor", "description": "Reach 100% sector progress in a sector", "tier": "bronze", "hidden": null},
+    {"name": "Escape Artist", "description": "Unlock every escape hatch", "tier": "bronze", "hidden": null},
+    {"name": "A Lunar Challenge", "description": "Complete a mission in a special sector", "tier": "bronze", "hidden": null}
+  ],
+  "trackableStats": [
+    {"stat": "Sector progress percentage (Cradle Surveyor trophy implies a per-sector % display)", "where": "inferred from trophy text", "confidence": "low"}
+  ],
+  "versionNotes": [
+    {"note": "Steam and Xbox have 35 achievements (PS5 minus Platinum); Steam achievements per GamerGuides/others. Names assumed identical but not compared one by one.", "confidence": "medium"},
+    {"note": "No source checked says whether the Switch 2 version has its own trophy/achievement system or differs from this list.", "confidence": "low"}
+  ],
+  "gaps": [
+    "Hidden status of every trophy unknown: PSNProfiles returned 403, PowerPyx and Insider Gaming do not state it.",
+    "Tiers come from a single source (PowerPyx); not cross-checked on PSNProfiles/TrueTrophies. Tier counts 1/5/9/21 match several summaries.",
+    "Descriptions are from PowerPyx/Insider Gaming, partly paraphrased by the fetch tool; not exact PSN text. Insider Gaming has typos (seires, Iten).",
+    "Conflicts: Who Needs Guns!? 3000 vs 2000; Lunum vs Linum Mines; Red-Zoned vs Red-Zones.",
+    "Steam list not fetched directly (GamerGuides 403); 35 count from secondary summaries.",
+    "Switch 2 version trophy/achievement support not verified."
+  ]
+}
