@@ -1,0 +1,42 @@
+{
+  "beat": "C - progression systems, trackable stats, missables, RNG, version differences",
+  "game": "Super Mario Galaxy",
+  "platform": "Nintendo Switch (2025 release, also Switch 2 via free update)",
+  "findings": [
+    {"category": "progression", "name": "120 Power Stars (Mario) then Luigi unlock", "detail": "Clearing 'The Fate of the Universe' (Bowser final) with 120 Power Stars lets you replay as Luigi (post-credits cutscene). Replaying it with 120 stars as Mario and as Luigi unlocks Grand Finale Galaxy (121st star) for each character. A Launch Star to Grand Finale appears on the Planet of Trials after 120 stars.", "trackable": "Star count shown in-game (see trackableStats). Grand Finale Star is the 121st.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy", "https://www.mariowiki.com/Power_Star", "https://strategywiki.org/wiki/Super_Mario_Galaxy/Grand_Finale_Galaxy"]},
+    {"category": "collectible", "name": "Power Star totals", "detail": "121 Stars per character (Mario and Luigi), 242 combined. 3 Green Stars (count as normal Power Stars, unlock Green Launch Star to the Trial Galaxies). 7 Grand Stars (1 from Gateway Galaxy no boss; 6 from Bowser/Bowser Jr.). 1 Red Power Star (red Luma, after all 100 Purple Coins in Gateway Galaxy). Silver Stars float beside Mario once collected. At least 60 stars incl. 5 Grand Stars to reach final battle.", "trackable": "Unconfirmed per-category counters.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Power_Star", "https://www.mariowiki.com/Super_Mario_Galaxy"]},
+    {"category": "progression", "name": "Prankster Comets", "detail": "Comets orbit only some galaxies; named in excerpt: Speedy, Purple, Cosmic, Daredevil, Fast-Foe. (Note: the Galaxy 1 Cosmic comet is Cosmic Mario/Luigi race; Cosmic Luigi harder than Cosmic Mario; Luigi gets 20 1-Ups from Peach instead of Mario's 5 per the wiki.)", "trackable": "Unconfirmed how comet completion is marked in galaxy star lists.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy"]},
+    {"category": "collectible", "name": "Star Bits and Hungry Lumas", "detail": "Star Bits can be shot at enemies or fed to Hungry Lumas to turn them into galaxies/planets. Some unlocks cost 400 Star Bits. 1-Up for every 50 Star Bits collected in Galaxy 1 (100 in Galaxy 2). Bits kept on death; coins lost. Added to total after mission completion.", "trackable": "HUD counter exists; wiki says displayed tally caps at 999 (other claim: 9999 total turns coconuts into watermelons - unverified, conflicting).", "missable": false, "confidence": "low", "sources": ["https://www.mariowiki.com/Star_Bit", "https://www.mariowiki.com/Super_Mario_Galaxy"]},
+    {"category": "power-up", "name": "Mario forms", "detail": "Confirmed in wiki excerpt: Bee, Boo, Fire, Spring, Flying. Ice, Rainbow, Red Star (recalled from training, not confirmed in this research).", "trackable": "No counter known.", "missable": false, "confidence": "low", "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy"]},
+    {"category": "health", "name": "Health / Life Mushroom", "detail": "3-segment meter; Life Mushroom adds second meter for 6 segments. On Switch 2025, collecting a Life Mushroom at full 6 health grants an extra life (Wii: no effect).", "trackable": "HUD life counter.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_(Nintendo_Switch)"]},
+    {"category": "secret", "name": "Luigi hidden stars", "detail": "Finding Luigi in certain galaxies awards a secret Power Star.", "trackable": "Unknown.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy"]},
+    {"category": "new content", "name": "Epilogue storybook chapter 'Good Night' (Switch exclusive)", "detail": "Unlocks by clearing any Purple Comet mission (which requires clearing Bowser's Galaxy Reactor). Gateway's Purple Coins mission does not count.", "trackable": "Storybook in Starship (Galaxy 2's is in Starship Mario's Engine Room; location in Galaxy 1 not confirmed here).", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Rosalina's_Storybook", "https://www.nintendolife.com/guides/super-mario-galaxy-2-how-to-unlock-the-storybook-epilogue-on-switch"]}
+  ],
+  "trackableStats": [
+    {"stat": "Star count (stars collected)", "where": "Shown in-game; exact screens (file select / Starship / observatory / per-galaxy list) NOT confirmed by this research", "confidence": "low"},
+    {"stat": "Star Bit counter", "where": "HUD during play; stored total used for Hungry Lumas; HUD display reportedly caps at 999", "confidence": "low"},
+    {"stat": "Life counter", "where": "HUD", "confidence": "medium"},
+    {"stat": "Mario/Luigi 121-star completion each", "where": "Per-character star counts implied but display unconfirmed", "confidence": "low"}
+  ],
+  "versionNotes": [
+    {"note": "Switch 2025 vs Wii: tilt-to-spin pointer and controller camera-panning in cannons removed; Star Pointer summoned with R; shake Joy-Con (R) to spin.", "confidence": "medium"},
+    {"note": "Assist Mode (new): start with 6 health; health regenerates when standing still; falling into void returns you to solid ground; switching modes returns to last checkpoint.", "confidence": "medium"},
+    {"note": "Autosave after collecting Stars (save icon bottom-left) instead of manual save prompts; Life Mushroom at 6 health gives 1-Up (matches Galaxy 2 behavior).", "confidence": "medium"},
+    {"note": "Resolution: 1080p docked / 720p handheld on Switch; 4K docked / 1080p handheld on Switch 2. Version 1.2.0+ required for Switch 2 (v1.2.0 released Oct 1, 2025). No separate Switch 2 Edition; a free update. Switch 2 Joy-Con 2 mouse controls usable by Player 2 in Co-Star Mode only (not single-player).", "confidence": "medium"},
+    {"note": "New vs Wii: amiibo support (Rosalina & Lumas gives 1-Up; Mario figure gives Life Mushroom per retailer listings; amiibo may unlock music/wallpapers), soundtrack listening in main menu, new localizations (Traditional Chinese, Dutch, Brazilian Portuguese), Mailtoad dialogue altered in 121st star.", "confidence": "low"},
+    {"note": "Vs Super Mario 3D All-Stars: gyro pointer control in handheld added (All-Stars handheld pointer was touch only); title screen B glow removed; same resolution; star counts/comets: no changes found.", "confidence": "medium"},
+    {"note": "Galaxy 1 Switch epilogue 'Good Night' is exclusive to the Switch release. (Galaxy 2 got a v1.4.0 chapter in April 2026 - not our beat.)", "confidence": "medium"},
+    {"note": "Release date: Oct 2, 2025; bundle price $70, also sold separately.", "confidence": "high"}
+  ],
+  "gaps": [
+    "Could not confirm exactly how the star count displays on file select, in the Starship/observatory, or in per-galaxy star lists, nor whether comet/hidden stars are marked there. This kills/saves a class of trophies - verify via gameplay footage or a wiki page.",
+    "Could not confirm whether Luigi stars are tracked separately on file select.",
+    "No evidence found of gold/silver file indicators or stamps; unconfirmed either way.",
+    "Achievements: not verified by search, but none known on any platform (Wii, 3D All-Stars, Switch); report as low-confidence recollection.",
+    "Missable content: none found; none expected beyond Wii-style mission replayability (stars are replayable). Unconfirmed.",
+    "RNG: none found; nothing confirmed.",
+    "Power-ups Ice, Rainbow, Red Star not confirmed; Hungry Luma costs not listed; Star Bit cap 999 vs 9999 conflicting.",
+    "Storybook location in Galaxy 1 and whether chapters count as a tracked item not confirmed.",
+    "Amiibo effects for Galaxy 1 only from retailer listings."
+  ]
+}
