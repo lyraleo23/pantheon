@@ -1,0 +1,40 @@
+{
+  "game": "Super Mario Galaxy 2 (Nintendo Switch, 2025)",
+  "platform": "Nintendo Switch / Nintendo Switch 2 (free update)",
+  "mode": "genesis",
+  "scoutSources": ["dossier_scout_a.json (campaign)", "dossier_scout_b.json (collectibles/side content)", "dossier_scout_c.json (systems/version)"],
+  "entryGate": "No achievements on Wii or the 2025 Switch release (absence of evidence, low-medium).",
+  "summary": {
+    "structure": "Starship Mario hub; 49 galaxies, 7 per World 1-6 + World S (medium).",
+    "bowserJr": "Fiery Flotilla (W1), Fearsome Fleet (W3), Boom Bunker (W5).",
+    "bowser": "Bowser's Lava Lair (W2), Bowser's Gravity Gauntlet (W4), Bowser's Galaxy Generator (W6, needs 70 Power Stars + a Battle Belt or Slimy Spring mission). 'Bowser's Fortified Fortress' is the final battle and unlocks World S (high).",
+    "worldS": "Gates at 75, 80, 90, 100, 110 stars; Flip-Out needs 2000 Star Bits. Grandmaster Galaxy needs 240 Power Stars with no Bronze Stars; missions The Ultimate Test and The Perfect Run (Daredevil-style Prankster Comet, one health, no checkpoints). On Switch The Perfect Run needs 9,999 Star Bits held on Starship Mario.",
+    "stars": "242 total = 120 Power Stars + 120 Green Stars + 2 in Grandmaster (breakdown varies by wiki page, total consistent). Green Stars appear after 120 Power Stars and a second Bowser fight.",
+    "cometMedals": "49 Comet Medals (single source); collecting a galaxy's medal + conditions summons its Prankster Comet. Comet types unofficial: Speedy, Daredevil, Purple Coin, Cosmic Clone, Fast Foe, Double Time.",
+    "cosmicGuide": "Using it awards a Bronze Star (counts for progression, not for Grandmaster). Replaying without it earns gold.",
+    "powerUps": "Bee, Boo, Spring, Rock, Cloud, Fire, Spin Drill; Yoshi with Dash Pepper, Blimp Fruit, Bulb Berry. Rainbow Star unconfirmed.",
+    "hungryLumas": "14 (7 eat Star Bits on the world map, 7 eat coins in galaxies).",
+    "starship": "Banktoad at 7 stars (on Switch no longer banks Star Bits), Mailtoad at 13, Totals Sign at 16, second Green Luma at 120. Rosalina appears on the ship after The Perfect Run.",
+    "storybook": "New to Galaxy 2 on Switch: Ch.1 'Twins' (W4 star), Ch.2 'Alone' (W5), Ch.3 'Hope' (W6), Final Chapter 'Light' (World S). 'Epilogue -Journey-' added in v1.4.0 (Apr 29, 2026), unlocks after the Final Chapter by earning any Power Star (high).",
+    "minigames": "Chimp challenges (Stomp, Skating found), Fluzzard races (thin data).",
+    "starBits": "100 = 1-Up; HUD caps at 999.",
+    "switchChanges": "Assist Mode (6 HP, regen, bubble rescue), skippable Green Star intro cutscenes, 3 save slots, amiibo, Joy-Con 2 mouse for Co-Star on Switch 2, 4K."
+  },
+  "trackableStats": [
+    { "stat": "Star totals", "where": "Totals Sign on Starship Mario (unlocks at 16 stars); world map galaxy star icons", "confidence": "medium" },
+    { "stat": "Bronze vs gold stars", "where": "Star icons per galaxy", "confidence": "medium" },
+    { "stat": "Storybook chapters", "where": "Rosalina's Storybook", "confidence": "high" }
+  ],
+  "missables": ["None found (not exhaustively searched)."],
+  "conflicts": [
+    "Luigi permanent unlock trigger: after first Bowser fight vs Bowser's Fortified Fortress vs Galaxy Generator star 1.",
+    "Green Star unlock: post-credits scene vs replaying Galaxy Generator's first mission.",
+    "Star breakdown 120+120+2 vs 116+6 Grand+120 (total 242 agreed).",
+    "Boss Blitz battle count: 10 vs 5."
+  ],
+  "gaps": [
+    "Boss-to-galaxy mapping for Glamdozer, Squizzard, Prince Pikante, Sorbetti, King Lakitu, Whomp King not verified.",
+    "Comet Medal counter display unconfirmed.",
+    "Chimp challenge list and scoring incomplete; Fluzzard details thin."
+  ]
+}

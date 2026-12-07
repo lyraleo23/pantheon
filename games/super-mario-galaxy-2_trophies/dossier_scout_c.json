@@ -1,0 +1,138 @@
+{
+  "beat": "systems (C: progression, trackable stats, missables, RNG, version differences)",
+  "game": "Super Mario Galaxy 2 (in Super Mario Galaxy + Super Mario Galaxy 2)",
+  "platform": "Nintendo Switch (Oct 2, 2025; Switch 2 via free update, Ver 1.2.0+)",
+  "findings": [
+    {
+      "category": "collectible-total",
+      "name": "242 Power Stars total",
+      "detail": "Total of 242 is consistent. Breakdown differs by wiki: MarioWiki SMG2 page says 120 Power Stars + 120 Green Stars + 2 Power Stars in Grandmaster Galaxy; MarioWiki Power Star page says 116 regular + 6 Grand Stars + 120 Green Stars. Use only the 242 total as certain.",
+      "trackable": "Not confirmed where the in-game star counter is shown (see gaps).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_2", "https://www.mariowiki.com/Power_Star"]
+    },
+    {
+      "category": "unlock",
+      "name": "Green Stars unlock",
+      "detail": "Hidden Green Stars begin appearing after 120 regular Power Stars are collected and Bowser is fought again in his fortress (post-credits scene). Collecting one completes its mission. Intro cutscenes for Green Stars can be skipped on first playthrough in the Switch version.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_2", "https://www.mariowiki.com/Super_Mario_Galaxy_2_(Nintendo_Switch)"]
+    },
+    {
+      "category": "unlock",
+      "name": "Grandmaster Galaxy",
+      "detail": "MarioWiki infobox: 'Recover 240 Power Stars without any Bronze Stars' (all normal + all Green Stars). Located in World S, holds the last 2 Power Stars (so 240 + 2 = 242). Missions: The Ultimate Test (beat Boomerang Bros / complete galaxy) and The Perfect Run (Daredevil Comet conditions, one health segment, no checkpoints, final star from Rosalina). The Perfect Run is only available when a Prankster Comet is in orbit; Grandmaster is the only galaxy that needs Star Bits as well as the Comet Medal to summon its comet.",
+      "trackable": "Unconfirmed whether the game shows a '240 needed' counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Grandmaster_Galaxy", "https://www.mariowiki.com/Super_Mario_Galaxy_2"]
+    },
+    {
+      "category": "system",
+      "name": "Cosmic Guide / Bronze Star",
+      "detail": "After losing many lives in certain levels, the Cosmic Spirit (Rosalina-like) offers to play the level for Mario. Completing via Cosmic Guide awards a Bronze Star instead of a gold Power Star. Bronze Stars work as normal Power Stars for progression but do not count toward the Grandmaster Galaxy requirement. Replaying the level without the guide yields the gold star. Does not appear when playing as Luigi. In the Switch version, Assist Mode is independent of the Cosmic Guide and both can be on at once.",
+      "trackable": "Bronze vs gold star is shown per mission (star icon). Not confirmed how file select displays it.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Cosmic_Guide", "https://www.mariowiki.com/Power_Star", "https://www.mariowiki.com/Assist_Mode"]
+    },
+    {
+      "category": "currency",
+      "name": "Star Bits",
+      "detail": "HUD counter caps at 999 for Mario's own Star Bits. 100 Star Bits = 1 extra life in SMG2 (50 in SMG1). Star Bits feed Hungry Lumas (world map ones unlock galaxies; in-galaxy ones eat coins and make planets with Secret Stars). Per-Luma costs not confirmed. Collecting 9,999 Star Bits turns coconuts to watermelons (wiki trivia).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Star_Bit"]
+    },
+    {
+      "category": "npc",
+      "name": "Banktoad",
+      "detail": "Wii: appears after 7 Power Stars; stores up to 9,999 Star Bits, shared across save files, grows with interest; outfit changes at 1,000/2,000/4,000/6,000/8,000. Banktoad holding 9,999 was required for Grandmaster's Prankster Comet. SWITCH: Banktoad no longer stores Star Bits; he now explains amiibo and his pose changes after amiibo scans. Per MarioWiki Switch page, Grandmaster's Perfect Run now requires holding 9,999 Star Bits on Starship Mario at some point (single source, not independently verified).",
+      "trackable": "Wii bank total was shown by Banktoad; Switch bank does not exist, so a 'bank X Star Bits' trophy is not viable on Switch.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Banktoad", "https://www.mariowiki.com/Super_Mario_Galaxy_2_(Nintendo_Switch)"]
+    },
+    {
+      "category": "power-up",
+      "name": "Power-ups list",
+      "detail": "Bee Mushroom, Boo Mushroom, Spring Mushroom, Fire Flower, Rock Mushroom, Cloud Flower; Spin Drill (item introduced in Spin-Dig Galaxy); Yoshi fruits: Dash Pepper (Dash Yoshi), Blimp Fruit (Blimp Yoshi), Bulb Berry (Bulb Yoshi). Rainbow Star was not confirmed in the pages read.",
+      "trackable": "No power-up collection screen found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_2"]
+    },
+    {
+      "category": "character",
+      "name": "Luigi",
+      "detail": "Appears in some missions after completing Bowser's Big Lava Power Party and 3 Power Stars from World 3 (per MarioWiki). Page gives two conflicting permanent-access conditions: after Bowser's Fortified Fortress (room on Starship Mario's stern) vs. after clearing Bowser's Galaxy Generator (any level). Completing a mission as Luigi unlocks a staff ghost. Pre-release/fan sources say 20 or 30 stars; treat as unreliable. Whether Luigi stars are counted separately is NOT confirmed (Power Star page says Luigi's count equals Mario's only in the SMG1 section).",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_2"]
+    },
+    {
+      "category": "system",
+      "name": "Assist Mode (new on Switch)",
+      "detail": "Start with 6 health, standing still restores health, hazards like pits send you back in a bubble for 1 damage instead of a life loss, longer timers, extended Fire/Ice Mario, some minigame score thresholds lowered (page is about the remasters generally). Toggling Assist/Normal returns player to last checkpoint and resets collectibles and enemies. No restriction on Power Star collection found, but also no explicit statement it is unrestricted for Galaxy 2.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Assist_Mode", "https://www.mariowiki.com/Super_Mario_Galaxy_2_(Nintendo_Switch)"]
+    },
+    {
+      "category": "story",
+      "name": "Rosalina's Storybook (new to Galaxy 2 on Switch)",
+      "detail": "Tells how Lubba became a spaceship captain. First chapter unlocks after a World 4 mission; later chapters after World 5, World 6 and World S missions. Ver 1.4.0 (Apr 29, 2026) added epilogue 'Epilogue -Journey-': once the Final Chapter is available, read it by clearing any galaxy and earning a Power Star.",
+      "trackable": "Chapters are read in the storybook; progress shown there (exact UI unconfirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_2_(Nintendo_Switch)", "https://www.nintendolife.com/news/2026/04/super-mario-galaxy-2-updated-to-version-1-4-0-here-are-the-full-patch-notes"]
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo effects",
+      "detail": "Scan via + menu. Mario amiibo = Life Mushroom; Rosalina amiibo = 1-Up Mushroom; other Super Mario figures = coin; other compatible amiibo = Star Bits. Cooldown/daily limits unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/68645/", "https://www.mariowiki.com/Super_Mario_Galaxy_2_(Nintendo_Switch)"]
+    },
+    {
+      "category": "missable",
+      "name": "Missables",
+      "detail": "No explicitly permanent missables found. Conditional content (Secret Star missions, Luigi missions, Green Stars, Prankster Comets) is progress-gated rather than lost. Not confirmed with a dedicated missables guide.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Super_Mario_Galaxy_2"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Power Star count (gold)", "where": "Not confirmed. Believed to be shown on world map/file select and per-galaxy star icons, but I did not verify any source.", "confidence": "low" },
+    { "stat": "Star Bit count", "where": "HUD (max 999 shown)", "confidence": "medium" },
+    { "stat": "Lives", "where": "HUD during play", "confidence": "low" },
+    { "stat": "Bronze vs gold star per mission", "where": "Mission select star icons (inferred from Cosmic Guide mechanics)", "confidence": "low" },
+    { "stat": "Banktoad deposit total", "where": "Wii only. Removed on Switch.", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch release Oct 2, 2025. Ver 1.2.0 (Oct 1, 2025) required for Switch 2 play; 1.3.0 (Dec 18, 2025) general fixes, restored Bowser face transition on life loss; 1.3.1 (Feb 5, 2026) info only; 1.4.0 (Apr 29, 2026) general fixes plus storybook epilogue and Tall Trunk lighting fix.", "confidence": "medium" },
+    { "note": "Switch 2: not a separate edition; free update gives 4K docked/1080p handheld and Joy-Con 2 mouse controls for the Co-Star player. Base Switch is 1080p docked/720p handheld.", "confidence": "high" },
+    { "note": "Save slots: three on Switch (Wii had six); files cannot be copied. Save icon appears bottom-left while saving. Autosave for SMG2 not confirmed; a MarioWiki note for SMG1 Switch says it autosaves after stars.", "confidence": "low" },
+    { "note": "Controls: Star Pointer brought up with R (stick click in Co-Star); touch screen controls pointer in handheld; tilt-spin and tilt-pan removed.", "confidence": "medium" },
+    { "note": "Wii Message Board removed; messages delivered by Mailtoad and photos to Switch album. Mii save icons removed; Rosalina is a save icon from the start. Soundtrack playable from main menu.", "confidence": "medium" },
+    { "note": "Banktoad no longer banks Star Bits on Switch; the Perfect Run requirement is changed to holding 9,999 Star Bits at some point (single source).", "confidence": "medium" },
+    { "note": "No achievements or trophies on any platform: MarioWiki pages on the Switch release do not mention any, and no source found lists any. Not exhaustively confirmed; absence of evidence only.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Could not confirm where the game displays star totals (world map, file select, galaxy select) or the exact star/crown icons on the file.",
+    "Could not confirm any 'crown' or completion mark on file select.",
+    "Could not confirm whether Luigi's stars are tracked separately from Mario's in SMG2 or how Luigi permanently unlocks (two conflicting conditions).",
+    "Could not confirm whether Assist Mode affects Power Star collection or Bronze Stars in Galaxy 2 specifically; the page read described the remasters generally.",
+    "Could not confirm autosave for SMG2 on Switch.",
+    "Rainbow Star was not confirmed in sources read; Rainbow Mario is not listed.",
+    "Per-Hungry Luma Star Bit costs not found.",
+    "RNG: no random elements found; not specifically searched.",
+    "Missables: no dedicated guide read.",
+    "Nintendo Life patch notes page returned 403; 1.4.0 details come from search snippets and MarioWiki.",
+    "Comet Medal count and per-galaxy display, Prankster Comet totals were not verified here (other scouts cover)."
+  ]
+}
