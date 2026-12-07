@@ -6,6 +6,7 @@ import { useAsync } from '../hooks/useAsync'
 import { useProgress, shelfOf, EMPTY_GAME, type Shelf } from '../store/progress'
 import { catalogProgress, platinumEarnedAt, type Progress } from '../lib/stats'
 import { PLATFORMS, matchesPlatforms } from '../lib/platforms'
+import { normalize } from '../lib/format'
 import { ProgressBar } from '../components/ProgressBar'
 
 /**
@@ -41,6 +42,20 @@ const DEFAULT_VIEW: View = { shelf: 'main', sort: 'progress', platforms: [] }
  * aba, ordenação e filtros. É só como você gosta de ver, então fica fora do backup.
  */
 const VIEW_KEY = 'pantheon-games-view-v1'
+
+/**
+ * A busca sobrevive a abrir um jogo e voltar, mas não a fechar o app: um filtro
+ * esquecido de ontem esconderia jogos sem você perceber.
+ */
+const QUERY_KEY = 'pantheon-games-query-v1'
+
+function loadQuery(): string {
+  try {
+    return sessionStorage.getItem(QUERY_KEY) ?? ''
+  } catch {
+    return ''
+  }
+}
 
 function loadView(): View {
   try {
@@ -96,6 +111,16 @@ export function GamesPage() {
   const [view, setView] = useState<View>(loadView)
   const patch = (change: Partial<View>) => setView((current) => ({ ...current, ...change }))
 
+  const [query, setQuery] = useState(loadQuery)
+
+  useEffect(() => {
+    try {
+      sessionStorage.setItem(QUERY_KEY, query)
+    } catch {
+      // Sem storage: a busca vale só enquanto a página está aberta.
+    }
+  }, [query])
+
   useEffect(() => {
     try {
       localStorage.setItem(VIEW_KEY, JSON.stringify(view))
@@ -120,9 +145,20 @@ export function GamesPage() {
   const earned = games.reduce((sum, g) => sum + g.progress.earned, 0)
   const total = games.reduce((sum, g) => sum + g.progress.total, 0)
 
+  const needle = normalize(query.trim())
+  const matches = (g: Item) =>
+    matchesPlatforms(g.entry.targetPlatform, view.platforms) &&
+    (!needle || normalize(g.entry.title).includes(needle))
+
   const onTab = games.filter((g) => g.tab === view.shelf)
+  // A busca olha só a aba aberta; o que ela achar nas outras vira atalho no vazio.
+  const elsewhere = needle
+    ? TAB_OPTIONS.filter((t) => t.value !== view.shelf)
+        .map((t) => ({ ...t, count: games.filter((g) => g.tab === t.value && matches(g)).length }))
+        .filter((t) => t.count > 0)
+    : []
   const visible = onTab
-    .filter((g) => matchesPlatforms(g.entry.targetPlatform, view.platforms))
+    .filter(matches)
     .sort(view.sort === 'title' ? byTitle : view.shelf === 'done' ? byCompletion : byProgress)
 
   // Só os consoles que algum jogo do catálogo tem viram chip.
@@ -164,6 +200,15 @@ export function GamesPage() {
 
         {!loading && !error && games.length > 0 && (
           <div className="stack">
+            <input
+              className="input"
+              type="search"
+              placeholder="Buscar jogo…"
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              aria-label="Buscar jogo pelo nome"
+            />
+
             <div className="segmented">
               {TAB_OPTIONS.map(({ value, label }) => (
                 <button
@@ -175,7 +220,12 @@ export function GamesPage() {
                 >
                   <span>{label}</span>
                   <span className="segmented__count">
-                    {games.filter((g) => g.tab === value).length}
+                    {/* Buscando, a contagem mostra onde estão os resultados. */}
+                    {
+                      games.filter(
+                        (g) => g.tab === value && (!needle || normalize(g.entry.title).includes(needle)),
+                      ).length
+                    }
                   </span>
                 </button>
               ))}
@@ -219,10 +269,26 @@ export function GamesPage() {
 
         {!loading && !error && games.length > 0 && visible.length === 0 && (
           <div className="empty">
-            {onTab.length > 0 ? (
+            {onTab.length > 0 || elsewhere.length > 0 ? (
               <>
                 <div className="empty__icon">🔍</div>
-                <p className="empty__title">Nenhum jogo com esses filtros</p>
+                <p className="empty__title">
+                  {needle ? 'Nenhum jogo com essa busca nesta aba' : 'Nenhum jogo com esses filtros'}
+                </p>
+                {elsewhere.length > 0 && (
+                  <div className="chip-grid" style={{ justifyContent: 'center', marginTop: 8 }}>
+                    {elsewhere.map(({ value, label, count }) => (
+                      <button
+                        key={value}
+                        type="button"
+                        className="chip-option"
+                        onClick={() => patch({ shelf: value })}
+                      >
+                        {label} · {count}
+                      </button>
+                    ))}
+                  </div>
+                )}
               </>
             ) : view.shelf === 'done' ? (
               <>
