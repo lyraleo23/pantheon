@@ -1,0 +1,310 @@
+{
+  "game": {
+    "title": "Super Smash Bros. Ultimate",
+    "slug": "super-smash-bros-ultimate",
+    "code": "SSBU",
+    "targetPlatform": "Nintendo Switch / Nintendo Switch 2",
+    "mode": "genesis",
+    "developer": "Bandai Namco Studios / Sora Ltd.",
+    "publisher": "Nintendo",
+    "genre": "Platform fighter",
+    "releaseYear": 2018,
+    "estimatedDifficulty": 5,
+    "estimatedHours": "50-70h for the base list, +8-10h for the DLC block",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "approved",
+    "notes": "Genesis Mode. Switch has no achievement system and the game has never released elsewhere. The in-game Challenges board (124 challenges in 8 categories) is the game's own achievement-like system. It anchors the challenge trophies, but it is not a platform list and does not trigger Port Mode. The player first chose to require the seven offline categories. After audit round 1 showed they include arbitrary or tedious entries (20 hours powered on, a Sunday Shop purchase, 777 spirits, a 4-minute Century Smash), the player switched to requiring just one full category of their choice. The Online category is never required (Rule 13). Target version is 13.0.5, played on Switch 2 via backward compatibility. Time-limited content that is gone (old Spirit Board events, the Sephiroth Challenge) gets no trophy. Spirit trophies use the Records screen (Spirits Owned, Spirits Enhanced, Spirit Board Battles Won), because the spirit list has no confirmed owned/total counter. The player owns all DLC (Piranha Plant plus Fighters Pass Vol. 1 and 2), which sits in its own block under dlc (Rule 14). World of Light starter route choice is per file and blocks no trophy. Audit round 1: the full-board trophy and the redundant Piranha Plant trophy were removed. The DLC block has 4 trophies. Audit round 2: the All-Star Smash trophy was removed (the mode loops until KO and has no clear state, so it cannot be verified). The Online category is excluded in the single-category trophy's description, the World of Light ending-order tip moved into the description, and the spirit milestone was lowered to 300. Every remaining finding was a minor wording issue with a specified fix."
+  },
+  "trophies": [
+    {
+      "id": "SSBU-001",
+      "name": "A New Challenger Approaches",
+      "description": "Defeat a Challenger Approaching fight and add the fighter to your roster.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The challenger fight is won and the new fighter appears on the character select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-002",
+      "name": "Everyone Is Here!",
+      "description": "Unlock every base-game fighter.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The character select screen shows every base-game fighter slot filled, with no locked slots remaining.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Mii Fighters unlock by creating a Mii of each type."
+    },
+    {
+      "id": "SSBU-003",
+      "name": "Classic Hero",
+      "description": "Clear Classic Mode with any fighter.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The Classic Mode results screen appears, and the Classic Mode Clears count in Records goes up.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-004",
+      "name": "Two Hands Are Better",
+      "description": "Defeat Master Hand and Crazy Hand together at the end of a Classic Mode run at Intensity 7.0 or higher (on a route that ends with Master Hand).",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The final battle with both hands ends in victory and the Classic Mode results screen appears.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-005",
+      "name": "Intensity 9.0",
+      "description": "Clear Classic Mode with an Intensity of 9.0 or higher.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "Highest Classic Mode Intensity Cleared in Records shows 9.0 or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-006",
+      "name": "Light in the Darkness",
+      "description": "Free your first fighter in World of Light.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "The freed fighter joins your World of Light party.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-007",
+      "name": "Realm of Light",
+      "description": "Defeat Giga Bowser, Galleom and Rathalos in World of Light.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Each boss battle on the Light Realm map ends in victory.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-008",
+      "name": "Realm of Darkness",
+      "description": "Defeat Ganon, Dracula and Marx in World of Light.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Each boss battle on the Dark Realm map ends in victory.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-009",
+      "name": "Two Sides of the Same Coin",
+      "description": "See both bad endings of World of Light: Consumed by Light and Swallowed by Darkness. Tip: see them before the true ending.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "Each of the two endings has played after defeating only Galeem or only Dharkon.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Safest order: see both bad endings before the true ending, since it is unconfirmed whether the final split stays replayable afterwards."
+    },
+    {
+      "id": "SSBU-010",
+      "name": "Restoration",
+      "description": "Defeat Galeem and Dharkon together and see the true ending of World of Light.",
+      "tier": "gold",
+      "type": "story",
+      "verification": "The true ending plays and the credits roll.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-011",
+      "name": "Category Cleared",
+      "description": "Complete every challenge in one category of the Challenges board (any category except Online).",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "Every panel of that category is open in Vault > Challenges and its clear-all reward is granted.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Golden Hammers may be used. The player picks the category. The full board is not required (checkpoint decision: it contains arbitrary entries such as 20 hours powered on and a Sunday-only Shop purchase)."
+    },
+    {
+      "id": "SSBU-012",
+      "name": "Spirit Hunter",
+      "description": "Win a Spirit Board battle and capture its spirit.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Spirit Board Battles Won in Records goes up and the spirit appears in the spirit collection.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-013",
+      "name": "The Stuff of Legend",
+      "description": "Obtain a Legend-rank spirit.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "A Legend-rank spirit appears in the spirit collection.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-014",
+      "name": "Max Power",
+      "description": "Raise an enhanceable spirit to level 99 and enhance it.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "The spirit shows its enhanced form, and Records counts it under Spirits Enhanced.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Only some spirits (about 85) can be enhanced. Their info shows when they are ready."
+    },
+    {
+      "id": "SSBU-015",
+      "name": "Spirit Collector",
+      "description": "Own 300 spirits.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "Spirits Owned in Records shows 300 or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "A full World of Light run plus Classic Mode clears gets close to this. The Spirit Board and Shop fill the rest."
+    },
+    {
+      "id": "SSBU-016",
+      "name": "Century Smash",
+      "description": "Clear Century Smash by defeating 100 opponents.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The Century Smash results screen shows 100 KOs, and the Mob Smash records are updated.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-017",
+      "name": "Final Smash",
+      "description": "Unleash a Final Smash.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The Final Smash cinematic or attack plays on screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-018",
+      "name": "Me, Myself and Mii",
+      "description": "Create a Mii Fighter.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The Mii Fighter appears on the character select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-019",
+      "name": "Architect",
+      "description": "Build a stage in Stage Builder and play on it.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The custom stage appears in the stage list and a battle on it is completed.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "SSBU-020",
+      "name": "Party Smash",
+      "description": "Win a local Smash battle with four or more players.",
+      "tier": "bronze",
+      "type": "multiplayer",
+      "verification": "The results screen shows your fighter in first place in a 4+ player local battle.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Local only. CPU players count as players."
+    },
+    {
+      "id": "SSBU-021",
+      "name": "Super Smash Legend",
+      "description": "Earn every other trophy in Super Smash Bros. Ultimate.",
+      "tier": "platinum",
+      "type": "story",
+      "verification": "Every other base-game trophy is earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "DLC Fighters (Piranha Plant + Fighters Pass Vol. 1 & 2)",
+      "trophies": [
+        {
+          "id": "SSBUDLC-001",
+          "name": "New Kid on the Block",
+          "description": "Win a battle with a DLC fighter.",
+          "tier": "bronze",
+          "type": "mechanic",
+          "verification": "The battle results screen shows the DLC fighter as the winner.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "SSBUDLC-002",
+          "name": "Guest Star",
+          "description": "Clear Classic Mode with a DLC fighter.",
+          "tier": "bronze",
+          "type": "challenge",
+          "verification": "The Classic Mode results screen appears for that fighter and its fighter spirit is awarded.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "SSBUDLC-003",
+          "name": "Fighters Pass Veteran",
+          "description": "Clear Classic Mode with every Fighters Pass fighter (Vol. 1 and Vol. 2).",
+          "tier": "gold",
+          "type": "challenge",
+          "verification": "Each fighter's Classic Mode results screen has appeared, and each fighter spirit is in the spirit collection.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Each fighter has its own themed Classic route, so these are distinct runs rather than repetition."
+        },
+        {
+          "id": "SSBUDLC-004",
+          "name": "Packed House",
+          "description": "Win a battle on every stage added by the Fighters Pass Vol. 1 and Vol. 2 fighters.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "A battle on each DLC stage ends on the results screen.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}
