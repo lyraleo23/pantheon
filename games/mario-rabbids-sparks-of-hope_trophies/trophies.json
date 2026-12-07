@@ -1,0 +1,468 @@
+{
+  "game": {
+    "title": "Mario + Rabbids Sparks of Hope",
+    "slug": "mario-rabbids-sparks-of-hope",
+    "code": "MRSH",
+    "targetPlatform": "Nintendo Switch / Nintendo Switch 2",
+    "mode": "port",
+    "sourcePlatform": "Ubisoft Connect",
+    "nativeCount": 6,
+    "developer": "Ubisoft Milan / Ubisoft Paris",
+    "publisher": "Ubisoft",
+    "genre": "Turn-based tactics",
+    "releaseYear": 2022,
+    "estimatedDifficulty": 5,
+    "estimatedHours": "40-50h for the base list, +5h Tower of Doooom, +8-10h The Last Spark Hunter, +6-8h Rayman in the Phantom Show",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "approved",
+    "notes": "Hybrid mirror list. The Switch version has no system achievements, but Ubisoft Connect tracks 6 challenges for it when the Ubisoft account is linked to the Nintendo account. The player confirmed at the checkpoint that their Ubisoft Connect account shows these challenges for the Switch version. The six are imported 1:1 as native-other (A good start, Battle Challenge 1-3 for 10/50/150 battle wins, names and thresholds from the Exophase challenge list excerpt recorded in dossier.json, The End, Mission Complete) per the Account-tracked achievements exception: the player chose to import all six as-is, so Filter is waived for them (including the 150-win counter, which Ubisoft Connect tracks even though the game itself shows no win total). Prune: nothing to prune, since all six are base-game Switch challenges. Complete: everything else is original, built from research. Missable: on Barrendale Mesa, the 30th Spark sits behind the Barren Planet Key. Spending the Planet Coin tokens before buying that key reportedly blocked 100%. Patch 1.2 (Dec 2022) fixed 'progression issues blocking 100%', but this exact bug's fix is unconfirmed, so the trophies that depend on it are flagged MISSABLE. Sources disagree on the Terra Flora boss name (Angry vs Giant Wiggler), so it is called just 'Wiggler'. Weapon skin and Memory totals also conflict (45 vs 57 skins, 69 vs 72 Memories), so no trophy quotes them and the planet completion percentage is used instead. Cursa's Stronghold cannot be revisited after the final battle, but its battles stay replayable from the Quests menu. Tower of Doooom has only 4 trophies; it is a separate paid pack (Rule 14). The excluded list is empty on purpose: all six Ubisoft Connect challenges were imported, so nothing was filtered or pruned. Audit round 1: the missable warning was made generic, the five planets are named explicitly with Cursa's Stronghold excluded from MRSH-021, and boss tiers were evened out. MRSH-011 is imported as-is: no source reports a side quest that can be lost, but none rules it out either. Audit round 2: the only blocker was MRSHTD-001 (floor 5 is a survive-5-turns objective, not a Wildclaw kill), which was corrected as the auditor specified. The auditor stated the list is approvable once that fix is applied."
+  },
+  "trophies": [
+    {
+      "id": "MRSH-001",
+      "name": "A Good Start",
+      "description": "Complete the prologue.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "The 'A good start' challenge shows as completed on Ubisoft Connect.",
+      "missable": false,
+      "secret": false,
+      "origin": "native-other",
+      "originId": "A good start"
+    },
+    {
+      "id": "MRSH-002",
+      "name": "Taming the Wild",
+      "description": "Defeat the Giant Wildclaw on Beacon Beach.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The boss battle's victory screen appears and the main quest is marked complete in the Quest Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-003",
+      "name": "After Midnite",
+      "description": "Defeat the Spark Hunter Midnite on Pristine Peaks.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The boss battle's victory screen appears and the main quest is marked complete in the Quest Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-004",
+      "name": "Rock Bottom",
+      "description": "Defeat the Spark Hunter Bedrock on Palette Prime.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The boss battle's victory screen appears and the main quest is marked complete in the Quest Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-005",
+      "name": "No Wiggle Room",
+      "description": "Defeat the Wiggler on Terra Flora.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The boss battle's victory screen appears and the main quest is marked complete in the Quest Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-006",
+      "name": "Desert Rose",
+      "description": "Defeat the Spark Hunter Daphne on Barrendale Mesa.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The boss battle's victory screen appears and the main quest is marked complete in the Quest Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-007",
+      "name": "The End",
+      "description": "Complete the story.",
+      "tier": "gold",
+      "type": "story",
+      "verification": "The 'The End' challenge shows as completed on Ubisoft Connect, and the credits roll in-game.",
+      "missable": false,
+      "secret": false,
+      "origin": "native-other",
+      "originId": "The End"
+    },
+    {
+      "id": "MRSH-008",
+      "name": "Battle Ready",
+      "description": "Win 10 battles.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The Battle Challenge 1 challenge shows as completed on the Ubisoft Connect challenge list for the game.",
+      "missable": false,
+      "secret": false,
+      "origin": "native-other",
+      "originId": "Battle Challenge 1"
+    },
+    {
+      "id": "MRSH-009",
+      "name": "Battle Hardened",
+      "description": "Win 50 battles.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Battle Challenge 2 challenge shows as completed on the Ubisoft Connect challenge list for the game.",
+      "missable": false,
+      "secret": false,
+      "origin": "native-other",
+      "originId": "Battle Challenge 2"
+    },
+    {
+      "id": "MRSH-010",
+      "name": "Galactic Veteran",
+      "description": "Win 150 battles.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The Battle Challenge 3 challenge shows as completed on the Ubisoft Connect challenge list for the game.",
+      "missable": false,
+      "secret": false,
+      "origin": "native-other",
+      "originId": "Battle Challenge 3"
+    },
+    {
+      "id": "MRSH-011",
+      "name": "Mission Complete",
+      "description": "Complete all side quests.",
+      "tier": "gold",
+      "type": "sidequest",
+      "verification": "The 'Mission Complete' challenge shows as completed on Ubisoft Connect, and the Quest Menu shows every side quest complete.",
+      "missable": false,
+      "secret": false,
+      "origin": "native-other",
+      "originId": "Mission Complete"
+    },
+    {
+      "id": "MRSH-012",
+      "name": "Star-Fed",
+      "description": "Feed Star Bits to a Spark to level it up.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The Sparks menu shows the Spark at level 2 or higher.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-013",
+      "name": "Supercharged",
+      "description": "Raise a Spark to its maximum level, 5.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "The Sparks menu shows the Spark at level 5.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Spark levels 3, 4 and 5 open up as the heroes reach levels 9, 15 and 21."
+    },
+    {
+      "id": "MRSH-014",
+      "name": "Sparks of Hope",
+      "description": "Rescue all 30 battle Sparks. ⚠️ MISSABLE: a reported Barrendale Mesa issue with Planet Key tokens could block the last Spark, so check the planet's locked areas before spending its tokens.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The Sparks menu lists all 30 Sparks as obtained.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "The 30th Spark sits in Barrendale Mesa's key-locked area. Patch 1.2 fixed 'progression issues blocking 100%', but whether it fixed this exact issue is unconfirmed, so the flag stays."
+    },
+    {
+      "id": "MRSH-015",
+      "name": "Into the Unknown",
+      "description": "Find and clear a planet's Secret Zone.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The Secret Zone battle's victory screen appears and its Spark is awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-016",
+      "name": "Zone Defense",
+      "description": "Clear the Secret Zone on all five planets.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The Sparks menu holds all five Secret Zone Sparks: Screech, Vampdash, Wildclaw Master, Cryogeddon and Squashette Master.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-017",
+      "name": "Valued Customer",
+      "description": "Buy a Planet Key from SALESBOT 9.99+TX.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The purchase screen confirms the key, and it opens its locked area on that planet.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-018",
+      "name": "Spark Seeker",
+      "description": "Complete a Spark Quest.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The Spark Quest is marked complete in the Quest Menu and its Spark is awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-019",
+      "name": "Through the Gateway",
+      "description": "Complete a Gateway Challenge.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The challenge's victory screen appears and a Skill Prism is awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MRSH-020",
+      "name": "Planet Perfect",
+      "description": "Reach 100% completion on a planet.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The planet's completion percentage reads 100% and its Gleaming weapon skin is awarded.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The last 1% reportedly comes from re-entering the cleared Secret Zone for its time-attack challenge."
+    },
+    {
+      "id": "MRSH-021",
+      "name": "Galaxy Saved",
+      "description": "Reach 100% completion on Beacon Beach, Pristine Peaks, Palette Prime, Terra Flora and Barrendale Mesa. ⚠️ MISSABLE: Barrendale Mesa's 100% depends on its last Spark (see Sparks of Hope).",
+      "tier": "gold",
+      "type": "exploration",
+      "verification": "The completion percentage reads 100% on each of the five planets, and each has awarded its Gleaming weapon skin.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "Cursa's Stronghold has its own 100% and Gleaming Dual Slinger reward but is not required here, because it cannot be revisited after the final battle."
+    },
+    {
+      "id": "MRSH-022",
+      "name": "Hope Restored",
+      "description": "Earn every other trophy in Mario + Rabbids Sparks of Hope.",
+      "tier": "platinum",
+      "type": "story",
+      "verification": "Every other base-game trophy is earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Tower of Doooom",
+      "trophies": [
+        {
+          "id": "MRSHTD-001",
+          "name": "Halfway Up",
+          "description": "Reach floor 5 of the Tower of Doooom and survive the Giant Wildclaw encounter.",
+          "tier": "bronze",
+          "type": "boss",
+          "verification": "The floor 5 victory screen appears after surviving the required turns.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHTD-002",
+          "name": "Top of the Tower",
+          "description": "Clear all 10 floors of Classic Mode and rescue Spawny.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "The floor 10 victory screen appears, the Sassy Dual Slinger skin is awarded, and Premium Mode unlocks.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHTD-003",
+          "name": "Premium Member",
+          "description": "Clear a Premium Mode level.",
+          "tier": "bronze",
+          "type": "challenge",
+          "verification": "The run's victory screen appears and a Sassy weapon skin is awarded.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHTD-004",
+          "name": "Doooom Conquered",
+          "description": "Clear all 8 Premium Mode levels.",
+          "tier": "gold",
+          "type": "challenge",
+          "verification": "All 8 Premium levels are cleared and all their Sassy weapon skins are owned.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "name": "The Last Spark Hunter",
+      "trophies": [
+        {
+          "id": "MRSHLS-001",
+          "name": "Garden Party",
+          "description": "Arrive on Melodic Gardens.",
+          "tier": "bronze",
+          "type": "story",
+          "verification": "Melodic Gardens appears as a playable planet and its first main quest shows in the Quest Menu.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHLS-002",
+          "name": "Prototype Down",
+          "description": "Defeat the Proto Mecha King Bob-omb.",
+          "tier": "bronze",
+          "type": "boss",
+          "verification": "The boss battle's victory screen appears.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHLS-003",
+          "name": "The Last Hunt",
+          "description": "Defeat Kanya and the Mecha King Bob-omb.",
+          "tier": "gold",
+          "type": "boss",
+          "verification": "The final battle's victory screen appears and both main quests are complete in the Quest Menu.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHLS-004",
+          "name": "New Harmony",
+          "description": "Rescue the five new Sparks: Berserk, Vampgeddon, Electroquake, Cryodash and Mayhem.",
+          "tier": "silver",
+          "type": "collection",
+          "verification": "The Sparks menu lists all five as obtained.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHLS-005",
+          "name": "Garden Variety",
+          "description": "Complete every side quest on Melodic Gardens.",
+          "tier": "silver",
+          "type": "sidequest",
+          "verification": "The Quest Menu shows every Melodic Gardens side quest complete.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHLS-006",
+          "name": "In Perfect Tune",
+          "description": "Reach 100% completion on Melodic Gardens.",
+          "tier": "gold",
+          "type": "exploration",
+          "verification": "The Melodic Gardens completion percentage reads 100% and the Ripple Kaboomer skin is awarded.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    },
+    {
+      "name": "Rayman in the Phantom Show",
+      "trophies": [
+        {
+          "id": "MRSHRP-001",
+          "name": "Limbs Not Included",
+          "description": "Start the Phantom Show and play as Rayman.",
+          "tier": "bronze",
+          "type": "story",
+          "verification": "Rayman is in the active team and the first battle's victory screen appears.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHRP-002",
+          "name": "Release the Kraken",
+          "description": "Defeat the Kraken.",
+          "tier": "bronze",
+          "type": "boss",
+          "verification": "The boss battle's victory screen appears.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHRP-003",
+          "name": "Stooge Fired",
+          "description": "Defeat the Giant Flamin' Stooge.",
+          "tier": "silver",
+          "type": "boss",
+          "verification": "The boss battle's victory screen appears.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHRP-004",
+          "name": "Show's Over",
+          "description": "Defeat the Phantom and end the show.",
+          "tier": "gold",
+          "type": "boss",
+          "verification": "The final battle's victory screen appears and the DLC's last main quest is complete in the Quest Menu.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHRP-005",
+          "name": "Behind the Scenes",
+          "description": "Complete every side quest in the Space Opera Network.",
+          "tier": "silver",
+          "type": "sidequest",
+          "verification": "The Quest Menu shows every Space Opera Network side quest complete.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MRSHRP-006",
+          "name": "Ratings Smash",
+          "description": "Reach 100% completion in the Space Opera Network.",
+          "tier": "gold",
+          "type": "exploration",
+          "verification": "The Space Opera Network ratings meter / completion percentage reads 100% and the Legendary Blaster skin is awarded.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "beat": "port-source",
+  "game": "Mario + Rabbids Sparks of Hope",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {"category": "ubisoft-connect-challenge", "name": "A good start", "detail": "Reported as: complete the prologue. Exact wording unverified.", "confidence": "medium", "sources": ["https://www.exophase.com/game/mario-rabbids-sparks-of-hope-uplay/challenges/ (via search-result summary; page itself returned 403)"]},
+    {"category": "ubisoft-connect-challenge", "name": "The End", "detail": "Reported as: complete the story. Exact wording unverified.", "confidence": "medium", "sources": ["same exophase page via search summary"]},
+    {"category": "ubisoft-connect-challenge", "name": "Mission Complete", "detail": "Reported as: complete all side quests. Rarest, ~9% of tracked players. Exact wording unverified.", "confidence": "medium", "sources": ["same exophase page via search summary"]},
+    {"category": "ubisoft-connect-challenge", "name": "Battle Challenges 1-3 (three entries; exact titles unknown)", "detail": "One of them reportedly 'win 150 battles'. Thresholds for the other two and exact names unconfirmed.", "confidence": "low", "sources": ["same exophase page via search summary"]}
+  ],
+  "trackableStats": [
+    {"stat": "Ubisoft Connect challenge progress (6 total)", "where": "Ubisoft Connect challenges tab / Exophase. Whether the Switch game itself displays progress is unconfirmed.", "confidence": "low"}
+  ],
+  "versionNotes": [
+    {"note": "Exophase lists the Sparks of Hope challenges under the Ubisoft (uplay) entry; total 6 matches player's report. Exophase says it tracks only Ubisoft challenges, not achievements.", "confidence": "medium"},
+    {"note": "Ubisoft Halloween-event news said Connect challenges unlock cosmetic items in Sparks of Hope; unconfirmed which challenges.", "confidence": "low"}
+  ],
+  "gaps": [
+    "exophase.com returns HTTP 403 to fetch; I never read the page itself. Names/descriptions come from search-engine summaries of it, so exact titles, wording, XP/units values are unconfirmed.",
+    "Exact titles and thresholds of the three 'Battle Challenges' entries unknown (only '150 battles won' mentioned).",
+    "No XP/Connect Units values found.",
+    "Suggest the user read the Ubisoft Connect account screen directly for exact text."
+  ],
+  "kingdomBattle": {
+    "game": "Mario + Rabbids Kingdom Battle",
+    "findings": [],
+    "gaps": [
+      "No evidence found that Ubisoft Club/Connect tracked any actions/challenges for Kingdom Battle on Switch. Searches (general and exophase) returned nothing; exophase fetch for a kingdom-battle-uplay page returned 403 (unknown whether the page exists).",
+      "Absence of evidence only: confidence low that none exist. Exophase notes Ubisoft removed older legacy challenges from its servers."
+    ],
+    "confidence": "low"
+  }
+}

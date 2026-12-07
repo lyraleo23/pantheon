@@ -1,0 +1,120 @@
+{
+  "game": "Mario + Rabbids Sparks of Hope",
+  "platform": "Nintendo Switch (also played on Switch 2 via backward compatibility)",
+  "mode": "port (Ubisoft Connect mirror, hybrid)",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (collectibles/side content/DLC)",
+    "dossier_scout_c.json (systems/RNG/version)"
+  ],
+  "entryGate": {
+    "nativeAchievements": "None — Switch-exclusive, no achievement system.",
+    "ubisoftConnect": "Ubisoft Connect tracks 6 challenges for the Switch version (player-confirmed at checkpoint; list in ubisoftConnectSource). Imported 1:1 as native-other; all other trophies original."
+  },
+  "summary": {
+    "campaign": {
+      "planets": "Prologue at Peach's Castle, then Beacon Beach, Pristine Peaks, Palette Prime, Terra Flora, Barrendale Mesa, then Cursa's Stronghold (medium). Each planet has 2 main quests; its Purified Darkmess Energy Crystals gate progress.",
+      "bosses": "Beacon Beach: Giant Wildclaw. Pristine Peaks: Midnite (Spark Hunter). Palette Prime: Bedrock (Spark Hunter). Terra Flora: Wiggler (named 'Angry Wiggler' on the wiki vs 'Giant Wiggler' on Game8). Barrendale Mesa: Daphne (Spark Hunter). Cursa's Stronghold: Darkmess Bowser -> Darkmess Edge -> Cursa (final).",
+      "giants": "Golden-pipe giant enemy per planet: Goomba, Squashette, Depleter, Magikoopa, Magnafowl (low; optional status unconfirmed).",
+      "secretBoss": "Barrendale Mesa secret boss requires all 30 Sparks (medium).",
+      "ending": "Single ending; post-credits Beep-0 / JEANIE scene (medium).",
+      "pointOfNoReturn": "Cursa's Stronghold can't be revisited after the final battle, but its battles are replayable from the Quests menu (medium)."
+    },
+    "heroes": "9: Mario, Luigi, Peach, Rabbid Mario, Rabbid Luigi, Rabbid Peach, Edge (Beacon Beach after Giant Wildclaw), Rabbid Rosalina (Pristine Peaks, Midnite fight), Bowser (Palette Prime after Bedrock) (medium). Hero level cap 30 (medium).",
+    "skillPrisms": "34 in base game: 29 from level-ups + 5 from Gateway Challenges (high). Gold Prisms unlock the Spark branch (source conflict on where they come from).",
+    "sparks": "30 battle Sparks in base game (high). Spark level cap 5; levels via Star Bits / Star Potion; hero levels 9/15/21 unlock Spark levels 3/4/5 (high). Overworld Sparks Twinkle/Decibel/Drizzle are not counted.",
+    "planetKeys": "5 Planet Keys bought from SALESBOT 9.99+TX with Planet Coins: Sunrise, Midwinter, Spellbound, Efflorescent, Barren (medium).",
+    "secretZones": "5, one per planet. First clear gives a Spark (Screech, Vampdash, Wildclaw Master, Cryogeddon, Squashette Master); re-entry starts a time attack rewarding a weapon skin (medium; which skin is which conflicts).",
+    "memories": "Per planet: 18 / 12 / 14 / 12 / 13 = 69; Samurai Gamers totals 72 (the extra 3 likely in Cursa's Stronghold, inference).",
+    "sideQuests": "Per planet: 20 / 23 / 22 / 23 / 23 = 111 (medium); quest log at Minus -> X Quest Menu.",
+    "challengeTypes": "Chuck Challenges (Victor), Red/Green/Blue Coin Challenges, Darkmess Puddle battles, Riddles, Enemy Hunts, Hidden Chests, Giant Enemy quests, Spark Quests (~13), Gateway Challenges.",
+    "completion": "Per-planet completion percentage exists (medium); 100% on a planet gives a Gleaming skin; Cursa's Stronghold 100% gives the Gleaming Dual Slinger (medium). Final 1% reportedly needs the Secret Zone time attack (Digital Trends). Exact screen showing the % unconfirmed.",
+    "difficulty": "Relaxed / Average / Demanding / Custom + Invulnerability option, changeable at any time (medium).",
+    "rng": "Spark skill-branch procs 25-35%; hit chances; Tower of Doooom run layout is random."
+  },
+  "trackableStats": [
+    {
+      "stat": "Per-planet completion %",
+      "where": "Planet progress meter / progression screen (exact screen unconfirmed)",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Quest log (main / side / Spark quests)",
+      "where": "Minus -> Quest Menu",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Spark count and Spark levels",
+      "where": "Sparks menu",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Hero level / Skill Prisms",
+      "where": "Hero skill tree menu",
+      "confidence": "low"
+    },
+    {
+      "stat": "Rayman DLC ratings meter",
+      "where": "Space Opera Network",
+      "confidence": "medium"
+    }
+  ],
+  "missables": [
+    "Barrendale Mesa: the 30th Spark sits behind an 11-token Planet Key; spending tokens before buying the key reportedly blocked 100% — patch 1.2 (2022-12-02) fixed 'progression issues blocking 100%' but this specific bug's fix is unconfirmed (medium).",
+    "Cursa's Stronghold: not revisitable after the final battle; battles replayable via Quests menu (medium)."
+  ],
+  "dlc": {
+    "towerOfDoooom": "2023-03-02. 10-floor roguelite; floor 5 Giant Wildclaw, floor 10 random giant, rescues Spawny. Classic clear -> Sassy Dual Slinger and unlocks Premium Mode (8 levels, one Sassy skin each). Wiki 100%: 30 Sparks, 9 heroes, 25 enemies, 9 skins (tracker display unconfirmed).",
+    "lastSparkHunter": "2023-06-21. Planet Melodic Gardens. 2 main quests, 17 side quests, 2 Spark Quests, 5 new Sparks (Berserk, Vampgeddon, Electroquake, Cryodash, Mayhem), 14 Memories, 9 Ripple skins; 100% -> Ripple Kaboomer. Bosses Proto Mecha King Bob-omb and Kanya/Mecha King Bob-omb. Hero cap rises to 40, Skill Prisms to 40.",
+    "raymanPhantomShow": "2023-08-30. Space Opera Network. 5 main quests (12 battles), 18 side quests, 2 Spark Quests, 14 Memories, 9 skins; ratings meter; 100% -> Legendary Blaster. Bosses Kraken, Giant Flamin' Stooge, Phantom (3 forms, final). Rayman playable, can't use Sparks."
+  },
+  "conflicts": [
+    "Terra Flora boss name: 'Angry Wiggler' (Super Mario Wiki) vs 'Giant Wiggler' (Game8).",
+    "Secret Zone skin rewards: wiki vs Digital Trends disagree on first-clear vs time-attack reward.",
+    "Total weapon skins counted toward 100%: 45 (Samurai Gamers, 9 per planet) vs 57 (wiki calculation).",
+    "Memories total: 69 by per-planet sum vs 72 (Samurai Gamers).",
+    "Pristine Peaks Spark count: 8 (Game8) vs 7 (CamzillasMom); totals agree on 30."
+  ],
+  "gaps": [
+    "Exact menu showing the per-planet percentage.",
+    "Whether Planet Coins / Secret Zone time attack are part of the 100% formula.",
+    "Whether golden-pipe giants and Darkmess Dams/Stone Masks are optional.",
+    "Tower of Doooom collection tracker display.",
+    "'Spark Hearts', Hero Quest, battle ranks, Beep-0 customisation: not found — treat as nonexistent."
+  ],
+  "ubisoftConnectSource": {
+    "source": "https://www.exophase.com/game/mario-rabbids-sparks-of-hope-uplay/challenges/ (search-result excerpt, page itself 403 to fetch); also an RPGFan/ps4blog review listing the same six",
+    "entries": [
+      {
+        "name": "A good start",
+        "description": "Complete the prologue"
+      },
+      {
+        "name": "Battle Challenge 1",
+        "description": "Win 10 battles",
+        "exophaseRate": "73.17%"
+      },
+      {
+        "name": "Battle Challenge 2",
+        "description": "Win 50 battles",
+        "exophaseRate": "39.47%"
+      },
+      {
+        "name": "Battle Challenge 3",
+        "description": "Win 150 battles",
+        "exophaseRate": "16.38%"
+      },
+      {
+        "name": "The End",
+        "description": "Complete the Story",
+        "exophaseRate": "24.34%"
+      },
+      {
+        "name": "Mission Complete",
+        "description": "Complete all side quests",
+        "exophaseRate": "~9%"
+      }
+    ],
+    "confidence": "medium-high — Exophase excerpt quotes names, descriptions and rates verbatim; player confirmed their account shows ~6 challenges for the Switch version and chose to import all six as-is."
+  }
+}
