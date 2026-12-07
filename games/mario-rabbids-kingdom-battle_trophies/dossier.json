@@ -1,0 +1,62 @@
+{
+  "game": "Mario + Rabbids Kingdom Battle",
+  "platform": "Nintendo Switch (also played on Switch 2 via backward compatibility)",
+  "mode": "genesis",
+  "scoutSources": ["dossier_scout_a.json (campaign)", "dossier_scout_b.json (collectibles/side content/DLC)", "dossier_scout_c.json (systems/RNG/version)"],
+  "entryGate": {
+    "nativeAchievements": "None — Switch has no achievement system and the game never released on another platform.",
+    "ubisoftConnect": "Unconfirmed either way. No source shows Ubisoft Club/Connect tracking achievements or challenges for this Switch game; only a GameFAQs thread about 'uplay units' (blocked). Treated as no account-tracked list (pending user confirmation)."
+  },
+  "summary": {
+    "campaign": {
+      "worlds": "4 worlds: Ancient Gardens, Sherbet Desert, Spooky Trails, Lava Pit (medium).",
+      "chapters": "Count per world unresolved — PowerPyx says 9 chapters + 1 secret chapter per world (low). Each chapter has 1-4 battles.",
+      "bosses": {
+        "world1": "Mid-boss Pirabbid Plant (low that it's labelled mid-boss; scout C confirms its defeat unlocks the Skill Tree), boss Rabbid Kong (high).",
+        "world2": "Mid-boss Blizzy & Sandy (medium), boss Icicle Golem (high).",
+        "world3": "Mid-boss Calavera (medium), boss Phantom (high).",
+        "world4": "Mid-boss Mecha Jr. (medium); Bwario & Bwaluigi and Lava Queen fights present, exact placement low.",
+        "final": "MegaDragonBowser (Bowser fused with the Megabug) (high)."
+      },
+      "ending": "Single ending; epilogue reveals F.B. as Beep-0's future self (medium). No base-game post-credits content found.",
+      "namesToAvoid": "'Phantom of the Bwahpera' and 'Rabbid Bowser' are not attested names."
+    },
+    "secretChapters": "4, one per world (1-S Bamboo Islands, 2-S Plateau Point, 3-S Slime Swamp, 4-S Uphill Lava Trail) — require finishing the world + late ability + backtracking (medium). Not missable.",
+    "heroes": "8: Mario, Rabbid Mario, Peach, Rabbid Peach, Luigi, Rabbid Luigi, Yoshi, Rabbid Yoshi. Luigi after 1-5, Rabbid Yoshi after the Calavera chapter, Yoshi after 'Reunited' late in campaign; others unconfirmed. Team of 3, Mario + at least one Rabbid mandatory (high).",
+    "skillTree": "Per-hero trees with per-hero Power Orb pools; unlocked after Pirabbid Plant. Free respec (medium). Total orb count unknown — no 'max all trees' figure.",
+    "superEffects": "Bounce, Burn, Freeze, Honey, Ink, Push, Sleep, Stone, Vamp (medium). Weapon proc chances up to 60% in base campaign; 100% only on post-game weapons.",
+    "hitChance": "0/50/100% based on cover (medium).",
+    "weapons": "Gold chests always hold a new weapon, which then becomes purchasable at Battle HQ (medium). Total weapon count unknown.",
+    "coop": "Local only. Buddy Dome at Peach's Castle; each world cleared adds a co-op campaign; reportedly 5 campaigns + Hard mode (low).",
+    "versus": "Free update 2017-12-08, local only, 4 maps: Pipe Up!, Trampoline Alley, Nowhere to Hide, Make Haste Slowly (high).",
+    "museum": "Soundtracks / artworks / 3D models unlocked by play; one guide tallies 31/21/35 (low); no confirmed completion display.",
+    "easyMode": "Toggle before a battle (Y); heals party and boosts HP for that fight (medium). Effect on rank unknown."
+  },
+  "trackableStats": [
+    { "stat": "Per-battle rating (turns + survivors)", "where": "Battle results screen", "confidence": "medium" },
+    { "stat": "Per-hero Power Orbs / unlocked skills", "where": "Skill Tree menu", "confidence": "medium" },
+    { "stat": "Unlocked heroes", "where": "Team selection", "confidence": "high" },
+    { "stat": "DK Adventure puzzle pieces", "where": "Jigsaw on the hub isle", "confidence": "medium" }
+  ],
+  "missables": [
+    "Nothing permanently missable found in base game (medium).",
+    "DK Adventure: missed puzzle pieces reportedly can't be revisited until the DLC story is finished (not permanently missable) (low)."
+  ],
+  "dlc": {
+    "donkeyKongAdventure": "Released 2018-06-26; unlocks after the base game's 'Top Banana'. Heroes Rabbid Peach, Donkey Kong, Rabbid Cranky. 4 areas: Banana Lagoon (6), Reef (4), Jungle (5), Dungeon (4) = 19 level entries (medium). Mid-bosses Side Eye and Finn (each holds a key), final boss Mega Rabbid Kong. Runes replace Power Orbs (42 total, low). ~20 Puzzle Pieces (low) completing a jigsaw that opens chests with First Class Crusader, Golden Gyre, Honey Hurler (medium). ~16 challenges (low).",
+    "ultraChallengePack": "2017-10-17: 8 Ultra Hard solo challenges (in the Secret Chapters) + 5 co-op maps (medium).",
+    "weaponPacks": "Pixel Pack (8 primaries), Steampunk Pack (8 secondaries) — cosmetic/weapon packs.",
+    "spaceAdventure": "Does not exist (scout mixup with Sparks of Hope)."
+  },
+  "conflicts": [
+    "Battle rating names: scout A reports 'Perfect / Good / Fair'; scout C reports 'Gold / Silver / Bronze'. Both agree it is based on turns taken and heroes surviving. Trophies must avoid naming the tiers until confirmed.",
+    "Chapters per world: 9 + secret (PowerPyx, low) vs unresolved elsewhere."
+  ],
+  "gaps": [
+    "No confirmed completion percentage or statistics screen anywhere in the game.",
+    "No chest totals, challenge counts per world, or Perfect-rank criteria.",
+    "Whether battle ratings are stored persistently and shown on map/chapter select is unconfirmed.",
+    "Museum menu existence and completion display unconfirmed.",
+    "Co-op map count and ranking unconfirmed."
+  ]
+}
