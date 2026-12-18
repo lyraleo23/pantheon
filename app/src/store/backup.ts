@@ -81,7 +81,13 @@ export function parseBackup(text: string): ParsedBackup {
     clean[slug] = {
       earned: game.earned,
       startedAt: typeof game.startedAt === 'number' ? game.startedAt : undefined,
-      revealSecrets: game.revealSecrets === true ? true : undefined,
+      // "Esconder" só vale contra o padrão de revelar; fora disso é sobra de versão antiga.
+      revealSecrets:
+        game.revealSecrets === true
+          ? true
+          : game.revealSecrets === false && backup.prefs?.revealSecrets === true
+            ? false
+            : undefined,
       shelf: game.shelf === 'main' || game.shelf === 'backlog' ? game.shelf : undefined,
     }
   }
@@ -91,7 +97,11 @@ export function parseBackup(text: string): ParsedBackup {
   const challenges: Record<string, ChallengeProgress> = {}
   for (const [id, challenge] of Object.entries(backup.progress?.challenges ?? {})) {
     if (!Array.isArray(challenge?.ignored)) continue
-    challenges[id] = { ignored: challenge.ignored.filter((key) => typeof key === 'string') }
+    challenges[id] = {
+      ignored: challenge.ignored.filter((key) => typeof key === 'string'),
+      revealSecrets:
+        typeof challenge.revealSecrets === 'boolean' ? challenge.revealSecrets : undefined,
+    }
   }
 
   // As preferências são acessório: `replacePrefs` descarta o que não reconhece,

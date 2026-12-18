@@ -3,6 +3,7 @@ import type { Tier, TrophyList, TrophyType } from '../data/types'
 import { loadCatalog, loadGame } from '../data/catalog'
 import { useAsync } from '../hooks/useAsync'
 import { toggleTrophy, useGameProgress, useProgress } from '../store/progress'
+import { usePrefs } from '../store/prefs'
 import {
   collectPending,
   filterPending,
@@ -80,11 +81,11 @@ function resolvePick(lists: TrophyList[], pick: StoredPick): PendingItem | null 
   if (!list) return null
 
   const base = list.trophies.find((t) => t.id === pick.trophyId)
-  if (base) return { trophy: base, game: list.game, reveal: false }
+  if (base) return { trophy: base, game: list.game }
 
   for (const pack of list.dlc ?? []) {
     const trophy = pack.trophies.find((t) => t.id === pick.trophyId)
-    if (trophy) return { trophy, game: list.game, pack: pack.name, reveal: false }
+    if (trophy) return { trophy, game: list.game, pack: pack.name }
   }
 
   return null
@@ -110,12 +111,13 @@ function countActive(f: DrawFilters): number {
 /** Uma linha do sorteio: o troféu em si é fixo, mas obtido/revelado é ao vivo. */
 function DrawRow({ item }: { item: PendingItem }) {
   const progress = useGameProgress(item.game.slug)
+  const prefs = usePrefs()
 
   return (
     <TrophyRow
       trophy={item.trophy}
       earnedAt={progress.earned[item.trophy.id]}
-      reveal={progress.revealSecrets ?? false}
+      reveal={progress.revealSecrets ?? prefs.revealSecrets}
       subtitle={[item.game.title, item.pack].filter(Boolean).join(' · ')}
       onToggle={() => toggleTrophy(item.game.slug, item.trophy.id)}
     />

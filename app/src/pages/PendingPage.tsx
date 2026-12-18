@@ -2,7 +2,8 @@ import { useState } from 'react'
 import { loadCatalog, loadGame } from '../data/catalog'
 import type { Tier } from '../data/types'
 import { useAsync } from '../hooks/useAsync'
-import { toggleTrophy, useProgress } from '../store/progress'
+import { EMPTY_GAME, revealToggle, toggleTrophy, useProgress } from '../store/progress'
+import { usePrefs } from '../store/prefs'
 import { TIERS, TIER_ICON, TIER_LABEL } from '../lib/labels'
 import { normalize } from '../lib/format'
 import { collectPending, type PendingItem } from '../lib/pending'
@@ -49,6 +50,7 @@ function compare(a: PendingItem, b: PendingItem, sort: SortKey): number {
 
 export function PendingPage() {
   const state = useProgress()
+  const prefs = usePrefs()
   const { data, error, loading } = useAsync(
     () => loadCatalog().then((c) => Promise.all(c.games.map((g) => loadGame(g.slug)))),
     [],
@@ -60,7 +62,16 @@ export function PendingPage() {
   const [withDlc, setWithDlc] = useState(true)
   const [sort, setSort] = useState<SortKey>('game')
 
+  // `undefined` = vale a escolha de cada jogo e, sem ela, o padrão de Ajustes.
+  const [revealAll, setRevealAll] = useState<boolean>()
+  const reveals = (item: PendingItem) =>
+    revealAll ?? state.games[item.game.slug]?.revealSecrets ?? prefs.revealSecrets
+
   const items = collectPending(data ?? [], state.games)
+  const withSecrets = items
+    .filter((i) => i.trophy.secret)
+    .map((i) => state.games[i.game.slug] ?? EMPTY_GAME)
+  const reveal = revealToggle(withSecrets, revealAll, prefs.revealSecrets)
 
   const visible = items
     .filter((item) => {
@@ -71,7 +82,7 @@ export function PendingPage() {
       if (query) {
         // Secreto ainda oculto só casa por ID: buscar pelo nome devolveria o
         // spoiler que o modo oculto existe para evitar.
-        const hidden = item.trophy.secret && !item.reveal
+        const hidden = item.trophy.secret && !reveals(item)
         const haystack = hidden
           ? item.trophy.id
           : `${item.trophy.name} ${item.trophy.description} ${item.trophy.id}`
@@ -160,6 +171,16 @@ export function PendingPage() {
             >
               📦 DLC
             </button>
+            {withSecrets.length > 0 && (
+              <button
+                type="button"
+                className={reveal.on ? 'chip-option is-active' : 'chip-option'}
+                onClick={() => setRevealAll(reveal.next)}
+                aria-pressed={reveal.on}
+              >
+                🔒 Revelar secretos
+              </button>
+            )}
           </div>
         </div>
 
@@ -189,7 +210,7 @@ export function PendingPage() {
                 {header && <h2 className="section-title">{header}</h2>}
                 <TrophyRow
                   trophy={item.trophy}
-                  reveal={item.reveal}
+                  reveal={reveals(item)}
                   subtitle={origem || undefined}
                   onToggle={() => toggleTrophy(item.game.slug, item.trophy.id)}
                 />

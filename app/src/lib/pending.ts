@@ -8,7 +8,6 @@ export interface PendingItem {
   game: GameMeta
   /** Nome do pacote, quando o troféu é de DLC. */
   pack?: string
-  reveal: boolean
 }
 
 /**
@@ -24,17 +23,16 @@ export function collectPending(
   for (const list of lists) {
     const progress = games[list.game.slug] ?? EMPTY_GAME
     const earned = progress.earned
-    const reveal = progress.revealSecrets ?? false
 
     for (const trophy of list.trophies) {
       if (trophy.tier === 'platinum' || trophy.id in earned) continue
-      items.push({ trophy, game: list.game, reveal })
+      items.push({ trophy, game: list.game })
     }
 
     for (const pack of list.dlc ?? []) {
       for (const trophy of pack.trophies) {
         if (trophy.tier === 'platinum' || trophy.id in earned) continue
-        items.push({ trophy, game: list.game, pack: pack.name, reveal })
+        items.push({ trophy, game: list.game, pack: pack.name })
       }
     }
   }

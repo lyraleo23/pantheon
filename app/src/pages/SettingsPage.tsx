@@ -2,7 +2,13 @@ import { useRef, useState } from 'react'
 import { loadCatalog } from '../data/catalog'
 import { useAsync } from '../hooks/useAsync'
 import { clearAll, replaceState, useProgress } from '../store/progress'
-import { replacePrefs, setDefaultStatus, STATUS_OPTIONS, usePrefs } from '../store/prefs'
+import {
+  replacePrefs,
+  setDefaultStatus,
+  setRevealByDefault,
+  STATUS_OPTIONS,
+  usePrefs,
+} from '../store/prefs'
 import { downloadBackup, parseBackup, summarise, type ParsedBackup } from '../store/backup'
 import { catalogProgress } from '../lib/stats'
 import { EMPTY_GAME } from '../store/progress'
@@ -76,6 +82,22 @@ export function SettingsPage() {
                 aria-pressed={prefs.defaultStatus === value}
               >
                 {label}
+              </button>
+            ))}
+          </div>
+          <p className="hint">
+            Troféus secretos nas listas e nos desafios. Dá para mudar em cada tela.
+          </p>
+          <div className="chip-grid">
+            {[false, true].map((value) => (
+              <button
+                key={String(value)}
+                type="button"
+                className={prefs.revealSecrets === value ? 'chip-option is-active' : 'chip-option'}
+                onClick={() => setRevealByDefault(value)}
+                aria-pressed={prefs.revealSecrets === value}
+              >
+                {value ? 'Revelados' : 'Ocultos'}
               </button>
             ))}
           </div>
