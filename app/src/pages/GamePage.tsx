@@ -10,7 +10,7 @@ import {
   toggleTrophy,
   useGameProgress,
 } from '../store/progress'
-import { getPrefs, STATUS_OPTIONS, type StatusFilter } from '../store/prefs'
+import { getPrefs, STATUS_OPTIONS, usePrefs, type StatusFilter } from '../store/prefs'
 import { listStats, packProgress, platinumEarnedAt, platinumUnlocked } from '../lib/stats'
 import { TIERS, TIER_ICON, TIER_LABEL } from '../lib/labels'
 import { normalize } from '../lib/format'
@@ -29,6 +29,8 @@ export function GamePage() {
   const { slug = '' } = useParams()
   const { data, error, loading } = useAsync(() => loadGame(slug), [slug])
   const progress = useGameProgress(slug)
+  const prefs = usePrefs()
+  const reveal = progress.revealSecrets ?? prefs.revealSecrets
 
   // Trocar de jogo remonta a página, então a preferência vale a cada entrada.
   const [filters, setFilters] = useState<Filters>(() => ({
@@ -65,7 +67,7 @@ export function GamePage() {
       const needle = normalize(filters.query)
       // Troféu secreto ainda oculto só casa pelo ID: buscar pelo nome dele
       // devolveria o spoiler que o modo oculto existe para evitar.
-      const hidden = trophy.secret && !progress.revealSecrets && !got
+      const hidden = trophy.secret && !reveal && !got
       const haystack = hidden
         ? trophy.id
         : `${trophy.name} ${trophy.description} ${trophy.id}`
@@ -88,7 +90,7 @@ export function GamePage() {
             trophy={trophy}
             earnedAt={earnedAt(trophy)}
             derived={trophy.tier === 'platinum'}
-            reveal={progress.revealSecrets ?? false}
+            reveal={reveal}
             onToggle={() => toggleTrophy(slug, trophy.id)}
           />
         ))}
@@ -218,8 +220,9 @@ export function GamePage() {
             {hasSecrets && (
               <button
                 type="button"
-                className={progress.revealSecrets ? 'chip-option is-active' : 'chip-option'}
-                onClick={() => setRevealSecrets(slug, !progress.revealSecrets)}
+                className={reveal ? 'chip-option is-active' : 'chip-option'}
+                onClick={() => setRevealSecrets(slug, !reveal)}
+                aria-pressed={reveal}
               >
                 🔒 Revelar secretos
               </button>

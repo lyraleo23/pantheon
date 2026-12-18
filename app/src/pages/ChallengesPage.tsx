@@ -11,6 +11,8 @@ import type {
 import { useAsync } from '../hooks/useAsync'
 import {
   EMPTY_GAME,
+  revealToggle,
+  setChallengeReveal,
   shelfOf,
   toggleIgnored,
   toggleTrophy,
@@ -19,6 +21,7 @@ import {
   type GameProgress,
   type ProgressState,
 } from '../store/progress'
+import { usePrefs } from '../store/prefs'
 import { platinumUnlocked } from '../lib/stats'
 import { TrophyRow } from '../components/TrophyRow'
 import { ArrowUpRightIcon, ChevronDownIcon, EyeIcon, EyeOffIcon } from '../components/icons'
@@ -349,6 +352,9 @@ function CurrentChallenge({
   const [from, to] = windowOf(challenge)
   const daysLeft = Math.ceil((to - Date.now()) / 86_400_000)
   const [showIgnored, setShowIgnored] = useState(false)
+  const prefs = usePrefs()
+  const revealHere = progress.challenges?.[challenge.id]?.revealSecrets
+  const reveals = (game: GameProgress) => revealHere ?? game.revealSecrets ?? prefs.revealSecrets
   const ignored = new Set(progress.challenges?.[challenge.id]?.ignored)
   const [expanded, setExpanded] = useState(() => loadOpen(challenge.id))
 
@@ -406,6 +412,13 @@ function CurrentChallenge({
   const shown = kept.reduce((sum, g) => sum + g.rows.filter((r) => !r.skipped).length, 0)
   const skipped = all.reduce((sum, g) => sum + g.rows.filter((r) => r.skipped).length, 0)
   const listing = showIgnored && skipped > 0
+  const withSecrets = [
+    ...all.filter((g) =>
+      g.rows.some((r) => r.trophy.secret && g.game.earned[r.trophy.id] === undefined),
+    ),
+    ...reserve.filter((g) => g.trophies.some((t) => t.secret)),
+  ].map((g) => g.game)
+  const reveal = revealToggle(withSecrets, revealHere, prefs.revealSecrets)
   const groups = all
     .map((g) => ({ ...g, rows: listing ? g.rows : g.rows.filter((r) => !r.skipped) }))
     .filter((g) => g.rows.length > 0)
@@ -431,16 +444,28 @@ function CurrentChallenge({
         <LevelTrack challenge={challenge} done={done} />
       </div>
 
-      {skipped > 0 && (
+      {(skipped > 0 || withSecrets.length > 0) && (
         <div className="chip-grid">
-          <button
-            type="button"
-            className={listing ? 'chip-option is-active' : 'chip-option'}
-            onClick={() => setShowIgnored(!listing)}
-            aria-pressed={listing}
-          >
-            🙈 Mostrar ignorados · {skipped}
-          </button>
+          {skipped > 0 && (
+            <button
+              type="button"
+              className={listing ? 'chip-option is-active' : 'chip-option'}
+              onClick={() => setShowIgnored(!listing)}
+              aria-pressed={listing}
+            >
+              🙈 Mostrar ignorados · {skipped}
+            </button>
+          )}
+          {withSecrets.length > 0 && (
+            <button
+              type="button"
+              className={reveal.on ? 'chip-option is-active' : 'chip-option'}
+              onClick={() => setChallengeReveal(challenge.id, reveal.next)}
+              aria-pressed={reveal.on}
+            >
+              🔒 Revelar secretos
+            </button>
+          )}
         </div>
       )}
 
@@ -507,7 +532,7 @@ function CurrentChallenge({
                 {isOpen && (
                   <div className="trophy-list">
                     {rows.map(({ trophy: t, skipped: off }) => {
-                      const reveal = game.revealSecrets ?? false
+                      const reveal = reveals(game)
                       const name = t.secret && !reveal ? 'troféu oculto' : t.name
                       return (
                         <TrophyRow
@@ -548,7 +573,9 @@ function CurrentChallenge({
         </div>
       )}
 
-      {reserve.length > 0 && <Reserve challengeId={challenge.id} games={reserve} />}
+      {reserve.length > 0 && (
+        <Reserve challengeId={challenge.id} games={reserve} reveals={reveals} />
+      )}
 
       {challenge.pool.length === 0 && !challenge.suggestions && (
         <div className="empty">
@@ -570,9 +597,11 @@ function CurrentChallenge({
 function Reserve({
   challengeId,
   games,
+  reveals,
 }: {
   challengeId: string
   games: { list: TrophyList; game: GameProgress; trophies: Trophy[] }[]
+  reveals: (game: GameProgress) => boolean
 }) {
   const [show, setShow] = useState(false)
   const [expanded, setExpanded] = useState<string[]>([])
@@ -638,7 +667,7 @@ function Reserve({
                         <TrophyRow
                           key={t.id}
                           trophy={t}
-                          reveal={game.revealSecrets ?? false}
+                          reveal={reveals(game)}
                           muted
                           onToggle={() => toggleTrophy(slug, t.id)}
                         />
