@@ -19,9 +19,15 @@ export interface Prefs {
   version: 1
   /** Com qual filtro a página de um jogo abre. */
   defaultStatus: StatusFilter
+  /** Mostra os secretos já revelados onde o jogador não escolheu outra coisa. */
+  revealSecrets: boolean
 }
 
-export const DEFAULT_PREFS: Prefs = Object.freeze({ version: 1, defaultStatus: 'all' })
+export const DEFAULT_PREFS: Prefs = Object.freeze({
+  version: 1,
+  defaultStatus: 'all',
+  revealSecrets: false,
+})
 
 function isStatus(value: unknown): value is StatusFilter {
   return value === 'all' || value === 'pending' || value === 'earned'
@@ -34,7 +40,11 @@ function read(): Prefs {
 
     const parsed = JSON.parse(raw) as Partial<Prefs>
     if (!isStatus(parsed?.defaultStatus)) return DEFAULT_PREFS
-    return { version: 1, defaultStatus: parsed.defaultStatus }
+    return {
+      version: 1,
+      defaultStatus: parsed.defaultStatus,
+      revealSecrets: parsed.revealSecrets === true,
+    }
   } catch {
     // Storage corrompido ou bloqueado não pode impedir o app de abrir.
     return DEFAULT_PREFS
@@ -84,8 +94,18 @@ export function setDefaultStatus(defaultStatus: StatusFilter) {
   commit({ ...state, defaultStatus })
 }
 
+export function setRevealByDefault(revealSecrets: boolean) {
+  commit({ ...state, revealSecrets })
+}
+
 /** Usado pela importação de backup. Ignora o que não reconhece. */
 export function replacePrefs(next: Partial<Prefs> | undefined) {
   if (!isStatus(next?.defaultStatus)) return
-  commit({ version: 1, defaultStatus: next.defaultStatus })
+  commit({
+    version: 1,
+    defaultStatus: next.defaultStatus,
+    // Backup anterior a esta opção não opina sobre ela.
+    revealSecrets:
+      typeof next.revealSecrets === 'boolean' ? next.revealSecrets : state.revealSecrets,
+  })
 }

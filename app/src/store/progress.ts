@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react'
+import { getPrefs } from './prefs'
 
 /**
  * O progresso do jogador. Fica no `localStorage` do aparelho — o celular e o
@@ -19,7 +20,7 @@ export interface GameProgress {
   /** ID do troféu → quando foi obtido. IDs de DLC convivem aqui. */
   earned: Record<string, number>
   startedAt?: number
-  /** Revelar todos os secretos deste jogo. */
+  /** Revelar (ou esconder) os secretos deste jogo. Sem ela, vale o padrão de Ajustes. */
   revealSecrets?: boolean
   /** Escolha manual de lista. Sem ela, vale o padrão de `shelfOf`. */
   shelf?: Shelf
@@ -33,6 +34,8 @@ export interface ChallengeProgress {
    * outros desafios, e conta se for obtido mesmo assim.
    */
   ignored: string[]
+  /** Vence a escolha de cada jogo, só neste desafio. Sem ela, vale a do jogo. */
+  revealSecrets?: boolean
 }
 
 export interface ProgressState {
@@ -53,6 +56,20 @@ export const EMPTY_GAME: GameProgress = Object.freeze({ earned: EMPTY_EARNED })
 
 const EMPTY_STATE: ProgressState = { version: 1, games: {} }
 
+/**
+ * "Esconder" só é escolha quando o padrão é revelar. Com o padrão oculto é sobra
+ * de versão antiga, e prenderia o jogo escondido quando o padrão mudasse.
+ */
+function dropStaleHides(games: Record<string, GameProgress>): Record<string, GameProgress> {
+  if (getPrefs().revealSecrets) return games
+  return Object.fromEntries(
+    Object.entries(games).map(([slug, game]) => [
+      slug,
+      game?.revealSecrets === false ? { ...game, revealSecrets: undefined } : game,
+    ]),
+  )
+}
+
 function read(): ProgressState {
   try {
     const raw = localStorage.getItem(KEY)
@@ -60,7 +77,7 @@ function read(): ProgressState {
 
     const parsed = JSON.parse(raw) as Partial<ProgressState>
     if (!parsed || typeof parsed !== 'object' || !parsed.games) return EMPTY_STATE
-    return { version: 1, games: parsed.games, challenges: parsed.challenges }
+    return { version: 1, games: dropStaleHides(parsed.games), challenges: parsed.challenges }
   } catch {
     // Storage corrompido ou bloqueado não pode impedir o app de abrir.
     return EMPTY_STATE
@@ -127,8 +144,30 @@ export function toggleTrophy(slug: string, id: string) {
   })
 }
 
+/** Escolha igual ao padrão não é gravada: assim ela acompanha o padrão se ele mudar. */
 export function setRevealSecrets(slug: string, reveal: boolean) {
-  update(slug, (game) => ({ ...game, revealSecrets: reveal }))
+  const revealSecrets = reveal === getPrefs().revealSecrets ? undefined : reveal
+  update(slug, (game) => ({ ...game, revealSecrets }))
+}
+
+/**
+ * "Revelar secretos" de uma tela com vários jogos. `games` são os que têm secreto
+ * pendente à vista; `override` é a escolha feita na tela, que vence a de cada jogo.
+ * `next` é o que gravar ao tocar no chip: `undefined` quando basta voltar ao que
+ * os jogos e o padrão já dizem.
+ */
+export function revealToggle(
+  games: GameProgress[],
+  override: boolean | undefined,
+  byDefault: boolean,
+): { on: boolean; next: boolean | undefined } {
+  const natural = games.every((game) => game.revealSecrets ?? byDefault)
+  const on = override ?? natural
+  return { on, next: natural === !on ? undefined : !on }
+}
+
+export function setChallengeReveal(challengeId: string, revealSecrets: boolean | undefined) {
+  updateChallenge(challengeId, { revealSecrets })
 }
 
 /**
@@ -145,14 +184,16 @@ export function setShelf(slug: string, shelf: Shelf) {
   update(slug, (game) => ({ ...game, shelf }))
 }
 
+function updateChallenge(id: string, change: Partial<ChallengeProgress>) {
+  const current = state.challenges?.[id] ?? { ignored: [] }
+  commit({ ...state, challenges: { ...state.challenges, [id]: { ...current, ...change } } })
+}
+
 /** Tira o troféu das indicações do desafio, ou devolve se já estava fora. */
 export function toggleIgnored(challengeId: string, key: string) {
   const ignored = state.challenges?.[challengeId]?.ignored ?? []
   const next = ignored.includes(key) ? ignored.filter((k) => k !== key) : [...ignored, key]
-  commit({
-    ...state,
-    challenges: { ...state.challenges, [challengeId]: { ignored: next } },
-  })
+  updateChallenge(challengeId, { ignored: next })
 }
 
 export function clearGame(slug: string) {
