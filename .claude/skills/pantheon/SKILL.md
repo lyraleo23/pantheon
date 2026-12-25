@@ -98,7 +98,27 @@ Address the findings and re-audit. **Maximum two revision rounds.** If the list 
 node scripts/render.mjs games/<slug>/trophies.json
 ```
 
-Set `game.status` to `approved`, then commit:
+Set `game.status` to `approved`, then update the game catalogue.
+
+**Catalogue** — `games/catalogo_switch_switch2.md` tracks every Switch and Switch 2 game and which ones already have a list. It applies when the list covers a version playable on Switch or Switch 2; for any other platform, skip it and say so. A Wii U list does not count for a Switch release with different content (Mario Kart 8 vs. Mario Kart 8 Deluxe).
+
+Search it by the distinctive part of the title, ignoring case, accents and edition suffixes ("HD", "Definitive Edition", "– Nintendo Switch 2 Edition"): the row is often named slightly differently from `game.title`.
+
+- **Row found** → set `lista criada (bool)` to `true` on that row. Change nothing else. If more than one row could be the game, ask the user which.
+- **No row** → the game is new to the catalogue. Show the user the row you intend to add and **wait for a yes**, even with `--auto`. Then insert it in alphabetical order (leading "The" counts) with `lista criada (bool)` already `true`. If the user says no, leave the catalogue alone and carry on.
+
+Columns of a new row:
+
+| Column | Value |
+|---|---|
+| `nome (texto)` | Official title |
+| `switch (bool)` | `true` if released on Switch |
+| `switch 2 (bool)` | `true` only with its own Switch 2 version or Edition; backward compatibility and free updates do not count |
+| `lista criada (bool)` | `true` |
+| `prioridade (texto)` | `alta`: published by Nintendo, or a Wikipedia article of 30 KB or more. `média`: a smaller article. `baixa`: no article, or an arcade re-release |
+| `exclusivo nintendo (bool)` | `true` if only ever released on Nintendo consoles, older ones included; `false` if on anything else; `?` if unknown |
+
+Edit only that one line; never re-sort or rewrite the file. Then commit the list and the catalogue together:
 
 ```
 pantheon(<slug>): add trophy list — <N> trophies, <mode> mode
