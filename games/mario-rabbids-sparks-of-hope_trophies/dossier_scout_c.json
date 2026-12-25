@@ -1,0 +1,34 @@
+{
+  "beat": "systems",
+  "game": "Mario + Rabbids Sparks of Hope",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {"category": "difficulty", "name": "Difficulty presets: Relaxed / Average / Demanding + Custom", "detail": "Enemy Threat Low/Medium/High (Medium default). Health management: partial restore after battle (Relaxed), on level-up (Average), none (Demanding). Skill management automatic on Relaxed, manual on Average/Demanding. Changeable after the prologue. NOT named Easy/Normal/Hard.", "trackable": "Unknown whether game records difficulty per save/battle.", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope", "Ubisoft accessibility article", "https://gamerant.com/mario-rabbids-sparks-of-hope-difficulty-levels-relaxed-average-demanding/"]},
+    {"category": "difficulty", "name": "Invulnerability toggle", "detail": "Separate on/off option; heroes remain vulnerable to Super Effects and negative status effects.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope", "Ubisoft accessibility spotlight"]},
+    {"category": "progression", "name": "Story Progression (Progression tab)", "detail": "100% requires all collectibles AND beating the game: Sparks 30, Planet Keys 5, Weapon Skins 45, Memories 72 (152 total). Reward at 100% is a message 'Message from the Team: What a Journey!'. Per-planet completion gives Gleaming Weapon Skins 1-6: Beacon Beach, Pristine Peaks, Palette Prime, Terra Flora, Barrendale Mesa, Cursa's Stronghold. Claim via 'Open Gift'.", "trackable": "Map menu (- button) > Progression tab; Story Progression level shown bottom-right.", "missable": false, "confidence": "medium", "sources": ["https://samurai-gamers.com/?p=254790", "https://samurai-gamers.com/mario-plus-rabbids-sparks-of-hope/all-story-progression-rewards-list/"]},
+    {"category": "progression", "name": "Skill Prisms", "detail": "Earned by hero level-up. One guide: 34 in base game (29 from levelling + 5 from Madame Bwahstrella's Gateway Challenges); up to 40 with The Last Spark Hunter DLC. Prisms refundable via skill tree reset.", "trackable": "Skill tree screen (presumably shows prism count; not confirmed).", "missable": false, "confidence": "low", "sources": ["web-search snippet of dotesports skill prism guide (page 403, not read)"]},
+    {"category": "progression", "name": "Gold Prisms / fifth Spark skill branch", "detail": "Unlocks a hidden Spark-related skill branch per hero; non-refundable. Sources disagree on source: defeating Giant Enemies on each planet vs optional bosses behind golden pipes.", "trackable": "unknown", "missable": false, "confidence": "low", "sources": ["progameguides/gameranx/bleacherreport snippets"]},
+    {"category": "progression", "name": "Spark levels and Star Potions", "detail": "Spark level caps tied to hero level: hero Lv9 unlocks Spark Lv3, Lv15 unlocks Lv4, Lv21 unlocks Lv5 (max Spark level likely 5, not confirmed). Star Potion instantly levels a Spark; 4 per planet / 20 total in main game (2 SALESBOT shops at 1 Planet Coin each, 1 Professor Backpack riddle, 1 beating Victor's best in Chuck Challenges). Last Spark Hunter has 2, Rayman has 4. Second Spark slot unlocks at Pristine Peaks battle 'Icy Breath of Winter'.", "trackable": "Spark level visible in Spark menu (assumed).", "missable": false, "confidence": "low", "sources": ["https://www.mariowiki.com/Star_Potion", "https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope", "twinfinite snippet"]},
+    {"category": "updates", "name": "Patches and DLC", "detail": "v1.1.2028814 (20 Oct 2022) bug fixes; v1.2.2076427 (2 Dec 2022) fixed progression issues that blocked 100%. DLC: The Tower of Doooom (2 Mar 2023), The Last Spark Hunter (21 Jun 2023), Rayman in the Phantom Show (30 Aug 2023). Editions: Standard, Cosmic, Gold, +Rayman.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope"]},
+    {"category": "platform", "name": "Ubisoft Connect challenges", "detail": "Exophase lists a Ubisoft Connect (slug 'uplay') challenge set for this game, reportedly 6 challenges incl. 'win 150 battles' and 'complete the story'. Unverified; page returned 403. Star Potion can reportedly be redeemed for 30 Ubisoft Units after prologue if account linked. Ubisoft Connect account is NOT required to play (Ubisoft retracted earlier statement).", "trackable": "Ubisoft Connect challenges/rewards, if linked.", "missable": false, "confidence": "low", "sources": ["https://www.exophase.com/game/mario-rabbids-sparks-of-hope-uplay/challenges/ (via search snippet only)", "https://gamerant.com/mario-rabbids-sparks-of-hope-doesnt-require-ubisoft-connect-account/", "https://www.mariowiki.com/Star_Potion"]}
+  ],
+  "trackableStats": [
+    {"stat": "Story Progression level (collectibles + beat game)", "where": "Map menu (-) > Progression tab, bottom-right", "confidence": "medium"},
+    {"stat": "Per-planet collectible completion (rewards Gleaming Weapon Skins)", "where": "Progression tab", "confidence": "medium"}
+  ],
+  "versionNotes": [
+    {"note": "Game is Switch-exclusive (Ubisoft lists Nintendo Switch only), so no other platform has a native list. Switch has no native achievements/trophies system.", "confidence": "medium"},
+    {"note": "v1.2 (Dec 2022) fixed progression issues that prevented 100% completion; recommend updated version.", "confidence": "medium"},
+    {"note": "Ubisoft Connect integration exists optionally (account linking, units rewards); whether challenges are viewable on Switch or still in 2026 not confirmed.", "confidence": "low"}
+  ],
+  "gaps": [
+    "Could not retrieve the Exophase Ubisoft Connect challenge list (403); exact names/descriptions of all challenges NOT obtained. Only 2 loosely recalled via snippet (win 150 battles, complete story) - low confidence.",
+    "Could not confirm Ubisoft Connect challenges are viewable in 2026 or accessible from Switch (vs. PC launcher/website only).",
+    "Hero level cap not found. Max Spark level not confirmed (5 inferred).",
+    "Battle ratings / turn bonuses: not found in any source; unconfirmed whether they exist.",
+    "Missables: not verified. No evidence found either way; planets are reportedly revisitable but this was not confirmed.",
+    "RNG (crits, Spark effects): not researched successfully.",
+    "Whether game records difficulty or has a total battles-won counter: unconfirmed.",
+    "Total Gold Prism count and exact source unresolved (sources conflict)."
+  ]
+}

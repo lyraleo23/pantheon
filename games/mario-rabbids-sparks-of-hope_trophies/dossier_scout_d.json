@@ -1,0 +1,76 @@
+{
+  "beat": "ubisoft-connect-challenges",
+  "game": "Mario + Rabbids Sparks of Hope",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "native-list-status",
+      "name": "Ubisoft Connect challenge list for Sparks of Hope",
+      "detail": "NOT retrieved. Exophase (all URL forms) and game8 return 403; web.archive.org blocked by the fetch tool. No exact challenge names, descriptions or unit values were obtained.",
+      "trackable": "Unknown",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.exophase.com/game/mario-rabbids-sparks-of-hope-uplay/challenges/ (403)"]
+    },
+    {
+      "category": "native-list-claim",
+      "name": "Unverified example challenges: 'complete all side quests' and 'win 150 battles'",
+      "detail": "A search summary attributed to an unidentified article says Sparks of Hope's Ubisoft Connect compatibility includes challenges like completing all side quests or winning 150 battles, with in-game rewards such as Move Boosts or Star Potions. I could not open the article and could not reproduce the claim in a second search. Treat the wording and numbers as unconfirmed.",
+      "trackable": "Unknown",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["search snippet only (unidentified article, possibly game8 or similar)"]
+    },
+    {
+      "category": "account-requirement",
+      "name": "Ubisoft account is optional for Sparks of Hope",
+      "detail": "Ubisoft Support briefly said an account was required, then retracted it. A Ubisoft Connect account is not mandatory to play.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/mario-rabbids-sparks-of-hope-doesnt-require-ubisoft-connect-account/",
+        "https://www.destructoid.com/ubisoft-confirms-then-deconfirms-ubisoft-connect-requirement-for-mario-rabbids-sparks-of-hope/",
+        "https://nintendoeverything.com/mario-rabbids-sparks-of-hope-doesnt-need-a-ubisoft-account-in-order-to-play/"
+      ]
+    },
+    {
+      "category": "ubisoft-connect-system",
+      "name": "Core Challenges vs Time-Limited Challenges",
+      "detail": "Per Ubisoft's Connect FAQ (via search snippet): Core Challenges are permanent and exist in every Connect-compatible game. Time-limited challenges are listed separately and expire. Challenges award XP, which converts to Units, redeemable for in-game rewards or Ubisoft Store discounts. Whether Sparks of Hope's list is Core (permanent) is inferred from Exophase listing about 6 entries; not confirmed.",
+      "trackable": "Ubisoft Connect app/web profile",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://ubisoftconnect.com/faq (search snippet)", "https://game8.co/games/Prince-of-Persia-The-Lost-Crown/archives/439406 (snippet)"]
+    },
+    {
+      "category": "kingdom-battle-ubisoft-club",
+      "name": "Mario + Rabbids Kingdom Battle Ubisoft Club status",
+      "detail": "No evidence found that Ubisoft Club tracked challenges for Kingdom Battle. One reader comment on a 2020 article claims Mario + Rabbids has no Ubisoft Club connectivity (anecdotal). The 2020 Club-to-Connect article (theouterhaven) does not mention Kingdom Battle. The 2018-2019 Kingdom Battle 'Community Competition' ran weekly challenges, but this was a Ubisoft event, not Club achievements.",
+      "trackable": "No",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.theouterhaven.net/2020/10/ubisoft-unlocks-1000-club-rewards-as-uplay-ends/", "https://www.mariowiki.com/Community_Competition"]
+    }
+  ],
+  "trackableStats": [],
+  "versionNotes": [
+    {
+      "note": "Ubisoft Connect launched on Nintendo Switch in 2020, so Connect features exist on Switch in general. Sparks of Hope is Switch-exclusive, so its Connect list (about 6 on Exophase, unverified) would be the Switch list. Whether a Switch player can see progress in the Connect app or website was not confirmed.",
+      "confidence": "low"
+    },
+    {
+      "note": "Ubisoft unlocked all Club rewards and disabled Club challenges for several older games when Connect launched in October 2020 (Far Cry 5, South Park TFBW, Anno 1800, Ghost Recon Wildlands, Just Dance 2020, The Crew 2, Starlink, and AC3 and Black Flag on Switch). Sparks of Hope released in 2022, after this, so it is not covered by that note.",
+      "confidence": "medium"
+    }
+  ],
+  "gaps": [
+    "Could not retrieve the exact names, descriptions or Unit/XP values of any Sparks of Hope Ubisoft Connect challenge. Exophase returned 403 on challenges, achievements and game-root URLs, game8 returned 403, and web.archive.org is blocked.",
+    "Could not confirm whether the list is permanent Core Challenges or time-limited ones. Exophase listing about 6 permanent-looking entries suggests Core, but this is inference.",
+    "Could not confirm that a Switch player can see challenge progress in the Ubisoft Connect app or website, or whether it is still active in Dec 2026.",
+    "The '150 battles' and 'all side quests' challenge claim comes from an unopened article seen only in a search summary. Do not build a trophy on it.",
+    "Could not confirm whether Kingdom Battle ever had Ubisoft Club challenges. Found no evidence it did.",
+    "Next steps for the caller: have the user open Exophase in a browser, or look at the in-game Ubisoft Connect menu or the Ubisoft Connect profile page. Alternatively try Playwright or a browser-based fetch, which was not available here."
+  ],
+  "nativeList": []
+}
