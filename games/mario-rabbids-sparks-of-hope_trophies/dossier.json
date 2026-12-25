@@ -1,0 +1,660 @@
+{
+  "game": "Mario + Rabbids Sparks of Hope",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side/collectibles/DLC)",
+    "dossier_scout_c.json (systems/version)",
+    "dossier_scout_d.json (Ubisoft Connect, not retrieved)"
+  ],
+  "findings": [
+    {
+      "category": "planet",
+      "name": "Beacon Beach",
+      "detail": "Planet 1. Main quests listed: In Deep Water, Explosive Situation, Crossing the Battleground, Temple Rescue, Driven to the Edge, Come Rain or Shine, Light Your Fire, A Light in the Darkmess (mixes quests and battles). Boss: Giant Wildclaw (Sunrise Temple).",
+      "trackable": "Per-planet completion in Map Menu Progression tab",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://www.mariowiki.com/Main_Quest"
+      ]
+    },
+    {
+      "category": "planet",
+      "name": "Pristine Peaks",
+      "detail": "Planet 2. Blizzard/Winter Palace. Boss: Midnite (Spark Hunter). Titles: Cold Mouth of the Mountain, Freeze in Your Tracks, Wolf at the Door, Icy Breath of Winter, A Cold Greeting, Midnite Library.",
+      "trackable": "Map Progression tab",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://www.mariowiki.com/Main_Quest"
+      ]
+    },
+    {
+      "category": "planet",
+      "name": "Palette Prime",
+      "detail": "Planet 3. Boss: Bedrock (Spark Hunter). Titles: Off-Color, A Ghostly Sunset, Forest Rush, Roots of Corruption, The Fallen King, A Bridge Too Fear, Blight at the End of the Tunnel, Blast Through the Bedrock. Darkmess Taproots at Abandoned Well.",
+      "trackable": "Map Progression tab",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://www.mariowiki.com/Main_Quest"
+      ]
+    },
+    {
+      "category": "planet",
+      "name": "Terra Flora",
+      "detail": "Planet 4. Trains and foliage. Mid-boss: Angry Wiggler (quest One Angry Wiggler); Darkmess Dams. Titles: Stay on Track, Foul Attraction, Ooze Inside the Everbloom, One Angry Wiggler, Uncork the Volcano, Metalheads, Spout Forth. No Spark Hunter listed here.",
+      "trackable": "Map Progression tab",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://www.mariowiki.com/Main_Quest"
+      ]
+    },
+    {
+      "category": "planet",
+      "name": "Barrendale Mesa",
+      "detail": "Planet 5. Windmill. Boss: Daphne (Spark Hunter). Titles: It's an Ill Wind that Blows, The Desert Riptides, Danger Keep Out!, Magikoopa Mayhem, A Foul Windmill Blows, Momma's Payback, The Hunter of the Mesa.",
+      "trackable": "Map Progression tab",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://www.mariowiki.com/Main_Quest"
+      ]
+    },
+    {
+      "category": "location",
+      "name": "Cursa's Stronghold",
+      "detail": "Final area (not a free-roam planet; some sources count 6 planets, others 5). Quest titles: Cursa the Destroyer, King of Darkmess, Deep Dark Secret, Cursa!!!. Opens after collecting the 2 Purified Darkmess Energy Crystals from each of the 5 planets (Mario Wiki says crystals required to advance; one guide says 2 per planet).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "location",
+      "name": "Peach's Castle (prologue)",
+      "detail": "Titles: An Overall Nice Day, From Cover to Cover, Tough Egg to Crack, Shot in the Darkmess, Headlong into the Unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Main_Quest"
+      ]
+    },
+    {
+      "category": "boss",
+      "name": "Cursa",
+      "detail": "Final boss. Fought in Cursa's Stronghold after Darkmess copies of Bowser and Edge. Destroy Cursa's arms (frees Sparks and Rosalina), then 3 rounds helping Rosalina charge magic, combined attack forms giant arrow. Wikipedia: Cursa is a remnant of the Megabug possessing Rosalina.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://en.wikipedia.org/wiki/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "boss",
+      "name": "Midnite / Bedrock / Daphne (Spark Hunters)",
+      "detail": "Midnite on Pristine Peaks, Bedrock on Palette Prime, Daphne on Barrendale Mesa. Kanya is DLC only (The Last Spark Hunter). 'Cursa's Lieutenants' is NOT a term found in sources; they are called Spark Hunters.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope",
+        "https://en.wikipedia.org/wiki/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "boss",
+      "name": "Optional golden pipe bosses",
+      "detail": "Giant Goomba (Beacon Beach), Giant Squashette (Pristine Peaks), Giant Depleter (Palette Prime), Giant Magikoopa (Terra Flora), Giant Magnafowl (Barrendale Mesa). Require a Spark count threshold (not found).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "character",
+      "name": "Mario, Luigi, Peach, Rabbid Mario, Rabbid Luigi, Rabbid Peach, Beep-0",
+      "detail": "Starting/early roster (Rabbid Peach rescued in prologue). Exact starting party not verified.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "character",
+      "name": "Edge",
+      "detail": "Joins after defeating Giant Wildclaw on Beacon Beach (planet 1); party then becomes 3 heroes from 2.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.gameskinny.com/5540m/mario-rabbids-sparks-of-hope-how-to-unlock-characters",
+        "https://www.mariowiki.com/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "character",
+      "name": "Rabbid Rosalina",
+      "detail": "Joins after defeating Midnite / The Winter Palace quest on Pristine Peaks (planet 2).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.gameskinny.com/5540m/mario-rabbids-sparks-of-hope-how-to-unlock-characters",
+        "https://www.videogamer.com/guides/sparks-of-hope-rabbid-rosalina"
+      ]
+    },
+    {
+      "category": "character",
+      "name": "Bowser",
+      "detail": "Joins after beating Bedrock on Palette Prime (planet 3). One guide mentions a side quest 'Bury the Hatchet' in unclear context.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://progameguides.com/mario-rabbids-sparks-of-hope/how-to-unlock-all-characters-in-mario-rabbids-sparks-of-hope/",
+        "https://www.gameskinny.com/5540m/mario-rabbids-sparks-of-hope-how-to-unlock-characters"
+      ]
+    },
+    {
+      "category": "ending",
+      "name": "Ending / post-game",
+      "detail": "Cursa defeated, Rosalina freed; post-credits scene of Beep-0 and JEANIE. Post-game is free-roam continuation of planets (not verified in detail) plus 3 DLC: The Tower of Doooom (2 Mar 2023), The Last Spark Hunter (21 Jun 2023, Melodic Gardens, Kanya, Dorrie), Rayman in the Phantom Show (30 Aug 2023).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_%2B_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "collectible",
+      "name": "Sparks (base game)",
+      "detail": "30 recruitable Sparks in base game (not counting exploration Sparks Decibel, Twinkle, Drizzle). Per planet (Game8): Beacon Beach 8, Pristine Peaks 8, Palette Prime 6, Terra Flora 5, Barrendale Mesa 3 = 30. Obtained via main-quest battles, Spark Quests, and Secret Zones.",
+      "trackable": "Counted in per-planet completion % and Progression tab; Sparks menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/mario-plus-rabbids-sparks-of-hope/all-story-progression-rewards-list/",
+        "https://www.mariowiki.com/Spark_(Mario_%2B_Rabbids_Sparks_of_Hope)",
+        "https://game8.co/games/Mario-Rabbids-Sparks-of-Hope"
+      ]
+    },
+    {
+      "category": "collectible",
+      "name": "Memories",
+      "detail": "72 in base game (Samurai Gamers). Per planet (Game8): Beacon Beach 18, Pristine Peaks 12, Palette Prime 14, Terra Flora 12, Barrendale Mesa 13, Cursa's Stronghold 3 = 72. Beep-0 reads descriptions.",
+      "trackable": "Counts toward planet % and 100%; Memories collection presumably in menu (not verified).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/?p=254790",
+        "https://samurai-gamers.com/mario-plus-rabbids-sparks-of-hope/all-memories-list/"
+      ]
+    },
+    {
+      "category": "collectible",
+      "name": "Weapon Skins (base game)",
+      "detail": "45 in base game. Per planet (Game8): Beacon Beach 8, Pristine Peaks 9, Palette Prime 9, Terra Flora 9, Barrendale Mesa 9, Cursa's Stronghold 1 = 45. Plus 6 Gleaming Weapon Skins as Progression-tab rewards (likely separate from the 45; unverified).",
+      "trackable": "Counts toward 100%.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/?p=254790",
+        "https://samurai-gamers.com/mario-plus-rabbids-sparks-of-hope/all-story-progression-rewards-list/"
+      ]
+    },
+    {
+      "category": "collectible",
+      "name": "Planet Keys",
+      "detail": "5 keys, bought from SALESBOT 9.99+TX with Planet Coins: Sunrise Key (Beacon Beach, 7 coins), Midwinter Key (Pristine Peaks, 11), Spellbound Key (Palette Prime, 9), Efflorescent Key (Terra Flora, 12), Barren Key (Barrendale Mesa, 11). Each opens that planet's Secret Zone.",
+      "trackable": "Counted in planet completion.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Planet_Key",
+        "https://samurai-gamers.com/?p=254790"
+      ]
+    },
+    {
+      "category": "collectible",
+      "name": "Planet Coins",
+      "detail": "One Planet Coin (planet-specific) is awarded per completed Side Quest; spent at SALESBOT 9.99+TX.",
+      "trackable": "Quest log; inventory.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://mariowiki.com/Quest",
+        "https://www.mariowiki.com/Planet_Key"
+      ]
+    },
+    {
+      "category": "side-quest",
+      "name": "Side quests per planet",
+      "detail": "Game8: Beacon Beach 23, Pristine Peaks 26, Palette Prime 25, Terra Flora 26, Barrendale Mesa 25. Mario Wiki lists differently (BB 20, PP 25, PaP 22, TF 23, BM 23). SOURCES DISAGREE; do not use an exact count. Mario Wiki: Spark Quests 3/3/3/3/2 = 14; Main Quests 12 (Game8 says 11).",
+      "trackable": "Quest Menu: Minus (orientation menu) then X. Main and Spark Quest battles replayable from Quest Menu.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://mariowiki.com/Quest",
+        "https://samurai-gamers.com/?p=254790"
+      ]
+    },
+    {
+      "category": "area",
+      "name": "Secret Zones",
+      "detail": "One per five main planets (not Melodic Gardens); unlocked by Planet Key. Contain battles, puzzles, Sparks, weapon skins. Examples: Vampdash (Pristine Peaks), Cryogeddon (Terra Flora), Screech (Beacon Beach), Wildclaw Master (Palette Prime). Per Digital Trends the last 1% of a world requires replaying its Secret Zone challenge within a time limit (unlocks a special skin).",
+      "trackable": "Per-world percentage meter on map.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Secret_Zone",
+        "https://www.digitaltrends.com/gaming/mario-rabbids-sparks-of-hope-how-to-get-100-completion-on-each-world/"
+      ]
+    },
+    {
+      "category": "progression",
+      "name": "Progression tab rewards",
+      "detail": "Open map with Minus, Progression tab (R). Six Gleaming Weapon Skins for collecting everything on Beacon Beach, Pristine Peaks, Palette Prime, Terra Flora, Barrendale Mesa, Cursa's Stronghold; final reward 'Message from the Team: What a Journey!' at 100% story progression (all collectibles + beat game).",
+      "trackable": "Progression tab on map menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/mario-plus-rabbids-sparks-of-hope/all-story-progression-rewards-list/",
+        "https://samurai-gamers.com/?p=254790"
+      ]
+    },
+    {
+      "category": "upgrade",
+      "name": "Spark leveling",
+      "detail": "Max Spark level 5. Star Bits fed in Sparks menu (10 Star Bits per A press = 10 XP); Star Potion levels up automatically. Hero level required for Spark LV3/4/5: 9/15/21. Gold Prisms unlock a Spark branch in hero skill tree (from Giant bosses; Spark Quests in Rayman DLC).",
+      "trackable": "Sparks menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Spark_(Mario_%2B_Rabbids_Sparks_of_Hope)"
+      ]
+    },
+    {
+      "category": "post-game",
+      "name": "Cursa's Stronghold point of no return",
+      "detail": "After using the Golden Rabbid Cannon toward Cursa and loading the clear save, you cannot return to Cursa's Stronghold. Boss battles there (last three) replayable from Quest Log on planet map. Whether its 3 Memories/1 skin remain obtainable after is unverified.",
+      "trackable": "Quest Log boss replay.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://game8.co/games/Mario-Rabbids-Sparks-of-Hope/archives/394317"
+      ]
+    },
+    {
+      "category": "dlc",
+      "name": "DLC 1: The Tower of Doooom (released March 2, 2023)",
+      "detail": "Roguelite; 10 floors, one battle per floor via 1-3 portals (Madame Bwahstrella); battle types Bad Moon, Unlucky Star, Evil Eye. Floor 5 always Giant Wildclaw (survive 5 turns); floor 10 giant enemy (Giant Goomba/Squashette/Depleter/Magikoopa/Magnafowl). Classic Mode (start 150 coins); clearing unlocks Premium Mode (8 levels, start 50 coins, 3 Sparks from level 4, 3 heroes from level 5) and Sassy Dual Slinger skin for Mario. Clearing Premium levels 1-8 unlocks weapon skins for Bowser, Peach, Edge, Rabbid Luigi, Rabbid Mario, Rabbid Rosalina, Luigi, Rabbid Peach in order. 100% requirements: all 30 Sparks, 9 heroes, 25 enemies encountered, 9 weapon skins.",
+      "trackable": "Tower has its own completion requirements list (obtain Sparks/heroes/encounter enemies/skins) per Mario Wiki; in-game display not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.MarioWiki.com/The_Tower_of_Doooom"
+      ]
+    },
+    {
+      "category": "dlc",
+      "name": "DLC 2: The Last Spark Hunter (released June 21, 2023)",
+      "detail": "New planet Melodic Gardens (Music Jungle, Concert Pond, Swamp, Flooded Ruins); 2 main quests (Harmony Disruption, A Friend In Need), 17 side quests, 2 Spark quests; bosses Proto Mecha King Bob-omb and Mecha King Bob-omb; villain Kanya. 14 Memories, 9 Ripple weapon skins, 5 new Sparks (Berserk, Vampgeddon, Electroquake, Cryodash, Mayhem). Heroes start at level 30 (cap 40) with all main-game Sparks at LV4. No Secret Zone. 100%: all quests, 14 Memories, 5 Sparks, 9 skins.",
+      "trackable": "Wiki lists 100% criteria; in-game planet % likely but unverified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://mariowiki.com/The_Last_Spark_Hunter"
+      ]
+    },
+    {
+      "category": "dlc",
+      "name": "DLC 3: Rayman in the Phantom Show (released August 30, 2023)",
+      "detail": "Set in Space Opera Network (Network Reception, Main TV Studio, Backing Studio, Western Set, Medieval Set, Pirate Set). Rayman playable (joins Rabbid Mario, Rabbid Peach, Beep-0); no Sparks but Vortex and Rocket Outfits. Main quests: Golden Ticket to Fame, The Western Set, The Pirate Set, The Medieval Set, The Control Room. 18 side quests, 2 Spark quests (Quiz Show!!!, Boxing Ring; reward Gold Prisms). Bosses: Giant Flamin' Stooge, Kraken, The Phantom (Swingin', Rockin', Final). 14 Memories, 9 weapon skins. New Sparks: Cryoquake, Selfie (battle), Quiz Host, Movie Director (non-battle).",
+      "trackable": "Not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://mariowiki.com/Rayman_in_the_Phantom_Show"
+      ]
+    },
+    {
+      "category": "difficulty",
+      "name": "Difficulty presets: Relaxed / Average / Demanding + Custom",
+      "detail": "Enemy Threat Low/Medium/High (Medium default). Health management: partial restore after battle (Relaxed), on level-up (Average), none (Demanding). Skill management automatic on Relaxed, manual on Average/Demanding. Changeable after the prologue. NOT named Easy/Normal/Hard.",
+      "trackable": "Unknown whether game records difficulty per save/battle.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope",
+        "Ubisoft accessibility article",
+        "https://gamerant.com/mario-rabbids-sparks-of-hope-difficulty-levels-relaxed-average-demanding/"
+      ]
+    },
+    {
+      "category": "difficulty",
+      "name": "Invulnerability toggle",
+      "detail": "Separate on/off option; heroes remain vulnerable to Super Effects and negative status effects.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope",
+        "Ubisoft accessibility spotlight"
+      ]
+    },
+    {
+      "category": "progression",
+      "name": "Story Progression (Progression tab)",
+      "detail": "100% requires all collectibles AND beating the game: Sparks 30, Planet Keys 5, Weapon Skins 45, Memories 72 (152 total). Reward at 100% is a message 'Message from the Team: What a Journey!'. Per-planet completion gives Gleaming Weapon Skins 1-6: Beacon Beach, Pristine Peaks, Palette Prime, Terra Flora, Barrendale Mesa, Cursa's Stronghold. Claim via 'Open Gift'.",
+      "trackable": "Map menu (- button) > Progression tab; Story Progression level shown bottom-right.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/?p=254790",
+        "https://samurai-gamers.com/mario-plus-rabbids-sparks-of-hope/all-story-progression-rewards-list/"
+      ]
+    },
+    {
+      "category": "progression",
+      "name": "Skill Prisms",
+      "detail": "Earned by hero level-up. One guide: 34 in base game (29 from levelling + 5 from Madame Bwahstrella's Gateway Challenges); up to 40 with The Last Spark Hunter DLC. Prisms refundable via skill tree reset.",
+      "trackable": "Skill tree screen (presumably shows prism count; not confirmed).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "web-search snippet of dotesports skill prism guide (page 403, not read)"
+      ]
+    },
+    {
+      "category": "progression",
+      "name": "Gold Prisms / fifth Spark skill branch",
+      "detail": "Unlocks a hidden Spark-related skill branch per hero; non-refundable. Sources disagree on source: defeating Giant Enemies on each planet vs optional bosses behind golden pipes.",
+      "trackable": "unknown",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "progameguides/gameranx/bleacherreport snippets"
+      ]
+    },
+    {
+      "category": "progression",
+      "name": "Spark levels and Star Potions",
+      "detail": "Spark level caps tied to hero level: hero Lv9 unlocks Spark Lv3, Lv15 unlocks Lv4, Lv21 unlocks Lv5 (max Spark level likely 5, not confirmed). Star Potion instantly levels a Spark; 4 per planet / 20 total in main game (2 SALESBOT shops at 1 Planet Coin each, 1 Professor Backpack riddle, 1 beating Victor's best in Chuck Challenges). Last Spark Hunter has 2, Rayman has 4. Second Spark slot unlocks at Pristine Peaks battle 'Icy Breath of Winter'.",
+      "trackable": "Spark level visible in Spark menu (assumed).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mariowiki.com/Star_Potion",
+        "https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope",
+        "twinfinite snippet"
+      ]
+    },
+    {
+      "category": "updates",
+      "name": "Patches and DLC",
+      "detail": "v1.1.2028814 (20 Oct 2022) bug fixes; v1.2.2076427 (2 Dec 2022) fixed progression issues that blocked 100%. DLC: The Tower of Doooom (2 Mar 2023), The Last Spark Hunter (21 Jun 2023), Rayman in the Phantom Show (30 Aug 2023). Editions: Standard, Cosmic, Gold, +Rayman.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_+_Rabbids_Sparks_of_Hope"
+      ]
+    },
+    {
+      "category": "platform",
+      "name": "Ubisoft Connect challenges",
+      "detail": "Exophase lists a Ubisoft Connect (slug 'uplay') challenge set for this game, reportedly 6 challenges incl. 'win 150 battles' and 'complete the story'. Unverified; page returned 403. Star Potion can reportedly be redeemed for 30 Ubisoft Units after prologue if account linked. Ubisoft Connect account is NOT required to play (Ubisoft retracted earlier statement).",
+      "trackable": "Ubisoft Connect challenges/rewards, if linked.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.exophase.com/game/mario-rabbids-sparks-of-hope-uplay/challenges/ (via search snippet only)",
+        "https://gamerant.com/mario-rabbids-sparks-of-hope-doesnt-require-ubisoft-connect-account/",
+        "https://www.mariowiki.com/Star_Potion"
+      ]
+    },
+    {
+      "category": "native-list-status",
+      "name": "Ubisoft Connect challenge list for Sparks of Hope",
+      "detail": "NOT retrieved. Exophase (all URL forms) and game8 return 403; web.archive.org blocked by the fetch tool. No exact challenge names, descriptions or unit values were obtained.",
+      "trackable": "Unknown",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.exophase.com/game/mario-rabbids-sparks-of-hope-uplay/challenges/ (403)"
+      ]
+    },
+    {
+      "category": "native-list-claim",
+      "name": "Unverified example challenges: 'complete all side quests' and 'win 150 battles'",
+      "detail": "A search summary attributed to an unidentified article says Sparks of Hope's Ubisoft Connect compatibility includes challenges like completing all side quests or winning 150 battles, with in-game rewards such as Move Boosts or Star Potions. I could not open the article and could not reproduce the claim in a second search. Treat the wording and numbers as unconfirmed.",
+      "trackable": "Unknown",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "search snippet only (unidentified article, possibly game8 or similar)"
+      ]
+    },
+    {
+      "category": "account-requirement",
+      "name": "Ubisoft account is optional for Sparks of Hope",
+      "detail": "Ubisoft Support briefly said an account was required, then retracted it. A Ubisoft Connect account is not mandatory to play.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/mario-rabbids-sparks-of-hope-doesnt-require-ubisoft-connect-account/",
+        "https://www.destructoid.com/ubisoft-confirms-then-deconfirms-ubisoft-connect-requirement-for-mario-rabbids-sparks-of-hope/",
+        "https://nintendoeverything.com/mario-rabbids-sparks-of-hope-doesnt-need-a-ubisoft-account-in-order-to-play/"
+      ]
+    },
+    {
+      "category": "ubisoft-connect-system",
+      "name": "Core Challenges vs Time-Limited Challenges",
+      "detail": "Per Ubisoft's Connect FAQ (via search snippet): Core Challenges are permanent and exist in every Connect-compatible game. Time-limited challenges are listed separately and expire. Challenges award XP, which converts to Units, redeemable for in-game rewards or Ubisoft Store discounts. Whether Sparks of Hope's list is Core (permanent) is inferred from Exophase listing about 6 entries; not confirmed.",
+      "trackable": "Ubisoft Connect app/web profile",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ubisoftconnect.com/faq (search snippet)",
+        "https://game8.co/games/Prince-of-Persia-The-Lost-Crown/archives/439406 (snippet)"
+      ]
+    },
+    {
+      "category": "kingdom-battle-ubisoft-club",
+      "name": "Mario + Rabbids Kingdom Battle Ubisoft Club status",
+      "detail": "No evidence found that Ubisoft Club tracked challenges for Kingdom Battle. One reader comment on a 2020 article claims Mario + Rabbids has no Ubisoft Club connectivity (anecdotal). The 2020 Club-to-Connect article (theouterhaven) does not mention Kingdom Battle. The 2018-2019 Kingdom Battle 'Community Competition' ran weekly challenges, but this was a Ubisoft event, not Club achievements.",
+      "trackable": "No",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.theouterhaven.net/2020/10/ubisoft-unlocks-1000-club-rewards-as-uplay-ends/",
+        "https://www.mariowiki.com/Community_Competition"
+      ]
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Overall game completion rate",
+      "where": "Shown when loading a save / manual saving",
+      "confidence": "low"
+    },
+    {
+      "stat": "Per-planet completion %",
+      "where": "Map Menu (Minus / D-pad up) > Progression tab (R twice)",
+      "confidence": "low"
+    },
+    {
+      "stat": "Total quests remaining on a planet",
+      "where": "Planet View (press Y when boarding the ship)",
+      "confidence": "low"
+    },
+    {
+      "stat": "Quest log (main/side/Spark quests)",
+      "where": "Quest log; Spark Quests easier to find after update",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Purified Darkmess Energy Crystals (2 per planet, 5 planets)",
+      "where": "Mario Wiki states it; display location unknown",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Memories collection",
+      "where": "Collectible records; Beacon Beach count 18 (unclear inference)",
+      "confidence": "low"
+    },
+    {
+      "stat": "Beacon Beach counts (possibly)",
+      "where": "game8: Main 2, Side 23, Memories 18, Sparks 8, Weapon Skins 8 (labelled ambiguously)",
+      "confidence": "low"
+    },
+    {
+      "stat": "Per-world completion percentage meter",
+      "where": "Planet map; counts Sparks, Planet Keys, Memories, side quests, Secret Zone challenge (Digital Trends; weighting unknown; Weapon Skins not mentioned)",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Progression tab (Gleaming skins per planet, 100% message)",
+      "where": "Map menu (Minus), Progression tab",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Quest Menu",
+      "where": "Minus then X",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Story Progression level (collectibles + beat game)",
+      "where": "Map menu (-) > Progression tab, bottom-right",
+      "confidence": "medium"
+    },
+    {
+      "stat": "Per-planet collectible completion (rewards Gleaming Weapon Skins)",
+      "where": "Progression tab",
+      "confidence": "medium"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Season pass DLC (3 expansions) released 2023 on Switch; Switch is the sole platform for the base game (Nintendo-published rights; Ubisoft-developed).",
+      "confidence": "low"
+    },
+    {
+      "note": "100% planet completion rewards a weapon skin from the Gleaming Collection (single guide).",
+      "confidence": "low"
+    },
+    {
+      "note": "Switch is the sole platform; all three DLCs (Season Pass) are Switch DLCs. No platform differences found.",
+      "confidence": "medium"
+    },
+    {
+      "note": "DLC order: 1 Tower of Doooom, 2 The Last Spark Hunter, 3 Rayman in the Phantom Show. Rayman is DLC 3 (final).",
+      "confidence": "high"
+    },
+    {
+      "note": "Game is Switch-exclusive (Ubisoft lists Nintendo Switch only), so no other platform has a native list. Switch has no native achievements/trophies system.",
+      "confidence": "medium"
+    },
+    {
+      "note": "v1.2 (Dec 2022) fixed progression issues that prevented 100% completion; recommend updated version.",
+      "confidence": "medium"
+    },
+    {
+      "note": "Ubisoft Connect integration exists optionally (account linking, units rewards); whether challenges are viewable on Switch or still in 2026 not confirmed.",
+      "confidence": "low"
+    },
+    {
+      "note": "Ubisoft Connect launched on Nintendo Switch in 2020, so Connect features exist on Switch in general. Sparks of Hope is Switch-exclusive, so its Connect list (about 6 on Exophase, unverified) would be the Switch list. Whether a Switch player can see progress in the Connect app or website was not confirmed.",
+      "confidence": "low"
+    },
+    {
+      "note": "Ubisoft unlocked all Club rewards and disabled Club challenges for several older games when Connect launched in October 2020 (Far Cry 5, South Park TFBW, Anno 1800, Ghost Recon Wildlands, Just Dance 2020, The Crew 2, Starlink, and AC3 and Black Flag on Switch). Sparks of Hope released in 2022, after this, so it is not covered by that note.",
+      "confidence": "medium"
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "Side quests per planet",
+      "claims": [
+        "Game8: 23/26/25/26/25",
+        "Mario Wiki: 20/25/22/23/23"
+      ],
+      "resolution": "no exact-count trophies"
+    },
+    {
+      "topic": "Main quest total",
+      "claims": [
+        "12 (Mario Wiki)",
+        "11 (Game8)"
+      ],
+      "resolution": "no exact-count trophies"
+    },
+    {
+      "topic": "Gold Prism source",
+      "claims": [
+        "planet Giant Enemies",
+        "golden-pipe optional bosses"
+      ],
+      "resolution": "unresolved"
+    },
+    {
+      "topic": "100% composition",
+      "claims": [
+        "152 collectibles incl. 45 Weapon Skins (samurai-gamers)",
+        "meter counts Sparks, Keys, Memories, side quests, Secret Zone challenge; skins not mentioned (Digital Trends)"
+      ],
+      "resolution": "unresolved"
+    },
+    {
+      "topic": "Ubisoft Connect challenges",
+      "claims": [
+        "~6 challenges on Exophase (snippet)",
+        "not retrievable; visibility on Switch unconfirmed"
+      ],
+      "resolution": "pending player"
+    }
+  ],
+  "gaps": [
+    "'Darkmess Eye' counter: no source found; the term may not exist. Items are Darkmess Taproots, Dams, Tentacles, Puddles. Do not build trophies on Eyes.",
+    "'Cursa's Lieutenants' not a term in sources; Spark Hunters Midnite, Bedrock, Daphne.",
+    "Exact main quest count per planet: Mario Wiki says 2 main quests per planet but its list shows many titles; counts unresolved.",
+    "Boss-to-quest mapping and exact join quests not verified beyond boss.",
+    "Whether planet 100% display exists as described is single-source (game8 via search summary); game8 pages returned 403.",
+    "Number of planets: 5 explorable plus Cursa's Stronghold; sources vary 5 or 6.",
+    "Sparks per planet, side quest totals, and golden pipe Spark thresholds not confirmed.",
+    "Post-game content beyond free-roam and DLC not confirmed. Mario Wiki page text was read only through the first 100000 of ~205000 characters.",
+    "Side quest counts per planet conflict between Game8 and Mario Wiki; main quest total 11 vs 12.",
+    "Planet Coins, Star Bits, Darkmess Eyes, puzzle rifts, secret chests, Lost Rabbids, Battle Arenas: no totals or counters found; unconfirmed whether they exist as counted items.",
+    "Whether Memories/Sparks/skins have in-game X/Y per planet counters (only % meter confirmed by one source).",
+    "Whether DLC planets display completion % in game.",
+    "Whether Cursa's Stronghold collectibles remain obtainable after the point of no return.",
+    "Tower of Doooom 25 enemies / 30 Sparks / 9 heroes totals from a single wiki; in-game tracking unverified.",
+    "Exact whether base 100% includes Weapon Skins (sources differ).",
+    "Game8 pages returned 403; its per-planet tables were seen only through search summary.",
+    "Could not retrieve the Exophase Ubisoft Connect challenge list (403); exact names/descriptions of all challenges NOT obtained. Only 2 loosely recalled via snippet (win 150 battles, complete story) - low confidence.",
+    "Could not confirm Ubisoft Connect challenges are viewable in 2026 or accessible from Switch (vs. PC launcher/website only).",
+    "Hero level cap not found. Max Spark level not confirmed (5 inferred).",
+    "Battle ratings / turn bonuses: not found in any source; unconfirmed whether they exist.",
+    "Missables: not verified. No evidence found either way; planets are reportedly revisitable but this was not confirmed.",
+    "RNG (crits, Spark effects): not researched successfully.",
+    "Whether game records difficulty or has a total battles-won counter: unconfirmed.",
+    "Total Gold Prism count and exact source unresolved (sources conflict).",
+    "Could not retrieve the exact names, descriptions or Unit/XP values of any Sparks of Hope Ubisoft Connect challenge. Exophase returned 403 on challenges, achievements and game-root URLs, game8 returned 403, and web.archive.org is blocked.",
+    "Could not confirm whether the list is permanent Core Challenges or time-limited ones. Exophase listing about 6 permanent-looking entries suggests Core, but this is inference.",
+    "Could not confirm that a Switch player can see challenge progress in the Ubisoft Connect app or website, or whether it is still active in Dec 2026.",
+    "The '150 battles' and 'all side quests' challenge claim comes from an unopened article seen only in a search summary. Do not build a trophy on it.",
+    "Could not confirm whether Kingdom Battle ever had Ubisoft Club challenges. Found no evidence it did.",
+    "Next steps for the caller: have the user open Exophase in a browser, or look at the in-game Ubisoft Connect menu or the Ubisoft Connect profile page. Alternatively try Playwright or a browser-based fetch, which was not available here."
+  ]
+}
