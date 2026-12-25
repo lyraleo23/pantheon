@@ -3439,7 +3439,7 @@
 | Mario & Luigi: Brothership | true | false | false | alta | true |
 | Mario Party Superstars | true | false | false | alta | true |
 | Mario + Rabbids Kingdom Battle | true | false | true | alta | true |
-| Mario + Rabbids Sparks of Hope | true | false | false | alta | true |
+| Mario + Rabbids Sparks of Hope | true | false | true | alta | true |
 | Mario & Sonic at the Olympic Games Tokyo 2020 | true | false | false | média | false |
 | Mario Strikers: Battle League | true | false | false | alta | true |
 | Mario Tennis Aces | true | false | false | alta | true |
