@@ -247,7 +247,7 @@
 | Adrenaline Rush: Highway Extreme Traffic Racer | true | false | false | baixa | ? |
 | Adrenaline Rush: Miami Drive | true | false | false | baixa | ? |
 | A Duel Hand Disaster: Trackher | true | false | false | média | false |
-| Advance Wars 1+2: Re-Boot Camp | true | false | false | alta | true |
+| Advance Wars 1+2: Re-Boot Camp | true | false | true | alta | true |
 | Adventure Academia: The Fractured Continent | true | false | false | baixa | ? |
 | Adventure Field 4 | true | false | false | baixa | ? |
 | Adventure Field Remake | true | false | false | baixa | ? |

@@ -1,0 +1,249 @@
+{
+  "beat": "campaign",
+  "game": "Advance Wars 1+2: Re-Boot Camp",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "WWN-overview": "https://www.warsworldnews.com/wp/aw12r/campaign-aw12r/c0-campaign-overview/",
+    "WWN-aw1": "https://www.warsworldnews.com/wp/aw12r/campaign-aw12r/c1-00-advance-wars-campaign-speed-limits/",
+    "WWN-aw2": "https://www.warsworldnews.com/wp/aw12r/campaign-aw12r/c2-00-advance-wars-2-campaign-speed-limits/",
+    "WWN-unlocks": "https://www.warsworldnews.com/wp/aw12r/game-aw12r/unlockables-and-secrets-rbc/ and https://www.warsworldnews.com/wp/category/aw12r/",
+    "awrev-aw1": "https://awrev.com/rbcaw1nc.php",
+    "awrev-aw2": "https://www.awrev.com/rbcaw2nc.php",
+    "awrev-aw2ch": "https://awrev.com/rbcaw2cc.php",
+    "awrev-unlocks": "https://www.awrev.com/rbcunlockables.php",
+    "gamerant-cos": "https://gamerant.com/advance-wars-1-plus-2-re-boot-camp-unlockable-cos-sonja-mission-rivals-how-to/",
+    "gameranx-rivals": "https://gameranx.com/features/id/464429/article/advance-wars-12-re-boot-camp-how-to-unlock-the-secret-mission/",
+    "gameranx-difficulty": "https://gameranx.com/features/id/463885/article/advance-wars-12-re-boot-camp-which-difficulty-to-choose/",
+    "gamereactor": "https://www.gamereactor.eu/advance-wars-12-reboot-camp-cadet-guide-strategical-tips-and-tricks-1260093/ (seen via search summary only)"
+  },
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Two separate campaigns",
+      "detail": "Advance Wars (AW1) and Advance Wars 2: Black Hole Rising (AW2). AW2 unlocks after clearing AW1, or earlier by selecting its locked menu entry and accepting the spoiler warning (so AW1 completion is not strictly required).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-overview"]
+    },
+    {
+      "category": "campaign-count",
+      "name": "AW1 campaign: 37 mission entries in total",
+      "detail": "Includes Andy/Max/Sami variants and Rivals. A single route is much shorter. One Gameranx guide speaks of '24 missions' for a first clear (The Final Battle is numbered 24). Full list in the next finding.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["WWN-aw1", "awrev-aw1"]
+    },
+    {
+      "category": "mission-list-aw1",
+      "name": "AW1 missions (awrev numbering; A/M/S = Andy/Max/Sami variant)",
+      "detail": "1 Tank Ops! | 2 Copter Tactics! | 3 Fog of War! | 4 It's War! | 5 Gun Fighter! | 6 Air Ace! | 7A Max Strikes! (Andy) | 7M Max Strikes! (Max) | 8A Max's Folly | 8M Sniper! | 9A Olaf's Navy! | 9M Blizzard Battle | 10A Olaf's Sea Strike | 10M History Lesson | 11 Sami's Debut! | 12 Kanbei Arrives | 13 Mighty Kanbei! | 14 Kanbei's Error? | 15 Divide & Conquer! | 16 Sami Marches On! | 17 Sonja's Goal! | 18A/M/S Captain Drake! | 19A/M/S Naval Clash! | 20A/M/S Wings of Victory! | 21A/M/S Battle Mystery! | 22 Andy Times Two | 23 Enigma! | 24 The Final Battle! | 25 Rivals!. Punctuation differs between sources (WWN writes 'Gunfighter' and omits '!').",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-aw1", "WWN-aw1"]
+    },
+    {
+      "category": "branching",
+      "name": "Max Strikes CO choice (mission 7)",
+      "detail": "Choosing Max Strikes (Andy) leads to Max's Folly, Olaf's Navy, Olaf's Sea Strike. Choosing Max Strikes (Max) leads to Sniper!, Blizzard Battle, History Lesson. Missions 18-21 also have separate Andy, Max and Sami versions, each a separate entry; the exact way the version is chosen was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlocks", "awrev-aw1"]
+    },
+    {
+      "category": "replay",
+      "name": "Skipped AW1 missions reappear after The Final Battle",
+      "detail": "Alternate missions not played on the first run become selectable on the map after beating The Final Battle (WWN also calls this Free Play). No need to restart the campaign. This is new compared with the GBA.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["gameranx-rivals", "gamerant-cos", "WWN-unlocks"]
+    },
+    {
+      "category": "secret-mission",
+      "name": "Rivals!",
+      "detail": "AW1 secret mission 25, Andy vs Eagle. Unlocked by completing every AW1 campaign mission, including all alternate versions. The CO chosen for The Final Battle does not matter. No S rank requirement is reported by the main sources (one forum-type claim to the contrary; not verified).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["gameranx-rivals", "WWN-unlocks"]
+    },
+    {
+      "category": "secret-mission",
+      "name": "GBA rule for Rivals! (choose Andy in the Final Battle) - GBA ONLY, does not apply",
+      "detail": "Listed only so it is not used. Any Sami-route requirement is likewise GBA material.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["search summaries describing the GBA original"]
+    },
+    {
+      "category": "boss",
+      "name": "Sturm (AW1 finale: The Final Battle!)",
+      "detail": "Also the enemy in mission 23 Enigma!. CO choice for The Final Battle: all except Sonja; left and right COs can be picked without having followed a particular path. Enemy COs in AW1: Olaf, Grit, Eagle, Kanbei, Sonja, Drake, a clone Andy (Andy Times Two), Sturm, and Eagle again in Rivals!.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-aw1"]
+    },
+    {
+      "category": "campaign-count",
+      "name": "AW2 Classic/Casual campaign: 34 missions",
+      "detail": "Orange Star 8 (missions 1-8), Blue Moon 8 (9-16), Gold Comet 8 (17-24), Green Earth 8 (25-32), Black Hole 2 (33-34). awrev-aw2 groups 25-34 together as Green Earth; awrev-aw2ch separates 33-34 as Black Hole. The 34 includes the 4 hidden lab missions.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-aw2", "awrev-aw2ch", "WWN-aw2 (37 rows = 34 + 3 Challenge-only Orange Star maps)"]
+    },
+    {
+      "category": "mission-list-aw2",
+      "name": "AW2 Classic missions",
+      "detail": "Orange Star: 1 Cleanup, 2 Border Skirmish, 3 Orange Dawn, 4 Flak Attack, 5 Lash Out, 6 Andy's Time, 7 Test of Time (lab), 8 Liberation. Blue Moon: 9 Toy Box, 10 Tanks!!!, 11 Reclamation, 12 Neotanks?! (lab), 13 T Minus 15, 14 Two-Week Test, 15 Nature Walk, 16 Factory Blues. Gold Comet: 17 Silo Scramble, 18 Showstopper, 19 Sensei's Return, 20 Sea of Hope (lab), 21 Duty & Honor, 22 A Mirror Darkly, 23 Foul Play, 24 The Hunt's End. Green Earth: 25 Sea Fortress, 26 Drake's Dilemma, 27 Sinking Feeling, 28 Danger Times Nine (lab), 29 To The Rescue, 30 Navy vs. Air, 31 Rain of Fire, 32 Great Sea Battle. Black Hole: 33 Hot Pursuit, 34 Final Front. Spelling varies by source: Neotanks!? vs Neotanks?!, Show Stopper vs Showstopper, T-Minus 15, Two Week Test.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-aw2", "WWN-aw2"]
+    },
+    {
+      "category": "continent-finals",
+      "name": "Last mission of each AW2 region",
+      "detail": "Orange Star: Liberation (unlocks Flak in shop). Blue Moon: Factory Blues (Lash). Gold Comet: The Hunt's End (Adder). Green Earth: Great Sea Battle (Hawke). Black Hole: Final Front (Sturm). AW2 is non-linear: unlocked maps can be played in any order. The source names the country 'Gold Comet'; the in-game label was not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-aw2", "WWN-overview", "gamerant-cos"]
+    },
+    {
+      "category": "boss",
+      "name": "Sturm (AW2 finale: Hot Pursuit, Final Front)",
+      "detail": "Hot Pursuit: destroy three Black Cannons. Final Front: three COs vs Sturm, Deathray fires every 7 days, 30-day limit. Other AW2 enemy COs: Flak, Lash, Adder, Hawke.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-aw2", "awrev-aw2ch"]
+    },
+    {
+      "category": "secret-mission",
+      "name": "AW2 lab mission: Test of Time (Classic/Casual)",
+      "detail": "Capture the neutral city on Orange Star's island in Flak Attack (mission 4), then clear that mission. Reward: Neotanks for Orange Star.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-aw2", "WWN-unlocks (reward only)"]
+    },
+    {
+      "category": "secret-mission",
+      "name": "AW2 lab mission: Neotanks!?",
+      "detail": "Capture the lab city (property [3,8], southwest) in Toy Box, then clear Toy Box. Reward: Neotanks for Blue Moon.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["WWN-unlocks", "awrev-aw2"]
+    },
+    {
+      "category": "secret-mission",
+      "name": "AW2 lab mission: Sea of Hope",
+      "detail": "Capture the lab city (property [6,8], southwest) in Showstopper, then clear it. Reward: Neotanks for Gold Comet.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["WWN-unlocks", "awrev-aw2"]
+    },
+    {
+      "category": "secret-mission",
+      "name": "AW2 lab mission: Danger Times Nine",
+      "detail": "Capture the lab city (property [0,9], northwest islands, needs a lander) in Sinking Feeling, then clear it. Reward: Neotanks for Green Earth. The mission has a 10-day limit per awrev.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["WWN-unlocks", "awrev-aw2"]
+    },
+    {
+      "category": "challenge-campaign",
+      "name": "AW2 Challenge campaign: 34 missions, different Orange Star set",
+      "detail": "Orange Star in Challenge: Border Skirmish, Orange Dawn, Andy's Time, Mountain Ops, Sea for All, POW Rescue, Test of Time, Liberation (no Cleanup, Flak Attack, Lash Out). Test of Time's lab map comes from Andy's Time (property [2,15]) instead of Flak Attack. The other regions use the same names with alternative layouts.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-aw2ch", "WWN-overview", "WWN-unlocks", "WWN-aw2"]
+    },
+    {
+      "category": "difficulty",
+      "name": "Casual / Classic / Challenge (no 'Normal' or 'Hard' labels)",
+      "detail": "Casual: easier placements, longer day limits, coins = points. Classic: standard, coins x1.1. Challenge: harder, shorter limits possible, AW1 may add Fog of War, AW2 uses alternative layouts, Reset Turn disabled, coins x2.0. 'Hard Campaign' and 'Advance Campaign' are GBA terms.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-overview", "gameranx-difficulty"]
+    },
+    {
+      "category": "difficulty",
+      "name": "Casual and Classic are switchable; Challenge is separate",
+      "detail": "Casual/Classic can be changed outside a mission and share one save file. Challenge has its own save slot with its own percentage and play time; high scores are recorded per difficulty.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-overview", "gameranx-difficulty", "gamereactor"]
+    },
+    {
+      "category": "unlock",
+      "name": "Challenge campaigns",
+      "detail": "Bought in Hachi's Shop after clearing that campaign on Casual or Classic: AW1 Challenge 1 coin, AW2 Challenge 2 coins. Gameranx calls the AW1 one 'Advance Campaign'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-unlocks", "WWN-unlocks", "gamereactor"]
+    },
+    {
+      "category": "tutorial",
+      "name": "Field Training",
+      "detail": "Folded into the campaign: the first three AW1 missions (Tank Ops!, Copter Tactics!, Fog of War!, with Nell) are the converted Field Training. Completing it unlocks the ID Tag, the Gallery, Nell wallpaper art and the song Andy's Anthem. There is no separate GBA-style 14-lesson track as far as sources show. Hachi's Shop is reported to open after the first two missions.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-aw1", "WWN-unlocks", "https://www.nintendolife.com/features/hands-on-advance-wars-1plus2-re-boot-camp-slicker-shinier-sassier-strategy (search summary)"]
+    },
+    {
+      "category": "unlock-co",
+      "name": "AW1 CO purchase conditions (Hachi's Shop)",
+      "detail": "Grit 900 (after Olaf's Sea Strike or History Lesson), Kanbei 900 (Kanbei's Error?), Sonja 900 (Sonja's Goal!), Eagle 900 (Wings of Victory!), Drake 900 (Battle Mystery!), Clone Andy 900 (The Final Battle!), Nell 1,000 (every AW1 stage). Gamerant lists only History Lesson for Grit. No campaign-rank requirement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-unlocks", "gamerant-cos", "WWN-unlocks"]
+    },
+    {
+      "category": "unlock-co",
+      "name": "AW2 CO purchase conditions (Hachi's Shop)",
+      "detail": "Flak (Liberation), Colin (Two-Week Test), Lash (Factory Blues), Sensei (Foul Play), Adder (The Hunt's End), Jess (Rain of Fire), Hawke (Great Sea Battle): 900 each. Sturm 1,000 (clear AW2 campaign). Hachi 1,000 (complete every AW2 stage).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-unlocks", "gamerant-cos"]
+    },
+    {
+      "category": "rank",
+      "name": "Mission score and rank",
+      "detail": "Each map is scored out of 300 (Speed, Power, Technique, 100 each). S 280-300, A 240-279, B 200-239, C 150-199, D 0-149. A search summary of the Fandom wiki gave A 250-279, apparently from Dual Strike. Campaign score is the average of map totals. AW1 Challenge gives Power and Technique automatically 100; AW2 Challenge uses different formulas.",
+      "trackable": "Shown at the end of each mission.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-overview", "https://gameranx.com/features/id/464212/article/advance-wars-12-re-boot-camp-how-to-get-s-rank/ (search summary)"]
+    },
+    {
+      "category": "ending",
+      "name": "Story endings",
+      "detail": "AW1: nations unite, defeat Sturm, rescue Sonja. AW2: Allies defeat Sturm before the Death Ray is used; Hawke kills Sturm and takes over Black Hole. No alternate endings found; story branches do not change the main plot. Absence of alternate endings is not positively confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Mission score (Speed/Power/Technique, out of 300) and letter rank", "where": "Mission results screen", "confidence": "high" },
+    { "stat": "ID Tag medals, AW1 campaign and AW2 campaign each: Bronze = clear on Casual or Classic; Silver = complete every mission; Gold = clear on Challenge", "where": "ID Tag (player card), unlocked by Field Training", "confidence": "medium" },
+    { "stat": "Completion percentage and play time per save file (Challenge has its own file)", "where": "Save file slot; what the percentage counts is unknown", "confidence": "medium" },
+    { "stat": "High scores recorded per difficulty", "where": "Exact screen unconfirmed", "confidence": "low" },
+    { "stat": "Ownership of COs, maps, music and art (Hachi's Shop medals: buy 1; 3 of each type; all items)", "where": "Hachi's Shop and ID Tag", "confidence": "medium" },
+    { "stat": "Outside this beat, noted in passing: ID Tag medals also exist for War Room (1 A-or-better; 7 A-or-better; 15 S), Design Maps (create 1; share 1; share 5) and Online (1; 3; 10 matches)", "where": "ID Tag", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch is the only platform for this remake.", "confidence": "high" },
+    { "note": "vs GBA: skipped AW1 missions become replayable after The Final Battle; Rivals! requires all AW1 missions instead of an Andy pick.", "confidence": "high" },
+    { "note": "vs GBA: Field Training is folded into the first AW1 missions; a Casual mode is added.", "confidence": "medium" },
+    { "note": "Nintendo's online features (map sharing, online matches) feed some ID Tag medals; outside this beat, but current online availability should be checked by whoever covers systems.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Whether the campaign map or a mission-select screen shows the best rank/score per mission, or an overall campaign rank. Only the end-of-mission rank is confirmed. This decides whether any 'S rank everything' goal is trackable.",
+    "Whether AW2 missions can be replayed after the campaign, and so whether a lab map skipped in Flak Attack, Toy Box, Showstopper or Sinking Feeling can still be obtained. No source says it is permanently missable, and none confirms it is recoverable.",
+    "Lab unlock for Test of Time: a GameFAQs forum report (search summary only) says someone got the lab map without capturing the city in Flak Attack. Unverified.",
+    "Whether the Challenge campaign Silver/Gold medals require every mission or only a clear, and whether AW1 Challenge contains all 37 entries including Rivals!.",
+    "Whether Nell's 'every AW1 stage' includes Rivals! (a Fandom search summary says yes) and whether all Andy/Max/Sami variants count for Silver medal and Rivals! (implied by 'every mission', not explicitly confirmed).",
+    "How the Andy/Max/Sami version of missions 18-21 is selected in the remake.",
+    "What the save-file completion percentage measures.",
+    "Exact in-game spelling and punctuation of mission names and of the fourth country (Gold Comet vs Yellow Comet).",
+    "Credits sequence and whether the ending changes with the CO used to finish (GBA behaviour not checked for the remake).",
+    "Whether Field Training can be skipped.",
+    "GameFAQs, StrategyWiki and Fandom pages refused fetching (403/402), so they were not read directly. A GameFAQs cheats summary claiming Nell needs overall A rank, Sturm overall S rank, and Hard Mode costs 1,000 points appears to be GBA-era material and was rejected."
+  ]
+}

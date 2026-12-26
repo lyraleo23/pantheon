@@ -1,0 +1,269 @@
+{
+  "beat": "systems",
+  "game": "Advance Wars 1+2: Re-Boot Camp",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "WWN-hub": "https://www.warsworldnews.com/wp/category/aw12r/",
+    "WWN-unlocks": "https://www.warsworldnews.com/wp/aw12r/game-aw12r/unlockables-and-secrets-rbc/",
+    "WWN-campaign": "https://www.warsworldnews.com/wp/aw12r/campaign-aw12r/c0-campaign-overview/",
+    "WWN-aw1speed": "https://www.warsworldnews.com/wp/aw12r/campaign-aw12r/c1-00-advance-wars-campaign-speed-limits/",
+    "WWN-aw2speed": "https://www.warsworldnews.com/wp/aw12r/campaign-aw12r/c2-00-advance-wars-2-campaign-speed-limits/",
+    "WWN-warroom": "https://www.warsworldnews.com/wp/aw12r/warroom-aw12r/w0-00-war-room-overview/",
+    "WWN-warroomlist": "https://www.warsworldnews.com/wp/aw12r/warroom-aw12r/w0-01-war-room-speed-limits/",
+    "awrev-units": "https://www.awrev.com/rbcunits.php",
+    "awrev-cos": "https://www.awrev.com/rbccos.php",
+    "awrev-aw2": "https://www.awrev.com/rbcaw2nc.php",
+    "note": "WebFetch returns a small-model summary of each page, not raw text. GameFAQs, Fandom and Wars Wiki pages could not be opened; anything attributed to them comes from search-result summaries only."
+  },
+  "findings": [
+    {
+      "category": "scoring",
+      "name": "Mission score: Speed, Power, Technique",
+      "detail": "Each map is scored out of 300, up to 100 per category. Speed depends on days taken against a per-map, per-difficulty day limit; formula 100 - 100 x (days - limit) / (3 x limit). Power depends on the most units destroyed in a single turn; formula 1000 x (units destroyed in one turn / enemy units built), so 10% in one turn gives full marks. Technique depends on units lost; formula 120 - (100 x lost / built), so losing 20% or less gives full marks.",
+      "trackable": "Scored at mission end. The exact results-screen layout was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-campaign", "WWN-warroom", "https://gameranx.com/features/id/464212/article/advance-wars-12-re-boot-camp-how-to-get-s-rank/"]
+    },
+    {
+      "category": "scoring",
+      "name": "Rank letters S / A / B / C / D",
+      "detail": "S = 280-300. A = 240-279 per Wars World News (the Fandom search summary says A = 250-279). B = 200-239 (Fandom: 200-249). C = 150-199. D = 0-149. S cutoff agrees across sources; the A/B boundary conflicts.",
+      "trackable": "Rank is awarded per mission and per War Room map.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-campaign", "WWN-warroom", "https://advancewars.fandom.com/wiki/Ranks"]
+    },
+    {
+      "category": "scoring",
+      "name": "Campaign rank",
+      "detail": "Average of the map totals, graded on the same S-D table. Whether it uses best scores or first-clear scores is not confirmed.",
+      "trackable": "Display location not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["WWN-campaign"]
+    },
+    {
+      "category": "difficulty",
+      "name": "Casual / Classic / Challenge",
+      "detail": "Casual has easier placements and longer day limits; Classic is standard; Challenge is harder, has shorter limits, disables Reset Turn, and unlocks after clearing that campaign on Casual or Classic. Coin payout: points x1.0 / x1.1 / x2.0. Casual and Classic share one save file; Challenge has its own save file and high scores. Challenge scoring differs: in AW1 Challenge, Power and Technique are automatically 100; AW2 Challenge uses Power = 50 + 1000 x ratio and Technique = 130 - 100 x lost/built.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-campaign", "WWN-unlocks"]
+    },
+    {
+      "category": "medals",
+      "name": "ID Tag Medals (in-game achievement system)",
+      "detail": "Six categories, each Bronze/Silver/Gold, so 18 medals (count derived from the table, not an official total). The page labels the section 'ID Tag & Medals'. The ID Tag itself is earned by completing Field Training.",
+      "trackable": "Shown on the player's ID Tag. Whether there is a locked-medal checklist or progress counter is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-hub", "WWN-unlocks", "https://gamefaqs.gamespot.com/switch/323666-advance-wars-1-plus-2-re-boot-camp/answers/628922-all-medal-requirements"]
+    },
+    {
+      "category": "medals",
+      "name": "Advance Wars Campaign medals",
+      "detail": "Bronze: clear on Casual or Classic. Silver: complete every mission. Gold: clear on Challenge. One search summary words Silver as '100% completion'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlocks", "WWN-hub"]
+    },
+    {
+      "category": "medals",
+      "name": "Advance Wars 2 (Black Hole Rising) Campaign medals",
+      "detail": "Same tiers as the Advance Wars Campaign medals, for the second campaign.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlocks", "WWN-hub"]
+    },
+    {
+      "category": "medals",
+      "name": "War Room medals",
+      "detail": "Bronze: A rank or better on 1 map. Silver: A rank or better on 7 maps. Gold: S rank on 15 maps.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["WWN-unlocks", "https://gamefaqs.gamespot.com/switch/323666-advance-wars-1-plus-2-re-boot-camp/answers/628922-all-medal-requirements"]
+    },
+    {
+      "category": "medals",
+      "name": "Design Maps medals",
+      "detail": "Bronze: create a map. Silver: share a map. Gold: share five.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlocks", "https://www.chaptercheats.com/cheat/switch/518656/advance-wars-1-2-reboot-camp/unlocks/130996"]
+    },
+    {
+      "category": "medals",
+      "name": "Hachi's Shop medals",
+      "detail": "Bronze: buy one item. Silver: buy three of each type (CO, Map, Music, Art). Gold: buy everything. The GameFAQs search summary mentioned only Bronze and Gold.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlocks"]
+    },
+    {
+      "category": "medals",
+      "name": "Online medals (require Nintendo Switch Online)",
+      "detail": "Bronze: 1 online match. Silver: 3 per Wars World News, 5 per GameFAQs search summaries (CONFLICT). Gold: 10. Online is 1v1 and limited to players on the Switch friends list.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["WWN-unlocks", "https://gamefaqs.gamespot.com/switch/323666-advance-wars-1-plus-2-re-boot-camp/answers/628922-all-medal-requirements", "https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"]
+    },
+    {
+      "category": "mode",
+      "name": "War Room",
+      "detail": "30 score-attack maps, playable in any order, in Style 1 (AW1 rules) or Style 2 (AW2 rules); each style keeps its own high scores. Style 2 unlocks by starting the Advance Wars 2 campaign. Maps in order: Spann Island, Moji Island, Duo Falls, Sole Harbor, Pivot Isle, Land's End, Kita Straight, Point Stormy, Ridge Island, Mial's Hope, Bounty River, Toil Ferry, Twin Isle, Dire Range, Egg Islands, Terra Maw, Stamp Islands, Rivers Four, Ring Islands, Last Mission, Pay Dirt, Long Road, Nest Egg, The Trident, Banker Hills, Missile Plains, Lost Basin, Risky Vale, The Ring, Strong Land. How many of the 30 are available at start and how the rest unlock (shop or otherwise) was not confirmed.",
+      "trackable": "High scores are kept per map and style; on-screen location not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-warroomlist", "WWN-warroom", "WWN-hub"]
+    },
+    {
+      "category": "campaign-structure",
+      "name": "Mission counts (cross-check with campaign scout)",
+      "detail": "AW1: the speed-limit table has 37 rows covering 28 base missions (some have separate Andy/Max/Sami versions). AW2: 37 rows, of which Mountain Ops, Sea For All and POW Rescue are Challenge-only and Cleanup, Flak Attack and Lash Out have no Challenge entry, implying 34 missions per difficulty path (derived).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-aw1speed", "WWN-aw2speed", "awrev-aw2"]
+    },
+    {
+      "category": "campaign-structure",
+      "name": "Mission replay and skipped missions",
+      "detail": "Missions not played on the first run (including AW1 branches) become selectable after beating that campaign's final mission. Before that, the path is played in order. Nothing suggests any mission is permanently lost. Beating The Final Battle also unlocks Free Play in the AW1 campaign.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-hub", "WWN-campaign", "https://gamerant.com/advance-wars-1-plus-2-re-boot-camp-unlockable-cos-sonja-mission-rivals-how-to/"]
+    },
+    {
+      "category": "campaign-structure",
+      "name": "AW1 branch and secret unlocks",
+      "detail": "Choosing 'Max Strikes (Andy)' unlocks Max's Folly, Olaf's Navy, Olaf's Sea Strike. Choosing 'Max Strikes (Max)' unlocks Sniper!, Blizzard Battle, History Lesson. Completing every AW1 mission unlocks Rivals. AW2 campaign opens after clearing AW1 or by confirming a skip from the menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-hub", "WWN-campaign"]
+    },
+    {
+      "category": "secret",
+      "name": "AW2 lab maps and Neotank unlock (4 labs)",
+      "detail": "Capturing a specific property unlocks a hidden mission; clearing that mission unlocks Neotanks for one army. Toy Box [3,8] -> 'Neotanks!?' (Blue Moon). Show Stopper [6,8] -> 'Sea of Hope' (Gold Comet). Sinking Feeling [0,9] -> 'Danger Times Nine' (Green Earth). Orange Star -> 'Test of Time': the lab is in Flak Attack per GameFAQs summaries and awrev (home-island neutral city), while Wars World News lists Andy's Time [2,15] for the Challenge campaign. These are probably consistent because Flak Attack has no Challenge version (inference).",
+      "trackable": "No lab counter confirmed. The hidden missions presumably appear in mission select once unlocked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-hub", "awrev-aw2", "https://gamefaqs.gamespot.com/switch/323666-advance-wars-1-plus-2-re-boot-camp/cheats"]
+    },
+    {
+      "category": "secret",
+      "name": "Whether a missed lab can be recovered",
+      "detail": "Not confirmed whether replaying the source mission after the campaign lets you capture the lab and unlock the hidden mission. Treat as potentially missable for that playthrough until verified.",
+      "missable": true,
+      "confidence": "low",
+      "sources": ["no source states it either way"]
+    },
+    {
+      "category": "mechanic",
+      "name": "CO Powers vs Super CO Powers",
+      "detail": "AW1 campaign (Style 1): regular CO Powers only. AW2 / Black Hole Rising (Style 2): adds Super CO Powers. Versus lets players choose either ruleset. Examples: Andy Hyper Repair / Hyper Upgrade; Max Max Force / Max Blast; Sami Double Time / Victory March; Olaf Blizzard / Winter Fury; Drake Squall / Typhoon; Hawke Black Wave / Black Storm; Sturm Meteor Strike.",
+      "trackable": "CO meter in battle. No lifetime usage counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["awrev-cos", "https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp", "https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"]
+    },
+    {
+      "category": "units",
+      "name": "Unit roster (19 in Style 2, 18 in Style 1)",
+      "detail": "Infantry, Mech, APC, Recon, Tank, Medium Tank, Neotank, Anti-Air, Artillery, Rocket, Missile, Transport Copter, Battle Copter, Fighter, Bomber, Lander, Cruiser, Submarine, Battleship. Neotank exists only in AW2 rules (cost 22,000G), so AW1 rules have 18.",
+      "trackable": "No unit collection or bestiary screen found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-units", "https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Weather and fog of war",
+      "detail": "Snow (Olaf's Blizzard / Winter Fury) and rain (Drake's Typhoon) are confirmed. Fog of war is a per-mission setting; Challenge may add it in AW1. Sandstorm belongs to Dual Strike; no source places it in this game.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["awrev-cos", "WWN-campaign", "https://www.rpgfan.com/review/advance-wars-12-re-boot-camp-review/"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Terrain, capture, silos (general mechanics)",
+      "detail": "Terrain affects movement and defense; infantry and mechs capture properties; taking the enemy HQ or destroying all enemy units wins; buildings repair, resupply and generate funds. Missile silos in AW2 are single-use and damage an area for 3. Exact capture values were not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp", "https://advancewars.fandom.com/wiki/Advance_Wars_2:_Black_Hole_Rising", "https://www.nintendo.com/en-gb/News/2023/May/5-Tips-To-Triumph-In-Advance-Wars-1-2-Re-Boot-Camp-2383501.html"]
+    },
+    {
+      "category": "rng",
+      "name": "Luck damage",
+      "detail": "Attacks carry a random luck bonus, and some CO Powers change it (e.g. Nell's Lucky Star). Exact ranges for this remake are not verified. RNG affects kill thresholds and therefore scores.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["search summaries of GameFAQs board threads", "general series knowledge"]
+    },
+    {
+      "category": "feature",
+      "name": "Reset Turn",
+      "detail": "Restarts the current turn only, from the in-battle menu; no evidence of repeated use limits. Disabled in Challenge. There is no multi-turn rewind.",
+      "trackable": "No reset-usage counter found, so 'no reset' conditions cannot be verified by the game.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-campaign", "https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp", "https://retrododo.com/best-advance-wars-re-boot-camp-beginner-tips/"]
+    },
+    {
+      "category": "feature",
+      "name": "Fast-forward and animation toggle",
+      "detail": "Animations can be fast-forwarded (a guide says hold ZR during the enemy turn) or turned off in options.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://advancewars.fandom.com/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp", "https://retrododo.com/best-advance-wars-re-boot-camp-beginner-tips/"]
+    },
+    {
+      "category": "economy",
+      "name": "Hachi's Shop coins",
+      "detail": "Mission points are paid out as coins (multiplied by difficulty). Item types: CO, Map, Music, Art. CO tickets cost 900-1000; maps about 100; art 150-200. Challenge campaigns and Dossier items are also sold (Challenge at 1 point, Dossier at 300). Total item count not found.",
+      "trackable": "Shop presumably shows purchased items; not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-hub", "WWN-unlocks", "WWN-warroom"]
+    },
+    {
+      "category": "platform",
+      "name": "No native platform achievement list",
+      "detail": "Released only on Nintendo Switch (21 April 2023; runs on Switch 2 through compatibility). Switch has no system achievements. No other platform version found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/advance-wars-1-plus-2-re-boot-camp-switch/", "https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "ID Tag medals (six categories, three tiers)", "where": "Player ID Tag", "confidence": "medium" },
+    { "stat": "War Room high score per map, separately per style", "where": "Believed to be the War Room map select; screen location NOT confirmed", "confidence": "low" },
+    { "stat": "Campaign mission scores / high scores (Challenge kept separately from Casual+Classic)", "where": "Saved by the game; screen showing best rank per mission NOT confirmed", "confidence": "low" },
+    { "stat": "Hachi's Shop coin balance and purchases", "where": "Hachi's Shop", "confidence": "low" },
+    { "stat": "Unit production/loss totals, playtime, CO usage", "where": "No such screen found. One review explicitly says the DS-style stats overview (units made, units defeated) is absent", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "New in the remake: Reset Turn and animation fast-forward.", "confidence": "medium" },
+    { "note": "Skipped missions become selectable after clearing the campaign; one source says this did not exist in the originals (GBA side is low confidence).", "confidence": "medium" },
+    { "note": "Online 1v1 is new; local Versus supports up to four players.", "confidence": "high" },
+    { "note": "Yellow Comet is renamed Gold Comet; Drake's CO Power is named Squall.", "confidence": "low" },
+    { "note": "Enemy fog-of-war AI is reported as behaving more fairly than on GBA.", "confidence": "low" },
+    { "note": "Community claims of small CO/damage balance changes (e.g. Drake's air penalty, luck calculation); unverified.", "confidence": "low" },
+    { "note": "GBA-ONLY BACKGROUND, do not apply to the remake: the originals had Stats and Records screens and gold menu icons for War Room completion and rank. A GameFAQs 'cheats' summary of these (20 War Room maps) surfaced in searches and does not match the remake's 30 maps.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Where the best rank/score per campaign mission is displayed, and whether replaying overwrites it only when higher. This is load-bearing for any S-rank trophy: verify in game.",
+    "Where War Room best rank/score is displayed.",
+    "Whether the medal screen shows locked medals, requirements or progress counts.",
+    "Online Silver medal: 3 matches (Wars World News) vs 5 (GameFAQs summary).",
+    "Rank boundary A/B: A starts at 240 (Wars World News) vs 250 (Fandom summary).",
+    "Whether a lab missed during the first AW2 run can be captured on a replay.",
+    "Whether there is a way to restart a campaign or erase save data. Wars World News mentions a 'data-deletion tutorial' easter egg, which was not examined.",
+    "Rank requirement for unlocking Sturm: forum and chaptercheats claims of A or S overall conflict with GameRant, which only requires clearing Final Front.",
+    "Total number of Hachi's Shop items, and number of War Room maps available before unlocking.",
+    "Any completion percentage, mission-cleared counter, unit statistics or playtime screen (none found apart from possibly the Switch system playtime).",
+    "Exact luck ranges, capture values and full terrain list for the remake.",
+    "Number of Design Room save slots.",
+    "No official Nintendo manual or documentation of medals or ranks was found; the medal table rests mainly on Wars World News plus community guides."
+  ]
+}
