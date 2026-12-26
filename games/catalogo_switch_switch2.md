@@ -21,7 +21,7 @@
 | 12 Labours of Hercules VI: Race for Olympus | true | false | false | baixa | ? |
 | 12 Labours of Hercules V: Kids of Hellas | true | false | false | baixa | ? |
 | 12 Orbits | true | false | false | baixa | ? |
-| 1-2-Switch | true | false | false | alta | true |
+| 1-2-Switch | true | false | true | alta | true |
 | 13 Sentinels: Aegis Rim | true | false | false | alta | false |
 | 140 | true | false | false | média | false |
 | 15in1 Solitaire | true | false | false | baixa | ? |
