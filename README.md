@@ -59,6 +59,12 @@ That runs the whole pipeline: entry gate → mode selection → parallel researc
 
 You'll be asked to confirm the research findings once, before the list is designed. That checkpoint costs thirty seconds and stops a single wrong fact from propagating into every trophy. Pass `--auto` to skip it.
 
+```bash
+/pantheon-next 3 alta --auto
+```
+
+Takes the next games from the queue of Nintendo exclusives without a list, one at a time. Games left out are in `games/fila_pulados.md`.
+
 Manual operations:
 
 ```bash

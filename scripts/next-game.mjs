@@ -1,0 +1,45 @@
+#!/usr/bin/env node
+/**
+ * Pantheon — queue of Nintendo exclusives without a trophy list
+ *
+ * Reads games/catalogo_switch_switch2.md, keeps the exclusives with no list
+ * and not in games/fila_pulados.md, ordered by priority, then name.
+ *
+ * Usage:
+ *   node scripts/next-game.mjs [count] [alta|média|baixa]
+ */
+
+import { existsSync, readFileSync } from "node:fs";
+
+const CATALOG = "games/catalogo_switch_switch2.md";
+const SKIPPED = "games/fila_pulados.md";
+const HEADER = "nome (texto) | switch (bool) | switch 2 (bool) | lista criada (bool) | prioridade (texto) | exclusivo nintendo (bool)";
+const PRIORITIES = ["alta", "media", "baixa"];
+
+const fold = (s) => s.normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase();
+const rows = (file) =>
+  readFileSync(file, "utf8").split(/\r?\n/).filter((l) => l.startsWith("|"))
+    .map((l) => l.trim().replace(/^\|\s*|\s*\|$/g, "").split(" | ").map((c) => c.trim()));
+const fail = (msg) => { console.error(`❌ ${msg}`); process.exit(1); };
+
+let count = 1;
+let only = null;
+for (const arg of process.argv.slice(2)) {
+  if (/^[1-9]\d*$/.test(arg)) count = Number(arg);
+  else if (PRIORITIES.includes(fold(arg))) only = fold(arg);
+  else fail(`Unknown argument: ${arg}`);
+}
+
+const [header, , ...games] = rows(CATALOG);
+if (header.join(" | ") !== HEADER) fail(`Unexpected columns in ${CATALOG}`);
+const skipped = new Set(existsSync(SKIPPED) ? rows(SKIPPED).slice(2).map((r) => r[0]) : []);
+for (const name of skipped) if (!games.some((g) => g[0] === name)) fail(`${SKIPPED}: "${name}" is not a catalogue name`);
+
+const queue = games
+  .filter(([name, , , done, prio, exclusive]) =>
+    done === "false" && exclusive === "true" && !skipped.has(name) && (!only || fold(prio) === only))
+  .map((g) => ({ name: g[0], platform: g[1] === "true" ? "Nintendo Switch" : "Nintendo Switch 2", prio: g[4], key: fold(g[0]) }))
+  .sort((a, b) => PRIORITIES.indexOf(fold(a.prio)) - PRIORITIES.indexOf(fold(b.prio)) || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
+
+console.log(`${queue.length} in the queue, ${skipped.size} skipped`);
+for (const g of queue.slice(0, count)) console.log(`${g.name} | ${g.platform} | ${g.prio}`);
