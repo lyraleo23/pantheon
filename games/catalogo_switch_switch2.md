@@ -496,7 +496,7 @@
 | Anonymous;Code | true | false | false | média | false |
 | A Normal Lost Phone | true | false | false | média | false |
 | Ano, Subarashii o Mouichido/Saisouban HD | true | false | false | baixa | ? |
-| Another Code: Recollection | true | false | false | alta | true |
+| Another Code: Recollection | true | false | true | alta | true |
 | Another Crab's Treasure | true | true | false | média | false |
 | Another Eden Begins | true | true | false | média | false |
 | Another Lost Phone: Laura's Story | true | false | false | média | false |
