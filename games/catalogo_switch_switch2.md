@@ -2604,7 +2604,7 @@
 | Fire Emblem: Shadow Dragon and the Blade of Light | true | false | false | alta | true | - |
 | Fire Emblem: Three Houses | true | false | false | alta | true | 329,90 |
 | Fire Emblem Warriors | true | false | true | alta | true | 329,90 |
-| Fire Emblem Warriors: Three Hopes | true | false | false | alta | true | 329,90 |
+| Fire Emblem Warriors: Three Hopes | true | false | true | alta | true | 329,90 |
 | Firefighting Rescue Simulator | true | false | false | baixa | ? | 69,99 |
 | Firegirl: Hack 'n Splash Rescue | true | false | false | média | false | 34,99 |
 | Fire Tonight | true | false | false | baixa | ? | 30,55 |

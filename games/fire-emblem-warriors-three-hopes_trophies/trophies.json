@@ -11,10 +11,10 @@
     "releaseYear": 2022,
     "estimatedDifficulty": 3,
     "estimatedHours": "35-50h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. It has its own Achievements list, seen in the pause menu and with the Reward Master at the base camp, which is used here only as proof. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The base list needs one route, any of the three. The other routes repeat much of the game, so they are in a separate block, outside the Platinum. The highest steps of the in-game achievements, such as 100,000 enemies, were left out because they are only repetition. There is no trophy for difficulty or for Classic, because no record of them was found in the game. There is no DLC. The sources disagree on some steps of the in-game achievements, so only names and numbers with a clear source were used. To check in game: whether the list shows progress in numbers, and the names of these achievements, because fan pages write some of them in different ways.",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. It has its own Achievements list, seen in the pause menu and with the Reward Master at the base camp, which is used here only as proof. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The base list needs one route, any of the three. One route is enough for the Platinum. The other routes and the New Game Plus characters need two or three more playthroughs, so they are in a separate optional block. This block is not DLC: the project uses the same format for long and repetitive goals after the story, by decision of its owner. The highest steps of the in-game achievements, such as 100,000 enemies, were left out because they are only repetition. So were level 99 and camp rank S: no source shows that rank S is possible in one route. There is no trophy for difficulty or for Classic, because no record of them was found in the game. There is no DLC. The sources disagree on some steps of the in-game achievements, so only names and numbers with a clear source were used. Audit round 2: approved, medium confidence. After it, only the wording of three entries was refined, as the auditor suggested. To check in game: whether camp rank A is possible in one route (if not, rank B is a fair goal), how the game shows an unleashed weapon, whether the list shows progress in numbers, and the names of these achievements, because fan pages write some of them in different ways.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -76,15 +76,15 @@
     },
     {
       "id": "FETH-006",
-      "name": "Many Hands",
-      "description": "Volunteer 10 times.",
+      "name": "Hammer and Anvil",
+      "description": "Forge a weapon.",
       "tier": "bronze",
-      "type": "minigame",
-      "verification": "The Achievements list shows \"Unselfish Volunteer 2\" as completed.",
+      "type": "mechanic",
+      "verification": "The Achievements list shows \"Weapon Forger 1\" as completed.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "These are the chores at the base camp."
+      "notes": "Use the Blacksmith at the base camp."
     },
     {
       "id": "FETH-007",
@@ -132,7 +132,7 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Each route has several chances. Buy the strategy before the main battle and persuade the enemy during it."
+      "notes": "Each route has several chances. Buy the strategy before the main battle and persuade the enemy during it. Then defeat that enemy."
     },
     {
       "id": "FETH-011",
@@ -239,18 +239,54 @@
     },
     {
       "id": "FETH-020",
+      "name": "Relic Awakened",
+      "description": "Unleash a Hero's Relic or a Sacred Weapon at the Blacksmith.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "The weapon shows its unleashed form in your list of weapons.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It costs 15,000 G and 10 Umbral Steel or Mythril. The option comes later in the story and needs the Blacksmith upgrade \"Research Crest-Based Smithing Technique\"."
+    },
+    {
+      "id": "FETH-021",
+      "name": "A Camp Fit for Legends",
+      "description": "Raise the base camp to rank A.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "Camp Info shows rank A.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It needs 70 facility upgrades, from the Facility Master."
+    },
+    {
+      "id": "FETH-022",
+      "name": "Out of the Dark",
+      "description": "Clear Chapter 16, \"Into the Chasm\".",
+      "tier": "silver",
+      "type": "story",
+      "verification": "Chapter 16 is cleared, and the Final Chapter begins after it.",
+      "missable": true,
+      "secret": true,
+      "origin": "original",
+      "notes": "Chapters 15 and 16 exist only if you recruited Byleth in this playthrough."
+    },
+    {
+      "id": "FETH-023",
       "name": "The Ashen Demon's Oath",
       "description": "Recruit Byleth.",
-      "tier": "silver",
+      "tier": "gold",
       "type": "sidequest",
       "verification": "The Achievements list shows \"Friend of the Ashen Demon\" as completed.",
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "There is one chance per route: Chapter 10 of Scarlet Blaze or Golden Wildfire, or Chapter 12 of Azure Gleam. Do not fight Byleth or Jeralt. Save before the battle and read a guide."
+      "notes": "There is one chance per route: Chapter 10 of Scarlet Blaze or Golden Wildfire, or Chapter 12 of Azure Gleam. Do not fight Byleth or Jeralt. This is not enough: some routes need a strategy bought before the battle and targets defeated in a certain order. Save before the battle and read a guide."
     },
     {
-      "id": "FETH-021",
+      "id": "FETH-024",
       "name": "Your Own Three Hopes",
       "description": "Finish any route.",
       "tier": "gold",
@@ -261,31 +297,7 @@
       "origin": "original"
     },
     {
-      "id": "FETH-022",
-      "name": "Out of the Dark",
-      "description": "Clear Chapter 16, \"Into the Chasm\".",
-      "tier": "gold",
-      "type": "story",
-      "verification": "The Final Chapter begins.",
-      "missable": true,
-      "secret": true,
-      "origin": "original",
-      "notes": "Chapters 15 and 16 exist only if you recruited Byleth in this playthrough."
-    },
-    {
-      "id": "FETH-023",
-      "name": "A Camp Fit for Legends",
-      "description": "Raise the base camp to rank S.",
-      "tier": "gold",
-      "type": "challenge",
-      "verification": "Camp Info shows rank S.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "It needs 90 facility upgrades. They stay in New Game Plus."
-    },
-    {
-      "id": "FETH-024",
+      "id": "FETH-025",
       "name": "Hope of Fódlan",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -298,10 +310,10 @@
   ],
   "dlc": [
     {
-      "name": "New Game Plus",
+      "name": "New Game Plus (optional)",
       "trophies": [
         {
-          "id": "FETH-025",
+          "id": "FETH-026",
           "name": "Voice from the Past",
           "description": "Recruit Rhea or Sothis.",
           "tier": "bronze",
@@ -313,7 +325,7 @@
           "notes": "After you clear a route, spend 60 Renown in the journal in Shez's quarters."
         },
         {
-          "id": "FETH-026",
+          "id": "FETH-027",
           "name": "Another Banner",
           "description": "Finish a second route.",
           "tier": "silver",
@@ -324,7 +336,7 @@
           "origin": "original"
         },
         {
-          "id": "FETH-027",
+          "id": "FETH-028",
           "name": "Friend Within",
           "description": "Recruit Arval.",
           "tier": "silver",
@@ -334,17 +346,6 @@
           "secret": true,
           "origin": "original",
           "notes": "It costs 60 Renown in New Game Plus, after you clear a route in which you recruited Byleth."
-        },
-        {
-          "id": "FETH-028",
-          "name": "Mightier Than Legend",
-          "description": "Raise a unit to level 99.",
-          "tier": "gold",
-          "type": "postgame",
-          "verification": "The Achievements list shows \"Level 99 Hero 1\" as completed.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
         },
         {
           "id": "FETH-029",
