@@ -1,0 +1,249 @@
+{
+  "beat": "systems",
+  "game": "Endless Ocean Luminous",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "rank",
+      "name": "Diver Rank",
+      "detail": "Highest rank is 99. 'Master Diver' achievement = Reach Rank 99; also 'Novice Diver' (10) and 'Veteran Diver' (50). Rank rises from points earned on dives. Some chapters and cosmetics are gated by rank (Game Rant claim).",
+      "trackable": "Rank and progress are shown on the main screen/profile (exact layout unverified).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://gamerant.com/endless-ocean-luminous-how-to-customize-character/", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "rank",
+      "name": "Behaviour past Rank 99 (star)",
+      "detail": "Community claim: after 99 the rank returns to 1 marked with a star. Seen only in a search summary of a GameFAQs thread; the page itself could not be opened. A sticker list also mentions a Rank 100 unlock.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://gamefaqs.gamespot.com/boards/450652-endless-ocean-luminous/80764044", "https://www.thonky.com/endless-ocean-luminous/list-of-stickers"]
+    },
+    {
+      "category": "creature following",
+      "name": "Dive Capacity (creature dive)",
+      "detail": "Creatures swim with the diver at a capacity cost; larger creatures cost more. Capacity by rank: R1=10, R2=20, R5=30, R9=40, R15=50, R20=60, R25=70, R30=80, R35=90, R40=100, R45=125, R50=150. The source table stops at 50 and says it is incomplete.",
+      "trackable": "Capacity is shown to the player when tagging creatures (display location unverified).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/how-to-increase-dive-capacity", "https://www.ndw.jp/foreverblue-game-240404/"]
+    },
+    {
+      "category": "creature following",
+      "name": "Number of species that can follow",
+      "detail": "At least 5 different species can follow at once (achievement 'Creature Connoisseur'). A hard maximum for individuals or species was not found. Achievements 'First Friend' / 'School of Fish' / 'Fish Partier' ask for 1 / 150 / 300 capacity committed during creature dives; whether 150 and 300 are cumulative or simultaneous is not stated (the rank table implies cumulative, or capacity rises well above 150 after rank 50).",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "scanning",
+      "name": "Scanning and Light",
+      "detail": "Hold L to scan. Creatures with a blue shimmer give Light and points. Pressing B before the circle fills collects light without stopping, but unknown fish are not catalogued that way. Already-scanned creatures give no new Light; in Shared Dives a creature loses its glow once another diver scans it.",
+      "trackable": "Creature Log; light gauge top-left of HUD.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/whatsnew/dive-into-some-tips-for-endless-ocean-luminous/", "https://www.thegamer.com/endless-ocean-luminous-beginner-tips-tricks/"]
+    },
+    {
+      "category": "bonus",
+      "name": "Drawing Tags (light gauge lottery)",
+      "detail": "When the light gauge fills, a slot reel draws 1 to 5 tags. A match with a tag placed by you or a buddy on the map gives bonus points. New tags are unlocked through this lottery and cannot be bought with coins.",
+      "trackable": "Achievement 'Signal Booster' = collect every tag. Total tag count not found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/drawing-tags", "https://www.thegamer.com/endless-ocean-luminous-beginner-tips-tricks/"]
+    },
+    {
+      "category": "UML",
+      "name": "UML (Unidentified Marine Life) and strange biometric signs",
+      "detail": "Scanner flashes orange near a creature with strange signs. Scanning it starts a priority mission; scan all orange-circled creatures and the UML appears in a large orange circle. Works in Solo Dive and Shared Dive. Collecting its light spawns light orbs that last while the UML is present.",
+      "trackable": "Creature Log; achievements 041-044 count strange-sign scans (1/10/50/100) and 069 counts 100 mysterious-creature scans.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/whatsnew/dive-into-some-tips-for-endless-ocean-luminous/", "https://www.thonky.com/endless-ocean-luminous/how-make-uml-appear", "https://www.thonky.com/endless-ocean-luminous/how-to-find-strange-biometric-signs"]
+    },
+    {
+      "category": "rare creature RNG",
+      "name": "Rare UML variants",
+      "detail": "Each UML spawn has a random chance of being its rare colour variant instead. No drop rate is published. You cannot choose which UML appears in Shared Dives. Achievement-linked legendary pairs include Grand Ancestor/Grand Composer, Lancia Presto/Lancia Amabile, Simurgh Daria/Simurgh Shamal, Yurlungur/Glumungur, Lamba Apsara/Lamba Garuda; separate achievements require the second name of each pair.",
+      "trackable": "Creature Log; achievements 050-068.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/how-make-uml-appear", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "legendary encounters",
+      "name": "Named mysterious creatures with achievements",
+      "detail": "Raja Pelangi, Grand Ancestor, Grand Composer, Lancia Presto, Lancia Amabile, Simurgh Daria, Simurgh Shamal, Rosier Beryllos, Jawhara Malik, Mezzte, Yurlungur, Glumungur, Menohatsumi, Lamba Apsara, Lamba Garuda. Five achievements (049, 057, 059, 061, 065) are listed as ??? and were not identified.",
+      "trackable": "Creature Log and achievements list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "Solo Dive",
+      "name": "Solo Dive random maps and Dive-Site ID",
+      "detail": "Each new Solo Dive map is procedurally generated. Reaching 80% map completion yields a 16-digit Dive-Site ID (shown when the dive ends). Entering it under Solo Dive recreates the layout with progress reset and replaces the current Solo map. The game offers no way to save or list IDs. Shared Dives use a separate 6-digit code that cannot recreate the map, but a Shared map passing 80% also gives a Dive-Site ID.",
+      "trackable": "Dive-Site ID on screen only; no in-game history of visited sites found.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["https://wccftech.com/how-to/endless-ocean-luminous-guide-how-to-replay-past-maps-including-multiplayer/", "https://www.nintendo.com/us/whatsnew/dive-into-some-tips-for-endless-ocean-luminous/", "https://www.thegamer.com/endless-ocean-luminous-beginner-tips-tricks/"]
+    },
+    {
+      "category": "map completion",
+      "name": "Map completion percentage",
+      "detail": "Grid map fills as you swim. At 80% the rest is auto-completed and counted as 100% (the unvisited squares stay parchment-coloured per TheGamer). 50% or more gives an exploration score bonus (Thonky). Pop-up notices announce percentage explored and percentage of the map's creatures scanned. 'Perfectionist' achievement = explore 100% of the map in one dive; 'All-Seeing' = scan 90% or more of the creatures present in one dive.",
+      "trackable": "Per dive: pop-up notifications and the map screen (X button; one guide says bottom-right of map screen). Not a persistent lifetime stat.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendoeverything.com/review-endless-ocean-luminous/", "https://www.thonky.com/endless-ocean-luminous/exploration-score", "https://www.nintendo.com/us/whatsnew/dive-into-some-tips-for-endless-ocean-luminous/", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "results screen",
+      "name": "Dive results: Teamwork, Research, Salvage, Exploration",
+      "detail": "After Shared/Event Dives a summary awards bronze, silver or gold medals per category, with a full point breakdown on scrolling down. 'Gold Medalist' = gold in all categories in a single dive. Teamwork factors listed: strange biometric signs, First Contact, Last Contact, unknown creatures, dive buddies, lucky tags. Whether Solo Dive shows the same medal screen was not confirmed.",
+      "trackable": "Post-dive results screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thegamer.com/endless-ocean-luminous-beginner-tips-tricks/", "https://www.thonky.com/endless-ocean-luminous/teamwork-score", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "currency",
+      "name": "Coins / 'P' (in-game label unconfirmed)",
+      "detail": "Sources conflict on the name: the achievement 'Filthy Rich' and TheGamer say coins; Game Rant calls the currency 'P'. Earned mainly from salvage (some over 1,000), new creature registrations (30 base per Game Rant) and exploration. Spent in Customize on colour patterns, gear stickers and emotes; some items also need a rank or achievement. No microtransactions.",
+      "trackable": "Balance visible when buying in Customize (assumed, not confirmed). 'Filthy Rich' = collect 1,000,000.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamerant.com/endless-ocean-luminous-how-get-money-fast/", "https://www.thegamer.com/endless-ocean-luminous-beginner-tips-tricks/", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "cosmetics",
+      "name": "Stickers, Emotes, Color Patterns",
+      "detail": "Sticker list numbers 197 entries, with costs from 0 to 100,000 and unlocks by rank or achievement. Sticker slots increase with rank; one search summary says up to six per gear piece (low). Emote and colour totals not found. Achievements 082-085 require every tag, emote, color pattern and sticker.",
+      "trackable": "Customize menu; whether it shows an owned/total counter is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/list-of-stickers", "https://gamerant.com/endless-ocean-luminous-how-to-customize-character/"]
+    },
+    {
+      "category": "in-game achievements",
+      "name": "Achievements (under Profile)",
+      "detail": "89 achievements. Full names (by number): 001 Budding Investigator, Light of Hope, Stargazer, Broken Terrain, Song of Prayer, Chosen by the Sea, Dear Sea Friend (chapters 1-1,1-5,2-3,3-2,4-2,5-2,6-1); Warm Star/Glowing Nebula/Shining Galaxy (examine 100/500/1,000 creatures); First Friend/School of Fish/Fish Partier (1/150/300 capacity); Fateful Encounter (creature dive with rare creature); Family Grower/Incredibly Close/Fishy Extrovert (creature dive with 10/100/300 species); Creature Connoisseur (5 species at once); Biology Enthusiast/Expert/Master (Creature Log 100/300/all); Eye for Detail, Mini Fan, A Very Big Deal, Kaiju Fan (small/large size gold medals: one / every creature); Treasure Enthusiast/Expert/Master (salvage 100/200/all); Stone-Tablet Enthusiast/Expert/Master (Mystery Board 30/60/all); Real Team Player/Cooperation King (cooperation points 100k/1M); Investigation Agent/Master Investigator (research 100k/1M); Doctoral Candidate/Postdoctoral Fellow (salvage points 100k/1M); Explorer/Elite Adventurer (exploration points 100k/1M); Gold Medalist; Inquisitive/Seeker/Sonar Technician/Sonar Savant (1/10/50/100 strange-sign scans); Greeter/Glad-Hander/Social Butterfly (10/30/50 dive buddies); Sought the Unknown; 050-068 mysterious-creature set (Undersea Astronomer, Ancient Melody, Dinosaur Idol, Marine-Blue Whirlwind, Petals on the Spring Breeze, Heavenly Deities, Bird after the Rain, Sleepyhead, A Real Gem, Discharging, Dragon Clad in Light, Sixth-Magnitude Dark Star, The Great Seaweed, Spirit of Dance, Passionate Dancer, plus ??? entries); Mystery of One's Own; salvage series: Adds Color to Daily Life (Housewares), Prime Cleaner (Junk), Echoes of the Past (Queen Consort), Anything and Everything (Treasure), Knowledge is Power (Statue), Flower Sommelier (Flower), History of War (Armament); Novice/Veteran/Master Diver; Travel Maniac (100 km total); Filthy Rich (1,000,000 coins); Signal Booster; Expressive; Chameleon of the Sea; Sticker Sage; Delphinidae at Heart (10,000 dolphin kicks); Speed Diver (10 consecutive perfect dolphin kicks); Perfectionist; All-Seeing.",
+      "trackable": "Profile > Achievements, sortable All / In progress / Unlocked (Fandom search summary). Whether each shows numeric progress is unconfirmed; Game8 complains that requirements are not shown ('99 Unseen Achievements' appears to be a conflicting count or wording).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/list-of-achievements", "https://gamerant.com/endless-ocean-luminous-how-to-customize-character/", "https://endlessocean.fandom.com/wiki/Profile"]
+    },
+    {
+      "category": "profile statistics",
+      "name": "Profile menu: Summary, Achievements, Detailed Stats",
+      "detail": "Summary (default) shows statistics with medals to the left according to degree of completion. Detailed Stats tracks items such as creatures scanned, UML encounters, salvages picked up and dolphin kicks. Read only through search summaries of the Fandom page (direct fetch blocked), so the full stat list is unknown.",
+      "trackable": "Main menu > Profile.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://endlessocean.fandom.com/wiki/Profile"]
+    },
+    {
+      "category": "logs",
+      "name": "Creature Log",
+      "detail": "578 entries (title of a community guide video; another guide page numbers entries up to 578). Includes rare variants. Records largest and smallest size seen, with size medals. Official/Wikipedia wording is 'over 500 species'.",
+      "trackable": "Logs menu (also via + during a dive). Whether it shows an X/578 counter is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://miketendo64.com/2024/05/12/endless-ocean-luminous-directory/", "https://www.thonky.com/endless-ocean-luminous/creature-log", "https://www.ndw.jp/foreverblue-game-240404/"]
+    },
+    {
+      "category": "logs",
+      "name": "Salvage Log",
+      "detail": "340 entries (community guide video title). Salvage series named by achievements: Housewares, Junk, Queen Consort, Treasure, Statue, Flower, Armament.",
+      "trackable": "Main screen > Logs > Salvage; Y filters to found items. During a dive: + > Logs. Numeric counter unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://miketendo64.com/2024/05/12/endless-ocean-luminous-directory/", "https://www.thonky.com/endless-ocean-luminous/how-to-salvage"]
+    },
+    {
+      "category": "Mystery Board",
+      "name": "Mystery Board",
+      "detail": "99 squares of hidden tasks, solved by trial and error; required to finish the story. Stone-Tablet achievements at 30/60/all. Some squares depend on finding particular random maps. Version 1.0.1 fixes a bug on No. 55 ('Caduceus').",
+      "trackable": "The board itself shows opened squares.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wccftech.com/how-to/endless-ocean-luminous-guide-unlock-all-99-mystery-board-squares/amp/", "https://www.perfectly-nintendo.com/endless-ocean-luminous-switch-all-the-updates/", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements"]
+    },
+    {
+      "category": "areas",
+      "name": "Veiled Sea biomes",
+      "detail": "Canyon, Coral reef, Deep sea, Fresh water, Historic ruins, Iceberg, Kelp, Open sea, Rocky reef. No numeric depth limits found.",
+      "trackable": "No per-biome completion stat found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/how-to-identify-biome"]
+    },
+    {
+      "category": "online",
+      "name": "Shared Dive",
+      "detail": "Up to 30 players on one map; requires Nintendo Switch Online. One-hour timer per player. Includes Dive Buddies (meet another diver by swimming close), which persist on the map only for that dive. Buddy achievements and, probably, cooperation points and medals depend on it.",
+      "trackable": "Dive buddy achievements 045-047.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Endless_Ocean_Luminous", "https://www.thonky.com/endless-ocean-luminous/how-to-establish-dive-buddies", "https://ladiesgamers.com/endless-ocean-luminous-review/"]
+    },
+    {
+      "category": "online",
+      "name": "Event Dive",
+      "detail": "Time-limited online events (NSO required). Confirmed examples: 'Song of the Sea Dragons' (from 10 May 2024); 5-8 July 2024 (Lancia Amabile); Splatoon 3 crossover August 2024; #5 'Scintillating Dive: The Regal Raja Emas' (6-9 Sep); repeat of #1 (14-18 Nov); #7 'Dancing Dive: Glumungur Rising' (3-16 Dec 2024). Reruns happened; no 2025-2026 schedule found.",
+      "trackable": "Announced on the event/news channel; no in-game participation counter found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://www.gonintendo.com/contents/35086-endless-ocean-luminous-hosting-its-first-event-dive-on-may-10th", "https://www.perfectly-nintendo.com/endless-ocean-luminous-all-about-the-event-dives/", "https://famiboards.com/threads/endless-ocean-luminous-st-event-dive-7-on-12-3%E2%80%9312-16-%E2%80%94-dancing-dive-glumungur-rising.9550/"]
+    },
+    {
+      "category": "story gating",
+      "name": "Scan-count gates for Story Mode chapters",
+      "detail": "Chapters unlock after set numbers of scans made in Solo or Shared Dives. A figure of 3,200 for the last chapter appeared only in one search summary and was not reproduced.",
+      "trackable": "Story menu (unverified).",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://ladiesgamers.com/endless-ocean-luminous-review/", "https://wccftech.com/how-to/endless-ocean-luminous-guide-boost-ceature-scan-numbers-quickly-unlock-missions/"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Diver Rank", "where": "Main screen / Profile", "confidence": "high" },
+    { "stat": "89 achievements (All / In progress / Unlocked)", "where": "Profile > Achievements", "confidence": "medium" },
+    { "stat": "Creatures scanned, UML encounters, salvage picked up, dolphin kicks (partial list)", "where": "Profile > Detailed Stats", "confidence": "medium" },
+    { "stat": "Summary statistics with medal icons", "where": "Profile > Summary", "confidence": "low" },
+    { "stat": "Creature Log entries and largest/smallest size records", "where": "Logs", "confidence": "medium" },
+    { "stat": "Salvage found", "where": "Logs > Salvage", "confidence": "medium" },
+    { "stat": "Mystery Board squares opened (of 99)", "where": "Mystery Board", "confidence": "high" },
+    { "stat": "Per-dive map explored % and creatures scanned %", "where": "In-dive pop-ups / map screen", "confidence": "medium" },
+    { "stat": "Per-category points and medals (Teamwork, Research, Salvage, Exploration)", "where": "Shared/Event Dive results screen", "confidence": "medium" },
+    { "stat": "Lifetime cooperation, research, salvage and exploration points; distance travelled; coins collected", "where": "Implied by achievement thresholds; exact display location (presumably Profile) not confirmed", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Switch exclusive. Ver. 1.0.0 is the launch version; Ver. 1.0.1 (19/20 May 2024) fixes Mystery Board No. 55, improves map camera direction and keeps the orange biometric circle visible while the UML is present. No later version was found.", "confidence": "medium" },
+    { "note": "Version 1.0.1 is required for online features.", "confidence": "medium" },
+    { "note": "If No. 55 was done before patching, an open chest appears; Caduceus can still be found elsewhere but does not complete No. 55 that way.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Whether Event Dives still run or rerun in late 2026, and whether any creature, salvage item, sticker, emote or achievement is obtainable only through them (e.g. Raja Emas, Splatoon items). This determines missability.",
+    "Which achievements or log entries require Shared Dive (NSO) and which can be earned solo.",
+    "Names and requirements of the five ??? achievements (049, 057, 059, 061, 065).",
+    "Whether achievements show numeric progress bars, and the full list of Summary and Detailed Stats entries (Fandom page blocked with HTTP 402).",
+    "Exact in-game currency label: 'coins' vs 'P'.",
+    "Whether Creature Log, Salvage Log and Customize menus show owned/total counters or a completion percentage. No overall game completion percentage was found.",
+    "Maximum number of following creatures or species; capacity values above rank 50; whether achievement capacity thresholds are cumulative.",
+    "Totals for tags, emotes, color patterns and sticker slots.",
+    "Exact behaviour past Rank 99 and points needed per rank.",
+    "Whether Solo Dive has a results/medal screen like Shared Dive.",
+    "Where exactly the map completion percentage is displayed and whether any dive history or per-site record exists (none found).",
+    "No 'Career', 'Dive Record' or 'Medals' menu name was confirmed beyond Profile (Summary / Achievements / Detailed Stats).",
+    "Exact scan counts needed to unlock each story chapter.",
+    "Rare creature/variant spawn rates.",
+    "Numeric depth range of dives.",
+    "A community certificate/title screen was hinted at by a search summary ('Found 90% of coins') but could not be confirmed and is not relied on."
+  ]
+}

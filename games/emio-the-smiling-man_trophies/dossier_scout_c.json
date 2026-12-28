@@ -1,0 +1,224 @@
+{
+  "beat": "systems",
+  "game": "Emio – The Smiling Man: Famicom Detective Club",
+  "platform": "Nintendo Switch",
+  "sourceAccessNote": "Game8 (EN and JP), GameFAQs, ProGameGuides, StrategyWiki, h1g.jp, hyperts.net and Nintendo Life returned 403 on direct fetch. Claims attributed to them come from search-result summaries only, not from reading the page. No in-game footage or manual was checked.",
+  "findings": [
+    {
+      "category": "command menu",
+      "name": "Japanese command labels: 移動する / 呼ぶ / 聞く / 見る・調べる / 携帯電話 / 考える / 手帳を開く / 捜査やめる",
+      "detail": "Move, Call, Ask/Listen, Look/Examine, Phone, Think, Open notebook, Stop investigating. 取る (Take) also exists but appears rarely (developer interview).",
+      "trackable": "No counter for command use found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.gamespark.jp/article/2024/08/29/144606_2.html", "https://www.ndw.jp/fdc-interview-241105/", "https://yamasari.blog/famicon-tantei-club-emio/"]
+    },
+    {
+      "category": "command menu",
+      "name": "English command labels (as written in a fan guide): Ask/Listen, Think, Look/Examine, Show, Call/Engage, Review, Travel, Take, Use Phone, Open Notebook",
+      "detail": "Exact on-screen English strings are NOT verified; the slash forms look like the guide merging variants. 'Show' does not appear in the Japanese lists checked. Do not quote a command name in a trophy description without checking in game.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://vnpaths.com/emio-the-smiling-man-famicom-detective-club-walkthrough-and-guide/"]
+    },
+    {
+      "category": "UI feature",
+      "name": "Keyword highlighting in dialogue (optional)",
+      "detail": "Highlighted words hint at which topic or command to pick. Can be turned off.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.ndw.jp/fdc-interview-241105/", "https://lofi-gaming.org.uk/diary/2025/05/emio-the-smiling-man-famicom-detective-club-switch-completed/"]
+    },
+    {
+      "category": "review / deduction quiz",
+      "name": "End-of-chapter review with Ayumi (guides call it 'Review'; Japanese 推理する / 推理パート)",
+      "detail": "Occurs at the wrap-up of chapters. Mix of multiple choice, fill-in-the-blank, picking notebook entries or photos, and typed words. The developer also calls them summary deductions and fill-in questions placed at key points. The official English name of the segment is not verified.",
+      "trackable": "No per-quiz score found. Performance feeds Mr. Fukuyama's Report Card after clearing.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.thegamer.com/emio-the-smiling-man-review-answers-guide/", "https://www.famitsu.com/article/202411/20214", "https://vnpaths.com/emio-the-smiling-man-famicom-detective-club-walkthrough-and-guide/"]
+    },
+    {
+      "category": "review / deduction quiz",
+      "name": "Question counts for chapters 1-6",
+      "detail": "Ch1: 4 (plus a final open prompt), Ch2: 3, Ch3: 3, Ch4: 7, Ch5: 13, Ch6: 8. Chapters 7-12 not covered. From one guide; counting method may vary.",
+      "trackable": "Not displayed by the game as far as found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.thegamer.com/emio-the-smiling-man-review-answers-guide/"]
+    },
+    {
+      "category": "typed answers",
+      "name": "Typed keyword questions (SPOILER)",
+      "detail": "SPOILER. Reported typed answers: Ch2 'Emio'; Ch4 'fire' and 'blood'; Ch5 'motorcycles'; Ch6 'suicide'; later (guide lists 'Enter: MICHIYO', JP blog places a mother's real name question in Ch9, 宮下美千代). Text is entered in a text box.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.thegamer.com/emio-the-smiling-man-review-answers-guide/", "https://vnpaths.com/emio-the-smiling-man-famicom-detective-club-walkthrough-and-guide/", "https://hyperts.net/famitan-emio/"]
+    },
+    {
+      "category": "wrong answers",
+      "name": "Wrong answers generally allow retry and do not change the story or ending",
+      "detail": "There is a single ending. Wrong answers get feedback and you try again; they affect only the report card grade.",
+      "trackable": "Only through the report card.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://vnpaths.com/emio-the-smiling-man-famicom-detective-club-walkthrough-and-guide/", "https://www.glitched.online/emio-the-smiling-man-famicom-detective-club-review/", "https://ecranpartage.ca/en/review-emio-the-smiling-man-famicom-detective-club"]
+    },
+    {
+      "category": "wrong answers",
+      "name": "Possible game over in specific places (SPOILER)",
+      "detail": "SPOILER. JP fan notes: choosing every wrong option in the last deduction of Ch5 gives a game over, and repeatedly getting the mother's name wrong in Ch9 gives a game over, with immediate retry. Contradicts general claims that there are no fail states. Do not build a trophy on either without verification.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://yamasari.blog/famicon-tantei-club-emio/", "https://hyperts.net/famitan-emio/"]
+    },
+    {
+      "category": "grade",
+      "name": "Mr. Fukuyama's Report Card (福山先生の通信簿)",
+      "detail": "Unlocks after clearing the game (12 main chapters). Title screen > Extra > Mr. Fukuyama's Report Card. Requires selecting a completed save file. Grades each chapter, followed by a personal assessment of the player's behaviour. The developers describe it as replacing the older games' compatibility check, measuring 'detective skill'.",
+      "trackable": "YES. This is the only in-game performance record found. Visible only after clearing, not mid-run.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://game8.co/games/Emio-Famicom-Detective-Club/archives/473889", "https://www.famitsu.com/article/202411/20214", "https://www.ndw.jp/fdc-interview-241105/", "https://tvtropes.org/pmwiki/pmwiki.php/VisualNovel/EmioTheSmilingManFamicomDetectiveClub"]
+    },
+    {
+      "category": "grade",
+      "name": "Report card grade tiers",
+      "detail": "CONFLICT. Game8 (EN, search summary) lists four wordings, worst to best: 'You Tried Your Best', 'Not Quite', 'Well Done', 'Very Well Done'. JP players speak of 'オール5' (all 5s, implying a 5-point scale) with the top wording たいへんよくできました. There may be a fifth tier or the English list may be incomplete. Safe phrasing: 'the highest grade'. All-top across every chapter is achievable (players report and film it).",
+      "trackable": "Per chapter on the report card.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://game8.co/games/Emio-Famicom-Detective-Club/archives/473889", "https://www.youtube.com/watch?v=mdmZlk0ov3w", "https://x.com/a_ri_no_su/status/1882949352928469306"]
+    },
+    {
+      "category": "grade",
+      "name": "What the grade measures",
+      "detail": "Not only review answers. Scored from the prologue onward through optional 'detective-like' command choices: inspecting background objects, using Think mid-conversation, asking a follow-up again (asking a topic once then moving on can forfeit the point). Developer: correct deductions alone give only an average grade, and a perfect score is quite hard. SPOILER-light example: in the prologue, Look/Examine the bicycle behind the police officer. Phone calls and eating curry affect the personality comment rather than the grade.",
+      "trackable": "Result only; the game does not show which actions scored.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["https://www.famitsu.com/article/202411/20214", "https://www.ndw.jp/fdc-interview-241105/"]
+    },
+    {
+      "category": "notebook",
+      "name": "Notebook (手帳, opened with 'Open Notebook' / 手帳を開く)",
+      "detail": "Auto-records characters and clues. Character profiles include photo, full name, age and other details, with key points underlined in red. Entries are referenced and selected during reviews.",
+      "trackable": "Entries are viewable. No entry total or completion percentage found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.pockettactics.com/famicom-detective-club/emio-the-smiling-man-review", "https://www.gamespark.jp/article/2024/08/29/144606_2.html", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Emio-The-Smiling-Man-Famicom-Detective-Club-2615498.html"]
+    },
+    {
+      "category": "name entry",
+      "name": "Protagonist family name and given name entry in the Prologue",
+      "detail": "Cannot be changed afterwards within that save. A JP fan note says the name can carry over if save data from the earlier games exists.",
+      "trackable": "Shown in game dialogue.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://yamasari.blog/famicon-tantei-club-emio/", "https://vnpaths.com/emio-the-smiling-man-famicom-detective-club-walkthrough-and-guide/"]
+    },
+    {
+      "category": "unlock",
+      "name": "Epilogue chapter 'Minoru' (ミノル) (SPOILER)",
+      "detail": "SPOILER. After clearing the game and letting the credits finish, the phone rings and the title screen offers 'Call Utsugi'. About 10 minutes of interaction followed by about 20-30 minutes of animation. Optional.",
+      "trackable": "Appears on the title screen; no separate completion mark found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.thegamer.com/emio-the-smiling-man-final-chapter-epilogue-requirements/", "https://yamasari.blog/famicon-tantei-club-emio/", "https://note.com/aira_229/n/ne6ee83263698"]
+    },
+    {
+      "category": "unlock",
+      "name": "Chapter Select (チャプター選択)",
+      "detail": "Unlocked after clearing (one JP source ties it to finishing the Minoru chapter). Allows replaying from chosen scenes. According to Game8, replays via Chapter Select or single-chapter replay do not change the report card.",
+      "trackable": "Menu entry. No per-chapter completion markers found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://yamasari.blog/famicon-tantei-club-emio/", "https://falcon.gg-blog.com/game/famitan2", "https://game8.co/games/Emio-Famicom-Detective-Club/archives/473889"]
+    },
+    {
+      "category": "unlock",
+      "name": "Music mode (音楽鑑賞)",
+      "detail": "Unlocked after clearing.",
+      "trackable": "Menu entry. Track count unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://yamasari.blog/famicon-tantei-club-emio/", "https://falcon.gg-blog.com/game/famitan2"]
+    },
+    {
+      "category": "saves",
+      "name": "Multiple manual save slots plus separate autosaves",
+      "detail": "Manual save via the Stop Investigating command. Loading offers a story recap. JP Game8 (search summary) says 21 manual slots plus 21 autosave slots, lockable with the + button; another JP note says 3 autosave slots. Exact counts unresolved.",
+      "trackable": "Save list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.pockettactics.com/famicom-detective-club/emio-the-smiling-man-review", "https://game8.jp/emio/634782", "https://hyperts.net/famitan-emio/"]
+    },
+    {
+      "category": "options",
+      "name": "Auto mode, skip, backlog, text speed",
+      "detail": "JP fan note: Y toggles auto, B stops auto/skip, R toggles skip, X opens the backlog. TechRadar confirms a text speed setting. No music-style switch (Famicom/Super Famicom style) was found for this game; that option belongs to the earlier remakes.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://hyperts.net/famitan-emio/", "https://www.techradar.com/gaming/emio-the-smiling-man-famicom-detective-club-review"]
+    },
+    {
+      "category": "structure and length",
+      "name": "Prologue + 12 chapters + Minoru epilogue; about 11-15 hours",
+      "detail": "Linear story with no side quests. About 12 hours typical, about 14 if investigating everything.",
+      "trackable": "Chapter progression only; no percentage found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.thegamer.com/how-long-does-to-beat-emio-the-smiling-man/", "https://www.techradar.com/gaming/emio-the-smiling-man-famicom-detective-club-review", "https://www.escapistmagazine.com/emio-the-smiling-man-all-chapters-walkthrough/"]
+    },
+    {
+      "category": "missable",
+      "name": "Optional flavour and grade actions are locked in once passed",
+      "detail": "Scoring actions and optional conversations (e.g. certain phone calls) exist only at specific moments. Since Chapter Select reportedly does not update the report card, improving a grade means reloading an earlier save or replaying, then clearing again.",
+      "trackable": "No list in game.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://www.famitsu.com/article/202411/20214", "https://www.ndw.jp/fdc-interview-241105/", "https://game8.co/games/Emio-Famicom-Detective-Club/archives/473889"]
+    },
+    {
+      "category": "demo",
+      "name": "Free episodic demo: Prologue through Chapter 3, save data carries over",
+      "detail": "Prologue and Chapter 1 on Aug 19 (PT) / Aug 20 (JST) 2024, Chapter 2 on Aug 22 6pm PT, Chapter 3 on Aug 27 6pm PT. Full game Aug 29, 2024; a transferred demo save continues at Chapter 4.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/whatsnew/who-is-emio-begin-your-investigation-with-the-free-episodic-demo/", "https://www.famitsu.com/article/202408/14442", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Emio-The-Smiling-Man-Famicom-Detective-Club-2615498.html"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Per-chapter grade plus a personal assessment (Mr. Fukuyama's Report Card)", "where": "Title screen > Extra, for a cleared save file", "confidence": "high" },
+    { "stat": "Notebook entries (no total or percentage)", "where": "Open Notebook command", "confidence": "medium" },
+    { "stat": "Unlocked extras: Minoru chapter, Chapter Select, music mode, report card", "where": "Title screen / Extra menu", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch only release (physical and digital); Japan had an exclusive Collector's Edition (physical goods).", "confidence": "high" },
+    { "note": "A third-party tracker lists Ver. 1.1.0 and 1.2.0 as DEMO updates adding Chapters 2 and 3; base version 1.0.0. No full-game patches were found (not proof that none exist).", "confidence": "low" },
+    { "note": "Voice is Japanese only; English, French, German, Italian, Spanish (and per the store listing Korean and Chinese) are supported languages. Typed answers depend on the text language.", "confidence": "medium" },
+    { "note": "No Switch 2 Edition or Switch 2 specific content was found on the store page.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Exact English on-screen command labels (and whether 'Show' exists).",
+    "Official English name of the end-of-chapter review segment.",
+    "Exact number of report card grade tiers, their English wording, and whether there is an overall grade in addition to per-chapter grades.",
+    "Whether the report card is stored or merely recomputed per cleared save, and whether a reload from a mid-game save correctly carries earlier chapter points.",
+    "Whether Chapter Select really never affects the report card (single source, Game8, not fetched directly).",
+    "Full list of report card scoring actions per chapter.",
+    "Whether game overs exist (claimed for Ch5 and Ch9 by single JP fan sources).",
+    "Review question counts for chapters 7-12.",
+    "Exact number of manual and autosave slots (21/21 vs 3 autosaves).",
+    "Full options menu (auto speed, voice volume, highlight toggle wording); any BGM style option.",
+    "Number of tracks in the music mode and whether any gallery or counter exists for it.",
+    "Whether there is any completion percentage, playtime display, bestiary-like total or other statistics screen: none found, but absence is not confirmed.",
+    "Whether save files show playtime or chapter name.",
+    "Full-game patch history beyond demo updates."
+  ]
+}

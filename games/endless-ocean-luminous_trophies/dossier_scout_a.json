@@ -1,0 +1,195 @@
+{
+  "beat": "campaign",
+  "game": "Endless Ocean Luminous",
+  "platform": "Nintendo Switch",
+  "sourceAccessNote": "Fandom (402), GameFAQs, Nintendo Life and TV Tropes (403) refused direct page fetches. Facts attributed to 'fandom (search excerpt)' or 'GameFAQs (search excerpt)' come from search-tool summaries of those pages, not from reading the page. Treat their wording and numbers with that in mind.",
+  "findings": [
+    {
+      "category": "mode",
+      "name": "Story Mode (single-player)",
+      "detail": "Single-player mode in which the player scans creatures to collect light and save the World Coral. Nintendo US store copy refers to the story portion in connection with 'Research Expeditions'; the exact menu label was not verified. Chapters are very short (some are only a brief cutscene) and the early ones act as tutorials.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/endless-ocean-luminous-switch/", "https://operationrainfall.com/2024/06/10/review-endless-ocean-luminous/", "https://thebardicunicorn.com/2024/05/17/endless-ocean-luminous/"]
+    },
+    {
+      "category": "chapter_structure",
+      "name": "6 chapters split into sub-chapters (1-1 to 6-1)",
+      "detail": "The in-game story achievements are: 'Budding Investigator' (Clear Chapter 1-1), 'Light of Hope' (1-5), 'Stargazer' (2-3), 'Broken Terrain' (3-2), 'Song of Prayer' (4-2), 'Chosen by the Sea' (5-2), 'Dear Sea Friend' (6-1).",
+      "trackable": "Each of the seven milestones has an in-game achievement, listed in Profile > Achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://miketendo64.com/2024/05/12/endless-ocean-luminous-directory/", "https://www.thonky.com/endless-ocean-luminous/list-of-achievements (names only)"]
+    },
+    {
+      "category": "chapter_count",
+      "name": "15 sub-chapters (INFERENCE)",
+      "detail": "5 + 3 + 2 + 2 + 2 + 1 = 15, assuming each achievement after the first marks the LAST sub-chapter of its chapter. No source states a total. Do not use the number 15 in trophy text.",
+      "confidence": "low",
+      "sources": ["derived from https://miketendo64.com/2024/05/12/endless-ocean-luminous-directory/"]
+    },
+    {
+      "category": "chapter_title",
+      "name": "Chapter 1-1 'The Changing Ocean'; Chapter 1-2 'The World Coral'",
+      "detail": "The only sub-chapter titles found. No other titles were recovered.",
+      "confidence": "low",
+      "sources": ["https://www.youtube.com/watch?v=NYsNbNXrAY8 (search excerpt)"]
+    },
+    {
+      "category": "gating",
+      "name": "Chapters are gated by cumulative scan counts earned in dives",
+      "detail": "Scans are earned in Solo Dive or Shared Dive; story missions themselves reportedly do not supply them. Shared Dive progress and scans are reported as shared between players, so Solo Dive is NOT the only route.",
+      "trackable": "A GameFAQs forum user says progress toward the next chapter is shown next to the chapter select (single anecdote). Total creatures scanned is reported on Profile > Detailed Stats.",
+      "confidence": "high",
+      "sources": ["https://operationrainfall.com/2024/06/10/review-endless-ocean-luminous/", "https://ladiesgamers.com/endless-ocean-luminous-review/", "https://thebardicunicorn.com/2024/05/17/endless-ocean-luminous/"]
+    },
+    {
+      "category": "gating_number",
+      "name": "500 scans after Chapter 1",
+      "detail": "500 scans is the first gate. Sources disagree on the label it opens ('Chapter 2' vs 'Chapter 2-1').",
+      "confidence": "medium",
+      "sources": ["https://www.nintendo-insider.com/endless-ocean-luminous-review/", "https://ladiesgamers.com/endless-ocean-luminous-review/", "fandom (search excerpt)"]
+    },
+    {
+      "category": "gating_number",
+      "name": "Intermediate gates (CONFLICTING)",
+      "detail": "Nintendo Insider: 500 for 2-1, 2,000 for 2-3, 3,200 for 3-1. LadiesGamers: 1,000 for 2-1, 2,000 for 2-2. Another player comment: a later gate of 1,300. Do not quote per-sub-chapter numbers.",
+      "confidence": "low",
+      "sources": ["https://www.nintendo-insider.com/endless-ocean-luminous-review/", "https://ladiesgamers.com/endless-ocean-luminous-review/"]
+    },
+    {
+      "category": "gating_number",
+      "name": "Chapter 3: 3,200; Chapter 4: 6,000; Chapter 6: 12,000",
+      "detail": "3,200 is corroborated by two sources. 6,000 and 12,000 rest on the fan wiki only. Other reviews give different ceilings (Nintendo Life reportedly 'up to 8,000'; The Bardic Unicorn says over 8,000 to get through the first four chapters).",
+      "confidence": "low",
+      "sources": ["fandom (search excerpt)", "https://www.nintendo-insider.com/endless-ocean-luminous-review/", "https://thebardicunicorn.com/2024/05/17/endless-ocean-luminous/"]
+    },
+    {
+      "category": "gating",
+      "name": "Chapter 5 requires all 99 Mystery Board squares (SPOILER-adjacent)",
+      "detail": "Chapter 5 is not a scan gate: the whole 99-square Mystery Board must be solved. Some reviews call this 'the final chapter', but the wiki and the achievement list show Chapter 6 coming after it. Squares 98 and 99 require discovering UML variations, which are random spawns, so story completion depends partly on luck.",
+      "trackable": "The Mystery Board itself shows opened squares. Achievements 'Stone-Tablet Enthusiast' (30 squares), 'Stone-Tablet Expert' and 'Stone-Tablet Master' (all squares).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://thebardicunicorn.com/2024/05/17/endless-ocean-luminous/", "https://operationrainfall.com/2024/06/10/review-endless-ocean-luminous/", "https://www.thonky.com/endless-ocean-luminous/mystery-board-unlock-guide", "fandom (search excerpt)"]
+    },
+    {
+      "category": "bug",
+      "name": "Mystery Board No. 55 could be impossible to complete before Ver. 1.0.1",
+      "detail": "Related to the 'Squire's Memoir' note and the 'Caduceus' salvage. Fixed in 1.0.1 (19/20 May 2024). For saves that already had the Caduceus situation, an open chest appears; the excerpt says obtaining Caduceus elsewhere does not complete square 55, so check the exact patch wording before relying on edge cases.",
+      "confidence": "high",
+      "sources": ["https://www.vooks.net/patch-incoming-for-endless-ocean-luminous-which-will-finally-let-you-finish-the-story/", "https://www.nintendolife.com/news/2024/05/endless-ocean-luminous-update-dives-onto-switch-here-are-the-full-patch-notes"]
+    },
+    {
+      "category": "character",
+      "name": "Sera (also written SERA)",
+      "detail": "AI assistant, 'Survey, Exploration and Research Assistant'. The only voiced character (synthetic voice).",
+      "confidence": "high",
+      "sources": ["https://www.nintendo-insider.com/endless-ocean-luminous-review/", "https://ladiesgamers.com/endless-ocean-luminous-review/", "https://thebardicunicorn.com/2024/05/17/endless-ocean-luminous/"]
+    },
+    {
+      "category": "character",
+      "name": "Daniel",
+      "detail": "Veteran Project Aegis diver, mentor and friendly rival; unvoiced; described by the wiki as treasure-obsessed.",
+      "confidence": "high",
+      "sources": ["https://operationrainfall.com/2024/06/10/review-endless-ocean-luminous/", "https://ladiesgamers.com/endless-ocean-luminous-review/", "fandom Daniel page (search excerpt)"]
+    },
+    {
+      "category": "setting",
+      "name": "Project Aegis, the Veiled Sea, the World Coral",
+      "detail": "The player joins Project Aegis to study the Veiled Sea and stop the World Coral from dying.",
+      "confidence": "high",
+      "sources": ["https://operationrainfall.com/2024/06/10/review-endless-ocean-luminous/", "https://www.nintendo-insider.com/endless-ocean-luminous-review/"]
+    },
+    {
+      "category": "story_beat",
+      "name": "SPOILER - Chapter 1",
+      "detail": "Tutorial on movement, scanning, tagging and salvaging; meet Daniel; reach the World Coral; find a stone tablet with 99 mysteries (the Mystery Board); scan a giant coelacanth, removing its luminous bacteria.",
+      "confidence": "low",
+      "sources": ["fandom (search excerpt)"]
+    },
+    {
+      "category": "story_beat",
+      "name": "SPOILER - Chapters 2 to 4",
+      "detail": "Ch2: crown-of-thorns starfish surge, then a second dying World Coral in the depths. Ch3: seismic activity has cut the coral's nutrient channels (Canyon); visit to the 'Ancient Sea'. Ch4: helping a malnourished Commerson's dolphin rejoin its pod; Oannes scriptures suggest the Mystery Board's 99 mysteries must be solved.",
+      "confidence": "low",
+      "sources": ["fandom (search excerpt)"]
+    },
+    {
+      "category": "story_beat",
+      "name": "SPOILER - Chapter 5 climax: Lanza Oannes and Raja Emas",
+      "detail": "The Mystery Board is a map to an alcove in the 'Valley of Sorrows' holding the ancient tuning fork Lanza Oannes. Used at the decayed World Coral, it amplifies wildlife sounds; Raja Emas is lured in and the tremors revive the coral. Daniel is knocked out by a down current around this point and returns later. No boss fight exists in the game.",
+      "confidence": "medium",
+      "sources": ["fandom Endless Ocean Luminous and Player Character pages (search excerpts, same wiki)"]
+    },
+    {
+      "category": "legendary_creature",
+      "name": "Raja Emas",
+      "detail": "The only legendary creature tied to the story climax in any source. Also one of ten legendary creatures on Mystery Board squares 9-18.",
+      "trackable": "Mystery Board square; Creature Log presumably (not verified).",
+      "confidence": "medium",
+      "sources": ["fandom (search excerpt)", "https://www.thonky.com/endless-ocean-luminous/mystery-board-unlock-guide"]
+    },
+    {
+      "category": "legendary_creature",
+      "name": "Legendary creatures on Mystery Board squares 9-18: Raja Emas, Grand Ancestor, Lancia Presto, Simurgh Daria, Rosier Rose, Amamotsumi, Jawhara Tajir, Mertz, Lamba Apsara, Yurlungur",
+      "detail": "Because Chapter 5 requires the full board, scanning all ten is required to finish the story. They are spawned at specific dive sites.",
+      "trackable": "One Mystery Board square each.",
+      "confidence": "medium",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/mystery-board-unlock-guide"]
+    },
+    {
+      "category": "story_creature",
+      "name": "Giant coelacanth (Chapter 1); Leedsichthys (Chapter 1 or Chapter 3 - pages conflict)",
+      "detail": "SPOILER. The wiki's own pages disagree on where the Leedsichthys first appears.",
+      "confidence": "low",
+      "sources": ["fandom (search excerpts)"]
+    },
+    {
+      "category": "ending",
+      "name": "SPOILER - Chapter 6 epilogue",
+      "detail": "Months after the World Coral is saved, Sera reports the ocean and Earth recovering; Project Aegis, its mission done, disbands, and Daniel and the player go on to explore the ocean. Lanza Oannes ends up in a museum and the player is famous. Daniel theorises the Mystery Board was a test. Chapter 6 opens at 12,000 scans (wiki only) and clearing 6-1 awards 'Dear Sea Friend'.",
+      "confidence": "low",
+      "sources": ["fandom (search excerpts)", "https://miketendo64.com/2024/05/12/endless-ocean-luminous-directory/"]
+    },
+    {
+      "category": "native_achievements",
+      "name": "CORRECTION: the game HAS its own in-game achievement system",
+      "detail": "The Switch has no platform-level achievements or trophies, but Luminous includes in-game achievements (Thonky lists IDs 001-089, some shown as hidden '???'), including the seven story ones above. Downstream should know this to avoid or deliberately mirror them.",
+      "trackable": "Main menu > Profile > Achievements (filters: All / In progress / Unlocked). A pop-up appears bottom-left on unlock.",
+      "confidence": "high",
+      "sources": ["https://www.thonky.com/endless-ocean-luminous/list-of-achievements", "https://miketendo64.com/2024/05/12/endless-ocean-luminous-directory/", "fandom Profile page (search excerpt)"]
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo Switch exclusive, released 2 May 2024",
+      "detail": "No other platform release. Nintendo's store page lists it as supported on Nintendo Switch 2 through compatibility, behaving the same; no Switch 2 Edition was found.",
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Endless_Ocean_Luminous", "https://www.nintendo.com/us/store/products/endless-ocean-luminous-switch/"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Story chapters cleared (seven milestones: 1-1, 1-5, 2-3, 3-2, 4-2, 5-2, 6-1)", "where": "Profile > Achievements; chapter select", "confidence": "medium" },
+    { "stat": "Progress toward next chapter's scan requirement", "where": "Reportedly next to the story chapter select (one forum anecdote)", "confidence": "low" },
+    { "stat": "Total creatures scanned", "where": "Profile > Detailed Stats", "confidence": "medium" },
+    { "stat": "Mystery Board squares opened (of 99)", "where": "Mystery Board grid; Stone-Tablet achievements", "confidence": "high" },
+    { "stat": "UML encounters, salvage picked up, dolphin kicks", "where": "Profile > Detailed Stats (not campaign-specific)", "confidence": "medium" },
+    { "stat": "Overall story completion percentage", "where": "None found. Do not assume one exists.", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Switch only; no ports, remaster or DLC story content found. Playable on Switch 2 via backward compatibility.", "confidence": "high" },
+    { "note": "Ver. 1.0.1 (May 2024) fixes Mystery Board No. 55, which could block story completion, and makes minor UI changes. No story content added. No later version was found.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Titles of sub-chapters 1-3 onward are unknown; only 1-1 and 1-2 were recovered, at low confidence.",
+    "No source states the total number of sub-chapters; 15 is an inference.",
+    "Exact scan requirement for each sub-chapter is unknown and the published figures conflict (including 8,000 vs 12,000 as the highest).",
+    "Unclear what counts as one 'scan' toward chapter gates: reviews say a multi-creature or school scan counts once, and that only creatures still glowing (not yet scanned in that dive) count; another summary says 'distinct species'. The in-game counter and the Detailed Stats 'creatures scanned' figure may not be the same number.",
+    "Could not confirm in-game that the chapter select displays the scan requirement or current count.",
+    "Unknown whether cleared chapters can be replayed, and whether any chapter content is missable. Nothing missable was reported, but no source states this either way.",
+    "Unknown when the credits roll (after 5-2 or after 6-1), and whether anything unlocks after the credits (features, creatures, board content, new game plus). No source addressed this.",
+    "Chapter placement of the Chapter 2-4 story beats and the Leedsichthys rests on fan-wiki excerpts only.",
+    "Could not verify the achievement total (89) against a second source or the game itself.",
+    "Could not read the full Fandom story section, GameFAQs boards or Nintendo Life review directly (fetches refused)."
+  ]
+}

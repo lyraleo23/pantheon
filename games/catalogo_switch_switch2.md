@@ -2433,7 +2433,7 @@
 | El Shaddai: Ascension of the Metatron | true | false | false | alta | false | 55,00 |
 | Embodiment of Scarlet Devil | true | true | false | alta | false | 62,99 |
 | Embracelet | true | false | false | baixa | ? | - |
-| Emio – The Smiling Man: Famicom Detective Club | true | false | false | alta | true | 279,90 |
+| Emio – The Smiling Man: Famicom Detective Club | true | false | true | alta | true | 279,90 |
 | Empire of Sin | true | false | false | média | false | 139,99 |
 | Enchanted in the Moonlight: Kiryu, Chikage & Yukinojo | true | false | false | baixa | ? | 99,00 |
 | Enchanted in the Moonlight: Miyabi, Kyoga & Samon | true | false | false | baixa | ? | 99,00 |
@@ -2444,7 +2444,7 @@
 | Ender Magnolia: Bloom in the Mist | true | false | false | média | false | 149,00 |
 | Ending the Happy Route | true | true | false | baixa | ? | ? |
 | Endless Dungeon | true | false | false | média | false | ? |
-| Endless Ocean Luminous | true | false | false | alta | true | 279,90 |
+| Endless Ocean Luminous | true | false | true | alta | true | 279,90 |
 | Endling: Extinction is Forever | true | false | false | média | false | 149,99 |
 | Enter the Dominatrix | true | false | false | média | false | ? |
 | Enter the Gungeon | true | false | false | alta | false | 46,99 |

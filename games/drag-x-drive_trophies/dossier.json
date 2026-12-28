@@ -1,0 +1,1482 @@
+{
+  "game": "Drag x Drive",
+  "platform": "Nintendo Switch 2",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Helmets available from the start: 5 (two guides) vs 2 (one excerpt).",
+    "Trophy list screen: one guide found none, another reports only an icon with the total of 25.",
+    "Rebound Scramble offline: no time limit vs a time limit.",
+    "Park Rings: only in online parks vs one helmet also given by the hidden bot match."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Switch 2 exclusive, digital only",
+      "detail": "Released August 14, 2025 on Nintendo eShop. No other platform found. No campaign or story mode.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Drag_x_Drive",
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/",
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No native system achievements on Switch 2",
+      "detail": "Nintendo said Switch 2 has no system-wide achievement system. The game has its own in-game trophies. No system feature added later was confirmed.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.videogameschronicle.com/news/switch-2-wont-have-achievements-nintendo-confirms/",
+        "https://www.tweaktown.com/news/104506/nintendo-confirms-the-switch-2-wont-have-unlockable-achievements/index.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Offline play (solo)",
+      "detail": "1 player, no internet: matches against CPU, time trials, shooting contests, park minigames. All 25 trophies can be obtained offline (one Japanese guide states this explicitly; several English sources agree the challenges work offline). No split-screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Public Park (online)",
+      "detail": "Up to 12 players; 3-on-3 matches (2-on-2 when fewer players), minigames, Park Records and Park Rings. Needs Nintendo Switch Online.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html",
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Friend Park (online)",
+      "detail": "Host or join a private park; host picks activities; two courts.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html",
+        "https://nintendoeverything.com/nintendo-posts-8-minute-overview-trailer-for-drag-x-drive/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Local wireless park",
+      "detail": "Added in Ver. 1.1.0 (2025-09-25). 2-8 players, one Switch 2 each. Selected from the Mode tab of the X menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68646/~/how-to-update-drag-x-drive",
+        "https://www.nintendolife.com/news/2025/09/switch-2-exclusive-drag-x-drive-scores-first-major-update-includes-local-wireless-games-and-much-more"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "match",
+      "name": "3-on-3 basketball",
+      "detail": "3-minute matches, duration fixed; 14-second shot clock; 2- and 3-pointers plus decimal trick bonuses. Three driver types: Guard, Forward, Center.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "bots",
+      "name": "Bot match levels Lv.1 to Lv.9",
+      "detail": "Offline 3-on-3 bot games. Lv.1-8 available from the start; Lv.9 unlocks after holding 24 trophies. One trophy per level on first win. Reviews at launch reported that winning a higher level (e.g. Lv.08) instantly awards the trophies of all lower levels; whether later patches changed this is unknown.",
+      "trackable": "Each first win grants a trophy. Where per-level clear status is shown was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/",
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/",
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "bots",
+      "name": "Bot match Lv.10 (hidden, the 'secret challenge')",
+      "detail": "1-vs-3 against Lv.9-strength bots. Unlocks after all 25 trophies and viewing the staff roll. Started from an unmarked spot on the outer edge (Japanese guide: near the tutorial area, reached by bunny hopping; Game Rant: behind the blue court between the mode selection markers and Pool Vert). Does not appear to award a trophy; rewards helmet(s).",
+      "trackable": "Only the helmet reward is known.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-3",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "bots",
+      "name": "Park fill bots: Easy / Standard / Hard",
+      "detail": "Optional CPU players in friend, local wireless (and LAN) parks. Easy and Standard were slightly weakened in Ver. 1.2.0.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gonintendo.com/contents/55465-drag-x-drive-updated-to-ver-1-2-0",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68646/~/how-to-update-drag-x-drive"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tutorial",
+      "name": "Tutorial",
+      "detail": "Starts on first boot, teaches movement, shooting and some tricks, followed by a bot match; replayable. Requires Joy-Con 2 mouse controls (Pro Controller does not work). Later, matchmaking may queue the player online.",
+      "trackable": "No completion indicator confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "demo",
+      "name": "Drag x Drive Demo",
+      "detail": "Free demo with tutorial, 3-on-3 bot matches and park exploration (distinct from the pre-release online-only Global Jam test, which was renamed to this demo).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html",
+        "https://miketendo64.com/2025/09/26/drag-x-drive-update-history/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "area",
+      "name": "The Park (single hub)",
+      "detail": "One map: two courts (referred to as blue court and red court), an outer ring with time trials, pool, halfpipes, ramps, dirt tracks, cones, jump ropes, sumo ring, Circuit Sprint course. No other stages found. Names of sub-areas are guide descriptions, not confirmed in-game names.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-complete-timed-trials-challenges/",
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/",
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-3/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Circuit Sprint",
+      "detail": "Race through park checkpoints, up to 12 players; tricks give speed boosts. No trophy appears in the 25-trophy breakdown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html",
+        "https://soysoy55.com/dragxdrive-2"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Rebound Scramble",
+      "detail": "Race to grab a ball dropped in the park. 1 trophy; offline you get it just by grabbing the ball (sources differ on whether there is a time limit).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Shooting Contest (2 variants)",
+      "detail": "Reach a target score within a time limit; white balls are worth double. 2 trophies. Variant names and target scores not found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Jump rope with counter",
+      "detail": "Rope behind the blue court has a counter; 100 consecutive jumps unlocks a helmet. The count continues past 100.",
+      "trackable": "On-course counter beside the rope; 'Rope Jumps' added to the Other Stats tab in Ver. 1.2.0.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://miketendo64.com/2025/09/26/drag-x-drive-update-history/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Sumo ring",
+      "detail": "Park diversion. No trophy found for it.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-3/",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68646/~/how-to-update-drag-x-drive"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Survival Tag",
+      "detail": "Chase game added in Ver. 1.2.0 to friend, local wireless and LAN parks only (not offline solo, not public). No new trophy reported.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.gematsu.com/2025/12/drag-x-drive-version-1-2-0-update-now-available-adds-survival-tag",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68646/~/how-to-update-drag-x-drive"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "in-game trophy",
+      "name": "Trophy total: 25",
+      "detail": "Breakdown: 9 bot-match trophies (Lv.1-9) + 13 time trials + 2 shooting contests + 1 Rebound Scramble = 25. No individual trophy names were found anywhere; they may be unnamed. Collecting them takes a few hours at most.",
+      "trackable": "An indicator with a trophy icon and '25' is visible on the right side of the screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/",
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "time trial",
+      "name": "13 time trials (12 on the outer course, 1 central), difficulty 1-3",
+      "detail": "Game Rant list (guide names, may not be exact in-game labels; target in seconds). Easy: Sprint Challenge 8.00 (between courts), Pool Vert 1 18.00, Cone Zone 1 15.00, Spinboost Sprint 15.00, Pipe Vert 18.00. Medium: Jump Rope 15, Slalom 20.00, Pool Vert 2 20.00, Cone Zone 2 20.00, Parkour Sprint 20.00. Hard: Cone Zone 3 18.00, Cone Zone (Random) 11.00, Tilt & Run 8.50. Beating the target awards 1 trophy each.",
+      "trackable": "Start markers are clock icons in the park; personal records shown on the pre-trial screen (can be deleted since 1.2.0).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-complete-timed-trials-challenges/",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://gonintendo.com/contents/55465-drag-x-drive-updated-to-ver-1-2-0"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "medals",
+      "name": "Bronze/silver/gold medals",
+      "detail": "One weak source mentions bronze/silver/gold drill medals; no other source supports it. Treat as not existing. The game's awards are 'trophies' and 'Park Rings'.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://thekonnetwork.com/drag-x-drive-switch-2-eshop-release/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "park ring",
+      "name": "Park Ring",
+      "detail": "Earned by holding the park's best result on yellow-marked time trials (and, per one Japanese account, by winning park races). Holding 3 at once (3 different trials) unlocks a helmet. Official page places Park Records and Park Rings in Public Park (online); they can apparently be lost. Not one of the 25 trophies.",
+      "trackable": "Rings are held/displayed in the park; exact UI not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html",
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/",
+        "https://soysoy55.com/dragxdrive-3"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlockable",
+      "name": "12 helmets (5 available at start, 7 unlockable)",
+      "detail": "No in-game names found; guides number them. 3 trophies; 5 trophies; 10 trophies; hold 3 Park Rings; 100 rope jumps; win Lv.9 (headphone-style helmet); Lv.10 / all-trophies secret challenge. Japanese guide says Lv.10 gives TWO helmets, one of which is the Park Ring helmet (alternative route), which reconciles with a total of 7 unlockables.",
+      "trackable": "Helmet selection under Player Style in the pause menu; whether locked entries show requirements is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://soysoy55.com/dragxdrive-3",
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "progression",
+      "name": "Player level / XP",
+      "detail": "Added in Ver. 1.1.0 (called driver level in some coverage). Level cap and rewards unknown.",
+      "trackable": "Stats screen / player level display.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2025/09/26/drag-x-drive-update-history/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Credits (staff roll)",
+      "detail": "Shown after winning the Lv.9 bot game with all 25 trophies (the Lv.9 win is itself the 25th). Afterwards Lv.10 unlocks. No story ending.",
+      "trackable": "No confirmed persistent clear flag.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://nintendo.fandom.com/wiki/Drag_x_Drive/credits",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "trophy system",
+      "name": "In-game Trophies (25 total)",
+      "detail": "Breakdown: 9 bot matches (Lv.1-9, first win of each), 13 time trials, 2 Shooting Contests, 1 Rebound Scramble. All obtainable offline. Lv.10 gives helmets, not a trophy. Trophies unlock helmets and the Lv.9 bot.",
+      "trackable": "A trophy icon with 25 is shown on the right side of the screen (TG). Exact format (earned/total) and whether there is a per-trophy list were not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SOY",
+        "MNN",
+        "TG"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "offline modes",
+      "name": "Solo/offline content",
+      "detail": "Official: offline you can play against CPUs and play Time Attack, Shooting Contest, etc. alone. Guides say all 25 trophies are obtainable offline, so the Rebound Scramble trophy is solo-obtainable. Whether Circuit Sprint can be started solo offline is not firmly established.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NJP",
+        "SOY",
+        "TG",
+        "MNN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bot games",
+      "name": "Bot Games Lv.1 to Lv.9 (3-on-3 vs CPU)",
+      "detail": "Each level's first win gives 1 trophy. Winning a higher level directly also grants the lower-level trophies (MNN). Lv.9 unlocks at 24 trophies, i.e. it is the last trophy.",
+      "trackable": "Counts toward the trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SOY",
+        "MNN",
+        "GR-H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bot games",
+      "name": "Hidden Lv.10 bot game (1-vs-3)",
+      "detail": "Unlocked after beating Lv.9 and seeing the staff roll. Entry point is a hidden/unmarked spot near the tutorial area behind the blue court, reached with bunny hops. Opponents about Lv.9 strength. Gives helmets, no trophy. 'Lv.10' is the guide's label; the in-game label was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SOY",
+        "GR-H",
+        "NL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "time trials",
+      "name": "Time Trials (13 total)",
+      "detail": "12 around the outer ring and 1 central (between the two courts). Each has a target time; meeting it gives 1 trophy. Three difficulty tiers (1-3).",
+      "trackable": "Trophy counter; a record screen is shown before starting a time trial or Shooting Contest (NSUP/patch 1.2.0 notes mention deleting records there). Park records are shared per park online.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SOY",
+        "GR-T",
+        "NSUP"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "time trial list",
+      "name": "Easy: Sprint Challenge (8.00 s); Pool Vert 1 (18.00 s); Cone Zone 1 (15.00 s); Spinboost Sprint (15.00 s); Pipe Vert (18.00 s)",
+      "detail": "Names and target times from a single guide. Locations: Sprint between the courts; Pool Vert 1 behind blue court; Cone Zone 1 beyond red court; Spinboost beyond blue court; Pipe Vert behind blue court by purple ramp.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GR-T"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "time trial list",
+      "name": "Medium: Jump Rope (15 s); Slalom (20.00 s); Pool Vert 2 (20.00 s); Cone Zone 2 (20.00 s); Parkour Sprint (20.00 s)",
+      "detail": "Single guide. Objective counts: Jump Rope 11, Slalom 11 checkpoints, Pool Vert 2 8 goals, Cone Zone 2 11 (no cones hit).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GR-T"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "time trial list",
+      "name": "Hard: Cone Zone 3 (18.00 s); Cone Zone (Random) (11.00 s); Tilt & Run (8.50 s)",
+      "detail": "Single guide, but the Japanese guide independently mentions Gymkhana 3 (= Cone Zone 3), a random gymkhana and 'Tilting', which corroborates the set. Hitting a cone voids the run. Exact in-game English strings not verified on screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GR-T",
+        "SOY"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Shooting Contest (2 versions)",
+      "detail": "Pick up balls placed around one hoop and score as many points as possible in the time limit. Reaching the point target in each version gives 1 trophy (2 total). SOY: baskets from under the rim are 2 points and white balls count double.",
+      "trackable": "Score/record screen before starting; trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NJP",
+        "NUK",
+        "SOY",
+        "TG"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Rebound Scramble",
+      "detail": "A ball drops from the ceiling; be first to grab it. Up to 12 players. Worth 1 trophy; TG says offline it is awarded no matter how long it takes (SOY says there is a time limit).",
+      "trackable": "Trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NJP",
+        "NUK",
+        "SOY",
+        "TG"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Circuit Sprint",
+      "detail": "Checkpoint race around the park, up to 12 players. Not among the 25 trophies per the SOY breakdown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "NJP",
+        "SOY"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Survival Tag",
+      "detail": "Chase game added in Ver. 1.2.0. Only in friend, local wireless and LAN parks; started by the park creator from the Players tab of the X Menu. Not solo. A player with no multiplayer partners cannot access it.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NSUP"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "park activity",
+      "name": "Jump rope with counter",
+      "detail": "Free activity behind the blue court (separate from the Jump Rope time trial). 100 consecutive jumps unlocks a helmet.",
+      "trackable": "On-screen/park counter beside the rope. Ver. 1.2.0 added 'Rope Jumps' to the Other Stats tab (unknown whether total or best streak).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SOY",
+        "GR-H",
+        "MNN",
+        "NSUP"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "park activity",
+      "name": "Sumo ring, bowling pins, open practice courts, spectating",
+      "detail": "Informal play with no known trophy, unlock or reward. The ball cannot be taken off the court to the pins (review excerpt).",
+      "trackable": "No counter found for sumo or pins.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/jp/interview/aaaqa/03.html",
+        "NJP",
+        "https://www.gamespot.com/reviews/drag-x-drive-review/1900-6418394/ (search excerpt)",
+        "NSUP"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reward",
+      "name": "Park Rings (called 'Reward' rings in Japanese)",
+      "detail": "Online/multiplayer parks only: earned by winning matches or minigames, or holding the top park record. Three held at the same time unlocks a helmet (goat horns per NL); the same helmet can also be obtained from Lv.10. Rings are held within a park, not a lifetime count. Whether local wireless parks qualify is unconfirmed.",
+      "trackable": "Rings are visibly worn/shown on the player. No lifetime ring counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NJP",
+        "NUK",
+        "GR-H",
+        "SOY",
+        "NL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "helmets",
+      "name": "Helmet count: 12 (5 available from start, 7 locked)",
+      "detail": "Conflict: NL excerpt says only 2 are available from the start; GR-H and SOY's 7-locked figure agree on 5. Helmets have no confirmed official names.",
+      "trackable": "Helmet selection in pause menu > Player Style > Customization. Whether locked slots and conditions are displayed there is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GR-H",
+        "SOY",
+        "NL",
+        "TG"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "helmet unlock",
+      "name": "3, 5 and 10 trophies (one helmet each)",
+      "detail": "NL calls the 5-trophy one a robot helmet and the 10-trophy one punk-rocker style (descriptions, not official names).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GR-H",
+        "SOY",
+        "NL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "helmet unlock",
+      "name": "100 consecutive rope jumps (one helmet)",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GR-H",
+        "SOY",
+        "MNN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "helmet unlock",
+      "name": "Beat Lv.9 bot game (headphone helmet)",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GR-H",
+        "SOY"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "helmet unlock",
+      "name": "Beat hidden Lv.10 bot game (two helmets)",
+      "detail": "One of the two is the goat-horns helmet also obtainable with 3 Park Rings. GR-H lists the rings helmet and a 'secret challenge' helmet separately, consistent with this. So all 12 helmets appear obtainable fully offline.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SOY",
+        "GR-H",
+        "NL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "customization",
+      "name": "Vehicle colors and textures, player number, helmet; 3 driver types (Guard, Center, Forward)",
+      "detail": "Colors/textures apply to vehicle and gear (helmet, armor, frame, tires). No unlock requirement found for colors, textures or numbers; only helmets are described as unlockable.",
+      "trackable": "No collection counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "NJP",
+        "PS"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secrets",
+      "name": "Park secrets",
+      "detail": "The only secret found is the unmarked Lv.10 challenge. No hidden collectibles were reported by any source.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GR-H",
+        "SOY"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "DLC",
+      "name": "No DLC",
+      "detail": "No DLC listed on the official page and none found in searches.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NUK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "vehicle",
+      "name": "Guard",
+      "detail": "Quick acceleration and tight turning; lowest Strength and Rebounding. Design inspired by wheelchair motocross.",
+      "trackable": "Selected in the pause/X menu under Player Style, with listed stats. No per-type usage stat confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-2/",
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "vehicle",
+      "name": "Forward",
+      "detail": "Balanced all-rounder (mid Rebounding, Strength and Quickness). Design inspired by wheelchair basketball.",
+      "trackable": "Player Style menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "vehicle",
+      "name": "Center",
+      "detail": "Taller and heavier; highest Strength and Rebounding, lowest Quickness. Front metal bumper inspired by wheelchair rugby.",
+      "trackable": "Player Style menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-2/",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "vehicle-note",
+      "name": "Top speed is the same for all three types",
+      "detail": "Per the developers, types differ in acceleration and turning, not top speed. Some reviews call Center the slowest; prefer the developer statement.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "movement",
+      "name": "Drive / reverse / turn / brake",
+      "detail": "Each Joy-Con 2 in mouse mode drives one wheel; ZL/ZR brake the wheels.",
+      "trackable": "Distance covered is tracked (post-match breakdown; total distance display exists).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trick",
+      "name": "Tilting (JP ティルティング)",
+      "detail": "Lifts one wheel; gains a little height and helps dodge or obstruct. Official JP page: no bonus points. This is the closest thing to a 'wheelie'; no move called wheelie was found.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trick",
+      "name": "Bunny Hop",
+      "detail": "Jump with both wheels (tilt left and right in quick succession). Used to block, and to clear the jump rope. A shot during a hop (jump shot) earns bonus points.",
+      "trackable": "The jump rope has its own counter; Stats > Other Stats has a Rope Jumps entry (added 1.2.0). No general bunny-hop count found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trick",
+      "name": "Ramp Air",
+      "detail": "Launch off park ramps and spin the wheels in opposite directions; a clean landing gives a small speed boost. The match court has no ramps.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dengekionline.com/article/202508/49353",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trick",
+      "name": "Halfpipe Air / spin",
+      "detail": "Launch from a halfpipe and spin; speed boost on landing; a mid-air shot earns a bonus that scales with rotation.",
+      "trackable": "A 'Trick Shots' figure appears in the post-match breakdown (review).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trick",
+      "name": "Dunk",
+      "detail": "Leave a halfpipe high near the rim and swing the controller to slam it in; earns a bonus.",
+      "trackable": "'Dunks' listed in the post-match breakdown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-2/",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trick",
+      "name": "Backflip (shot)",
+      "detail": "Tilt/bunny hop at the lip of a halfpipe to backflip; a shot made during it earns a bonus. Hardest trick.",
+      "trackable": "No separate counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-20-drag-x-drive-part-2/",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Base shot values and trick bonus",
+      "detail": "2 points inside the line, 3 outside. Trick shots add decimal bonus points scaled by difficulty; tricks can be combined.",
+      "trackable": "Match score on the in-game scoreboard.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Specific bonus values",
+      "detail": "Community reports only: bunny-hop jump shot +0.1; dunk base +0.2, more with added tricks; a backwards backflip shot reported as +0.5. No official table.",
+      "trackable": "Reflected in the score only.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-1",
+        "https://game8.co/articles/reviews/drag-x-drive-review",
+        "https://kentworld-blog.com/archives/dragxdrive-review.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rules",
+      "name": "3-on-3 match, 3 minutes",
+      "detail": "Single 3-minute period; more points wins. 2-on-2 happens when players are short (online). No custom durations or rulesets reported.",
+      "trackable": "Match result screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rules",
+      "name": "14-second shot clock",
+      "detail": "The team must shoot within 14 seconds or possession goes to the opponent. No dribbling; steals by ramming; passes and teammate signals via L/R and raised arm.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rules",
+      "name": "Buzzer play",
+      "detail": "A shot released before time expires is allowed to resolve.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bots",
+      "name": "Bot games Lv. 01 to Lv. 09",
+      "detail": "Nine levels, grouped Easy (1-3), Standard (4-6), Hard (7-9). Lv.1-8 available from the start; Lv.9 unlocks after the other 24 trophies. Beating a higher level also grants the trophies of lower levels (two reviews, 2025 launch version; one expected it might be patched). 1.2.0 slightly lowered Easy and Standard bot strength in some modes (scope unclear).",
+      "trackable": "One trophy per level (9 of 25). No separate bot win-record screen confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/",
+        "https://soysoy55.com/dragxdrive-2"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bots",
+      "name": "Lv. 10 secret bot match ('King Bot match' per a Japanese guide)",
+      "detail": "Unlocks after all 25 trophies and watching the staff roll. Started from a hidden/unmarked spot behind the blue court at the park's outer edge, reached by bunny hopping. 1-on-3 against roughly Lv.9 bots. Awards two helmets (GameRant calls this the 'secret challenge' for the last helmet). Not a trophy.",
+      "trackable": "Only via the helmets unlocked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-3",
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "trophies",
+      "name": "25 in-game trophies",
+      "detail": "Breakdown: 9 bot-level wins, 13 time trials, 2 shooting contests, 1 Rebound Scramble. All obtainable offline. Trophies unlock helmets; reviewers put full completion at a few hours.",
+      "trackable": "An icon with a trophy count showing 25 appears on the right side of the screen. A browsable named trophy LIST is not confirmed: GameRant found none, GameSpot says it is poorly signposted.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/",
+        "https://mynintendonews.com/2025/08/14/review-drag-x-drive/",
+        "https://gamerant.com/drag-x-drive-review/",
+        "https://www.gamespot.com/reviews/drag-x-drive-review/1900-6418394/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "time-trial",
+      "name": "13 time trials (names as given by GameRant, may not be exact in-game strings) with trophy target times",
+      "detail": "Difficulty 1: Sprint Challenge 8.00s; Pool Vert 1 18.00s; Cone Zone 1 15.00s; Spinboost Sprint 15.00s; Pipe Vert 18.00s. Difficulty 2: Jump Rope 15s (11 objectives); Slalom 20.00s; Pool Vert 2 20.00s; Cone Zone 2 20.00s; Parkour Sprint 20.00s. Difficulty 3: Cone Zone 3 18.00s; Cone Zone (Random) 11.00s; Tilt & Run 8.50s. 12 on the outer edge plus 1 in the center. Cone hits fail the run.",
+      "trackable": "Records screen shown before each trial; one trophy each. Yellow markers can give a Park Ring for the park's best time.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-complete-timed-trials-challenges/",
+        "https://soysoy55.com/dragxdrive-2"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "minigame",
+      "name": "Shooting Contest (2 variants)",
+      "detail": "Score a target number of points within the time limit; one trophy each. Targets and time limits not found. A guide says the white ball scores double.",
+      "trackable": "Record shown before starting; 2 trophies.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "minigame",
+      "name": "Rebound Scramble",
+      "detail": "Race to the falling ball; trophy for getting the ball (TheGamer: regardless of how long it takes; a Japanese guide says within the time limit).",
+      "trackable": "1 trophy.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/",
+        "https://soysoy55.com/dragxdrive-2"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "minigame",
+      "name": "Circuit Sprint",
+      "detail": "Checkpoint race around the park, up to 12 players. Can be opted out of in pregame preferences. No trophy identified.",
+      "trackable": "No record/counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "minigame",
+      "name": "Survival Tag",
+      "detail": "Added in 1.2.0. Friend, local wireless and LAN parks only, so not solo content.",
+      "trackable": "No stat or trophy found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Game-Updates/How-to-Update-Drag-x-Drive-2926400.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "park-activity",
+      "name": "Jump rope",
+      "detail": "Behind the blue court, with a jump counter. 100 consecutive jumps unlocks a helmet.",
+      "trackable": "On-site counter; Stats > Other Stats > Rope Jumps.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/",
+        "https://soysoy55.com/dragxdrive-2",
+        "https://miketendo64.com/2025/08/15/review-drag-x-drive-ns2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlock",
+      "name": "Helmets (12 total: 5 initial, 7 unlockable)",
+      "detail": "Unlocks: 3 trophies; 5 trophies; 10 trophies; win Lv.9 bot game (headphones); 100 rope jumps; Lv.10 win (two helmets, one of which can alternatively be obtained by holding 3 Park Rings at once).",
+      "trackable": "Customization screen; locked helmets show a lock mark. Numeric helmet counter not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://soysoy55.com/dragxdrive-2",
+        "https://soysoy55.com/dragxdrive-3",
+        "https://gamerant.com/drag-x-drive-how-get-all-helmets/",
+        "https://dengekionline.com/article/202508/49353"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "park-reward",
+      "name": "Park Rings (Japanese: ring reward)",
+      "detail": "Given for winning matches or minigames or topping the park in shooting contests/time trials. Ring holding appears to be temporary and tied to the current public park (inference; not confirmed). Depends on other players (online).",
+      "trackable": "Visible as rings on the character's hands. No lifetime ring count found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "customization",
+      "name": "Vehicle colors/textures, jersey number, helmet",
+      "detail": "Number 0-99; around 14 colors plus finishes such as matte and metallic (preview article). Team color option (Blue or Blue/Red) added in 1.1.0.",
+      "trackable": "Customization menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dengekionline.com/article/202508/49353",
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results",
+      "name": "End-of-match accolades (e.g. 'Pro Passer', 'Cheer Champ')",
+      "detail": "Shown after matches; appear to give no permanent progression. Full list not found.",
+      "trackable": "Ephemeral, match end only, as far as found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.gamespot.com/reviews/drag-x-drive-review/1900-6418394/ (search snippet; page returned 403)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Random elements",
+      "detail": "'Cone Zone (Random)' time trial (layout presumably randomized); matchmaking and team assignment are random; park obstacle course reportedly changes per session. No random loot or gacha found.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamerant.com/drag-x-drive-how-complete-timed-trials-challenges/",
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No missable or time-limited unlock content found",
+      "detail": "Only time-limited item found: the pre-launch 'Global Jam' online demo (August 2025), later replaced by a permanent demo (renamed Drag x Drive Demo in 1.2.0). Since 1.2.0, time trial and shooting records can be deleted irreversibly (hold ZL + left + right on Joy-Con 2 (L) for 10s on the records screen); earned trophies remain.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Drag_x_Drive",
+        "https://www.nintendo.com/en-gb/Support/Nintendo-Switch-2/Game-Updates/How-to-Update-Drag-x-Drive-2926400.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Offline solo (no Nintendo Switch Online)",
+      "detail": "Bot games, time trials, shooting contests and Rebound Scramble work solo offline; all 25 trophies are obtainable offline.",
+      "trackable": "Trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/",
+        "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html",
+        "https://soysoy55.com/dragxdrive-2"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Online-only / multiplayer-only",
+      "detail": "Online (needs Nintendo Switch Online): public/random parks and friend parks, up to 12 players. Local wireless (1.1.0+, 2-8 players, each with console and game) and LAN need other people. Survival Tag is multiplayer only; Park Rings effectively need a public park. No ranked mode or career mode.",
+      "trackable": "Stats include play history.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/drag-x-drive-switch-2/",
+        "https://gamerant.com/drag-x-drive-review/"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Trophy count (out of 25)",
+      "where": "Trophy icon indicator on the right side of the screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Play history (Stats), including Rope Jumps under Other Stats and Iso Wins",
+      "where": "Stats screen (reported under the Help tab of the X menu; tab location low confidence). Added in 1.1.0, so it does not exist on an unpatched cartridge-less launch version",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Player level / XP and cumulative distance",
+      "where": "Stats / player level display (1.2.0 notes mention fixing a display overflow for level and distance)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Time trial and shooting contest personal records",
+      "where": "Screen shown before starting the challenge; deletable since 1.2.0 (trophies are kept)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Jump rope consecutive count",
+      "where": "Counter next to the rope behind the blue court",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Post-match statistics (2P, 3P, trick shots, dunks, slams, rebounds total/off/def, blocks, fast breaks, turnovers, possession, distance, high fives)",
+      "where": "Post-match breakdown screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Trophies (of 25)",
+      "where": "Trophy icon on the right side of the screen; exact screen and format unconfirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Player level (XP), added 1.1.0",
+      "where": "Upper right of the X Menu",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Play history, added 1.1.0",
+      "where": "X Menu > Help tab > Stats",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Game Stats, including Iso Wins",
+      "where": "Stats > Game Stats tab",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Rope Jumps, added 1.2.0",
+      "where": "Stats > Other Stats tab",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Total distance travelled",
+      "where": "Displayed somewhere in the stats (patch notes mention its display cap); exact screen unconfirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Time Trial and Shooting Contest personal records",
+      "where": "Record screen before starting each challenge",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Park records (best in current park)",
+      "where": "In the park / on park screens; session-bound",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Jump rope consecutive counter",
+      "where": "Counter next to the rope behind the blue court",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Trophy count (of 25)",
+      "where": "Trophy icon with number on the right side of the screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Time trial and shooting contest records",
+      "where": "Records screen shown before starting each one",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Stats screen with 'Game Stats' and 'Other Stats' tabs, plus play history (1.1.0+)",
+      "where": "X Menu > Help tab > Stats",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Iso Wins (now counts Isos won, fixed in 1.2.0)",
+      "where": "Stats > Game Stats tab",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Rope Jumps (added 1.2.0)",
+      "where": "Stats > Other Stats tab",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Player level (XP based, added 1.1.0; has a display cap)",
+      "where": "Upper right of the X Menu",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total distance travelled (has a display cap)",
+      "where": "Level and total distance displays mentioned in 1.2.0 notes; exact screen of distance not confirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "2-pointers, 3-pointers, trick shots, dunks, slams, total/offensive/defensive rebounds, blocks, fast breaks, turnovers, ball possession, distance covered, high fives",
+      "where": "Post-match breakdown per one review. Whether each is also accumulated in lifetime Stats is unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Jump rope streak counter",
+      "where": "At the jump rope in the park",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Unlocked helmets (lock marks)",
+      "where": "Customization screen",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Ver. 1.1.0 (2025-09-25): local wireless, Stats play history, player levels/XP, Blue/Red team color option.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.2.0 (2025-12-01): Survival Tag, record deletion, Rope Jumps stat, weaker Easy/Standard park bots.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.2.1 (2026-02-03): bug fixes only (halfpipe defensive pressure). Latest version found.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Public Park and Friend Park require Nintendo Switch Online; offline solo and local wireless do not. Anything depending on Park Rings, public records or online matches depends on server availability.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Nothing found to be permanently missable.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Switch 2 exclusive; no other platform versions.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.0 (2025-09-25): local wireless parks (up to 8), play history, player levels, Blue/Red team color option.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.2.0 (2025-12-01): Survival Tag, Rope Jumps stat, Iso Wins fix, record deletion (hold ZL + left + right on Joy-Con 2 (L) for 10 s; earned trophies remain), slightly weaker Easy/Standard park bots, bunny hop speed exploit fixed.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.2.1 (2026-02-03): defense/halfpipe shot fix and minor fixes. Latest version found.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Guides dating from August 2025 predate the bunny hop speed fix in 1.2.0, so speed-dependent time trial tips may be outdated. No change to target times or trophy count was found in patch notes.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Free demo (formerly Global Jam) includes tutorial, some bot games and park exploration; it is not the full game.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Switch 2 exclusive; launched 14 August 2025. No other platform versions.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.1.0 (25/26 Sep 2025): local wireless play, Stats play history, player level, team color option, version display; online matchmaking/park changes, online bots pass when a hand is raised; fixes for missing records, crashes and shot success on shots just before landing.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.0 (1/2 Dec 2025): Survival Tag (friend/local/LAN parks); delete own time trial and shooting records; Iso Wins fix; Rope Jumps stat; bot adjustments; fixes for bunny hops exceeding top speed, Circuit Sprint clipping, level/distance display limits; demo renamed with offline tutorial and some bot games.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.1 (3/4 Feb 2026): fixed defensive pressure being too weak against halfpipe shots, plus minor fixes. Latest version found as of December 2026.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Because 1.2.0 fixed the over-top-speed bunny hop, launch-era speedrun or time-trial advice may be outdated.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No individual names for any of the 25 trophies; could not confirm whether they are named at all or are just a count plus per-challenge marks.",
+      "scout": "a"
+    },
+    {
+      "gap": "Could not confirm a trophy list/collection screen, or how the game marks which challenges and bot levels are already cleared.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact in-game English names of the 13 time trials and both shooting contests are unverified; Japanese guide uses names like 'Gymkhana' and 'Tilting' that differ from Game Rant's labels.",
+      "scout": "a"
+    },
+    {
+      "gap": "Shooting contest target scores and time limits not found.",
+      "scout": "a"
+    },
+    {
+      "gap": "Helmet names, and whether locked helmets display their unlock conditions, unknown.",
+      "scout": "a"
+    },
+    {
+      "gap": "Which time trials are yellow (Park Ring) and whether Park Rings are obtainable offline or in friend/local parks. Official wording places them in Public Park.",
+      "scout": "a"
+    },
+    {
+      "gap": "Which helmet exactly Lv.10 awards, and whether the Game Rant 'secret challenge' is the same as Lv.10 (inferred from matching conditions).",
+      "scout": "a"
+    },
+    {
+      "gap": "Full content of the Stats screen (whether it tracks wins, matches played, bot wins) is not documented; a Japanese guide wished for total-win records, but it predates Stats (1.1.0).",
+      "scout": "a"
+    },
+    {
+      "gap": "Player level cap and level rewards unknown.",
+      "scout": "a"
+    },
+    {
+      "gap": "Other cosmetics (armor, frames, tires, colors, numbers, goat horns): unlock conditions not verified. Nintendo Life cosmetics guide returned HTTP 403.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the trophy shortcut (higher bot level grants lower-level trophies) still works after patches.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether demo progress carries over to the full game.",
+      "scout": "a"
+    },
+    {
+      "gap": "Bot difficulty options when offline other than Lv.1-10 are not confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Official in-game names and point targets of the two Shooting Contests were not found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Time trial English names and target times rest on one guide (GameRant); not verified against in-game text.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the game shows a per-trophy list with conditions and earned status, or only the total counter.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact format of the trophy counter (single source for its existence).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the helmet menu shows locked helmets and their unlock conditions; official helmet names not found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Number of helmets available from the start: 5 (GameRant, implied by Japanese guide) vs 2 (Nintendo Life excerpt).",
+      "scout": "b"
+    },
+    {
+      "gap": "Hidden Lv.10: exact location, in-game label, and whether it needs all 25 trophies (GameRant) or only Lv.9 win plus credits (Japanese guide). In practice Lv.9 requires 24 and grants the 25th.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether Park Rings can be earned in local wireless or LAN parks, and whether the rings helmet stays unlocked permanently (presumably, not confirmed).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether Circuit Sprint is startable solo offline and whether it records a personal best.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether 'Rope Jumps' is a lifetime total or a best streak.",
+      "scout": "b"
+    },
+    {
+      "gap": "Full contents of the Game Stats and Other Stats tabs (e.g. whether bot wins, matches won, dunks, tricks or Survival Tag results are counted). This is important for any counter-based trophy.",
+      "scout": "b"
+    },
+    {
+      "gap": "No source mentions collectibles; no ball chase mode other than Rebound Scramble and Survival Tag was found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Nintendo Life cosmetics guide and Japanese support patch page returned 403 and were not read directly.",
+      "scout": "b"
+    },
+    {
+      "gap": "No official or wiki list of the 25 trophies' in-game names was found. Time trial names come from one English guide (GameRant) and may be paraphrased; Japanese guide names (ティルティング, ジムカーナ3, ∞) do not obviously match them.",
+      "scout": "c"
+    },
+    {
+      "gap": "Unconfirmed whether a browsable trophy list exists in-game, or only a count. Sources conflict.",
+      "scout": "c"
+    },
+    {
+      "gap": "A search snippet attributed '24 trophies' to a Nintendo Life retrospective; most sources say 25 (likely 24 before Lv.9). Page returned 403.",
+      "scout": "c"
+    },
+    {
+      "gap": "Shooting Contest target points, time limits and exact names of the two variants not found.",
+      "scout": "c"
+    },
+    {
+      "gap": "No official trick bonus point table. Whether bonus differs between 2- and 3-point shots is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Could not confirm the full list of fields on the Stats tabs (only Iso Wins and Rope Jumps are officially named). Whether wins, matches played, points, MVPs, bot wins, trick shots or dunks are stored cumulatively is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "No MVP award, ranking screen, leaderboard or rank/rating was confirmed. Park records are per park session as far as found; persistence is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Park Rings are lost on leaving a park is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether 1.2.0 bot adjustments or later patches changed offline bot levels, or the higher-level-grants-lower-trophies behavior, is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "No full list of end-of-match accolades. No overtime/tie rule found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Circuit Sprint can be played solo offline or keeps a record is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Nintendo Life cosmetics guide, GameSpot, TV Tropes and Gematsu returned HTTP 403.",
+      "scout": "c"
+    },
+    {
+      "gap": "szer.net/dradri (10-chapter story mode, skill tree, Turbo/Cruiser vehicles) is fabricated content that contradicts all other sources; do not use it. ofzenandcomputing guide (45 trophies) is likewise unreliable.",
+      "scout": "c"
+    }
+  ]
+}
