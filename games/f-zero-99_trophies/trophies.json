@@ -11,7 +11,7 @@
     "releaseYear": 2023,
     "estimatedDifficulty": 7,
     "estimatedHours": "30-50h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, which has no system achievements. The game has its own badges and unlockable items, used here as proof and not copied one by one. Designed with the --auto defaults, without a checkpoint with the player, and built only on facts the research confirmed. The whole game is online and needs Nintendo Switch Online, so there was no offline option (Rule 13). In December 2026 no notice of the end of the service was found, but the list becomes impossible if the servers close. All the trophies count in public races only, because the game does not record results from a Private Lobby. Left out: every reward from limited-time events, Lucky Ranks, World Tours, weekly rankings and the Elite season, because they depend on dates, luck or other players' scores. For the same reason nothing asks for a win in a specific Grand Prix league. Pro Tracks, Team Battle, Classic, Mini Prix and Grand Prix are not always open: they take turns, so check the schedule in the main menu. The conditions of the badges come from fan pages that agree with each other. To check in game: the badge conditions in the Workshop and how often Secret Tracks appear. Nothing here is missable while the service is open.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, which has no system achievements. The game has its own badges and unlockable items, used here as proof and not copied one by one. Designed with the --auto defaults, without a checkpoint with the player, and built only on facts the research confirmed. The whole game is online and needs Nintendo Switch Online, so there was no offline option (Rule 13). In December 2026 no notice of the end of the service was found, but the list becomes impossible if the servers close. A public race is any race that is not in a Private Lobby. The race trophies ask for public races, because a Private Lobby can be filled with computer pilots and the game does not record its results or count them for badges. Only the level can also grow in a Private Lobby, with less experience. Left out: every reward from limited-time events, Lucky Ranks, World Tours, weekly rankings and the Elite season, because they depend on dates, luck or other players' scores. The Grand Prix asks for a top 10 in any league, not for a win, on purpose: a win needs five races in a row against the best players, and the list already asks for a win in F-ZERO 99, in Classic and in a Mini Prix (Rule 10). Pro Tracks, Team Battle, Classic, Mini Prix and Grand Prix are not always open: they take turns, so check the schedule in the main menu. The conditions of the badges come from fan pages that agree with each other. Audit: not approved after two revision rounds, so this list is a draft. The findings of the last audit (no Practice trophy, and the exact skill rating) were corrected afterwards, but nobody audited that version. To check in game: the target times of Practice, which come from fan pages, the badge conditions in the Workshop and how often Secret Tracks appear. Nothing here is missable while the service is open.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -20,7 +20,7 @@
     {
       "id": "FZ99-001",
       "name": "Ninety-Eight Rivals",
-      "description": "Cross the finish line of an F-ZERO 99 race.",
+      "description": "Cross the finish line of a public F-ZERO 99 race.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The result screen shows your final rank.",
@@ -31,7 +31,7 @@
     {
       "id": "FZ99-002",
       "name": "Above the Pack",
-      "description": "Use a Super Boost to ride the Skyway.",
+      "description": "Use a Super Boost to ride the Skyway in a public race.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "Your machine goes up to the Skyway during the race.",
@@ -55,7 +55,7 @@
     {
       "id": "FZ99-004",
       "name": "Full Garage",
-      "description": "Finish a race with each of the four machines.",
+      "description": "Race with each of the four machines in public races.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "Records, in the Workshop, shows at least one race for each machine.",
@@ -65,11 +65,11 @@
     },
     {
       "id": "FZ99-005",
-      "name": "Racing Yourself",
-      "description": "Finish ahead of your own ghost in Practice.",
+      "name": "Spin Cycle",
+      "description": "Use the Spin Attack 50 times.",
       "tier": "bronze",
-      "type": "challenge",
-      "verification": "You cross the finish line before the ghost.",
+      "type": "mechanic",
+      "verification": "The Workshop shows the badge for 50 Spin Attacks as unlocked, in Pilot Cards.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -88,7 +88,7 @@
     {
       "id": "FZ99-007",
       "name": "Colors of the Team",
-      "description": "Finish in one of the top 3 teams of a Team Battle.",
+      "description": "Finish in one of the top 3 teams of a public Team Battle.",
       "tier": "bronze",
       "type": "multiplayer",
       "verification": "The result screen shows your team in the top 3.",
@@ -99,7 +99,7 @@
     {
       "id": "FZ99-008",
       "name": "Like It's 1990",
-      "description": "Finish a Classic race.",
+      "description": "Finish a public Classic race.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The result screen of the Classic race shows your final rank.",
@@ -111,7 +111,7 @@
     {
       "id": "FZ99-009",
       "name": "The Hard Roads",
-      "description": "Finish a Pro Tracks race.",
+      "description": "Finish a public Pro Tracks race.",
       "tier": "bronze",
       "type": "challenge",
       "verification": "The result screen of the Pro Tracks race shows your final rank.",
@@ -122,7 +122,7 @@
     {
       "id": "FZ99-010",
       "name": "Left Is Right",
-      "description": "Finish a race on a Mirror track.",
+      "description": "Finish a public race on a Mirror track.",
       "tier": "bronze",
       "type": "exploration",
       "verification": "The result screen shows your final rank after a race on a flipped track.",
@@ -140,7 +140,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The game calls these tracks ???. They appear at random in F-ZERO 99 and Mini Prix, so you will meet one while you go for the other trophies."
+      "notes": "The game calls these tracks ???. They appear from time to time in F-ZERO 99 and Mini Prix, so you are likely to meet one while you go for the other trophies."
     },
     {
       "id": "FZ99-012",
@@ -178,7 +178,7 @@
     {
       "id": "FZ99-015",
       "name": "Top Ten Material",
-      "description": "Finish in the top 10 of an F-ZERO 99 race.",
+      "description": "Finish in the top 10 of a public F-ZERO 99 race.",
       "tier": "silver",
       "type": "challenge",
       "verification": "The result screen shows a final rank of 10 or better, and Records keeps your best rank for the track.",
@@ -188,8 +188,20 @@
     },
     {
       "id": "FZ99-016",
+      "name": "Against the Clock Alone",
+      "description": "Unlock a Pilot Card backdrop by beating a target time in Practice.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Workshop shows the backdrop as unlocked, in Pilot Cards.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The Workshop shows the condition of each backdrop."
+    },
+    {
+      "id": "FZ99-017",
       "name": "Three for Three",
-      "description": "Finish the last race of a Mini Prix.",
+      "description": "Finish the last race of a public Mini Prix.",
       "tier": "silver",
       "type": "challenge",
       "verification": "The final result of the Mini Prix shows your rank after all three races.",
@@ -198,9 +210,9 @@
       "origin": "original"
     },
     {
-      "id": "FZ99-017",
+      "id": "FZ99-018",
       "name": "Five-Race Survivor",
-      "description": "Finish the last race of a Grand Prix.",
+      "description": "Finish the last race of a public Grand Prix.",
       "tier": "silver",
       "type": "challenge",
       "verification": "The final result of the Grand Prix shows your rank after all five races.",
@@ -210,19 +222,19 @@
       "notes": "Any league counts."
     },
     {
-      "id": "FZ99-018",
+      "id": "FZ99-019",
       "name": "Rising Star",
-      "description": "Reach an A skill rating.",
+      "description": "Reach a skill rating of A- or higher.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The bar at the top of the main menu shows a skill rating of A or higher.",
+      "verification": "The bar at the top of the main menu shows a skill rating of A- or higher.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The rating can go down. Check this trophy off as soon as you reach it."
     },
     {
-      "id": "FZ99-019",
+      "id": "FZ99-020",
       "name": "Veteran of the Circuit",
       "description": "Reach Level 50.",
       "tier": "silver",
@@ -233,9 +245,9 @@
       "origin": "original"
     },
     {
-      "id": "FZ99-020",
+      "id": "FZ99-021",
       "name": "One out of Ninety-Nine",
-      "description": "Finish 1st in an F-ZERO 99 race.",
+      "description": "Finish 1st in a public F-ZERO 99 race.",
       "tier": "gold",
       "type": "challenge",
       "verification": "The result screen shows you in 1st place, and Records adds a win to your machine.",
@@ -244,9 +256,9 @@
       "origin": "original"
     },
     {
-      "id": "FZ99-021",
+      "id": "FZ99-022",
       "name": "Old School Champion",
-      "description": "Finish 1st in a Classic race.",
+      "description": "Finish 1st in a public Classic race.",
       "tier": "gold",
       "type": "challenge",
       "verification": "The result screen shows you in 1st place, and the badge for a Classic win unlocks in the Workshop.",
@@ -255,9 +267,21 @@
       "origin": "original"
     },
     {
-      "id": "FZ99-022",
+      "id": "FZ99-023",
+      "name": "Grand Prix Elite",
+      "description": "Finish a public Grand Prix in the top 10.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The final result of the Grand Prix shows a rank of 10 or better after all five races.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Any league counts."
+    },
+    {
+      "id": "FZ99-024",
       "name": "Podium of One",
-      "description": "Win a Mini Prix or a Classic Mini Prix.",
+      "description": "Win a public Mini Prix or Classic Mini Prix.",
       "tier": "gold",
       "type": "challenge",
       "verification": "The Workshop shows the badge for this feat as unlocked, in Pilot Cards.",
@@ -266,7 +290,7 @@
       "origin": "original"
     },
     {
-      "id": "FZ99-023",
+      "id": "FZ99-025",
       "name": "Legend of the Skyway",
       "description": "Earn every other trophy.",
       "tier": "platinum",
