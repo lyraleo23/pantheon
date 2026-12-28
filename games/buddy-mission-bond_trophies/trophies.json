@@ -11,7 +11,7 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 4,
     "estimatedHours": "40-50h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, in Japan and in Japanese, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The game has no official English text, so names such as Buddy Episode, Side Episode, To Another Path and the routes are our renderings; the Japanese terms are バディエピソード, サイドエピソード and もうひとつの道へ. Community counts are 81 Buddy Episodes and 62 Side Episodes, but no on-screen counter is confirmed, so no trophy asks for a number. Rank S on every mission was left out because it is not confirmed that the story select shows the best rank of each mission. Points to check in game: route names and the characters they need come from one guide, the rank asked by Episode 4 of To Another Path is A in most sources and S in one, and the code for the true ending. Nothing is known to be missable, because missions can be replayed.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, in Japan and in Japanese, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The game has no official English text, so names such as Buddy Episode, Side Episode, To Another Path and the routes are our renderings; the Japanese terms are バディエピソード, サイドエピソード and もうひとつの道へ. Community counts are 81 Buddy Episodes and 62 Side Episodes, but no on-screen counter is confirmed, so no trophy asks for a number. Rank S on every mission and reading every Side Episode were left out: the first has no confirmed place to check it, and the second would require it without saying so. The last Buddy Episode of each pair needs all the others of the pair, and some of those probably need rank S, so the Platinum may still ask for rank S in many missions; the game shows the condition of each episode. Points to check in game: route names and the characters they need come from one guide, the rank asked by Episode 4 of To Another Path is A in most sources and S in one, the code for the true ending, and whether Mission 9 has a loss of the Hero Gauge that cannot be avoided in its infiltration. Nothing is known to be missable, because missions can be replayed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -130,7 +130,7 @@
       "description": "Read at least one Buddy Episode of each of the six pairs.",
       "tier": "bronze",
       "type": "sidequest",
-      "verification": "The list of each pair has at least one unlocked episode without the NEW marker.",
+      "verification": "The list of each pair has at least one unlocked episode, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -142,37 +142,25 @@
       "description": "Read a Side Episode.",
       "tier": "bronze",
       "type": "sidequest",
-      "verification": "The episode no longer has the NEW marker in the Side Episode list.",
+      "verification": "The episode opens from the Side Episode list, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
       "id": "BMB-012",
-      "name": "Memories Worth Keeping",
-      "description": "Watch a movie in the Album.",
-      "tier": "bronze",
-      "type": "postgame",
-      "verification": "The Album is on the title menu, and the movie plays from it.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "The Album is added to the title menu when you clear Mission 18."
-    },
-    {
-      "id": "BMB-013",
       "name": "A Farewell to Read Twice",
       "description": "Read Episode 2 of To Another Path.",
       "tier": "bronze",
       "type": "postgame",
-      "verification": "Episode 2 of もうひとつの道へ has no NEW marker in the Side Episode list.",
+      "verification": "Episode 2 of もうひとつの道へ opens from the Side Episode list, and you read it to the end.",
       "missable": false,
       "secret": true,
       "origin": "original",
       "notes": "The series appears after Mission 18. Better ranks unlock its next episodes."
     },
     {
-      "id": "BMB-014",
+      "id": "BMB-013",
       "name": "BOND",
       "description": "Clear Mission 18.",
       "tier": "silver",
@@ -184,103 +172,103 @@
       "notes": "The final mission is also called BOND in the game."
     },
     {
-      "id": "BMB-015",
+      "id": "BMB-014",
       "name": "Smooth Operators",
       "description": "Finish the infiltration of Mission 9 without losing any of the Hero Gauge in it.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The Hero Gauge at the top right never drops between the start and the end of the infiltration.",
+      "verification": "No loss of the Hero Gauge is shown from the start to the end of the infiltration.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "Save before the infiltration starts."
     },
     {
-      "id": "BMB-016",
+      "id": "BMB-015",
       "name": "Partners to the End",
       "description": "Read the last Buddy Episode of Luke and Aaron.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "The last entry in the Luke and Aaron list opens and no longer has the NEW marker.",
+      "verification": "The last entry in the Luke and Aaron list opens, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Select a locked episode to see its unlock condition."
+      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Many episodes depend on mission rank, so expect to need rank S in several missions. Select a locked episode to see its unlock condition."
     },
     {
-      "id": "BMB-017",
+      "id": "BMB-016",
       "name": "Lessons from a Ninja",
       "description": "Read the last Buddy Episode of Luke and Mokuma.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "The last entry in the Luke and Mokuma list opens and no longer has the NEW marker.",
+      "verification": "The last entry in the Luke and Mokuma list opens, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Select a locked episode to see its unlock condition."
+      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Many episodes depend on mission rank, so expect to need rank S in several missions. Select a locked episode to see its unlock condition."
     },
     {
-      "id": "BMB-018",
+      "id": "BMB-017",
       "name": "Honest and Otherwise",
       "description": "Read the last Buddy Episode of Luke and Chesley.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "The last entry in the Luke and Chesley list opens and no longer has the NEW marker.",
+      "verification": "The last entry in the Luke and Chesley list opens, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Select a locked episode to see its unlock condition."
+      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Many episodes depend on mission rank, so expect to need rank S in several missions. Select a locked episode to see its unlock condition."
     },
     {
-      "id": "BMB-019",
+      "id": "BMB-018",
       "name": "Muscle and Mischief",
       "description": "Read the last Buddy Episode of Aaron and Mokuma.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "The last entry in the Aaron and Mokuma list opens and no longer has the NEW marker.",
+      "verification": "The last entry in the Aaron and Mokuma list opens, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Select a locked episode to see its unlock condition."
+      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Many episodes depend on mission rank, so expect to need rank S in several missions. Select a locked episode to see its unlock condition."
     },
     {
-      "id": "BMB-020",
+      "id": "BMB-019",
       "name": "Oil and Water",
       "description": "Read the last Buddy Episode of Aaron and Chesley.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "The last entry in the Aaron and Chesley list opens and no longer has the NEW marker.",
+      "verification": "The last entry in the Aaron and Chesley list opens, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Select a locked episode to see its unlock condition."
+      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Many episodes depend on mission rank, so expect to need rank S in several missions. Select a locked episode to see its unlock condition."
     },
     {
-      "id": "BMB-021",
+      "id": "BMB-020",
       "name": "A Promise Between Rogues",
       "description": "Read the last Buddy Episode of Mokuma and Chesley.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "The last entry in the Mokuma and Chesley list opens and no longer has the NEW marker.",
+      "verification": "The last entry in the Mokuma and Chesley list opens, and you read it to the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Select a locked episode to see its unlock condition."
+      "notes": "It unlocks after you clear Mission 18 and read every other episode of the pair. Many episodes depend on mission rank, so expect to need rank S in several missions. Select a locked episode to see its unlock condition."
     },
     {
-      "id": "BMB-022",
+      "id": "BMB-021",
       "name": "To Save Everything",
       "description": "Read Episode 4 of To Another Path.",
       "tier": "silver",
       "type": "postgame",
-      "verification": "Episode 4 of もうひとつの道へ has no NEW marker in the Side Episode list.",
+      "verification": "Episode 4 of もうひとつの道へ opens from the Side Episode list, and you read it to the end.",
       "missable": false,
       "secret": true,
       "origin": "original",
       "notes": "It asks for rank A or higher in all 19 missions, from 0 to 18. You can replay missions to improve a rank."
     },
     {
-      "id": "BMB-023",
+      "id": "BMB-022",
       "name": "Heroes to the Last",
       "description": "Clear Mission 18 with rank S.",
       "tier": "gold",
@@ -292,7 +280,7 @@
       "notes": "You can replay the mission as many times as you need."
     },
     {
-      "id": "BMB-024",
+      "id": "BMB-023",
       "name": "All Bonds",
       "description": "See the true ending of Mission 18.",
       "tier": "gold",
@@ -304,19 +292,19 @@
       "notes": "After you read Episode 4 of To Another Path, select Mission 18 again and enter the code it asks for. Most guides write the code as +AAA."
     },
     {
-      "id": "BMB-025",
-      "name": "No Story Left Untold",
-      "description": "Unlock and read every Side Episode.",
+      "id": "BMB-024",
+      "name": "The Road We Chose",
+      "description": "Read all ten episodes of To Another Path.",
       "tier": "gold",
-      "type": "sidequest",
-      "verification": "The Side Episode list has no entry shown as ？？？, no locked entry and no NEW marker.",
+      "type": "postgame",
+      "verification": "Episode 10 of もうひとつの道へ, the last of the series, opens from the Side Episode list and you read it to the end.",
       "missable": false,
-      "secret": false,
+      "secret": true,
       "origin": "original",
-      "notes": "Episodes unlock mostly by mission rank, and some need a certain pair in the infiltration. Several sources say some episodes need rank S."
+      "notes": "Episodes 5 to 10 unlock after the true ending of Mission 18."
     },
     {
-      "id": "BMB-026",
+      "id": "BMB-025",
       "name": "Bonds Beyond the Badge",
       "description": "Earn every other trophy.",
       "tier": "platinum",
