@@ -1,0 +1,1553 @@
+{
+  "game": "F-Zero 99",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Secret Tracks: four fan names before 1.7.0 vs two official ones as of 1.3.0; total after 1.7.0 not confirmed (5 by inference).",
+    "Emotes: 28 listed vs 'up to 17' on the same fan page.",
+    "Practice ghost: last run vs best run.",
+    "King League tracks: sources disagree on which modes use some of them.",
+    "Classic tracks: a badge asks for 12 unique ones, other sources count 15 plus 5."
+  ],
+  "findings": [
+    {
+      "category": "availability",
+      "name": "Still playable as of 2026-12-28",
+      "detail": "Latest version found is 1.7.2 (dated 2026-08-12 by Nintendo support; some outlets say 08-13). No shutdown or end-of-service notice turned up in searches. That is absence of evidence: the Nintendo news feed was not checked directly.",
+      "confidence": "medium",
+      "sources": [
+        "NSUP",
+        "PN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "availability",
+      "name": "Nintendo Switch Online membership required",
+      "detail": "Free to download, only available to active NSO members. Online game with no standalone offline product.",
+      "confidence": "high",
+      "sources": [
+        "NUS",
+        "NAU",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo Switch only",
+      "detail": "No other platform and no separate Switch 2 Edition found. Runs on Switch 2 through backward compatibility (listed as Supported).",
+      "confidence": "high",
+      "sources": [
+        "NUS",
+        "WP",
+        "SN17"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No system-level achievements",
+      "detail": "Switch has no platform achievement system. The game has its own in-game badges and challenges on the Pilot Card.",
+      "confidence": "high",
+      "sources": [
+        "general platform knowledge",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "offline",
+      "name": "Nothing confirmed playable offline",
+      "detail": "Practice is a solo mode (time attack against your ghost), but sources indicate the game still needs a connection and NSO to run. One community thread says it will not start offline. No offline bot race or local multiplayer (store lists 1 player per system).",
+      "confidence": "medium",
+      "sources": [
+        "NUS",
+        "https://gamefaqs.gamespot.com/boards/426398-f-zero-99/80666205 (search excerpt)",
+        "https://hookshotchargebeamrevive.wordpress.com/2024/09/16/f-zero-99-one-year-later/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "F-ZERO 99",
+      "detail": "Permanent main mode. One race, up to 99 players. You are out if energy hits zero or you fall below the safe rank, which rises as laps are completed. Earns Tickets. CPU/bumper machines are also present.",
+      "confidence": "high",
+      "sources": [
+        "NAU",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Mini Prix",
+      "detail": "Scheduled, 3 consecutive races, ticket entry. Trailing racers are eliminated after each race. Has a weekly leaderboard.",
+      "confidence": "high",
+      "sources": [
+        "NAU",
+        "NUS"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Grand Prix",
+      "detail": "Scheduled, 5 consecutive races in one league, ticket entry, points to a weekly leaderboard. Leagues: Knight League, Queen League, King League, Ace League, plus Mirror Grand Prix versions. Which league is offered depends on the rotation. The player does not choose freely.",
+      "confidence": "high",
+      "sources": [
+        "NAU",
+        "NE15",
+        "NSUP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Mirror Grand Prix / Mirror tracks",
+      "detail": "Added 1.3.0. Horizontally flipped courses, some with rearranged gimmicks. Mirror tracks also appear in F-ZERO 99, Pro Tracks, Team Battle, Mini Prix and Mini World Tour. Exact in-game names of each Mirror league not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "NSUP",
+        "SN16"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Pro Tracks",
+      "detail": "Rotating. Single race on harder courses.",
+      "confidence": "high",
+      "sources": [
+        "NAU",
+        "NUS",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Team Battle",
+      "detail": "Rotating. Since 1.4.0: 5 teams of 10 (50 players), colors blue, yellow, green, pink, white, shared Team Super Meter and Team Skyway. Before 1.4.0 it was 2 teams.",
+      "confidence": "high",
+      "sources": [
+        "NSUP",
+        "MK14"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Classic (Classic Race)",
+      "detail": "Added 1.1.0. Rotating/periodic. SNES rules, 20 players, 4:3 presentation, no Skyway or spin attack, no Steer Assist. Exact in-game mode label not verified.",
+      "confidence": "high",
+      "sources": [
+        "MK",
+        "WP",
+        "NSUP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Classic Mini Prix",
+      "detail": "Added 1.3.0 as a special event: 3 races under Classic rules. Ticket entry reported as 1.",
+      "confidence": "high",
+      "sources": [
+        "NSUP",
+        "https://mynintendonews.com/2024/03/28/f-zero-99-version-1-3-0-update-released/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Practice",
+      "detail": "Permanent, solo, races your own ghost. Only tracks you have already raced are selectable, so tracks are effectively unlocked by racing them. Secret tracks are reportedly not available in Practice. Opened in sequence with the Workshop by the first-time tutorial. Tutorial can be replayed from Options.",
+      "trackable": "The Practice track selection shows what you have unlocked. No confirmed X/Y counter.",
+      "confidence": "medium",
+      "sources": [
+        "NAU",
+        "NSUP",
+        "NE15"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Private Lobby",
+      "detail": "Added 1.2.0. Pick any mode (including Prix and special events) and optionally a 4-digit passcode. Empty slots are filled by CPU, so it can be used alone. Results do NOT count for leaderboards, records or challenge progress, EXP and tickets are reduced, and Star Rivals and Frozen tracks do not appear. Community says it can be used to unlock tracks for Practice (low).",
+      "confidence": "high",
+      "sources": [
+        "NSUP",
+        "MK",
+        "https://www.shacknews.com/article/138443/f-zero-99-adds-private-lobbies-update-patch"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Mini World Tour",
+      "detail": "Time-limited special event added 1.6.0: 7 consecutive 3-lap races, points from laps, KOs and Gem Sparks, weekly ranking. Badge for placing 999th or better. Lasts one week, held at intervals. First ran 2025-05-05.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "SN16"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Frozen Tour Event / Frozen World Tour",
+      "detail": "Seasonal. Snow tracks, Gem Sparks for event rewards. Frozen World Tour is 9 three-lap races with a weekly ranking and a badge for 999th or better. Latest confirmed run 2025-12-15 to 2026-01-19. No 2026-27 run confirmed.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "SN17",
+        "NSUP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Frozen Knight League",
+      "detail": "Limited-time Grand Prix with snow tracks, added 1.1.5 (Dec 2023). Event customization items.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "NSUP",
+        "PN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Festival Queen League",
+      "detail": "Limited-time night version of Queen League, added 1.4.0. Gem Sparks, event items, event ranking.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "NSUP",
+        "MK14"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Weekend events: Lucky Weekend, Machine-Shuffle Mini Prix Weekend, Team Battle Weekend",
+      "detail": "Introduced 1.4.0 after the Festival Queen League. Current frequency unknown.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "NSUP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "One-year anniversary event",
+      "detail": "Limited-time rewards with 1.5.0 (Oct 2024).",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "NE15"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "feature",
+      "name": "Star Rivals",
+      "detail": "Captain Falcon, Samurai Goroh, Dr. Stewart, Pico. Appear occasionally, originally on Festival tracks, in F-ZERO 99 and Festival Queen League, later returned in 1.5.5. Beating one chosen as your Rival earns a badge. Not in Private Lobby. Current availability outside events not confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "NSUP",
+        "MK14"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "feature",
+      "name": "Lucky Ranks and Lucky Tokens",
+      "detail": "Daily card matched against your recent results (opened from the main menu). Since 1.7.0, one token per day, up to 6 stored.",
+      "confidence": "high",
+      "sources": [
+        "MK",
+        "SN17"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "feature",
+      "name": "Skill rating, Elite and S50 Elite",
+      "detail": "Skill rank up to S50. 1.7.0 added a global Elite leaderboard (S20+) resetting every 3 months. S50 Elite ranks by Elite points and resets to S49 each season.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SN17",
+        "NSUP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tickets",
+      "name": "Mini Prix costs 1 ticket, Grand Prix costs 3",
+      "detail": "From launch-era sources. No later change found, but none re-confirmed for 1.7.x.",
+      "confidence": "medium",
+      "sources": [
+        "GX",
+        "GB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tickets",
+      "name": "How tickets are earned",
+      "detail": "Earned by playing (F-ZERO 99 and rotating modes). The daily login bonus ticket was removed in 1.5.0 and the daily play bonus raised from 250 to 500 points. Also from Lucky Ranks and level-ups. Exact points-per-ticket rate and cap not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "NE15",
+        "NAU"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "schedule",
+      "name": "Rotation",
+      "detail": "F-ZERO 99 is always on. A second slot rotates Pro Tracks, Team Battle, Classic and events, with Prix at set times. A launch-era report says a Grand Prix every 2 hours and Mini Prix on other half-hours, more GPs on weekends. Current cadence unconfirmed.",
+      "confidence": "low",
+      "sources": [
+        "NAU",
+        "NUS",
+        "GB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rules",
+      "name": "Elimination in Prix",
+      "detail": "Back-markers are cut every lap (safe rank), and the field shrinks across races. A fan blog says about 5 per lap, 20 per race. Community reports say Grand Prix cuts go 99 to 80 to 60 and so on, and the final GP race has no safe-rank cut. Do not build on these numbers.",
+      "confidence": "low",
+      "sources": [
+        "https://ocelotkong.medium.com/f-zero-99-is-way-past-rad-6a0df06a04cb (search excerpt)",
+        "https://gamefaqs.gamespot.com/boards/426398-f-zero-99/80584289 (search excerpt)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rules",
+      "name": "Races are 5 laps in the standard race",
+      "detail": "Recollection, not re-confirmed. World Tour events use 3 laps (confirmed above).",
+      "confidence": "low",
+      "sources": [
+        "own recollection"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tracks",
+      "name": "Knight League (5)",
+      "detail": "Mute City I, Big Blue, Sand Ocean, Death Wind I, Silence. Silence is restricted (Grand Prix, World Tour, Classic; not the normal race).",
+      "confidence": "high",
+      "sources": [
+        "GB",
+        "https://fzero-facts.fandom.com/wiki/F-Zero_99 (search excerpt)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tracks",
+      "name": "Queen League (5)",
+      "detail": "Mute City II, Port Town I, Red Canyon I, White Land I, White Land II. White Land II is Grand Prix / World Tour / Classic only.",
+      "confidence": "high",
+      "sources": [
+        "MK",
+        "MK14",
+        "GB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tracks",
+      "name": "King League (5)",
+      "detail": "Mute City III, Death Wind II, Port Town II, Red Canyon II, Fire Field. Fire Field is Grand Prix / World Tour / Classic only. Death Wind II and Red Canyon II are limited to Pro Tracks and Prix. Sources disagree on a few mode assignments.",
+      "confidence": "medium",
+      "sources": [
+        "MK14",
+        "GB",
+        "https://gonintendo.com/contents/27479-f-zero-99-s-final-track-update-now-available"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tracks",
+      "name": "Ace League (5)",
+      "detail": "Added 1.5.0 from BS F-Zero Grand Prix: Mute City IV, Sand Storm I, Big Blue II, Sand Storm II, Silence II. Silence II reportedly only in Ace League Grand Prix.",
+      "confidence": "high",
+      "sources": [
+        "MK",
+        "NE15"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "tracks",
+      "name": "Base course total: 20",
+      "detail": "15 SNES tracks plus 5 Ace League. Mirror versions exist for all four leagues (Ace added in 1.6.0). Classic versions exist for the 15 plus 5 modified Ace tracks. Exact totals of Mirror and Classic variants are inferred, not stated.",
+      "confidence": "medium",
+      "sources": [
+        "WP",
+        "SN16",
+        "NSUP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret track",
+      "name": "??? (Secret Tracks)",
+      "detail": "Added 1.2.0, officially labelled ???. Appear randomly/occasionally in F-ZERO 99 and Mini Prix. Cannot be summoned reliably. As of 1.3.0 two existed (based on Death Wind I and Mute City I). 1.7.0 added 3 more, giving 5 by inference. Fan descriptions of the new three: Big Blue/Red Canyon, Sand Ocean/Port Town, Silence/Sand Storm blends (TV Tropes, search excerpt, low). Fan nicknames such as White Wind and Fire City are unofficial. Completing one reportedly awards a ??? badge (low).",
+      "trackable": "No confirmed in-game list or counter of secret tracks seen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NSUP",
+        "SN17",
+        "https://www.youtube.com/watch?v=0g754E2owLQ (title only: All 5 Secret Tracks)",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/FZero99 (search excerpt)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Credits / ending",
+      "detail": "No source found describing a credits roll or campaign ending. There is no story campaign. Do not design a 'see the credits' trophy without verification.",
+      "confidence": "low",
+      "sources": [
+        "searches returned nothing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "system",
+      "name": "Workshop",
+      "detail": "Main Menu > WORKSHOP holds Machines, Pilot Cards, Emotes (customization and acquisition conditions) and Records. There is no in-game achievement system by that name found; unlockable cosmetics with conditions are the achievement equivalent.",
+      "trackable": "Official notes: conditions viewable in Workshop; R Button on the Main Menu showed conditions and progress per item (wording from Ver. 1.1.5).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NOA",
+        "NUK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "system",
+      "name": "Challenge Highlights",
+      "detail": "L Button on Main Menu. Lists limited-time challenges, event-related challenges and nearly completed challenges. Added Ver. 1.3.0.",
+      "trackable": "Yes, this screen. It is a highlight list, not shown to be a full list of all challenges.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NOA",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "pilot-card",
+      "name": "Pilot Card",
+      "detail": "Three parts: Backdrop, Badges, Borders. Added Ver. 1.1.0. From 1.3.0 the same badge can be placed multiple times. Action-count badges can display the count (1.5.0).",
+      "trackable": "Workshop > Pilot Cards.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "PN",
+        "MC"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "badges",
+      "name": "Badge total",
+      "detail": "Fan list shows 88 entries (numbers 01-87, with 81 used twice). Includes event-only and leaderboard badges. May not include additions after the page was last updated.",
+      "trackable": "Workshop > Pilot Cards. No owned/total counter confirmed.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "EG"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "badges",
+      "name": "Cumulative badges",
+      "detail": "Boost uses 99/999/9999; F-ZERO 99 races finished 25/99/500; Skyway rides 50/200/500; rank higher than 50/200/500 unique Rivals; KOs 20/50/99; Spin Attack 50/200/500; crash out 20/50/99; top-10 finishes 20/50/99; top-3 team finishes in Team Battle 20/50/99; reach highest rank for your machine 20/50/99; reach Level 25/50/75/99; earn a total of 50 Prix tickets.",
+      "trackable": "Per-item progress in Workshop (official, general). Specific counters not individually verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "EG",
+        "MC (race/KO/team items)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "badges",
+      "name": "Single-race feat badges",
+      "detail": "Finish a race with an empty Power Meter; finish without hitting any barriers; spend a total of 99 seconds airborne (wording says total); be first to reach the start line; be last pilot to qualify with a Safe rank; be first in a race to KO another pilot; get 5 KOs in a single race; perform a Double KO (reported hidden since 1.4.0); KO a Rival.",
+      "trackable": "Workshop > Pilot Cards (earned or not).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "EG",
+        "PN (Double KO badge became hidden)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "badges",
+      "name": "Prix, Classic and track badges",
+      "detail": "Win a Mini Prix or Classic Mini Prix; 1st in Grand Prix Knight League, Queen League, King League (separate badges, plus one for all three); 1st with all four machines; top 3 in Grand Prix Ace League, Mirror Knight, Mirror Queen, Mirror King, Mirror Ace; win a Classic race; race all 12 unique Classic tracks; top 5 in a Classic Mini Prix; race on a ??? (secret) track; KO a Gold Bumper; Bumper points 50/200/500 in Team Battle.",
+      "trackable": "Workshop > Pilot Cards.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "EG"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "badges",
+      "name": "Time-limited, RNG and leaderboard badges",
+      "detail": "Frozen races 3 times; Gem Sparks in Frozen Tour and Festival events (1000 for one each); defeat Star Rival (4 badges) and Super Star Rival (4 badges) during limited events; top 999 in Festival, Frozen Tour and Mini World Tour leaderboards; top 100 on the weekly Grand Prix leaderboard; Lucky Rank event rewards (anniversary, Meteor Spark, Lightning Spark).",
+      "trackable": "Workshop; event items in Challenge Highlights while running.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "EG",
+        "PN",
+        "NUK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "backdrops",
+      "name": "Backdrop total and categories",
+      "detail": "110 entries (00-109): 5 default/onboarding; race in 99; 10 Pro Tracks races; 10 Team Battles; top 3 on team 20 times; 10 Mini Prix/Classic Mini Prix; finish all 15 standard courses; Level 3 and 8; take part in each Grand Prix and Mirror Grand Prix league (8); 10 Frozen races; Frozen Tour/Festival Gem Spark rewards; about 63 from Lucky Ranks (including anniversary gift) plus 3 Lightning Spark; 20 from Practice time targets.",
+      "trackable": "Workshop > Pilot Cards.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "EG backdrops.htm",
+        "PN (20 Lucky Rank backdrops added in 1.7.0)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "backdrops",
+      "name": "Practice time-target backdrops (20)",
+      "detail": "Finish in Practice under target: Mute City I 1'54; Big Blue 2'04; Sand Ocean 2'20; Death Wind I 1'50; Silence 1'48; Mute City II 1'50; Port Town I 1'40; Red Canyon I 1'36; White Land I 1'56; White Land II 2'02; Mute City III 1'48; Death Wind II 1'56; Port Town II 2'14; Red Canyon II 2'04; Fire Field 3'04; Mute City IV 1'40; Sand Storm I 1'46; Big Blue II 1'48; Sand Storm II 1'40; Silence II 1'46. These are the closest thing found to staff times. Times and track-name numbering come from one fan page only; verify in game before quoting.",
+      "trackable": "Practice timer and Workshop. Whether the target is shown in Practice itself is unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "EG backdrops.htm"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "borders",
+      "name": "Border total and conditions",
+      "detail": "37 entries: 5 default (incl. one per machine); Level 10-90 in steps of 10 (9); top 25 in Pro Tracks 20 times with each of the 4 machines; defeat all four Rivals in Pro Tracks 20 times; 25 Classic, 25 Mirror, 25 Frozen races; 250+ points in a single Team Battle; match 5 Lucky Ranks at once; Finish a Mini World Tour; rest are anniversary, Frozen Tour, Festival, Meteor/Lightning Spark rewards. Fan page says the Frozen-races border is currently not unlockable.",
+      "trackable": "Workshop > Pilot Cards.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "EG borders.htm"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "emotes",
+      "name": "Emotes",
+      "detail": "28 listed (page text also says 'up to 17', inconsistent): 4 default, 4 anniversary, 9 Lucky Ranks, World Tour participation 3 times, World Tour score above 7,500, Mini World Tour score above 6,000, and lifetime sets: 500 Super Sparks, 99 Jump Plates, 50 laps in Prix races, 500 seconds at MAX SPEED. Sent with R + A/B/X/Y (added 1.4.0).",
+      "trackable": "Workshop > Emotes.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "EG emotes.htm",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine",
+      "name": "Starting machines",
+      "detail": "Four, all available from the start: Blue Falcon, Golden Fox, Wild Goose, Fire Stingray. No unlockable machines in the base roster. Ace League BS machines Blue Thunder, Luna Bomber, Green Amazone, Fire Scorpion appear and have their own decals/colors.",
+      "trackable": "Machine select.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.ginx.tv/en/wp-json/wp/v2/posts/54428",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine-color",
+      "name": "Colors and decals (per machine)",
+      "detail": "Unlocked by playing each specific machine and completing its challenges; progress reported not shared between machines. No complete verified list or count. Ver. 1.6.0 added two decal types and 15 color variations each for the four BS machines.",
+      "trackable": "Workshop > Machines.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.ginx.tv/en/wp-json/wp/v2/posts/54428",
+        "PN",
+        "NUK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine-color",
+      "name": "Black machine color",
+      "detail": "Finish 1st in F-ZERO 99, Pro Tracks, Grand Prix or Mini Prix. Team Battle, Classic and World Tour wins do not count (current rule since 1.6.0).",
+      "trackable": "Workshop > Machines.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine-color",
+      "name": "Gold machine color",
+      "detail": "Reported: finish 1st in a Grand Prix (not Mini Prix), for the machine used.",
+      "trackable": "Workshop > Machines.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "TVT",
+        "ResetEra forum post via search"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "boost-color",
+      "name": "Boost colors",
+      "detail": "33 entries on fan page: default; Levels 5,15,35,45,55,65,85; 999 lifetime Team Skyway points; 25 races or 150 boosts (several); event rewards (1,500 Frozen leaderboard points, 12,500 Gem Sparks Frozen Tour/Festival, Meteor/Lightning Spark). Official notes say NEW boost colors added from 1.5.0 onward come only from limited-time challenges.",
+      "trackable": "Workshop > Machines (preview available since 1.5.0).",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "EG boost.htm",
+        "NUK",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "spin-effect",
+      "name": "Spin Effects",
+      "detail": "About 28 excluding the selection icon: default; Team Battle lifetime spin points 250/999/5000; 16 from weekly limited challenges (Spin Attack 250 times, or defeat 50 Rivals); remainder from Frozen/Festival events and Lucky Ranks Spark events.",
+      "trackable": "Workshop > Machines; active weekly ones in Challenge Highlights.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "EG spin.htm",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "challenge",
+      "name": "Daily bonus and Lucky Ranks",
+      "detail": "Daily bonus for completing modes (raised from 250 to 500 points in 1.5.0). Lucky Ranks: a once-per-day card after 5 races at introduction; since 1.7.0 uses Lucky Tokens (1 per day, hold up to 6, more from level-ups or misses). Outcome is luck-based. Daily login ticket bonus was removed in 1.5.0.",
+      "trackable": "Main Menu. Matching count is not a confirmed stat.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "PN",
+        "NUK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rivals",
+      "name": "Rivals and Star Rivals",
+      "detail": "Each race assigns four Rivals near the player's skill rating, shown on the mini-map. Beating them affects Skill Rank. Star Rivals (Captain Falcon, Samurai Goroh, Dr. Stewart, Pico) appear only in limited-time events; beating your chosen one gives a badge.",
+      "trackable": "In-race; cumulative Rival badges. No Records stat for Rivals confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "MC (search summary)",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret",
+      "name": "Secret Tracks (pre-1.7.0)",
+      "detail": "Fan-wiki names: Mirror City, Mirror Blue, White Wind, Fire City. Appear occasionally in F-ZERO 99 and Mini Prix on a schedule or chance not shown to the player. Some video titles say 'all 5 secret tracks', conflicting with four.",
+      "trackable": "Only the ??? badge and a 'Secret' trophy image; no per-secret-track checklist confirmed (Records lists tracks raced, unverified for secret ones).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://fzero-facts.fandom.com/wiki/F-Zero_99 (search summary)",
+        "PN (feature existence, high)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret",
+      "name": "Three additional Secret Tracks (1.7.0)",
+      "detail": "Existence of three new ones is official. Described as mashups Big Blue/Red Canyon, Sand Ocean/Port Town, Silence/Sand Storm; official names not found. Total number of secret tracks unresolved.",
+      "trackable": "Not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NUK",
+        "PN",
+        "TVT (the combinations, low)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "event",
+      "name": "Recurring limited-time events",
+      "detail": "Frozen Knight League (Dec 2023), Festival Queen League (Jul 2024), one-year anniversary (Oct 2024), Frozen Tour / Frozen World Tour (Dec 2024; Dec 15 2025 to Jan 19 2026), Mini World Tour (from May 2025), Festival World Tour, weekend events (Lucky Weekend, Machine-Shuffle Mini Prix, Team Battle Weekend). Collect Gem Sparks for event-only customization. Some missed items return later (e.g. unclaimed Frozen Knight League rewards, anniversary items via Lucky Ranks).",
+      "trackable": "Challenge Highlights (L) and event leaderboard tabs; remaining time on Main Menu.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "PN",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "currency",
+      "name": "Prix Tickets",
+      "detail": "1 ticket per 500 points in F-ZERO 99 or event races; cap 99. Used to enter Mini Prix / Grand Prix (reported: Classic Mini Prix 1, Grand Prix 3). After all event items are collected, 3 tickets per 2,000 Gem Sparks.",
+      "trackable": "Main Menu ticket count (display location not verified).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "TVT / MC search summaries",
+        "PN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "progression",
+      "name": "Level and Skill Rating",
+      "detail": "Max level 699 since 1.5.5 (was 99, then 399; shown as a star for 100+). Skill rating C- up to S50; S50 Elite (Falcon emblem) with Elite leaderboard for S20+, resetting Feb 1, May 1, Aug 1, Nov 1 (S50 drops to S49).",
+      "trackable": "Main Menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "PN",
+        "NUK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "practice",
+      "name": "Practice mode ghost",
+      "detail": "Shows a ghost of your own last practice; no staff ghosts found. Includes standard, Classic and Mirror tracks.",
+      "trackable": "Timer in Practice.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MC Practice page (search summary)",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC",
+      "detail": "No paid DLC found. Requires Nintendo Switch Online. Added content (Queen, King, Ace League, events) was free updates.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/F-Zero_99"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine",
+      "name": "Blue Falcon / Golden Fox / Wild Goose / Fire Stingray",
+      "detail": "The only four drivable machines. No fifth playable machine found in any patch note through 1.7.2. Other names (Blue Thunder, Luna Bomber, Fire Scorpion, Green Amazone, BS F-Zero designs) are decal or design cosmetics only.",
+      "trackable": "Records > Career shows races and wins per machine (see trackableStats).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "TVT",
+        "MCP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "machine-stats",
+      "name": "Machine strengths (qualitative)",
+      "detail": "Blue Falcon: balanced. Golden Fox: strong recovery and boost efficiency, weak in contact. Wild Goose: highest durability, poor recovery, favours KOs. Fire Stingray: top speed and grip, weak acceleration. Balance patches in 1.3.0, 1.5.0 and 1.6.0 changed values, so do not quote numbers. A fan wiki gives Durability/Recovery/Grip ratings of BF 3.0/3.5/3.0, GF 3.5/5.0/2.0, WG 4.5/2.0/3.5, FS 3.5/2.5/4.5 with no version stated.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "TVT",
+        "fzero.fandom.com search excerpt"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Spin Attack",
+      "detail": "ZL or ZR. Rechargeable spin that hits rivals and bumpers, can KO a low-energy machine. Not present in Classic mode.",
+      "trackable": "Badges at 50 / 200 / 500 total uses indicate the game keeps a count. No visible numeric counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NL",
+        "WP",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Boost and Power Meter (energy)",
+      "detail": "One meter is both health and boost fuel. Boosting and collisions drain it, pit areas refill it, dash plates boost for free. Empty meter means crash out. Since 1.3.0 boost cannot be used continuously without power.",
+      "trackable": "HUD meter. Badges at 99 / 999 / 9999 total boosts.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "NE130",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Super Sparks, Super Boost and Skyway",
+      "detail": "Super Sparks come from collisions, Gold Bumpers, exploding machines and machines landing from the Skyway. A full Super Meter allows Super Boost onto the Skyway, a temporary raised route with no collision penalty that can shortcut the track. 1.6.0 lowered the sparks required. Not present in Classic mode. In Team Battle (since 1.4.0) the team shares one Team Super Meter and a Team Skyway.",
+      "trackable": "Badges at 50 / 200 / 500 Skyway rides. No visible counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "NOA",
+        "NE140",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "KO system",
+      "detail": "KOing a rival refills the Power Meter and extends its maximum, and gives bonus points. KOing a bumper gives a smaller gain. In Mini Prix and Grand Prix the extended maximum lasts to the end of the series. A patch note reportedly reduced the gain for each KO after the first, with a 200% maximum (that detail: low, version not identified).",
+      "trackable": "Career total KOs (low, see trackableStats) and highest KO count per track (medium). Badges: Score 20 / 50 / 99 KOs; Get 5 KOs in a single race; Be the first in a race to KO another pilot; KO a Rival; Perform a Double KO (hidden badge since 1.4.0).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GX",
+        "BADGES",
+        "PN"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode-rule",
+      "name": "Elimination cutoff (safe rank)",
+      "detail": "A minimum rank rises each lap; pilots below it are eliminated. A badge requires being the last pilot to qualify with a Safe rank. Exact cutoff numbers not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WP",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Modes",
+      "detail": "F-ZERO 99 (up to 99 pilots); Classic (20 pilots, SNES rules, no Spin Attack or Skyway, added 1.1.0); Classic Mini Prix; Mini Prix (3 races); Grand Prix (up to 5 races, scheduled, ticket entry) in Knight, Queen, King, Ace and Mirror leagues; Pro Tracks; Team Battle; Practice; Private Lobby (4-digit passcode, 1.2.0); Mini World Tour (7 races, 1.6.0, limited); Frozen World Tour (9 races, 1.5.5, seasonal). Modes rotate on a schedule.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "NUK",
+        "NE170"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode-rule",
+      "name": "Private Lobby exclusion",
+      "detail": "Private Lobby results are not reflected in leaderboard points, records or challenge progress. Star Rivals do not appear there.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "NE140"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Grand Prix points and leaderboard",
+      "detail": "Points per race by finishing position, summed over the series; crashing out ends the run. Points go to a weekly online leaderboard. Entry costs 3 tickets (single older source). Point table not found.",
+      "trackable": "Between-race standings and weekly leaderboard. Badges: win Grand Prix Knight / Queen / King League; top 3 in Ace and each Mirror league; top 100 on the weekly Grand Prix leaderboard.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WP",
+        "GX",
+        "BADGES",
+        "mutecity.org/wiki/Grand_Prix search excerpt"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "World Tour scoring",
+      "detail": "Mini World Tour and Frozen World Tour are score-based: points from lap rank, KOs and Gem Sparks (also defeated rivals and keeping top speed after boosting per one community doc), multiplied by lobby size. Weekly high-score ranking; 999th or better earns a badge.",
+      "trackable": "Weekly ranking; Records > World Tour tab (1.7.0) and Prix categories.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "NE170",
+        "NUK",
+        "PN",
+        "SRCDOC"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rating",
+      "name": "Skill rating",
+      "detail": "C-, C, C+, B-, ... S+, then S1 up to S50 (cap raised from S20 in 1.2.0). Each race assigns four Rivals near your rating; beating them raises it, losing to them lowers it. Leaving on purpose (S2 and above, since 1.3.0) counts as losing to all rivals. No formula published. It can go down. No source states it is per machine.",
+      "trackable": "Bar at the top of the Main Menu shows rating and progress to next step (since 1.5.0); also on the Pilot Card.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "NE130",
+        "NE150",
+        "TVT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rating",
+      "name": "S50 Elite and Elite leaderboard",
+      "detail": "Added 1.7.0. S20+ pilots are globally ranked. Reaching S50 gives S50 Elite status (Falcon emblem) and Elite points against S50 Elite rivals. Resets every three months (1 Feb, 1 May, 1 Aug, 1 Nov): S50 Elite and S49 players are set back to their initial S49 rating and Elite points reset. At least one race is needed after a reset to appear. Classic races do not affect Elite points.",
+      "trackable": "Elite leaderboard.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "NE170"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Pilot level",
+      "detail": "Cap was 99 at launch, 399 in 1.2.0, 699 in 1.5.5. Levels 100+ are shown with star symbols. No 1.6.0-1.7.2 change to the cap was found.",
+      "trackable": "Shown on the Pilot Card / menu. Badges at levels 25, 50, 75, 99.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "PN",
+        "MK",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Tickets",
+      "detail": "Currency for Mini Prix and Grand Prix, earned from points in other modes (about 1 per 500 points). The daily login ticket was removed in 1.5.0 and the daily completion bonus raised from 250 to 500 points.",
+      "trackable": "Badge: Earn a total of 50 Prix tickets.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NE150",
+        "TVT",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Lucky Ranks and Lucky Tokens",
+      "detail": "After entering five races a card can be revealed; rewards depend on matching your finishing ranks or machine against the card. Source of many backdrops and Bounty Chips. Since 1.7.0 each play costs a Lucky Token: one per day, maximum 6 held, extras from level-ups. Purely random rewards.",
+      "trackable": "Lucky Ranks screen (L Stick on Main Menu).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NUK",
+        "NE130",
+        "NE170"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Secret Tracks (shown as ??? tracks)",
+      "detail": "Appear randomly or on a hidden schedule, based on existing courses (e.g. MUTE CITY I, DEATH WIND I). Added 1.2.0; three more in 1.7.0 with higher appearance rate. Total number not confirmed. Not listed as practisable.",
+      "trackable": "Badge: Race on a ??? track.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NUK",
+        "NE130",
+        "NE170",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Star Rivals",
+      "detail": "Captain Falcon, Samurai Goroh, Dr. Stewart and Pico appear occasionally during limited events (first in 1.4.0, returned 1.5.5). Beating one assigned as your Rival earns a badge. Fan list also shows Super Star Rival badges.",
+      "trackable": "Badge collection.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "NE140",
+        "PN",
+        "BADGES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "practice",
+      "name": "Practice Mode",
+      "detail": "Four-lap solo runs on courses you have already raced, with the four machines. Standard, Ace League, Mirror and Classic courses. A ghost can replace the rival: your ghost, set to all machines or only the current machine. One wiki line says 'ghost of your last practice', another 'ghosts of your best times with each machine'. No staff or developer ghost found in any source. Some Pilot Card backdrops require beating a target time in Practice (e.g. Backdrop 12: MUTE CITY I under 01'54\"00; Backdrop 26: Fire Field under 03'04\"00; table covers backdrops 12-26).",
+      "trackable": "Ghosts per machine per track; backdrop unlocks act as time targets. Where practice best times are listed numerically is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MCP",
+        "MCPC",
+        "NE130",
+        "NE150"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Badges",
+      "detail": "A fan list shows 88 entries (numbering has a duplicate and skips; several are duplicated text or event-only). Exact requirement strings include: Finish 25/99/500 F-ZERO 99 races; Rank higher than 50/200/500 unique Rivals; Rack up 20/50/99 top-10 finishes; Reach the highest rank for your machine 20/50/99 times; top 3 teams in Team Battle 20/50/99 times; Spend a total of 99 seconds airborne; Finish a race without hitting any barriers; Be the first pilot to reach the start line; Finish a race with an empty Power Meter; Participate in a race on all 12 unique Classic tracks; Finish in 1st place with all four machines; Finish in 1st place in a Classic race; Finish in the top 5 in a Classic Mini Prix. Three can be placed on a Pilot Card. The game shows unlock conditions in the Workshop.",
+      "trackable": "Badge collection in Workshop > Pilot Cards. No confirmed overall badge completion counter.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "BADGES",
+        "NE130"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Cosmetics (machine colors, decals, boost colors, spin effects, pilot card backdrops and borders, emotes)",
+      "detail": "Unlocked by challenges, Lucky Ranks and events. 1.5.0 added a list screen (Y on MACHINES or PILOT CARDS). Total counts not confirmed.",
+      "trackable": "Workshop lists; Challenge Highlights (L on Main Menu) shows timed, event and near-complete challenges.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "NE130",
+        "NE150",
+        "PN"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Limited-time events",
+      "detail": "Frozen Knight League (20 Dec 2023 - 17 Jan 2024); Festival Queen League (Jul 2024) and weekend events; 1st Anniversary (Oct 2024, 12 rewards, later obtainable from regular Lucky Ranks); Frozen Tour (Dec 2024 - 19 Jan 2025); Mini World Tour (first 5 May 2025, recurring not confirmed); Frozen Tour (15 Dec 2025 - 19 Jan 2026). Some items only obtainable while an event is live; some events have returned with unclaimed rewards available again.",
+      "trackable": "Press L on the Main Menu for event rewards and time left; event ranking tab for Gem Sparks.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "NOA",
+        "NE140",
+        "NE150",
+        "NE170",
+        "PN"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "access",
+      "name": "Online and subscription requirement",
+      "detail": "Nintendo Switch Online exclusive online game. All progress depends on live servers and the live event and mode schedule.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "WP"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Career totals: playtime, races per machine, wins per machine",
+      "where": "Workshop > Records (Career section)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-track: races, 1st places, best rank, best total time, best lap, most KOs",
+      "where": "Workshop > Records (Tracks). Private Lobby results excluded.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Prix results, including rank by machine, Ace League and Mini World Tour",
+      "where": "Workshop > Records > Prix",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "World Tour records",
+      "where": "World Tour tab in Workshop > Records (added 1.7.0)",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Badges and challenge progress (e.g. Team Battle top-three finishes at 20/50/99)",
+      "where": "Pilot Card customization in the Workshop. Challenge Highlights screen (L Button on main menu) shows limited-time and near-complete challenges.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Unlocked machines cosmetics and Pilot Card items",
+      "where": "Workshop. List screen via Y on MACHINES or PILOT CARDS (added 1.5.0). Whether it shows locked items or an X/Y total is unconfirmed.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Player level (cap 699 since 1.5.5) and skill rating (to S50 / S50 Elite)",
+      "where": "Pilot Card and main menu (exact screen not verified)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Weekly leaderboard points and Elite leaderboard",
+      "where": "Main Menu, switchable between weekly and Elite",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Tickets held and Lucky Tokens held",
+      "where": "Main menu (exact placement not verified)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Track completion or secret track collection counter",
+      "where": "Not found. Assume none until checked. Per-track Records list only tracks you have raced.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-item unlock condition and progress (cosmetics)",
+      "where": "Workshop; R Button on Main Menu per Ver. 1.1.5 notes (button mapping may have changed since)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Limited-time, event and near-complete challenges",
+      "where": "Challenge Highlights (L Button on Main Menu)",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Career: total playtime, races per machine, wins per machine, per mode (99, Grand Prix, Team Battle, Pro Tracks)",
+      "where": "Workshop > Records (Career)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Per track: races, 1st places, highest rank, best total and lap time, most KOs",
+      "where": "Workshop > Records (Tracks); wiki description about three years old",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Prix records including rank by machine; World Tour tab (1.7.0)",
+      "where": "Workshop > Records",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Level and Skill Rating",
+      "where": "Main Menu",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Event / World Tour / Elite leaderboard rank",
+      "where": "Leaderboard tabs",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Total playtime (career). 1.5.1 fixed it sticking at 59:59 at 100 hours.",
+      "where": "Workshop > Records > Career",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Races run per machine and wins per machine",
+      "where": "Workshop > Records > Career",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-mode career stats for F-ZERO 99, Grand Prix, Team Battle and Pro Tracks (exact field names unknown)",
+      "where": "Workshop > Records > Career",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Total KOs (a Cyberscore 'Career > Total KOs' chart was reported by a search excerpt; page fetch was unreadable)",
+      "where": "Workshop > Records > Career",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Highest rank by machine (same Cyberscore excerpt)",
+      "where": "Workshop > Records > Career",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Per track: races, 1st places, best rank, fastest total time, fastest lap, most KOs",
+      "where": "Workshop > Records > Tracks (only tracks you have raced). Whether Practice runs feed these is unknown.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-Prix records, including Rank by Machine",
+      "where": "Workshop > Records > Prix (Mini/Grand Prix, plus Frozen World Tour and Mini World Tour categories)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "World Tour records",
+      "where": "Workshop > Records > World Tour tab (added 1.7.0)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Skill rating and progress to next step",
+      "where": "Main Menu top bar; Pilot Card",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Pilot level",
+      "where": "Menu / Pilot Card",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Win count",
+      "where": "Shown with the Pilot Card before a race (1.5.6 fixed it showing too few; hidden above other players' machines for players with no wins)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Weekly Grand Prix points leaderboard; event rankings; Elite leaderboard",
+      "where": "Leaderboard screens",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Challenge progress toward unlockables",
+      "where": "Challenge Highlights (L on Main Menu) and Workshop",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Current version 1.7.2 (Aug 2026): generic fixes only. 1.7.1 (Apr 2026): World Tour badge, Elite reset display and S50 Elite bonus fixes.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Feature timeline: 1.1.0 Classic and Lucky Ranks (Nov 2023); 1.2.0 Private Lobby and Secret Tracks (Jan 2024); 1.3.0 Mirror, Steer Assist, Classic Mini Prix (Mar 2024); 1.4.0 5-team Team Battle, Festival, Star Rivals (Jul 2024); 1.5.0 Ace League (Oct 2024); 1.6.0 Mirror/Classic Ace, Mini World Tour (Apr 2025); 1.7.0 Elite, 3 secret tracks, Music Player (Dec 2025).",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Datamine reports from 2023 mentioned unreleased Arcade and Survivor offline modes. No evidence they were ever released. Do not treat them as content.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Anything tied to limited-time events is missable and depends on Nintendo scheduling reruns. All online content becomes unobtainable if service ends.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch only (Nintendo Switch Online). Latest version found: 1.7.2 (12/13 Aug 2026), bug fixes only per official NUK page. One search summary claimed 1.7.2 added boost colors and spin effects; the fetched pages do not support that.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Online-only live service: cosmetics tied to events, leaderboards, Lucky Ranks or weekly challenges may be unavailable at any given time. Avoid requiring them.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Unlock rules have changed across patches (black color in 1.6.0, Team badges in 1.4.0, Lucky Rank tokens in 1.7.0).",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "No end-of-service announcement found in searches.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "1.0.0 released 14 Sep 2023 (15 launch-era courses arrived in stages: Queen League 29 Sep, King League 18 Oct 2023).",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "1.0.2 (12 Oct 2023): leaderboard and weekly ranking fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.1.0 (28/29 Nov 2023): Classic mode, Lucky Ranks, backdrops, training skip.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.1.5 (19 Dec 2023): Frozen Knight League, badge fix.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.0 (24/25 Jan 2024): Private Lobbies, Secret Tracks, level cap 99 to 399, skill cap S20 to S50.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.1 (7 Feb 2024): Skyway landing fix.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.3.0 (27/28 Mar 2024): Mirror tracks, Steer Assist, Classic/Mirror in Practice, Classic Mini Prix, quit penalty, Challenge Highlights, balance.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.4.0 (3 Jul 2024): Festival Queen League, Star Rivals, emotes, five-team Team Battle, three weekend events. 1.4.1 (11 Jul 2024): fix.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.5.0 (1 Oct 2024): Ace League (MUTE CITY IV, SAND STORM I, BIG BLUE II, SAND STORM II, SILENCE II), anniversary event, rating bar, balance.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.5.1 (15 Oct 2024): records fixes (Ace League Rank by Machine reset for some saves). 1.5.5 (18 Dec 2024): Frozen Tour, Frozen World Tour, level cap 699. 1.5.6 (4 Feb 2025): exploit and display fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.6.0 (22 Apr 2025): Ace League Mirror and Classic tracks, Mini World Tour, balance (Skyway needs fewer sparks; Blue Falcon and Golden Fox buffs).",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.7.0 (8/9 Dec 2025): Elite, Lucky Tokens, three Secret Tracks, music player, World Tour records tab, Frozen Tour 2025-26, rating rebalance.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.7.1 (7 Apr 2026): World Tour badge, Elite reset and S50 Elite bonus fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.7.2 (12/13 Aug 2026): unspecified bug fixes. Latest version found.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Switch only; no platform differences to report.",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No official statement either way about service end. Nintendo news was not checked directly.",
+      "scout": "a"
+    },
+    {
+      "gap": "Current (late 2026) rotation schedule, and how often Grand Prix, Ace League, Mirror GP, Classic, World Tour and events occur.",
+      "scout": "a"
+    },
+    {
+      "gap": "Ticket costs for 1.7.x, ticket earn rate, ticket cap, and costs for Classic Mini Prix, Mini World Tour and special events.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact per-lap and per-race elimination cutoffs for F-ZERO 99, Mini Prix and Grand Prix.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact in-game labels of Classic and Mirror leagues.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether any credits or ending screen exists.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Practice or anything else launches with no internet connection (only community evidence).",
+      "scout": "a"
+    },
+    {
+      "gap": "Total number of secret tracks (5 is inferred) and whether the game records them anywhere.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether any screen shows X/Y totals for badges, cosmetics or tracks.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether a 2026-27 Frozen Tour is running now.",
+      "scout": "a"
+    },
+    {
+      "gap": "F-Zero Wiki (mutecity.org), Fandom, Nintendo Life, Giant Bomb and StrategyWiki pages refused fetches, so facts credited to them come from search excerpts only.",
+      "scout": "a"
+    },
+    {
+      "gap": "Security note: fetching tcrf.net/F-Zero_99 returned text aimed at AI agents (money transfer, file writing, etc.). It was ignored and no data from it was used. Downstream agents should not fetch that page.",
+      "scout": "a"
+    },
+    {
+      "gap": "No official or complete list of challenges or a game-wide total; the badge/backdrop/border/boost/spin/emote counts come from a single fan asset page and may be outdated.",
+      "scout": "b"
+    },
+    {
+      "gap": "No owned/total or completion percentage counter found for any cosmetic category. Do not assume one.",
+      "scout": "b"
+    },
+    {
+      "gap": "Full machine color and decal list per machine, with conditions and counts, not found (mutecity Workshop page returned 403).",
+      "scout": "b"
+    },
+    {
+      "gap": "White and other color conditions unconfirmed (a forum claim of 9,999 prix points for white is unverified). Gold is low confidence.",
+      "scout": "b"
+    },
+    {
+      "gap": "'Boost parts' / machine parts: no source found that F-Zero 99 has any parts system. Acceleration/top-speed tuning before a race also unconfirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "No 'Daily Challenge' or 'Weekly Challenge' system confirmed as a current permanent feature; weekly limited challenges existed for spin effects, and a 2024 forum thread says they had stopped. Current rotation unknown.",
+      "scout": "b"
+    },
+    {
+      "gap": "No staff ghosts found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Secret Track total and official names unresolved; unclear whether Records lists secret tracks or how often they appear.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether Records shows total KOs, Spin Attacks, crash-outs or Rivals beaten is unconfirmed; those counts may only be visible as badge progress.",
+      "scout": "b"
+    },
+    {
+      "gap": "Unknown whether a Frozen Tour or other event is running in December 2026; no 2026 event schedule found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether Practice time-target backdrops are still obtainable and the accuracy of the target times.",
+      "scout": "b"
+    },
+    {
+      "gap": "In-game item names for badges, backdrops and borders not found; most have no visible name in sources.",
+      "scout": "b"
+    },
+    {
+      "gap": "No direct read of the F-Zero wiki (mutecity 403, fandom 402); Records, Practice and Pilot Card details come from search-engine excerpts. No in-game screenshot of the Records screens was seen.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact field names in Records > Career are unconfirmed, including whether total KOs, total wins, top-3 or top-10 counts, Skyway rides, boosts or spin attacks are shown as numbers.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether badge or challenge progress shows a numeric counter (e.g. 37/99) is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total number of badges, backdrops, borders, emotes, decals and colors is unconfirmed, as is any completion counter for them.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Practice Mode saves and displays numeric best times, and whether Practice runs update Records > Tracks, is unconfirmed. Sources disagree on ghost being last run or best run.",
+      "scout": "c"
+    },
+    {
+      "gap": "No staff ghost found; absence is not proven.",
+      "scout": "c"
+    },
+    {
+      "gap": "Grand Prix points per position, elimination cutoffs per lap, current Mini Prix and Grand Prix ticket costs: not found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact machine stat values for the current version: not found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Skill rating: whether single across machines and whether best/peak rating is stored: not found. No source confirmed rating formula.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total Secret Track count after 1.7.0 not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "The badge 'Participate in a race on all 12 unique Classic tracks' conflicts with 15+5 Classic courses; meaning of 12 unverified (fan list).",
+      "scout": "c"
+    },
+    {
+      "gap": "Nothing found on events running between Feb 2026 and 28 Dec 2026, on whether a Frozen Tour 2026-27 is currently live, or on any announced end of service.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Mini World Tour still recurs, and whether pre-1.7.0 event-exclusive badges can still be earned, is unknown.",
+      "scout": "c"
+    }
+  ]
+}
