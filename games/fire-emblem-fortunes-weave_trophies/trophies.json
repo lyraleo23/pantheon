@@ -11,7 +11,7 @@
     "releaseYear": 2026,
     "estimatedDifficulty": 4,
     "estimatedHours": "60-90h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch 2, with no system achievements. It has its own list of milestones, Notable Deeds, seen at a Pale Raven's Perch in Dagsion or at the Shrine of Causality, which is used here only as proof. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built on the base game, version 1.2.0, and on facts the research confirmed. The game is recent, and many guides are still incomplete: for this reason the list avoids totals, and it uses only the first steps of the deeds. The base list needs one path of Part I, one war of Part II and Part III. The other paths add dozens of hours, so they are in a separate optional block. This block is not DLC: the project uses the same format for long and repetitive goals, by decision of its owner. The Expansion Pass is paid and still incomplete, with its last wave planned for 2027, so it has no trophy yet. There is no trophy for Hard or Classic, because the difficulty can be lowered at any time and no record of it was found. Nothing is flagged as missable: paralogues and recruits have deadlines, but you can replay any chapter. To check in game: the exact words of the deeds, whether the list shows progress, and how the game marks a completed war of Part II.",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch 2, with no system achievements. It has its own list of milestones, Notable Deeds, seen at a Pale Raven's Perch in Dagsion or at the Shrine of Causality, which is used here only as proof. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built on the base game, version 1.2.0, and on facts the research confirmed. The game is recent, and many guides are still incomplete: for this reason the list avoids totals, and it uses only the lower steps of the deeds. The base list needs one path of Part I, one war of Part II and Part III. The other paths add dozens of hours, so they are in a separate optional block. This block is not DLC: the project uses the same format for long and repetitive goals, by decision of its owner. The subquest \"Rescue Centurio\" has no trophy, because some guides say that it needs the path of Cai. The Expansion Pass is paid and still incomplete, with its last wave planned for 2027, so it has no trophy yet. There is no trophy for Hard or Classic, because the difficulty can be lowered at any time and no record of it was found. Nothing is flagged as missable: paralogues and recruits have deadlines, but you can replay chapters after you finish a path of Part I. This list is a draft: the last audit still asked for changes after two revision rounds. Its last findings, about the end of Part II and the replay of chapters, were fixed afterwards, but nobody audited this version. To check in game: the exact words of the deeds, whether the list shows progress, and how the game marks a completed war of Part II.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -65,6 +65,17 @@
     },
     {
       "id": "FEFW-005",
+      "name": "Dungeon Veteran",
+      "description": "Win 20 Clashes.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The Notable Deeds list shows the deed \"Won 20 clashes\" as achieved.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "FEFW-006",
       "name": "Turn Back the Thread",
       "description": "Rewind a battle with Fortuna's Blessing.",
       "tier": "bronze",
@@ -76,7 +87,7 @@
       "notes": "On Normal it is free. On Hard it costs Divine Sand."
     },
     {
-      "id": "FEFW-006",
+      "id": "FEFW-007",
       "name": "Sharper Than Before",
       "description": "Refine a weapon at a blacksmith.",
       "tier": "bronze",
@@ -87,7 +98,7 @@
       "origin": "original"
     },
     {
-      "id": "FEFW-007",
+      "id": "FEFW-008",
       "name": "Vein Hunter",
       "description": "Obtain 50 pieces of ore.",
       "tier": "bronze",
@@ -99,7 +110,7 @@
       "notes": "Most of it comes from the deposits in dungeons."
     },
     {
-      "id": "FEFW-008",
+      "id": "FEFW-009",
       "name": "Noticed by the Gods",
       "description": "Reach Bless Level 2 with a god.",
       "tier": "bronze",
@@ -111,7 +122,7 @@
       "notes": "Do service at a temple in Temple Row."
     },
     {
-      "id": "FEFW-009",
+      "id": "FEFW-010",
       "name": "Licensed Fighter",
       "description": "Pass a certification exam for a Specialty class.",
       "tier": "bronze",
@@ -122,7 +133,7 @@
       "origin": "original"
     },
     {
-      "id": "FEFW-010",
+      "id": "FEFW-011",
       "name": "Getting to Know You",
       "description": "Watch 5 C-support conversations.",
       "tier": "bronze",
@@ -133,7 +144,18 @@
       "origin": "original"
     },
     {
-      "id": "FEFW-011",
+      "id": "FEFW-012",
+      "name": "A Favor for Dagsion",
+      "description": "Complete a subquest.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The game shows that the subquest is complete and gives its reward.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "FEFW-013",
       "name": "One More at the Table",
       "description": "Recruit an ally who does not join automatically.",
       "tier": "bronze",
@@ -145,7 +167,7 @@
       "notes": "In Part I, give gifts, raise the Support Level with your lord and meet the condition of the character."
     },
     {
-      "id": "FEFW-012",
+      "id": "FEFW-014",
       "name": "Gift from Tomorrow",
       "description": "Buy a Boon of Salvation.",
       "tier": "bronze",
@@ -157,7 +179,19 @@
       "notes": "Boons cost Karma Shards, which come from Notable Deeds."
     },
     {
-      "id": "FEFW-013",
+      "id": "FEFW-015",
+      "name": "Where It All Began",
+      "description": "Replay the Prologue after you finish the game and see its two extra scenes.",
+      "tier": "bronze",
+      "type": "postgame",
+      "verification": "The two scenes play, and the Memories of the Shrine of Causality have them.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Use the Clear Save that the game makes after the credits."
+    },
+    {
+      "id": "FEFW-016",
       "name": "The End of One Path",
       "description": "Complete the path of any lord in Part I.",
       "tier": "silver",
@@ -169,7 +203,7 @@
       "notes": "Any of the four counts: Cai, Dietrich, Theodora or Leda."
     },
     {
-      "id": "FEFW-014",
+      "id": "FEFW-017",
       "name": "Someone Else's Story",
       "description": "Complete a paralogue.",
       "tier": "silver",
@@ -178,10 +212,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each paralogue of Part I is open only between certain dates. If you miss one, you can replay the chapter."
+      "notes": "Each paralogue of Part I is open only between certain dates. If you miss one, you can replay chapters after you finish a path of Part I."
     },
     {
-      "id": "FEFW-015",
+      "id": "FEFW-018",
       "name": "Words from the Heart",
       "description": "Watch 5 A-support conversations.",
       "tier": "silver",
@@ -192,18 +226,7 @@
       "origin": "original"
     },
     {
-      "id": "FEFW-016",
-      "name": "Thrice Excellent",
-      "description": "Reach Skill Level A 3 times.",
-      "tier": "silver",
-      "type": "mechanic",
-      "verification": "The Notable Deeds list shows the deed \"Reached Skill Lv A 3 times\" as achieved.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "FEFW-017",
+      "id": "FEFW-019",
       "name": "Favored by a God",
       "description": "Maximize a blessing.",
       "tier": "silver",
@@ -214,7 +237,7 @@
       "origin": "original"
     },
     {
-      "id": "FEFW-018",
+      "id": "FEFW-020",
       "name": "Among the Masters",
       "description": "Change a unit to a Master class.",
       "tier": "silver",
@@ -226,18 +249,30 @@
       "notes": "The exam needs a license for Master classes. Level 45 is recommended."
     },
     {
-      "id": "FEFW-019",
+      "id": "FEFW-021",
       "name": "The War Is Over",
-      "description": "Complete Part II with any lord.",
+      "description": "Finish the war of any lord in Part II.",
       "tier": "silver",
       "type": "story",
-      "verification": "The Door of Destiny opens at the back of the Obelisk Chamber.",
+      "verification": "The last chapter of the war, \"The Underworld Incarnate\", is complete, with the escape that follows the boss.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Play the war yourself: a skipped war does not count. Players report that the save file sparkles for each lord whose war you finished."
+    },
+    {
+      "id": "FEFW-022",
+      "name": "The Inheritors",
+      "description": "Clear the Third Section of Part III.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The Fourth Section of Part III begins.",
       "missable": false,
       "secret": true,
       "origin": "original"
     },
     {
-      "id": "FEFW-020",
+      "id": "FEFW-023",
       "name": "Keys of the Diadem",
       "description": "Open the five sealed chambers in the Temple of the Diadem.",
       "tier": "silver",
@@ -249,18 +284,19 @@
       "notes": "The five keys are in chests in Part III: Heretics' Cave, Cougar Woodlands, Giant's-Print Fort, Sand-Shadow Fort and Enno Isle."
     },
     {
-      "id": "FEFW-021",
+      "id": "FEFW-024",
       "name": "Beyond Mortal Skill",
-      "description": "Maximize a skill 3 times.",
+      "description": "Reach Skill Level S 3 times.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The Notable Deeds list shows the deed \"Maximized a skill 3 times\" as achieved.",
+      "verification": "The Notable Deeds list shows the deed \"Reached Skill Lv S 3 times\" as achieved.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Boons of Salvation can raise the skill experience you get."
     },
     {
-      "id": "FEFW-022",
+      "id": "FEFW-025",
       "name": "Robes of the Divine",
       "description": "Change a unit to a Divine class.",
       "tier": "gold",
@@ -272,7 +308,7 @@
       "notes": "Divine classes open late in Part III, in the Temple of the Diadem."
     },
     {
-      "id": "FEFW-023",
+      "id": "FEFW-026",
       "name": "Malice's End",
       "description": "Finish Part III.",
       "tier": "gold",
@@ -283,7 +319,7 @@
       "origin": "original"
     },
     {
-      "id": "FEFW-024",
+      "id": "FEFW-027",
       "name": "Weaver of Fate",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -299,7 +335,7 @@
       "name": "The Other Paths (optional)",
       "trophies": [
         {
-          "id": "FEFW-025",
+          "id": "FEFW-028",
           "name": "A Second Thread",
           "description": "Complete the paths of two lords in Part I.",
           "tier": "silver",
@@ -311,18 +347,7 @@
           "notes": "You can play another path from the Obelisk Chamber."
         },
         {
-          "id": "FEFW-026",
-          "name": "Where It All Began",
-          "description": "Replay the Prologue after you finish the game and see its two extra scenes.",
-          "tier": "bronze",
-          "type": "postgame",
-          "verification": "The two new scenes play.",
-          "missable": false,
-          "secret": true,
-          "origin": "original"
-        },
-        {
-          "id": "FEFW-027",
+          "id": "FEFW-029",
           "name": "Four Lords, One Fate",
           "description": "Complete the paths of Cai, Dietrich, Theodora and Leda in Part I.",
           "tier": "gold",
