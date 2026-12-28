@@ -11,7 +11,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 7,
     "estimatedHours": "25-40h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, which has no achievement system. The game has its own Achievements menu with 48 entries, shared by all save files. As with the Challenges board of Super Smash Bros. Ultimate, it is treated as part of the game and not as a platform list, so it does not close the entry gate or call for Port Mode. This list picks a selection of its goals and uses the menu to confirm them, next to trophies for the story, bosses and side content that are our own. Achievements already unlocked in that menu count. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Left out: the daily challenge (online), the time and step limits (Rule 12) and the most extreme restrictions. Paid content sits in two separate blocks, Character Pack and Symphony of the Mask, outside the Platinum. Everything in the base list comes with the game or its free updates, so play on the latest version. The five campaign clears are different campaigns or rules. Choosing Permadeath and Double-Time on the same new save file may cover both at once, but that is not confirmed. Not quoted because sources conflict or are thin: the number of Pieces of Heart, the points needed at the shooting gallery and the weapon locations. To check in game: the names and conditions of the achievements come from one community wiki, and it is unknown whether turning on Fixed-Beat Mode during a run blocks any of them. Nothing is known to be missable, because a new save file can always be started and the achievements are shared.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, which has no achievement system. The game has its own Achievements menu with 48 entries, shared by all save files. As with the Challenges board of Super Smash Bros. Ultimate, it is treated as part of the game and not as a platform list, so it does not close the entry gate or call for Port Mode. This list picks a selection of its goals and uses the menu to confirm them, next to trophies for the story, bosses and side content that are our own. Achievements already unlocked in that menu count. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Left out: the daily challenge (online), the time and step limits (Rule 12) and the most extreme restrictions. Paid content sits in two separate blocks, Character Pack and Symphony of the Mask, outside the Platinum. Everything in the base list comes with the game or its free updates, so play on the latest version. The four campaign clears are different campaigns or rules; Double-Time was left out so the list does not ask for one more run of the same story. Not quoted because sources conflict or are thin: the number of Pieces of Heart, the points needed at the shooting gallery and the weapon locations. To check in game: the names and conditions of the achievements come from one community wiki, and it is unknown whether turning on Fixed-Beat Mode during a run blocks any of them. The 8 unique weapons are the only trophy marked as missable. It is not confirmed that a save file can be continued after Ganon, so finish the other collection trophies before the final fight; if something is left, a new save file can always be started.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -158,7 +158,7 @@
       "description": "Defeat Octavo in Hyrule Castle.",
       "tier": "silver",
       "type": "boss",
-      "verification": "The fight ends and the way to the Future World opens behind the throne.",
+      "verification": "The fight ends with Octavo defeated, and the story moves on.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -227,10 +227,10 @@
       "tier": "silver",
       "type": "collection",
       "verification": "The in-game achievement \"Eight Sharps\" is unlocked in the Achievements menu.",
-      "missable": false,
+      "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Stay on the same save file until you have the eight."
+      "notes": "Do this in Story Mode and switch heroes, because some of the weapons belong to one hero. Collect the weapons of Hyrule Castle before you beat Octavo, and those of the last area before the final boss: it is not confirmed that you can go back. If you miss one, start a new save file."
     },
     {
       "id": "COH-020",
@@ -258,18 +258,6 @@
     },
     {
       "id": "COH-022",
-      "name": "Twice the Tempo",
-      "description": "Complete the game in Double-Time Mode.",
-      "tier": "gold",
-      "type": "challenge",
-      "verification": "The in-game achievement \"Prestissimo\" is unlocked in the Achievements menu.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Choose the mode when you create the save file."
-    },
-    {
-      "id": "COH-023",
       "name": "One Take Only",
       "description": "Complete the game in Permadeath Mode.",
       "tier": "gold",
@@ -281,7 +269,7 @@
       "notes": "Choose the mode when you create the save file. A game over ends the run and you start again with a new file."
     },
     {
-      "id": "COH-024",
+      "id": "COH-023",
       "name": "Standing Ovation",
       "description": "Earn every other trophy.",
       "tier": "platinum",
