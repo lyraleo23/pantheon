@@ -2204,7 +2204,7 @@
 | Destroy All Humans! | true | true | false | média | false | 203,95 |
 | Destroy All Humans! 2: Reprobed | false | true | false | média | false | 229,90 |
 | Detective Instinct: Farewell, My Beloved | true | false | false | média | false | 59,99 |
-| Detective Pikachu Returns | true | false | false | alta | true | 279,90 |
+| Detective Pikachu Returns | true | false | true | alta | true | 279,90 |
 | Detention | true | false | false | média | false | 41,99 |
 | Devil May Cry | true | false | false | alta | false | 82,50 |
 | Devil May Cry 2 | true | false | false | alta | false | 82,50 |
