@@ -1,0 +1,284 @@
+{
+  "beat": "side content",
+  "game": "ARMS",
+  "platform": "Nintendo Switch",
+  "accessNotes": "armswiki.org, Nintendo Life, fandom and GameFAQs refused direct fetches. Facts attributed to armswiki/fandom/Nintendo Life below (unless another page is named) come from web-search result summaries of those pages, not from reading the pages. Treat exact wording and numbers from them with that in mind. 'sources: [inference]' or '[recollection]' marks claims that no source states.",
+  "findings": [
+    {
+      "category": "badges-system",
+      "name": "Badges (collection screen 'Badge Stash')",
+      "detail": "Added in Ver. 3.2.0 (October 2017) as rewards for meeting conditions. The player can wear a badge, shown to opponents. Ver. 4.0.0 added an end-of-match 'You got a badge!' notice. 4.1.0 added fighter/ARM combination and stage gimmick badges; 5.0.0 added Dr. Coyle badges; 5.1.0 added fighter-pair and repeated-ARM-use badges.",
+      "trackable": "armswiki describes 'Badge Stash' as the screen listing collected badges. Whether it shows a count such as X/360, or locked badges with their conditions, is NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.perfectly-nintendo.com/arms-software-updates/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/42038", "https://armswiki.org/wiki/Badge_Stash"]
+    },
+    {
+      "category": "badges-total",
+      "name": "360 badges (196 fixed-design + 164 random-design)",
+      "detail": "Gold badges = fixed design, mostly major milestones. Silver badges = random design per player, mostly minor tasks. One final badge is awarded for owning the other 359. Conflicting figures: another wiki snapshot gave 177 fixed (193 after further Party Crashes) + 164 random; Infendo (2017/18) listed only 123 (48 fixed + 75 random). Silver badges are a pool: once all random designs are owned, further silver conditions award nothing, so the number of silver CONDITIONS can exceed 164.",
+      "trackable": "In-game total counter not confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Achievements", "https://infendo.com/get-every-badge-arms/"]
+    },
+    {
+      "category": "badges-obtainability",
+      "name": "Fixed-design Party Crash badges are no longer obtainable; full badge completion is very likely impossible on a new save",
+      "detail": "Fixed-design Party Crash badges (reach level 5 / 10 with a specific featured fighter in a specific event) are marked 'no longer obtainable'. Their only fallback is random badges from Party Crash levels 15-30 in 'future Party Crashes', and none are planned (final event June 2019). Inference: the 'own all 359 other badges' badge is therefore unreachable for anyone who did not play the events. No source says this about the final badge explicitly. Do not build a trophy on total badge completion or a high percentage.",
+      "trackable": "n/a",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Achievements", "https://www.nintendolife.com/news/2019/06/the_queen_of_ramen_min_min_takes_out_the_final_party_crash_bash_event_in_arms", "[inference for the completion badge]"]
+    },
+    {
+      "category": "badges-offline-fixed",
+      "name": "Grand Prix badges",
+      "detail": "Play Grand Prix first time (random per Infendo); win a Grand Prix; win at level 4 or higher; win at level 7; win at level 7 with every fighter (also marks the Stats page); clear level 7 with a perfect score (wiki only).",
+      "trackable": "Stats page badge for Grand Prix level 7 with all fighters.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://infendo.com/get-every-badge-arms/", "https://blog.rebosoku.com/archives/arms_badge.html", "https://armswiki.org/wiki/Grand_Prix", "https://armswiki.org/wiki/Stats"]
+    },
+    {
+      "category": "badges-offline",
+      "name": "ARM Getter badges",
+      "detail": "Play first time; score 5,000+ (and 10,000); beat the developer score (dev score 30,780); own 10 / 50 / 100 / 500 ARMS.",
+      "trackable": "ARMS-owned count is checked internally; no visible counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://blog.rebosoku.com/archives/arms_badge.html", "https://infendo.com/get-every-badge-arms/", "https://dswiipspwikips3.jp/arms/cheats-data/get-arms.html"]
+    },
+    {
+      "category": "badges-offline",
+      "name": "1-on-100 badges",
+      "detail": "Clear 1-on-100 (first clear); clear it with every fighter; clear it in under 3:24.16 (developer time).",
+      "trackable": "Clear time is recorded (see 1-on-100 entry); per-fighter clear checklist not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/1-on-100", "https://armswiki.org/wiki/Help", "https://blog.rebosoku.com/archives/arms_badge.html"]
+    },
+    {
+      "category": "badges-offline",
+      "name": "V-Ball / Hoops / Skillshot badges",
+      "detail": "Play each for the first time (Ver. 3.2.0+). V-Ball: win without the opponent scoring; score with a super spike. Hoops: win with a buzzer-beater; shut out an opponent ('skunk'). Skillshot: 500 points in one shot; win a match with 3,000+ points.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/V-Ball", "https://armswiki.org/wiki/Skillshot", "https://armswiki.org/wiki/Achievements", "https://infendo.com/get-every-badge-arms/"]
+    },
+    {
+      "category": "badges-offline",
+      "name": "Fighter and matchup badges",
+      "detail": "Per fighter: play as them 50 and 500 rounds/times; defeat that fighter 100 and 250 times. Fighter-pair badges: e.g. 10+ one-on-one rounds of Helix vs. Dr. Coyle. Fighter+ARM combination badges and stage gimmick badges also exist (4.1.0), exact list not obtained. Whether CPU matches count is unconfirmed. 'Rounds' vs 'times' wording differs between pages.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Byte_&_Barq", "https://armswiki.org/wiki/Ninjara", "https://infendo.com/get-every-badge-arms/", "https://armswiki.org/wiki/Version_5.1.0"]
+    },
+    {
+      "category": "badges-offline",
+      "name": "Cumulative and in-match badges",
+      "detail": "Throw 1,000 / 2,500 / 5,000 / 10,000 punches; play 50-700 rounds in steps of 50; earn 1,000 / 2,000 / 3,000 / 5,000 / 10,000 / 20,000 coins (cumulative); own 30 / 50 / 100 badges; finish one training session / all training; win a perfect round, two perfect rounds in a row; recover 300 HP in one round; knock out Barq 5+ times in one round; KO with a Rush; double KO; defeat Hedlok in under 30 seconds; win a round with every ARM; defeat Springtron; win with Dragon + Ice Dragon, Phoenix + Thunderbird, or Guardian + Clapback; play with thumbs-up grip / single Joy-Con / dual-stick grip (once, then 500 rounds each).",
+      "trackable": "No progress counters confirmed for punches or per-grip rounds.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://infendo.com/get-every-badge-arms/", "https://blog.rebosoku.com/archives/arms_badge.html"]
+    },
+    {
+      "category": "badges-offline",
+      "name": "ARMS Test badges",
+      "detail": "First win, 5 and 10 consecutive wins (Japanese list); Infendo lists streaks of 5, 10 and 20. Conflict on the top tier.",
+      "trackable": "No streak record confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://blog.rebosoku.com/archives/arms_badge.html", "https://infendo.com/get-every-badge-arms/"]
+    },
+    {
+      "category": "badges-gallery",
+      "name": "Gallery badges",
+      "detail": "Unlock 70 pieces of art; obtain all art pieces.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Achievements"]
+    },
+    {
+      "category": "badges-online",
+      "name": "Online badges (Ranked Match / Party Match)",
+      "detail": "Ranked: first play; reach Rank 6, 11, 16; win 3 / 5 / 7 / 10 ranked matches in a row; lose two ranked matches in a row. Party Match: first play; win with 25% / 50% / 75% handicap; win 50 or 100 coins in one lobby. Still obtainable in principle, but require online play (Nintendo Switch Online subscription) and a population of opponents.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://infendo.com/get-every-badge-arms/", "https://blog.rebosoku.com/archives/arms_badge.html", "[recollection for the subscription requirement]"]
+    },
+    {
+      "category": "badges-online",
+      "name": "Warm-Up minigame badges",
+      "detail": "Defeat 100 / 500 / 1,000 / 2,500 enemies cumulative; defeat 1 and 5 rare targets. The Warm-Up minigame is played on Sparring Ring while waiting for a match. That it is reachable only through online/matchmaking is my recollection, NOT verified; it decides whether these are online-gated.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://blog.rebosoku.com/archives/arms_badge.html", "https://infendo.com/get-every-badge-arms/", "[recollection for online gating]"]
+    },
+    {
+      "category": "arm-getter",
+      "name": "ARM Getter: three courses",
+      "detail": "30 coins = 25 seconds; 100 coins = 50 seconds; 200 coins = 90 seconds. Clock targets add +5s (+10s on the 200 course). Shoot targets as in Skillshot; a drone behind the third row sometimes carries a box giving one random ARM for the fighter shown on it. The first box is for the current fighter unless that fighter has everything. Higher score brings more boxes. A duplicate ARM powers it up (marked '+', once per ARM); an ARM won in a session generally cannot be upgraded in that same session.",
+      "trackable": "Score shown in the minigame; '+' icon on upgraded ARMS.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://armswiki.org/wiki/ARM_Getter", "https://dswiipspwikips3.jp/arms/cheats-data/get-arms.html", "https://jp.samurai-gamers.com/arms/arms-1up/", "https://nintendo.fandom.com/wiki/ARMS"]
+    },
+    {
+      "category": "arms-collection",
+      "name": "42 distinct ARMS",
+      "detail": "Nintendo's Japanese ARM page lists 42; armswiki also says 42 (three default ARMS for each of 14 sets). Every fighter can unlock other fighters' ARMS, separately per fighter.",
+      "trackable": "No collection-percentage screen confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/aabqa/arm/index.html", "https://armswiki.org/wiki/ARMS_(equipment)"]
+    },
+    {
+      "category": "arms-collection",
+      "name": "Per-fighter total: 42 ARMS (3 default + 39 to unlock); game total 1,134 Getter acquisitions",
+      "detail": "1,134 = ARM Getter total reported by armswiki. It equals 14 collections x (39 unlocks + 42 one-time upgrades), with Springtron sharing Spring Man's collection (15 fighters, 14 collections). The per-fighter breakdown is my arithmetic, not a stated figure. Unlocks without upgrades would be 14 x 39 = 546. Launch-era figures (270 unlocks / 570 with upgrades for 10 fighters) match the same formula.",
+      "trackable": "No confirmed X/42 counter per fighter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/ARM_Getter", "https://nintendo.fandom.com/wiki/List_of_ARMS", "https://armswiki.org/wiki/Springtron", "[inference for breakdown]"]
+    },
+    {
+      "category": "versus-mode",
+      "name": "Fight / Team Fight",
+      "detail": "Versus battles; up to 4 participants including COM; COM level 1-7 and stationary/evasive behaviour settable. Playable solo against CPU, with a CPU partner in Team Fight.",
+      "trackable": "No per-mode win record confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Rules", "https://switchplayer.net/2017/06/27/arms-review/"]
+    },
+    {
+      "category": "minigame",
+      "name": "V-Ball",
+      "detail": "First to 5 points; 1 or 2 players per team. Solo vs COM expected through the Versus menu (not explicitly stated).",
+      "trackable": "No record confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/V-Ball", "https://armswiki.org/wiki/Rules"]
+    },
+    {
+      "category": "minigame",
+      "name": "Hoops",
+      "detail": "Grab and throw the opponent into the hoop; first to 10 points; 2 per basket, 3 from behind the arc. Solo vs COM expected (also appears inside ARMS Test against CPU).",
+      "trackable": "No record confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Help", "https://armswiki.org/wiki/ARMS_Test"]
+    },
+    {
+      "category": "minigame",
+      "name": "Skillshot",
+      "detail": "Break targets; highest score wins; 1v1, 2v2 or 1v2. Solo vs COM expected (also appears inside ARMS Test).",
+      "trackable": "Match score shown; no saved high score confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Skillshot", "https://armswiki.org/wiki/ARMS_Test"]
+    },
+    {
+      "category": "minigame",
+      "name": "1-on-100",
+      "detail": "Single-player: 100 enemies in waves; the 100th is a Hedlok-type enemy with a health bar. Items appear between levels. Rules cannot be changed. Developer time 3:24.16.",
+      "trackable": "armswiki says the clear time is recorded; where it is displayed (mode screen or Stats) is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/1-on-100", "https://armswiki.org/wiki/Help"]
+    },
+    {
+      "category": "versus-mode",
+      "name": "Hedlok Scramble",
+      "detail": "Correct spelling is 'Hedlok'. Added in 2.0.0. Break the central capsule to take Hedlok's mask for a limited time (about 12s or until knocked down). 2-4 fighters; selectable in Versus, Friend and Local, also in Party Match. CPU participation NOT confirmed (my recollection is that COM can fill it in Versus: unverified).",
+      "trackable": "No record confirmed. A silver badge for winning it exists.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Hedlok_Scramble", "https://armswiki.org/wiki/Version_2.0.0", "https://www.siliconera.com/arms-2-0-0-update-adds-max-brass-new-hedlok-scramble-versus-mode/"]
+    },
+    {
+      "category": "online-mode",
+      "name": "VS Hedlok",
+      "detail": "Co-op 2-3 players against a CPU Hedlok. Appears in Party Match and Party Crash only; not selectable in Versus.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/VS_Hedlok"]
+    },
+    {
+      "category": "training",
+      "name": "Training exercises",
+      "detail": "Listed as: The Basics, Beginner Punching, Intermediate Punching, Advanced Punching, Guard Breaking, Trading Punches, Don't get thrown, Rush practice, Anti counter practice. 2.1.0 moved Training to the top menu, added five exercises and difficulty indicators. armswiki's table is shorter and disagrees in places; exact in-game names unverified.",
+      "trackable": "Whether cleared exercises are marked is not confirmed (a badge exists for completing all).",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://nintendo.fandom.com/wiki/ARMS", "https://armswiki.org/wiki/Training", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/42038"]
+    },
+    {
+      "category": "training",
+      "name": "ARMS Test",
+      "detail": "Matches against COM with a random set of ARMS; includes periodic Hoops and Skillshot rounds.",
+      "trackable": "No streak counter confirmed, although badges reward streaks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/ARMS_Test", "https://armswiki.org/wiki/ARMS_(game)"]
+    },
+    {
+      "category": "gallery",
+      "name": "Gallery",
+      "detail": "Added in 5.1.0; +15 images in 5.2.0 and +15 in 5.3.0. Art is bought with coins (wiki: 50 per piece, with a buy-all option). Some pieces unlock by winning Grand Prix above level 4 with a given fighter (wiki wording; 'level 4 or higher' elsewhere). The 'Grand Finale' anniversary art unlocks after all other pieces. Total number of pieces unknown (at least 70).",
+      "trackable": "Gallery screen shows the pieces; on-screen counter not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://armswiki.org/wiki/Gallery", "https://www.perfectly-nintendo.com/arms-software-updates/", "https://nintendoeverything.com/arms-update-out-now-version-5-1-0-gallery-feature-new-badges-party-crash-additions-tournament-mode/"]
+    },
+    {
+      "category": "online-event",
+      "name": "Party Crash (ended)",
+      "detail": "Limited-time online events from November 22, 2017 (Spring Man vs Ribbon Girl). The final series, Party Crash Bash, ran November 2018 to June 2019; final event Martial Arts Mash-Up, June 14-17, 2019 (Min Min won). A fandom page counts 30 events in total. No reruns found. Level rewards were coins and badges.",
+      "trackable": "Past participation appears in Stats (5.0.0+).",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["https://www.nintendolife.com/news/2019/06/the_queen_of_ramen_min_min_takes_out_the_final_party_crash_bash_event_in_arms", "https://www.siliconera.com/final-arms-party-crash-bash-winner-is-min-min/", "https://nintendoeverything.com/final-arms-party-crash-bash-taking-place-on-june-14/", "https://arms.fandom.com/wiki/Party_Crash"]
+    },
+    {
+      "category": "dlc",
+      "name": "All content updates were free",
+      "detail": "10 fighters at launch and 5 added (Max Brass, Lola Pop, Misango, Springtron, Dr. Coyle) through free updates, with their stages and ARMS. No paid DLC found. Major content ended with 5.0.0 (December 2017); later versions added Gallery art, badges, Dashboard and balance changes.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Arms_(video_game)", "https://www.perfectly-nintendo.com/arms-ver-5-0-0-will-last-major-udapte-game/"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Stats menu: favorite stage, most-used fighter, top three ARMS, matches played, coins earned, hit rate, victory rate; Party Crash history. Pre-release article says match stats cover the last 100 matches and each major version has its own page (so these are not lifetime totals).", "where": "Stats (top menu)", "confidence": "medium" },
+    { "stat": "Marker for winning Grand Prix at level 7 with all fighters", "where": "Stats page", "confidence": "medium" },
+    { "stat": "Collected badges", "where": "Badge Stash", "confidence": "medium" },
+    { "stat": "1-on-100 clear time", "where": "Recorded by the game; display location unconfirmed", "confidence": "low" },
+    { "stat": "Upgraded ARMS ('+' icon)", "where": "ARM display per fighter", "confidence": "medium" },
+    { "stat": "Unlocked gallery art", "where": "Gallery", "confidence": "medium" },
+    { "stat": "Coins balance", "where": "In-game (required to buy Getter runs and art)", "confidence": "low" },
+    { "stat": "Ranked rank / Dashboard rankings (online)", "where": "Ranked Match; Dashboard (5.3.0+)", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Target is 5.x. Perfectly Nintendo lists 5.4.0 (Sept 2018, Switch Online app support), 5.4.1 (Nov 2022) and 5.5.1 (June 2025, Switch 2 display/frame rate/HDR improvements). No content changes listed for Switch 2.", "confidence": "medium" },
+    { "note": "Online play needs Nintendo Switch Online since September 2018.", "confidence": "low" },
+    { "note": "Tournament Mode (5.1.0; hold R Stick and press L+R on the top menu) has all ARMS unlocked but disables Grand Prix and Ranked, and awards no badges or coins and records nothing.", "confidence": "high" },
+    { "note": "Currency appears as 'Token' on armswiki and as coins/money elsewhere; the game's on-screen term should be checked.", "confidence": "low" }
+  ],
+  "gaps": [
+    "No complete list of all 360 badges with exact conditions was obtained (armswiki and Nintendo Life refused direct fetch). The lists here are partial. No official in-game badge names were found; badges appear to be identified by their condition text.",
+    "Whether Badge Stash shows a total (X/360), locked badges, or progress toward conditions.",
+    "Whether count thresholds (own 30/50/100 badges) remain reachable without event badges. They should, but this is inference.",
+    "Exact number of online-only badges, and whether Ranked/Party Match badges can be earned over local wireless or LAN.",
+    "Whether the Warm-Up minigame can be played without going online.",
+    "Whether CPU/Versus matches count toward fighter-round, defeat, punch and matchup badges.",
+    "Whether the game shows an ARMS-owned counter (per fighter or overall). No source found. A 'collect all ARMS' trophy has no confirmed visible progress.",
+    "Whether Hedlok Scramble can be played solo against COM; explicit confirmation of solo COM play for V-Ball, Hoops and Skillshot.",
+    "Records for V-Ball, Hoops, Skillshot, ARMS Test: none found. 1-on-100 time display location unconfirmed.",
+    "Exact in-game Training exercise names and whether completion is marked.",
+    "Total number of Gallery pieces, and whether the Gallery shows a counter.",
+    "No unlockables beyond gallery art, ARMS and badges were researched in depth or found.",
+    "Current state of online matchmaking population in late 2026."
+  ]
+}

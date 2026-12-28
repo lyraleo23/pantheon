@@ -1019,7 +1019,7 @@
 | Armed 7 DX | true | false | false | baixa | ? |
 | Armed Emeth | true | false | false | baixa | ? |
 | Armello | true | false | false | média | false |
-| ARMS | true | false | false | alta | true |
+| ARMS | true | false | true | alta | true |
 | Ar Nosurge DX | true | false | false | alta | false |
 | Arranger: A Role-Puzzling Adventure | true | false | false | média | false |
 | Arrest of a Stone Buddha | true | false | false | média | false |
