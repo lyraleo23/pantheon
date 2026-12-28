@@ -1566,7 +1566,7 @@
 | Bowling | true | false | false | baixa | ? | - |
 | Bow to Blood: Last Captain Standing | true | false | false | baixa | ? | - |
 | Box Align | true | false | false | baixa | ? | 19,99 |
-| BoxBoy! + BoxGirl! | true | false | false | alta | true | 54,90 |
+| BoxBoy! + BoxGirl! | true | false | true | alta | true | 54,90 |
 | Boxing Champs | true | false | false | baixa | ? | - |
 | Boyfriend Dungeon | true | false | false | média | false | 37,99 |
 | BPM: Bullets Per Minute | true | false | false | média | false | 94,98 |
@@ -1643,7 +1643,7 @@
 | Bubsy: Paws on Fire! | true | false | false | média | false | - |
 | Bucket Knight | true | false | false | baixa | ? | - |
 | Buddy Collection if: Shukumei no Akai Ito | true | false | false | baixa | ? | ? |
-| Buddy Mission Bond | true | false | false | alta | true | ? |
+| Buddy Mission Bond | true | false | true | alta | true | ? |
 | Buddy Simulator 1984 | true | false | false | média | false | 49,99 |
 | Bud Spencer & Terence Hill: Slaps and Beans | true | false | false | média | false | - |
 | Bug Academy | true | false | false | baixa | ? | - |
@@ -1690,7 +1690,7 @@
 | Bye Sweet Carole | true | false | false | média | false | 132,99 |
 | Cabela's: The Hunt Championship Edition | true | false | false | baixa | ? | ? |
 | Cabernet | true | false | false | média | false | 59,99 |
-| Cadence of Hyrule | true | false | false | alta | true | 139,90 |
+| Cadence of Hyrule | true | false | true | alta | true | 139,90 |
 | Café Enchanté | true | false | false | baixa | ? | - |
 | Cafeteria Nipponica | true | false | false | baixa | ? | 70,00 |
 | Caged Garden Cock Robin | true | false | false | baixa | ? | - |
