@@ -1,0 +1,180 @@
+{
+  "beat": "systems",
+  "game": "Everybody 1-2-Switch!",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "mode",
+      "name": "Team Contest",
+      "detail": "Main mode. Players split into two teams (Left and Right per GameSpew) and play a semi-random selection of minigames. First team to the target number of wins takes the match.",
+      "trackable": "In-match team score only. No persistent win/loss history found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/whatsnew/get-the-party-and-laughs-started-with-everybody-1-2-switch-available-now/", "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/", "https://www.gamespew.com/2023/07/everybody-1-2-switch-review/"]
+    },
+    {
+      "category": "round option",
+      "name": "Match length: 20, 40 or 60 minutes (short / medium / long)",
+      "detail": "Chosen at setup with Horace. The times are approximate: one reviewer finished a 20-minute game in about 10 minutes with small teams. The player picks a length, not a number of games.",
+      "trackable": "Setup choice only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html", "https://www.gamespew.com/2023/07/everybody-1-2-switch-review/", "https://waytoomany.games/2023/07/28/review-everybody-1-2-switch/"]
+    },
+    {
+      "category": "scoring",
+      "name": "Team Contest points",
+      "detail": "Each minigame win gives the team 1 point. Target is 3 points (short), 5 (medium) or 7 (long). The 3 for short is corroborated by two sources; 5 and 7 come from a single review.",
+      "trackable": "Shown during the match. Not found to be saved afterwards.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://mynintendonews.com/2023/07/15/review-everybody-1-2-switch/", "https://www.gamespew.com/2023/07/everybody-1-2-switch-review/", "https://hardcoregamer.com/reviews/review-everybody-1-2-switch/454366/"]
+    },
+    {
+      "category": "scoring rule",
+      "name": "Catch-up and balancing rules",
+      "detail": "Optional handicap giving extra points to the smaller team when teams are uneven (on/off). One review also describes a toggleable 'bonus chance' that lets the trailing team steal a point. The losing team votes on the next minigame from a set of four (single source). A separate review describes a random wheel that picks games.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamingtrend.com/reviews/everybody-1-2-switch-review-horsing-around/", "https://mynintendonews.com/2023/07/15/review-everybody-1-2-switch/", "https://waytoomany.games/2023/07/28/review-everybody-1-2-switch/", "https://hardcoregamer.com/reviews/review-everybody-1-2-switch/454366/"]
+    },
+    {
+      "category": "unlock",
+      "name": "Free selection of individual minigames",
+      "detail": "A minigame can be chosen on demand only after it has been played once in Team Contest. Selection within Team Contest is semi-random, so unlocking all of them takes repeated matches.",
+      "trackable": "Unknown. No source says whether the menu shows locked entries or an 'X of Y unlocked' count.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://press-start.com.au/reviews/nintendo-switch/2023/07/02/everybody-1-2-switch-review/", "https://mynintendonews.com/2023/07/15/review-everybody-1-2-switch/", "https://gamingtrend.com/reviews/everybody-1-2-switch-review-horsing-around/", "https://hardcoregamer.com/reviews/review-everybody-1-2-switch/454366/"]
+    },
+    {
+      "category": "unlock / difficulty",
+      "name": "Pro option for Team Contest",
+      "detail": "A harder setting that brings in the more complicated minigame variants. It is unlocked by playing; the exact condition is unknown. One forum player saw it after about three 20-minute sessions and one 60-minute session. One reviewer had not unlocked it after several sessions.",
+      "trackable": "Appears as a normal/pro choice once unlocked. No progress counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://mynintendonews.com/2023/07/15/review-everybody-1-2-switch/", "https://www.digitaltrends.com/gaming/everybody-1-2-switch-review/", "https://gamingtrend.com/reviews/everybody-1-2-switch-review-horsing-around/", "https://famiboards.com/threads/everybody-1-2-switch-st-inky-theres-apparently-reviews-now-see-threadmark.6717/page-3 (seen only as a search snippet)"]
+    },
+    {
+      "category": "unlock",
+      "name": "Custom quiz creation (Quiz Party)",
+      "detail": "Players can write their own questions and play custom quizzes. One review says the ability has to be unlocked first; the condition is unknown.",
+      "trackable": "Unknown. No count of saved quizzes or slot limit found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.shacknews.com/article/136206/everybody-1-2-switch-review-score", "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/ (confirms creation exists, not the unlock)"]
+    },
+    {
+      "category": "mode",
+      "name": "Quiz Party",
+      "detail": "Extended free-for-all quiz with no teams; fastest correct answers score. A Japanese user review says points reflect answer order and a ranking is shown at the end. GamingTrend describes Quiz Party and Bingo Party as also being included as minigames within Team Contest. GameSpew indicates the party versions need smartphones.",
+      "trackable": "End-of-game ranking; no saved record found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/us/whatsnew/get-the-party-and-laughs-started-with-everybody-1-2-switch-available-now/", "https://www.gamespew.com/2023/07/everybody-1-2-switch-review/", "https://review.kakaku.com/review/K0001545912/ReviewCD=1915994/ (search summary)"]
+    },
+    {
+      "category": "mode",
+      "name": "Bingo Party",
+      "detail": "Smart-device-only free-for-all; the phone is the bingo card and the first to five in a row wins. Nintendo UK mentions a roulette jackpot that draws three numbers at once.",
+      "trackable": "No saved record found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html", "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/"]
+    },
+    {
+      "category": "game list",
+      "name": "17 minigames, split by controller support",
+      "detail": "Joy-Con only (5): Balloons, Hip Bump, Joy-Con Hide & Seek, Relay Race, Samurai Sword Fight. Smart device only (4): Auction, Bingo, Color Shoot, Ice Cream Parlor. Either (8): Jump Rope, Kitchen Timer, Musical Chairs, Ninjas, Quiz Show, Squats, Statues, UFOs. The split comes from a search summary of the Nintendo Fandom wiki (page itself not fetchable); the totals (13 Joy-Con playable, 4 phone-required) match two reviews. Spellings may differ by region.",
+      "trackable": "No in-game checklist or counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendo.fandom.com/wiki/Everybody_1-2-Switch!", "https://press-start.com.au/reviews/nintendo-switch/2023/07/02/everybody-1-2-switch-review/", "https://mynintendonews.com/2023/07/15/review-everybody-1-2-switch/", "https://en.wikipedia.org/wiki/Everybody_1-2-Switch!"]
+    },
+    {
+      "category": "variants",
+      "name": "Numbered minigame variants (42 entries in total by my sum)",
+      "detail": "Samurai Sword Fight 1; Auction 3; Squats 3; Kitchen Timer 4; Bingo 2; Joy-Con Hide & Seek 1; Musical Chairs 1; Statues 3; Quiz Show 5; Balloons 4; Ice Cream Parlor 4; Hip Bump 3; Ninjas 1; UFO 1; Relay Race 2; Jump Rope 2; Color Shoot 2. Taken from a pre-release article based on the Nintendo trailer. The 42 total is my addition, not a published figure.",
+      "trackable": "No in-game variant counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.perfectly-nintendo.com/everybody-1-2-switch-first-look-party-trailer-list-of-games-and-footage/", "https://www.siliconera.com/review-everybody-1-2-switch-is-cumbersome-but-enjoyable/ (search snippet: 'more than 40')"]
+    },
+    {
+      "category": "player count",
+      "name": "Joy-Con mode 2-8 players; Smart Device Mode 2-100 players",
+      "detail": "No single-player mode. Joy-Con mode uses one Joy-Con per player. Smart device players must be in the same room per Nintendo; there is no official online play (a reviewer notes the screen can be streamed for remote players).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Everybody-1-2-Switch--2392520.html", "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/", "https://gamingtrend.com/reviews/everybody-1-2-switch-review-horsing-around/"]
+    },
+    {
+      "category": "smart device web app",
+      "name": "Smart Device Mode (browser, joined by QR code)",
+      "detail": "Needs an active internet connection and a Nintendo Account linked to the console; players need no account and Nintendo Switch Online is not required. iOS 14.8+ with Safari, or Android with Chrome; accelerometer and gyroscope needed for some games; camera used. Nintendo warns new OS or browser versions may not be supported immediately. Joy-Con mode works offline.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Smart-device/Everybody-1-2-Switch-FAQ-and-Troubleshooting-2405365.html", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/62204/~/everybody-1-2-switch!-faq-and-troubleshooting", "https://www.nintendo.com/us/store/products/everybody-1-2-switch-switch/"]
+    },
+    {
+      "category": "player profile",
+      "name": "Smart device name and photo",
+      "detail": "Each phone player sets a name and photo, kept in the phone's browser (lost when a private/incognito tab is closed). This is a profile, not a statistics record.",
+      "trackable": "No stats attached to the profile were found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/au/support/articles/everybody-1-2-switch-faq-and-troubleshooting/", "https://press-start.com.au/reviews/nintendo-switch/2023/07/02/everybody-1-2-switch-review/"]
+    },
+    {
+      "category": "social feature",
+      "name": "Between-game taunts",
+      "detail": "Joy-Con players can throw virtual balls at opposing team members; phone players can send typed messages or emotes.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/whatsnew/get-the-party-and-laughs-started-with-everybody-1-2-switch-available-now/", "https://press-start.com.au/reviews/nintendo-switch/2023/07/02/everybody-1-2-switch-review/"]
+    },
+    {
+      "category": "RNG",
+      "name": "Random minigame selection and bingo draws",
+      "detail": "Team Contest draws from a random/semi-random selection, which affects how fast games unlock. There is no option to exclude disliked games (one review). Bingo draws are random by nature.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://press-start.com.au/reviews/nintendo-switch/2023/07/02/everybody-1-2-switch-review/", "https://www.digitaltrends.com/gaming/everybody-1-2-switch-review/", "https://hardcoregamer.com/reviews/review-everybody-1-2-switch/454366/"]
+    },
+    {
+      "category": "menu",
+      "name": "Staff Credits",
+      "detail": "Reported location: Main Menu > Other > Staff Credits (last item).",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["Famiboards thread, seen only as a search snippet"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Team Contest points toward the 3/5/7 target", "where": "During the match; match-scoped, not found to persist", "confidence": "medium" },
+    { "stat": "Quiz Party player ranking", "where": "End of the quiz; session-scoped", "confidence": "low" },
+    { "stat": "Unlocked minigames (implicit)", "where": "Individual-game selection; the screen name and whether it shows a count or locked slots are unconfirmed", "confidence": "low" },
+    { "stat": "Persistent records, high scores, medals, titles, play counts, completion percentage", "where": "None found in any source. This is absence of evidence, not confirmation that none exist", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Nintendo Switch exclusive. No content differences between platforms to report.", "confidence": "high" },
+    { "note": "Ver. 1.0.1 (29 June 2023): 'Various issues have been addressed to improve the gameplay experience.' No later patch listed, and no content added after launch was found.", "confidence": "medium" },
+    { "note": "Released 30 June 2023.", "confidence": "high" },
+    { "note": "As of the search date, Nintendo's support FAQ pages for Smart Device Mode are still online and no shutdown notice turned up. Nobody was found confirming the web app works in 2026.", "confidence": "low" },
+    { "note": "Nintendo Switch 2 behaviour not confirmed; one search summary only mentioned the game as needing Joy-Con on Switch 2. Check Nintendo's compatibility site if relevant.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Whether the game saves or displays ANY persistent statistic (records, best balloon size, win counts, games played, medals, titles, awards). No source mentions one. This should be checked on the actual game (menus, the 'Other' submenu) before any trophy relies on a counter.",
+    "Whether the individual-game selection screen shows locked/unlocked state or a total count, and the screen's exact English name.",
+    "Whether variants unlock individually (play each variant once) or per base game, and whether any variant is Pro-only.",
+    "Exact unlock condition for the Pro option, and whether Pro applies in Smart Device Mode, Joy-Con mode or both.",
+    "Exact unlock condition for custom quiz creation, whether it is really locked, and the save slot limit.",
+    "Whether matches in Smart Device Mode versus Joy-Con mode share unlock progress. Unlocking everything would probably require both (4 games need phones, 5 need Joy-Con), but shared progress is not confirmed.",
+    "Win targets of 5 and 7 points for medium and long games rest on one review.",
+    "Whether Quiz Party and Bingo Party as standalone modes are available from the start or need unlocking.",
+    "Exact per-variant names and in-game English spellings (for example Ninjas vs. Ninja, UFOs vs. UFO, Ice Cream Parlor vs. Parlour, Quiz Show).",
+    "No Super Mario Wiki article found; Nintendo Fandom, famiboards, Siliconera, Nintendo Life, GameSpot and the Japanese atwiki pages refused direct fetching.",
+    "Whether the game has any permanently missable content. None reported, but no source addresses it."
+  ]
+}
