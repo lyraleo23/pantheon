@@ -11,7 +11,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 6,
     "estimatedHours": "20-35h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: fully solo and offline, built only on facts the research confirmed. A Tale for Two is included because it can be played alone. Completing the crowns and box targets of all three tales stays in the Platinum because the second ending depends on it; it is optional work on the main stages, not separate post-game content. Not quoted because sources conflict: the number of stages (270 from Nintendo, 254 from adding up the worlds), the number of accessories, the price of the Dress-up Box and the number of Balloon Challenge stages. Left out for low confidence: ranks, hidden HAL rooms, accessory titles as a collection and Time or Score Attack, which seem to belong to the 3DS games. One player report says Assist Items stop the game from saving your record, so avoid them when going for crowns and box targets. Nothing is known to be missable, and stages can be replayed freely.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: fully solo and offline, built only on facts the research confirmed. A Tale for Two is included because it can be played alone. Completing the crowns and box targets of all three tales stays in the Platinum because the second ending depends on it; it is optional work on the main stages, not separate post-game content. Not quoted because sources conflict: the number of stages (270 from Nintendo, 254 from adding up the worlds), the number of accessories, and the price of the Dress-up Box. The number of Balloon Challenge stages is unknown and no clear mark for them is confirmed, so only one clear is asked for. Left out for low confidence: ranks, hidden HAL rooms, accessory titles as a collection and Time or Score Attack, which seem to belong to the 3DS games. Lightly sourced, to check in game: the clear star on each stage, the stats unlocked by completing a world or a tale, and whether Assist Items keep a record from being saved. Nothing is known to be missable, and stages can be replayed freely.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -120,7 +120,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each stage has more than one box target. The in-stage menu shows the boxes used so far. Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Each stage has more than one box target. The in-stage menu shows the boxes used so far. Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
       "id": "BXBG-010",
@@ -174,7 +174,7 @@
       "description": "Clear A Tale for Two.",
       "tier": "silver",
       "type": "story",
-      "verification": "You have reached the exit of the last stage of World 11, the last world of the tale.",
+      "verification": "The stage select shows the clear star on the last stage of World 11, the last world of the tale.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -185,7 +185,7 @@
       "description": "Clear A Tall Tale.",
       "tier": "silver",
       "type": "story",
-      "verification": "You have reached the exit of the last stage of World 13, the last world of the tale.",
+      "verification": "The stage select shows the clear star on the last stage of World 13, the last world of the tale.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -196,11 +196,11 @@
       "description": "Complete every crown and box target in World 8 of A Tale for Two.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "Press Y on the stage select: every crown and every box target in World 8 is complete.",
+      "verification": "The stats and rank of World 8 are unlocked in the pause menu of the stage select. You can also press Y there to check the crowns and box targets of each stage.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
       "id": "BXBG-017",
@@ -208,11 +208,11 @@
       "description": "Complete every crown and box target in World 10 of A Tall Tale.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "Press Y on the stage select: every crown and every box target in World 10 is complete.",
+      "verification": "The stats and rank of World 10 are unlocked in the pause menu of the stage select. You can also press Y there to check the crowns and box targets of each stage.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
       "id": "BXBG-018",
@@ -220,62 +220,50 @@
       "description": "Complete every crown and box target in World 16 of A Tale for One.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "Press Y on the stage select: every crown and every box target in World 16 is complete.",
+      "verification": "The stats and rank of World 16 are unlocked in the pause menu of the stage select. You can also press Y there to check the crowns and box targets of each stage.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
       "id": "BXBG-019",
-      "name": "Balloon Buster",
-      "description": "Pop all 10 balloons in every Balloon Challenge stage sold in the shop.",
-      "tier": "silver",
-      "type": "minigame",
-      "verification": "Every treasure chest on the world maps is open, the shop has no Balloon Challenge stage left to buy, and you have cleared each one.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "New goods reach the shop as you open treasure chests on the world map. One clear of each stage is enough."
-    },
-    {
-      "id": "BXBG-020",
       "name": "King of the Box",
       "description": "Complete every crown and box target in A Tale for One.",
       "tier": "gold",
       "type": "collection",
-      "verification": "Press Y on the stage select: every crown and every box target in all 16 worlds is complete. You also receive the King accessories.",
+      "verification": "You receive the King accessories, and the overall stats of the tale are unlocked in the pause menu of the stage select.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
-      "id": "BXBG-021",
+      "id": "BXBG-020",
       "name": "Queen of Hearts and Corners",
       "description": "Complete every crown and box target in A Tale for Two.",
       "tier": "gold",
       "type": "collection",
-      "verification": "Press Y on the stage select: every crown and every box target in all 11 worlds is complete. You also receive the Queen accessories.",
+      "verification": "You receive the Queen accessories, and the overall stats of the tale are unlocked in the pause menu of the stage select.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
-      "id": "BXBG-022",
+      "id": "BXBG-021",
       "name": "Way of the Box",
       "description": "Complete every crown and box target in A Tall Tale.",
       "tier": "gold",
       "type": "collection",
-      "verification": "Press Y on the stage select: every crown and every box target in all 13 worlds is complete. You also receive the Box-san accessories.",
+      "verification": "You receive the Box-san accessories, and the overall stats of the tale are unlocked in the pause menu of the stage select.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play without Assist Items: one player reports that the game does not save your record when you use them."
+      "notes": "Play without Assist Items to be safe: they may stop the record of the stage from being saved."
     },
     {
-      "id": "BXBG-023",
+      "id": "BXBG-022",
       "name": "Miracle in Four Pieces",
       "description": "Wear the four Fragments, clear stage 16-8 of A Tale for One again and see the second ending.",
       "tier": "gold",
@@ -287,7 +275,7 @@
       "notes": "The Fragments are rewards for completing the crowns and box targets of the three tales. With all four on, the title under your character reads Miracle Boy."
     },
     {
-      "id": "BXBG-024",
+      "id": "BXBG-023",
       "name": "Everything in Its Box",
       "description": "Earn every other trophy.",
       "tier": "platinum",
