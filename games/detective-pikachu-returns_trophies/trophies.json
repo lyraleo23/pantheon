@@ -11,7 +11,7 @@
     "releaseYear": 2023,
     "estimatedDifficulty": 1,
     "estimatedHours": "10-15h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: built only on facts the research confirmed. The list is short on purpose. The game is a linear story with one ending, nothing after the credits, no way to fail and no score, and its only side content is the Local Concerns and the quizzes. No trophy asks for zero mistakes, because the game keeps no record of them (Rule 2). The total of Local Concerns is not quoted: guides say 23 or 27, and most of the gap is whether the Quiz Professor counts. Each set is defined by the requests named in the notes of its trophy, and the quizzes have trophies of their own. The names of the requests are descriptions from guides, not the official titles. To check in game: whether the concerns list marks solved requests and keeps those of earlier chapters, so tick each set before you leave its chapter; and whether requests solved in Story Jump reach the main save. This list accepts them either way.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: built only on facts the research confirmed. The list is short on purpose, and not every chapter has a trophy (Rule 6). The game is a linear story with one ending, nothing after the credits, no way to fail and no score, and its only side content is the Local Concerns and the quizzes. No trophy asks for zero mistakes, because the game keeps no record of them (Rule 2). The total of Local Concerns is not quoted: guides say 23 or 27, and most of the gap is whether the Quiz Professor counts. Each set is defined by the requests named in the notes of its trophy, and the quizzes have trophies of their own. The names of the requests are descriptions from guides, not the official titles. To check in game: whether the concerns list marks solved requests and keeps those of earlier chapters, which is why the notes ask you to check each one off as you go; and whether requests solved in Story Jump reach the main save. This list accepts them either way.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -19,14 +19,15 @@
   "trophies": [
     {
       "id": "DPR-001",
-      "name": "Partners in Crime Solving",
-      "description": "Finish the Prologue.",
+      "name": "Elementary, My Dear Pikachu",
+      "description": "Reach your first correct conclusion in the case notebook.",
       "tier": "bronze",
-      "type": "story",
-      "verification": "The story moves on to The Missing Jewel.",
+      "type": "mechanic",
+      "verification": "The game accepts your answer and the investigation moves forward.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Collect testimony and evidence first. A wrong answer has no cost."
     },
     {
       "id": "DPR-002",
@@ -34,57 +35,48 @@
       "description": "Finish The Missing Jewel.",
       "tier": "bronze",
       "type": "story",
-      "verification": "The story moves on to The Fabled Aurora.",
+      "verification": "The next chapter begins.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
       "id": "DPR-003",
-      "name": "Written in the Ruins",
-      "description": "Finish The Fabled Aurora.",
+      "name": "Three Days in the City",
+      "description": "Finish Detainee Pikachu.",
       "tier": "bronze",
       "type": "story",
-      "verification": "The story moves on to Detainee Pikachu.",
+      "verification": "The next chapter begins.",
       "missable": false,
-      "secret": false,
+      "secret": true,
       "origin": "original"
     },
     {
       "id": "DPR-004",
-      "name": "Free Pikachu!",
-      "description": "Finish Detainee Pikachu.",
+      "name": "Borrowed Talents",
+      "description": "Work with four different helper Pokémon.",
       "tier": "bronze",
-      "type": "story",
-      "verification": "The story moves on to Memories of the Bamboo Forest.",
+      "type": "mechanic",
+      "verification": "The fourth helper has joined you and you have used its ability once.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Growlithe, who follows scents, is the first. Each helper joins during the story."
     },
     {
       "id": "DPR-005",
-      "name": "What the Bamboo Remembers",
-      "description": "Finish Memories of the Bamboo Forest.",
-      "tier": "bronze",
-      "type": "story",
-      "verification": "The story moves on to A Plan That Transcends Time.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "DPR-006",
       "name": "A Friend in Need",
       "description": "Solve your first Local Concern.",
       "tier": "bronze",
       "type": "sidequest",
-      "verification": "The request shows as solved in the concerns list (Y button).",
-      "missable": false,
+      "verification": "The request shows as solved in the concerns list (Y button), or you are thanked for it.",
+      "missable": true,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "They appear in the four middle chapters."
     },
     {
-      "id": "DPR-007",
+      "id": "DPR-006",
       "name": "Made the Papers",
       "description": "Read a newspaper article about a Local Concern you solved.",
       "tier": "bronze",
@@ -96,7 +88,7 @@
       "notes": "Solve at least one Local Concern in a chapter, then read the paper when the game offers it."
     },
     {
-      "id": "DPR-008",
+      "id": "DPR-007",
       "name": "Coffee Break Chat",
       "description": "Have an optional chat with Pikachu.",
       "tier": "bronze",
@@ -108,7 +100,7 @@
       "notes": "You can start one when the Pikachu icon appears in the bottom left corner."
     },
     {
-      "id": "DPR-009",
+      "id": "DPR-008",
       "name": "Pop Quiz",
       "description": "Answer a quiz from the Quiz Professor correctly.",
       "tier": "bronze",
@@ -120,43 +112,43 @@
       "notes": "There is a quiz in each of the four middle chapters."
     },
     {
-      "id": "DPR-010",
+      "id": "DPR-009",
       "name": "Good Neighbor of Ryme City",
       "description": "Solve the Local Concerns of The Missing Jewel.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "Each request on the list below shows as solved in the concerns list (Y button).",
+      "verification": "You saw each request named in the notes end as solved, in the concerns list (Y button) or in the scene where you are thanked for it.",
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The requests: the lost Lillipup, a practice partner for the soccer boy, and the Cutiefly that went to gather nectar. Local Concerns close when their chapter ends. If you miss one, replay the chapter in Story Jump: a request solved there counts too."
+      "notes": "The requests: the lost Lillipup, a practice partner for the soccer boy, and the Cutiefly that went to gather nectar. Local Concerns close when their chapter ends, so check each one off before you leave it. For this list, a request solved in Story Jump counts, even if the main save does not record it."
     },
     {
-      "id": "DPR-011",
+      "id": "DPR-010",
       "name": "Favors Among the Ruins",
       "description": "Solve the Local Concerns of The Fabled Aurora.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "Each request on the list below shows as solved in the concerns list (Y button).",
+      "verification": "You saw each request named in the notes end as solved, in the concerns list (Y button) or in the scene where you are thanked for it.",
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The requests: leaf clothes for Swadloon, the missing Ursaring, the hiding Cleffa, and the Pokémon fossils. Local Concerns close when their chapter ends. If you miss one, replay the chapter in Story Jump: a request solved there counts too."
+      "notes": "The requests: leaf clothes for Swadloon, the missing Ursaring, the hiding Cleffa, and the Pokémon fossils. Local Concerns close when their chapter ends, so check each one off before you leave it. For this list, a request solved in Story Jump counts, even if the main save does not record it."
     },
     {
-      "id": "DPR-012",
+      "id": "DPR-011",
       "name": "Tim on the Case",
       "description": "Solve the Local Concerns of Detainee Pikachu.",
       "tier": "silver",
       "type": "sidequest",
-      "verification": "Each request on the list below shows as solved in the concerns list (Y button).",
+      "verification": "You saw each request named in the notes end as solved, in the concerns list (Y button) or in the scene where you are thanked for it.",
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The requests: the Gossifleur choir, the wedding ring, Berries for Pignite, the mysterious voice, the children's ball, and the jar of jam. Local Concerns close when their chapter ends. If you miss one, replay the chapter in Story Jump: a request solved there counts too."
+      "notes": "The requests: the Gossifleur choir, the wedding ring, Berries for Pignite, the mysterious voice, the children's ball, and the jar of jam. Local Concerns close when their chapter ends, so check each one off before you leave it. For this list, a request solved in Story Jump counts, even if the main save does not record it."
     },
     {
-      "id": "DPR-013",
+      "id": "DPR-012",
       "name": "Top of the Class",
       "description": "Answer all four quizzes from the Quiz Professor correctly.",
       "tier": "silver",
@@ -165,22 +157,22 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The quizzes are in The Missing Jewel, The Fabled Aurora, Detainee Pikachu and Memories of the Bamboo Forest. Each one closes with its chapter, but a quiz answered in Story Jump counts too."
+      "notes": "The quizzes are in The Missing Jewel, The Fabled Aurora, Detainee Pikachu and Memories of the Bamboo Forest. Each one closes with its chapter, so check it off as you pass it. For this list, a quiz answered in Story Jump counts."
     },
     {
-      "id": "DPR-014",
+      "id": "DPR-013",
       "name": "Hero of Bamboo Borough",
       "description": "Solve the Local Concerns of Memories of the Bamboo Forest.",
       "tier": "gold",
       "type": "sidequest",
-      "verification": "Each request on the list below shows as solved in the concerns list (Y button).",
+      "verification": "You saw each request named in the notes end as solved, in the concerns list (Y button) or in the scene where you are thanked for it.",
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The requests: the fight between Vikavolt and Heracross, the scattered Bellossom, Meowth's brooch, curry for Gumshoos, the lost Dreepy, the elusive Pokémon, a sweet Berry for Skwovet, Mimikyu's disguise, the Pokémon that cut the bamboo, and food for Yamper. Local Concerns close when their chapter ends. If you miss one, replay the chapter in Story Jump: a request solved there counts too."
+      "notes": "The requests: the fight between Vikavolt and Heracross, the scattered Bellossom, Meowth's brooch, curry for Gumshoos, the lost Dreepy, the elusive Pokémon, a sweet Berry for Skwovet, Mimikyu's disguise, the Pokémon that cut the bamboo, and food for Yamper. Local Concerns close when their chapter ends, so check each one off before you leave it. For this list, a request solved in Story Jump counts, even if the main save does not record it."
     },
     {
-      "id": "DPR-015",
+      "id": "DPR-014",
       "name": "Case Closed",
       "description": "Finish the story.",
       "tier": "gold",
@@ -191,7 +183,7 @@
       "origin": "original"
     },
     {
-      "id": "DPR-016",
+      "id": "DPR-015",
       "name": "Great Detective, Greater Partner",
       "description": "Earn every other trophy.",
       "tier": "platinum",
