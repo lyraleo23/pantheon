@@ -1,0 +1,137 @@
+{
+  "beat": "systems",
+  "game": "Detective Pikachu Returns",
+  "platform": "Nintendo Switch",
+  "spoilerWarning": "Chapter titles, the existence of the post-credits autosave position and Pokemon-helper names are mild spoilers.",
+  "findings": [
+    {
+      "category": "rank",
+      "name": "Detective Level / rank",
+      "detail": "NOT FOUND. No English or Japanese source consulted mentions any detective level, rank, grade or XP system. Treat it as not existing for design purposes unless someone verifies it in game. This is absence of evidence, not an official denial.",
+      "confidence": "low",
+      "sources": ["searches in EN and JA; https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/ describes no such feature"]
+    },
+    {
+      "category": "structure",
+      "name": "Chapters",
+      "detail": "Prologue; The Missing Jewel; The Fabled Aurora; Detainee Pikachu; Memories of the Bamboo Forest; A Plan That Transcends Time (six entries including the prologue).",
+      "confidence": "high",
+      "sources": ["https://www.serebii.net/detectivepikachureturns/chapters.shtml", "https://kamigame.jp/detective-pikachu/page/284280811685984535.html"]
+    },
+    {
+      "category": "notebook",
+      "name": "Case notebook (JA: 推理ノート)",
+      "detail": "Collects evidence and testimony. Opened with X once enough is gathered (or earlier). Choosing to begin deducing gives multiple-choice questions. Tab names and layout NOT confirmed.",
+      "trackable": "No confirmed notebook counter or completion mark.",
+      "confidence": "medium",
+      "sources": ["https://kamigame.jp/detective-pikachu/page/284713976367954188.html", "https://www.superparent.com/detective-pikachu-returns-review/", "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/"]
+    },
+    {
+      "category": "side_content_system",
+      "name": "Local Concerns (JA: みんなの困りごと)",
+      "detail": "Optional requests from characters with a blue speech bubble; present in the four middle chapters only, none in the Prologue or A Plan That Transcends Time. Some require a helper Pokemon or story progress before they can be accepted. No gameplay reward; solved concerns change newspaper articles read after the chapter.",
+      "trackable": "Accepted concerns are listed, with their description, in a list opened with Y. Whether the list marks them solved, keeps past chapters, or shows a total/found count is NOT confirmed. One Japanese review says the remaining ones cannot be known.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://www.serebii.net/detectivepikachureturns/localconcerns.shtml", "https://kamigame.jp/detective-pikachu/page/284280811685984535.html", "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/", "https://monstervine.com/2023/10/detective-pikachu-returns-review-a-great-return/"]
+    },
+    {
+      "category": "count_conflict",
+      "name": "Total number of Local Concerns",
+      "detail": "CONFLICT, do not print a total. Per chapter in order (Missing Jewel / Fabled Aurora / Detainee / Bamboo Forest): Serebii and switchtoit 4/5/7/11 = 27 (counted per NPC, Quiz Professor included); nationhive 2/5/6/11 (its total claim of 27 includes unfilled final-chapter entries, which contradicts others); kamigame 4/4/5/10 = 23; ScreenRant 3/4/6/10 = 23; Shacknews lists 3 for The Missing Jewel. Part of the gap may be whether the Quiz Professor counts (Serebii and switchtoit include it).",
+      "confidence": "low",
+      "sources": ["https://www.serebii.net/detectivepikachureturns/localconcerns.shtml", "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/", "https://kamigame.jp/detective-pikachu/page/284280811685984535.html", "https://screenrant.com/detective-pikachu-returns-local-concerns-solve/", "https://www.nationhive.com/en/games/detective-pikachu-returns/guide/local-concerns-list", "https://www.shacknews.com/article/137328/missing-jewel-local-concerns-detective-pikachu-returns"]
+    },
+    {
+      "category": "missable",
+      "name": "Local Concerns close when the chapter ends",
+      "detail": "Must be accepted and solved before the chapter ends on the current playthrough. Recoverable by replaying through Story Jump (see next entry). Whether a Story Jump solve writes back to the main save is NOT confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://switchtoit.com/column/detective-pikachu-returns-local-concerns/", "https://primagames.com/tips/what-is-story-jump-mode-in-detective-pikachu-returns-answered (search snippet)"]
+    },
+    {
+      "category": "chapter_replay",
+      "name": "Story Jump (JA: つまみぐいモード)",
+      "detail": "On the title screen; unlocked by clearing the Prologue. Starts from parts of chapters, including ones not yet cleared (so it can skip and spoil story). Has its own manual saves and autosave, separate from the normal story. Guides recommend it for picking up missed Local Concerns.",
+      "trackable": "Cleared story parts carry a mark on the Story Jump selection screen (single source). This marks story only, not Local Concerns as far as confirmed.",
+      "confidence": "high",
+      "sources": ["https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/", "https://monstervine.com/2023/10/detective-pikachu-returns-review-a-great-return/", "https://kamigame.jp/detective-pikachu/page/284415040872808071.html", "https://noisypixel.net/detective-pikachu-returns-review/"]
+    },
+    {
+      "category": "side_content_system",
+      "name": "Quiz Professor",
+      "detail": "Appears in each of the four middle chapters with a three-clue Pokemon quiz. No reward for doing all of them is documented.",
+      "trackable": "No cross-chapter counter confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://www.serebii.net/detectivepikachureturns/localconcerns.shtml", "https://kamigame.jp/detective-pikachu/page/284288519122246751.html"]
+    },
+    {
+      "category": "side_content_system",
+      "name": "Pikachu Talk (JA: ピカチュウトーク)",
+      "detail": "Optional chats when the icon shows at lower left; press D-pad right. Content changes by area and story progress.",
+      "trackable": "No list, count or record screen confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://kamigame.jp/detective-pikachu/page/285273639597641329.html"]
+    },
+    {
+      "category": "wrong_answers",
+      "name": "Wrong deductions have no lasting penalty",
+      "detail": "The wrong option is rejected or crossed out and you pick again. The game cannot be failed; botched action/QTE sections only set you back slightly. No score, grade or mistake count was found, so a 'no mistakes' trophy cannot be verified in game.",
+      "confidence": "high",
+      "sources": ["https://kamigame.jp/detective-pikachu/page/284713976367954188.html", "https://www.superparent.com/detective-pikachu-returns-review/", "https://www.thesixthaxis.com/2023/10/16/detective-pikachu-returns-review/"]
+    },
+    {
+      "category": "saves",
+      "name": "Save slots and autosave",
+      "detail": "6 slots for the normal story and 6 for Story Jump (12 total), split into two tabs switched with L/R on the load screen; other guide wording reads this as 5 manual + 1 autosave per tab. Autosave is on and has no off option. Loading the post-clear autosave resumes at the final scene.",
+      "trackable": "No completion percentage or counter on save files was found (not confirmed absent).",
+      "confidence": "medium",
+      "sources": ["https://kamigame.jp/detective-pikachu/page/284592473404137940.html", "https://monstervine.com/2023/10/detective-pikachu-returns-review-a-great-return/"]
+    },
+    {
+      "category": "assist",
+      "name": "No difficulty levels; optional assists",
+      "detail": "Correct answer display (JA 正解表示; reported in English as 'Correct selection indicator') marks right choices in deductions and scene investigation. Pikachu hints with D-pad left when the bulb icon appears. Other settings: sound, playback speed, text display, auto text advance, dialogue fast-forward, fast movement; display and voice language (title screen only). A review also says QTEs can be removed (single source, and not in the kamigame settings list).",
+      "confidence": "medium",
+      "sources": ["https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/", "https://kamigame.jp/detective-pikachu/page/284302360711322719.html", "https://kamigame.jp/detective-pikachu/page/284427515387215495.html", "https://nintendoplayers.uk/news/review-detective-pikachu-returns/"]
+    },
+    {
+      "category": "post_game",
+      "name": "No New Game Plus or post-game unlocks",
+      "detail": "No second playthrough with carry-over and no post-clear content; what remains is Story Jump and leftover Local Concerns.",
+      "confidence": "medium",
+      "sources": ["https://kamigame.jp/detective-pikachu/page/284687056687356355.html", "Wazap post-clear guide (search snippet)"]
+    },
+    {
+      "category": "availability",
+      "name": "Still sold; Nintendo-only",
+      "detail": "Released 6 October 2023. Still sold digitally on the US Nintendo Store at US$49.99 (checked December 2026); listed as supported on Nintendo Switch 2 with behaviour consistent with Switch. Supports Save Data Cloud (NSO). No release on a non-Nintendo platform and no native achievement list found.",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/detective-pikachu-returns-switch/", "https://www.nintendo.com/au/games/nintendo-switch/detective-pikachu-returns", "https://en.wikipedia.org/wiki/Detective_Pikachu_Returns"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Story progress: cleared marks on story parts", "where": "Story Jump selection screen", "confidence": "low" },
+    { "stat": "Accepted Local Concerns (list; solved marks and totals unconfirmed)", "where": "In-game list opened with Y", "confidence": "medium" },
+    { "stat": "Solved Local Concerns reflected as newspaper article changes (not a counter)", "where": "Newspaper at the end of each chapter", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Only Ver. 1.0.0 is listed by the one update tracker found; no patches known. Its date (29 September 2023) precedes the 6 October release.", "confidence": "low" },
+    { "note": "Switch only; no separate Switch 2 Edition seen. The 2018 3DS game is a different work.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "No Detective Level/rank system found anywhere; needs an in-game check if the brief assumes one exists.",
+    "Notebook tab names and layout not found.",
+    "Whether the Y-button list marks concerns as solved, shows totals, or keeps previous chapters' concerns.",
+    "Whether a Local Concern solved in Story Jump counts in the main save or changes its newspaper; also what state Story Jump starts from (earlier concerns solved or not).",
+    "Exact total of Local Concerns (23 vs 27) and per-chapter counts.",
+    "Whether there is any completion percentage, bestiary, character/Pokemon profile screen, clear flag on save files, or record menu. None was found, but kamigame mentions 'find all Pokemon, each with a short description' without saying a collection screen exists.",
+    "Whether Pikachu Talks are recorded or counted.",
+    "Any reward or feedback for solving all concerns or all quizzes.",
+    "Official Nintendo update history not checked directly (only a third-party tracker).",
+    "Blocked (403) and unread: Bulbapedia, Siliconera, Altema, hyperts, GameFAQs, Destructoid and Prima Games pages; points from them rest on search snippets only."
+  ]
+}
