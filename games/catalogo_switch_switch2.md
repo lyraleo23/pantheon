@@ -2514,7 +2514,7 @@
 | Fall of Porcupine | true | false | false | média | false | 59,99 |
 | Fallout 4: Anniversary Edition | false | true | false | alta | false | 299,90 |
 | Fallout Shelter | true | false | false | alta | false | 0,00 |
-| Famicom Detective Club: The Girl Who Stands Behind | true | false | false | alta | true | 194,90 |
+| Famicom Detective Club: The Girl Who Stands Behind | true | false | true | alta | true | 194,90 |
 | Famicom Detective Club: The Missing Heir | true | false | false | alta | true | 194,90 |
 | Family Feud | true | false | false | média | false | - |
 | Family Tennis SP | true | false | false | baixa | ? | - |

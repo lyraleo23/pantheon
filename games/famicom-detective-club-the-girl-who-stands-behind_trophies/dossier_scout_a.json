@@ -1,0 +1,68 @@
+{
+  "beat": "campaign",
+  "game": "Famicom Detective Club: The Girl Who Stands Behind (2021 remake, MAGES./Nintendo)",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "rpg1": "https://www.rpgsite.net/feature/11125-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-1",
+    "rpg2": "https://www.rpgsite.net/feature/11126-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-2",
+    "vnpaths": "https://vnpaths.com/famicom-detective-club-the-girl-who-stands-behind-walkthrough-and-guide/",
+    "appmedia": "https://appmedia.jp/fc_dc (chapter pages 6406666, 6407290, 6409654, 6409663)",
+    "srcgaming": "https://sourcegaming.info/2021/06/08/guide-to-max-affinity-with-ayumi-tachibana-fdc/",
+    "enwiki": "https://en.wikipedia.org/wiki/Famicom_Detective_Club"
+  },
+  "findings": [
+    {"category": "structure", "name": "11 numbered chapters, preceded by an unnumbered intro/tutorial", "detail": "The intro is a talk with a stranger (about the man, about yourself). The Missing Heir save data carries over only the protagonist's name.", "trackable": "Chapter number reportedly shown when using Quit Investigation to save.", "missable": false, "confidence": "high", "sources": ["rpg1", "rpg2", "vnpaths", "appmedia"]},
+
+    {"category": "chapter", "name": "Chapter 1: One Girl's Death", "detail": "Riverbank and discovery site: Yoko Kojima's notebook and class ID, examine her neck. Utsugi's office (notepad unlocks), Yoko's house, front of school, art room. Ends when you leave the office with the item Utsugi hands over.", "missable": false, "confidence": "high", "sources": ["rpg1", "vnpaths", "appmedia"]},
+    {"category": "chapter", "name": "Chapter 2: The Puzzling Words", "detail": "First visit to the Old School Building: examine the differently coloured wall, show Yoko's class ID to the old man and Tazaki. Talk to Ayumi at the mirror.", "missable": false, "confidence": "high", "sources": ["rpg1", "vnpaths"]},
+    {"category": "chapter", "name": "Chapter 3: The Kaneda Case", "detail": "Detective Maruyama briefs you at the police station. A fill-in-the-blank recap follows. Reported answers: Goro Kaneda, Genjiro Kaneda, Shinobu Asakawa, Shinobu Asakawa. What a wrong answer does is unconfirmed.", "missable": false, "confidence": "medium", "sources": ["rpg1", "vnpaths", "https://nintenpedia.com/what-people-to-pick-with-maruyama-in-chapter-3-of-famicom-detective-club-the-girl-who-stands-behind/"]},
+    {"category": "chapter", "name": "Chapter 4: The Girl Who Stands Behind", "detail": "Search Yoko's bag and notebooks, wait in the art room for Ms. Hayama, question Tazaki, Hibino and Urabe, phone call selecting Toshio Tazaki.", "missable": false, "confidence": "high", "sources": ["rpg1", "vnpaths"]},
+    {"category": "chapter", "name": "Chapter 5: The Bizarre Alibi", "detail": "Old School Building set piece: a man is found hiding behind the differently coloured wall and you talk to him. Also a bag taken from the janitor's room and teacher interviews.", "missable": false, "confidence": "medium", "sources": ["rpg1", "vnpaths"]},
+    {"category": "chapter", "name": "Chapter 6: The Protector", "detail": "SPOILER. Search for a missing person through town to Marufuku Village (Fumi) and a cliff, where you persuade and tackle Tazaki.", "missable": false, "confidence": "high", "sources": ["rpg2", "vnpaths"]},
+    {"category": "chapter", "name": "Chapter 7: No Blood Ties", "detail": "Question Urabe in the principal's office, a strange student at the school front, Mizuno at a bar in town.", "missable": false, "confidence": "high", "sources": ["rpg2", "vnpaths"]},
+    {"category": "chapter", "name": "Chapter 8: Yoko and Shinobu", "detail": "Hitomi in the Old School Building, Hibino in the faculty lounge, Komada in the art room, visit to Ryoko (sources differ on whether the Ryoko visit is here or starts later).", "missable": false, "confidence": "medium", "sources": ["rpg2", "vnpaths", "appmedia"]},
+    {"category": "chapter", "name": "Chapter 9: The Initials", "detail": "SPOILER. Matchbox from the trash bin in the Old School Building, Bar Sambora, Goro's apartment where a man is examined and Utsugi and Maruyama arrive (murder scene). Ends after a voicemail at the agency.", "missable": false, "confidence": "medium", "sources": ["rpg2", "vnpaths", "appmedia"]},
+    {"category": "chapter", "name": "Chapter 10: A Childhood Friend", "detail": "Ryoko's house (phone number 007-1234, matchbox, TV, yearbook, Sayaka), Bar Sambora again, then Hibino questioned.", "missable": false, "confidence": "high", "sources": ["rpg2", "vnpaths", "appmedia"]},
+    {"category": "chapter", "name": "Chapter 11: Madness", "detail": "SPOILER. Komada and Hayama, the Old School Building wall with Tazaki, a deduction naming Tadashi Urabe, Ayumi and Hibino at the school gate, then the principal's office where you take and open an envelope, leading into the ending.", "missable": false, "confidence": "high", "sources": ["rpg2", "vnpaths", "appmedia"]},
+
+    {"category": "climax", "name": "Mirror corpse reveal (main scare)", "detail": "MAJOR SPOILER. Hibino breaks the large mirror in the old school and Shinobu's skeletal/bloodied corpse falls out onto him. This is the best-known horror moment. It falls in the finale, but the exact position relative to the envelope is unconfirmed.", "missable": false, "confidence": "medium", "sources": ["https://blog.yagasuri.com/archives/6891.html", "https://laurietom.blogspot.com/2021/09/vn-talk-famicom-detective-club-girl-who.html", "search snippet of Japanese plot summaries"]},
+    {"category": "scare", "name": "Ghost of the Girl Who Stands Behind", "detail": "Recurring school legend: a blood-soaked girl appearing behind someone alone at night. One review says there are no jump scares and the ghost shows in flashbacks. No verified chapter-by-chapter list of scares.", "missable": false, "confidence": "medium", "sources": ["https://www.geeksundergrace.com/gaming/switch/review-famicom-detective-club-the-girl-who-stands-behind/", "enwiki"]},
+
+    {"category": "ending", "name": "Single story ending (culprit: Tatsuya Hibino)", "detail": "MAJOR SPOILER. Homeroom teacher Hibino killed Yoko. Principal Tadashi Urabe, his real father, covered up for him, including the 15-year-old killing of Shinobu. Urabe leaves a confessing suicide note and Hibino is arrested. Ayumi joins the Utsugi Detective Agency. One story path, no branching endings.", "missable": false, "confidence": "medium", "sources": ["https://ja.wikipedia.org (culprit Hibino)", "https://blog.yagasuri.com/archives/6891.html", "https://www.nintendoworldreport.com/review/57196/famicom-detective-club-the-girl-who-stands-behind-switch-review", "search snippets (suicide note: low)"]},
+    {"category": "post-credits", "name": "Epilogue after the credits leading into The Missing Heir", "detail": "A review says a post-credits epilogue leads directly into The Missing Heir and that answers to questions can change it. One wiki snippet describes a 'two years later' summons from Zenzou Tanabe to Myojin Village.", "missable": false, "confidence": "low", "sources": ["https://www.geeksundergrace.com/gaming/switch/review-famicom-detective-club-the-girl-who-stands-behind/", "search snippet, ultimatepopculture.fandom.com (page not fetchable)"]},
+    {"category": "post-game", "name": "Personality assessment and Ayumi compatibility check", "detail": "At the end the game gives a personality test based on how you played and rates compatibility with Ayumi out of 20 hearts. The total decides which character appears/matches: the art student (Chapter 4), the flirty student (Chapter 9) or Ayumi. Exact thresholds and personality result names are unconfirmed. The Switch version fixes Super Famicom bugs that blocked a legitimate 20/20.", "trackable": "Hearts (of 20) shown only on the end-of-game result screen. No running counter during play is known.", "missable": true, "confidence": "high", "sources": ["srcgaming", "https://moegamer.net/2024/02/03/famicom-detective-club-the-girl-who-stands-behind-a-truly-compelling-mystery/", "rpg2"]},
+    {"category": "missable", "name": "Choices that affect the 20-heart score (per playthrough)", "detail": "Per one guide, chapters 1-9: ask Ayumi's alibi last (Ch1); never show her Yoko's ID; go to Yoko's house first in Ch4; show her the photo in Ch6/7 (optional); in Ch8 pick the art room and look at the drawing before Komada leaves; Ch9 ask Ayumi how she is and do not agree to walk the other girl home. No specific actions in Ch10-11. These cannot be revisited after moving on.", "missable": true, "confidence": "medium", "sources": ["srcgaming"]},
+    {"category": "game over", "name": "No game overs or failure states found", "detail": "The game advances only when the right command combination is triggered; no source describes a game over. Absence of evidence, not confirmation.", "missable": false, "confidence": "low", "sources": ["moegamer and reviews, no mention of game over"]},
+
+    {"category": "cast", "name": "Protagonist (player-named, 15-year-old assistant)", "detail": "Voiced by Megumi Ogata.", "confidence": "high", "sources": ["enwiki"]},
+    {"category": "cast", "name": "Shunsuke Utsugi; Ayumi Tachibana; Yoko Kojima; Hitomi Kawai", "detail": "Detective and mentor; Yoko's friend and the female lead (voiced by Yuko Minaguchi); the victim; Yoko's friend.", "confidence": "high", "sources": ["enwiki"]},
+    {"category": "cast", "name": "Genjiro Kaneda; Goro Kaneda; Shinobu Asakawa", "detail": "The old Kaneda case and the girl tied to the legend. SPOILER-adjacent.", "confidence": "medium", "sources": ["enwiki", "vnpaths", "nintenpedia"]},
+    {"category": "cast", "name": "Tatsuya Hibino; Tadashi Urabe (principal); Toshio Tazaki (janitor); Maruyama (detective); Ms. Hayama; Komada (art teacher)", "detail": "English surnames as used by walkthroughs.", "confidence": "medium", "sources": ["rpg1", "rpg2", "vnpaths", "ja.wikipedia"]},
+    {"category": "cast", "name": "Ryoko; Teruhiko Uchida; Fumi; Mizuno; Sayaka", "detail": "Minor characters. Full names and roles not verified.", "confidence": "low", "sources": ["vnpaths", "rpg2"]},
+
+    {"category": "length", "name": "About 5-7 hours", "detail": "HowLongToBeat mirrors via search: main about 7h, completionist about 7h45-8h. NWR: 5-6h. A Japanese reviewer: about 6.5h.", "confidence": "medium", "sources": ["https://www.nintendoworldreport.com/review/57196/famicom-detective-club-the-girl-who-stands-behind-switch-review", "https://blog.yagasuri.com/archives/6891.html", "HowLongToBeat mirror snippet"]}
+  ],
+  "trackableStats": [
+    {"stat": "Current chapter (of 11)", "where": "Shown when saving via Quit Investigation (from a guide snippet; save-screen layout not verified)", "confidence": "low"},
+    {"stat": "Ayumi compatibility, up to 20 hearts", "where": "Post-game result screen", "confidence": "high"},
+    {"stat": "Personality assessment result", "where": "Post-game, after the epilogue/ending", "confidence": "high"},
+    {"stat": "Notebook/memo of characters and case information (no confirmed completion count)", "where": "In-game notebook, unlocks in Chapter 1", "confidence": "medium"}
+  ],
+  "versionNotes": [
+    {"note": "This remake was released only on Nintendo Switch (14 May 2021), sold alone and bundled with The Missing Heir; the Nintendo AU listing also mentions storage for Nintendo Switch 2 (same Switch software). No PC or other-console port found.", "confidence": "medium"},
+    {"note": "Switch has no system-level achievements, and no in-game achievement list was found in any source.", "confidence": "medium"},
+    {"note": "Remake differences from the Famicom/Super Famicom versions: new art and music, Japanese voice acting with English text, text log, survey notes, selectable original soundtracks, fixed 20-heart bug. The compatibility/personality check originates in the Super Famicom version.", "confidence": "medium"}
+  ],
+  "gaps": [
+    "No source confirmed whether there is a chapter select (at any point, including after clearing). Do not assume one.",
+    "Unconfirmed what unlocks on the title screen after clearing. A recorded-music playback unlock was reported by a fan wiki for The Missing Heir only.",
+    "Exact save-screen contents (chapter number, playtime) not verified. No completion percentage or collection counter was found.",
+    "Personality assessment result names/count and heart thresholds for each matched character are unknown.",
+    "Content of the post-credits epilogue and whether it precedes or follows the personality test is not reliably established.",
+    "Whether any game over or bad outcome exists, and what a wrong answer in deduction quizzes does.",
+    "No verified list of mini-climaxes/scares per chapter beyond those listed; the Chapter 4 to 8 dramatic beats are mostly known only as command lists. Which chapter Ayumi goes missing or is rescued in was not confirmed.",
+    "Exact placement of the mirror scene within Chapter 11/ending.",
+    "No official Nintendo page listing English character names or chapter titles was retrieved; chapter titles come from RPGSite (spoiler-free walkthrough), cross-checked in meaning with appmedia's Japanese titles.",
+    "Fandom, TV Tropes, StrategyWiki, GameFAQs and Nintendo Life pages were blocked (402/403)."
+  ]
+}
