@@ -11,10 +11,10 @@
     "releaseYear": 2017,
     "estimatedDifficulty": 4,
     "estimatedHours": "50-70h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch and New Nintendo 3DS, with no system achievements. It has its own list of badges, the Badge List in the Records Hall, which is used here only as proof. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for the Switch version. The three paid packs of the Season Pass have their own block, outside the Platinum. The goals that are mostly repetition were left out: every History Mode battle, S rank in all of them, support with all heroes, all illustrations, level 99 or more, and the story on Lunatic. The badge that needs amiibo was also left out. Local co-op has no trophy, because the whole game can be played alone. No missable content was found: battles can be replayed, and in Classic you can revive fallen heroes. To check in game: whether the Badge List shows progress, such as the total of defeated enemies, and whether the badge for Hard needs every chapter on Hard.",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch and New Nintendo 3DS, with no system achievements. It has its own list of badges, the Badge List in the Records Hall, which is used here only as proof. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for the Switch version. The three paid packs of the Season Pass have their own block, outside the Platinum, with one trophy per pack. The goals that are mostly repetition were left out: every History Mode battle, S rank in all of them, 100,000 defeated enemies in all, support with all heroes, all illustrations, level 99 or more, and the story on Lunatic. The badge that needs amiibo was also left out. Hero Challenge, a map from a free update, has no trophy because it is a series of separate battles without a badge. Local co-op has no trophy, because the whole game can be played alone. No missable content was found: battles can be replayed, and in Classic you can revive fallen heroes. Audit round 3: approved, medium confidence. After it, only one verification and these notes were refined, as the auditor suggested. To check in game: how the Badge List shows an earned badge, and whether the badge for Hard needs every chapter on Hard.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -120,17 +120,6 @@
     },
     {
       "id": "FEWR-010",
-      "name": "Trust in Battle",
-      "description": "Reach support level A between two heroes.",
-      "tier": "bronze",
-      "type": "mechanic",
-      "verification": "The Badge List in the Records Hall shows that you earned the badge \"Proof of Bonds\".",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "FEWR-011",
       "name": "Flawless Record",
       "description": "Get an S rank in a battle of History Mode.",
       "tier": "bronze",
@@ -141,19 +130,7 @@
       "origin": "original"
     },
     {
-      "id": "FEWR-012",
-      "name": "Tear in the Map",
-      "description": "Clear a Space-Time Distortion in History Mode.",
-      "tier": "bronze",
-      "type": "exploration",
-      "verification": "The Space-Time Distortion is marked as cleared on the map.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Distortions appear on a History Mode map after you clear that map and meet a condition, such as S ranks."
-    },
-    {
-      "id": "FEWR-013",
+      "id": "FEWR-011",
       "name": "Threads of Fate",
       "description": "Clear the History Mode map \"Invisible Ties\".",
       "tier": "bronze",
@@ -165,7 +142,7 @@
       "notes": "It opens after Chapter 5."
     },
     {
-      "id": "FEWR-014",
+      "id": "FEWR-012",
       "name": "Dark or Light",
       "description": "Clear the History Mode map \"The Path Is Yours\".",
       "tier": "silver",
@@ -177,7 +154,7 @@
       "notes": "It opens after Chapter 13."
     },
     {
-      "id": "FEWR-015",
+      "id": "FEWR-013",
       "name": "Fall of the Pontifex",
       "description": "Clear the History Mode map \"The Dark Pontifex\".",
       "tier": "silver",
@@ -189,7 +166,19 @@
       "notes": "It opens after Chapter 15."
     },
     {
-      "id": "FEWR-016",
+      "id": "FEWR-014",
+      "name": "Tear in the Map",
+      "description": "Clear a Space-Time Distortion in History Mode.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The Space-Time Distortion is marked as cleared on the map.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Distortions appear on a History Mode map after you clear that map and meet a condition, such as S ranks. The enemies are around level 60. On \"Invisible Ties\", \"First Challenge\" is an early one, after Chapter 14."
+    },
+    {
+      "id": "FEWR-015",
       "name": "Five Hundred at Once",
       "description": "Defeat 500 enemies at once with Awakening.",
       "tier": "silver",
@@ -200,19 +189,19 @@
       "origin": "original"
     },
     {
-      "id": "FEWR-017",
+      "id": "FEWR-016",
       "name": "Words Worth Fighting For",
       "description": "See a support conversation between two heroes.",
       "tier": "silver",
       "type": "story",
-      "verification": "The conversation plays, and you can see it again in the Records Hall.",
+      "verification": "The conversation plays, and you can see it again in the Warrior Gallery.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "Only some pairs have a conversation. It comes with support level A+."
     },
     {
-      "id": "FEWR-018",
+      "id": "FEWR-017",
       "name": "Shield of Flames",
       "description": "Finish Story Mode.",
       "tier": "silver",
@@ -223,7 +212,7 @@
       "origin": "original"
     },
     {
-      "id": "FEWR-019",
+      "id": "FEWR-018",
       "name": "Lady of the Plains",
       "description": "Unlock Lyn.",
       "tier": "silver",
@@ -235,7 +224,7 @@
       "notes": "Clear the final battle of the History Mode map \"Noble Lady of Caelin\", which opens after Story Mode."
     },
     {
-      "id": "FEWR-020",
+      "id": "FEWR-019",
       "name": "Princess of Zofia",
       "description": "Unlock Celica.",
       "tier": "silver",
@@ -247,7 +236,7 @@
       "notes": "Clear the final battle of the History Mode map \"Together to the End\", which opens after Story Mode."
     },
     {
-      "id": "FEWR-021",
+      "id": "FEWR-020",
       "name": "Piece by Piece",
       "description": "Complete an illustration with Anna's Mementos.",
       "tier": "silver",
@@ -256,22 +245,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "An illustration has 20 pieces. Meet the goal of the battle and talk to Anna on the map to get a piece."
+      "notes": "An illustration has 20 pieces. Meet the memento requirement of the battle, and then talk to Anna while she is on the map to get a piece."
     },
     {
-      "id": "FEWR-022",
-      "name": "Army of One Hundred Thousand",
-      "description": "Defeat 100,000 enemies in all.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "The Badge List in the Records Hall shows that you earned the badge \"King of Combat\".",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Most of them come from normal play."
-    },
-    {
-      "id": "FEWR-023",
+      "id": "FEWR-021",
       "name": "Secret Seller",
       "description": "Unlock Anna.",
       "tier": "gold",
@@ -280,10 +257,10 @@
       "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "Complete an illustration, and then win the battle that it opens in History Mode. The enemies are above level 80."
+      "notes": "Complete an illustration, and then win the battle that it opens in History Mode. The enemies are around level 80 or higher."
     },
     {
-      "id": "FEWR-024",
+      "id": "FEWR-022",
       "name": "Three Wings, One Spear",
       "description": "Make a Triangle Attack with Caeda, Cordelia and Hinoka.",
       "tier": "gold",
@@ -295,7 +272,7 @@
       "notes": "The three need support level A+ with one another. Take them to the same battle and use the Awakening of Caeda."
     },
     {
-      "id": "FEWR-025",
+      "id": "FEWR-023",
       "name": "The Hard Way Home",
       "description": "Finish Story Mode on Hard.",
       "tier": "gold",
@@ -307,7 +284,7 @@
       "notes": "Play every chapter on Hard, to be safe."
     },
     {
-      "id": "FEWR-026",
+      "id": "FEWR-024",
       "name": "Legend of Aytolis",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -323,67 +300,31 @@
       "name": "Season Pass",
       "trophies": [
         {
-          "id": "FEWR-027",
-          "name": "Song of Grief",
-          "description": "Clear the History Mode map \"Grief\".",
-          "tier": "bronze",
-          "type": "sidequest",
-          "verification": "The Badge List in the Records Hall shows that you earned the badge \"Grief\".",
-          "missable": false,
-          "secret": false,
-          "origin": "original",
-          "notes": "This map is in the Fates pack."
-        },
-        {
-          "id": "FEWR-028",
+          "id": "FEWR-025",
           "name": "Between Two Kingdoms",
           "description": "Clear the three History Mode maps of the Fates pack.",
           "tier": "silver",
           "type": "sidequest",
-          "verification": "In History Mode, the final battle of each of the three maps is marked as cleared.",
+          "verification": "The Badge List in the Records Hall shows that you earned the badges \"Grief\", \"Land of Gods\" and \"Cold Reception\".",
           "missable": false,
           "secret": false,
           "origin": "original",
           "notes": "The maps are \"Grief\", \"Land of Gods\" and \"Cold Reception\"."
         },
         {
-          "id": "FEWR-029",
-          "name": "Under the Red Cloak",
-          "description": "Clear the History Mode map \"A Brush in the Teeth\".",
-          "tier": "bronze",
-          "type": "sidequest",
-          "verification": "The Badge List in the Records Hall shows that you earned the badge \"A Brush in the Teeth\".",
-          "missable": false,
-          "secret": false,
-          "origin": "original",
-          "notes": "This map is in the Shadow Dragon pack."
-        },
-        {
-          "id": "FEWR-030",
+          "id": "FEWR-026",
           "name": "Swords of Archanea",
           "description": "Clear the three History Mode maps of the Shadow Dragon pack.",
           "tier": "silver",
           "type": "sidequest",
-          "verification": "In History Mode, the final battle of each of the three maps is marked as cleared.",
+          "verification": "The Badge List in the Records Hall shows that you earned the badges \"A Brush in the Teeth\", \"Princess Minerva\" and \"Knorda Market\".",
           "missable": false,
           "secret": false,
           "origin": "original",
           "notes": "The maps are \"A Brush in the Teeth\", \"Princess Minerva\" and \"Knorda Market\"."
         },
         {
-          "id": "FEWR-031",
-          "name": "The Sword Hand Hungers",
-          "description": "Clear the History Mode map \"Scion of Legend\".",
-          "tier": "bronze",
-          "type": "sidequest",
-          "verification": "In History Mode, the final battle of the map is marked as cleared.",
-          "missable": false,
-          "secret": false,
-          "origin": "original",
-          "notes": "This map is in the Awakening pack."
-        },
-        {
-          "id": "FEWR-032",
+          "id": "FEWR-027",
           "name": "Last Dance of Ylisse",
           "description": "Clear the three History Mode maps of the Awakening pack.",
           "tier": "silver",
