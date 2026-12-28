@@ -11,7 +11,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 7,
     "estimatedHours": "25-40h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, which has no achievement system. The game has its own Achievements menu with 48 entries, shared by all save files. As with the Challenges board of Super Smash Bros. Ultimate, it is treated as part of the game and not as a platform list, so it does not close the entry gate or call for Port Mode. This list picks a selection of its goals and uses the menu to confirm them, next to trophies for the story, bosses and side content that are our own. Achievements already unlocked in that menu count. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Left out: the daily challenge (online), the time and step limits (Rule 12) and the most extreme restrictions. Paid content sits in two separate blocks, Character Pack and Symphony of the Mask, outside the Platinum. Everything in the base list comes with the game or its free updates, so play on the latest version. The four campaign clears are different campaigns or rules; Double-Time was left out so the list does not ask for one more run of the same story. Not quoted because sources conflict or are thin: the number of Pieces of Heart, the points needed at the shooting gallery and the weapon locations. To check in game: the names and conditions of the achievements come from one community wiki, and it is unknown whether turning on Fixed-Beat Mode during a run blocks any of them. The 8 unique weapons are the only trophy marked as missable. It is not confirmed that a save file can be continued after Ganon, so finish the other collection trophies before the final fight; if something is left, a new save file can always be started.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, which has no achievement system. The game has its own Achievements menu with 48 entries, shared by all save files. As with the Challenges board of Super Smash Bros. Ultimate, it is treated as part of the game and not as a platform list, so it does not close the entry gate or call for Port Mode. This list picks a selection of its goals and uses the menu to confirm them, next to trophies for the story, bosses and side content that are our own. Achievements already unlocked in that menu count. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Left out: the daily challenge (online), the time and step limits (Rule 12) and most of the clears with extreme restrictions. Paid content sits in two separate blocks, Character Pack and Symphony of the Mask, outside the Platinum. Everything in the base list comes with the game or its free updates, so play on the latest version. The four campaign clears are different campaigns or rules; Double-Time was left out so the list does not ask for one more run of the same story. Not quoted because sources conflict or are thin: the number of Pieces of Heart, the points needed at the shooting gallery and the weapon locations. The bosses King Dobongo and Synthrova have no trophy because it is not confirmed which modes include them. To check in game: the names and conditions of the achievements come from one community wiki, and it is unknown whether turning on Fixed-Beat Mode during a run blocks any of them. Two trophies are marked as missable: the caves of Cadence and the 8 unique weapons. It is not confirmed that you can go back to the overworld after Octavo, or continue a save file after Ganon, so finish the side content and collections before you defeat Octavo. If something is left, a new save file can always be started.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -76,6 +76,18 @@
     },
     {
       "id": "COH-006",
+      "name": "Lost Dancer Found",
+      "description": "Visit all four Cadence caves and have her join you before you defeat Octavo.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "Cadence becomes a playable character after the fourth cave.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "The caves are in the Lost Woods, Lake Hylia, the Gerudo desert and Death Mountain. Defeating Octavo also brings Cadence back, and that way does not count. If you miss it, start a new save file."
+    },
+    {
+      "id": "COH-007",
       "name": "On Target, On Tempo",
       "description": "Win the Piece of Heart at the Kakariko Shooting Gallery.",
       "tier": "bronze",
@@ -86,7 +98,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-007",
+      "id": "COH-008",
       "name": "Solid Gold Catch",
       "description": "Catch a golden fish.",
       "tier": "bronze",
@@ -98,7 +110,7 @@
       "notes": "Swing an empty bottle at the bubbles in the water. The fish you get is random, and you can keep trying."
     },
     {
-      "id": "COH-008",
+      "id": "COH-009",
       "name": "Four on the Floor",
       "description": "Defeat 4 enemies with a single arrow.",
       "tier": "bronze",
@@ -109,7 +121,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-009",
+      "id": "COH-010",
       "name": "High Voltage",
       "description": "Defeat 5 enemies at once with electricity.",
       "tier": "bronze",
@@ -120,7 +132,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-010",
+      "id": "COH-011",
       "name": "Falling in Time",
       "description": "Use the Down Thrust on 3 enemies in a row.",
       "tier": "bronze",
@@ -131,7 +143,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-011",
+      "id": "COH-012",
       "name": "Too Hot to Stop",
       "description": "Swim in lava.",
       "tier": "bronze",
@@ -142,7 +154,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-012",
+      "id": "COH-013",
       "name": "Blessed Blade",
       "description": "Get a weapon infusion at a Great Fairy Fountain.",
       "tier": "bronze",
@@ -153,7 +165,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-013",
+      "id": "COH-014",
       "name": "Baton Down",
       "description": "Defeat Octavo in Hyrule Castle.",
       "tier": "silver",
@@ -164,7 +176,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-014",
+      "id": "COH-015",
       "name": "The Final Movement",
       "description": "Defeat Ganon and finish Story Mode.",
       "tier": "silver",
@@ -175,7 +187,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-015",
+      "id": "COH-016",
       "name": "Seeds of a Hero",
       "description": "Recruit Yves.",
       "tier": "silver",
@@ -184,10 +196,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Bring 20 Deku Seeds to Tingle in the Lost Woods. Deku enemies in the overworld drop them."
+      "notes": "Wake Tingle in the Lost Woods first, then bring him 20 Deku Seeds. Deku enemies in the overworld drop them."
     },
     {
-      "id": "COH-016",
+      "id": "COH-017",
       "name": "Not a Beat Missed",
       "description": "Defeat any boss without taking a hit or missing a beat.",
       "tier": "silver",
@@ -198,7 +210,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-017",
+      "id": "COH-018",
       "name": "Full Orchestra",
       "description": "Collect every A/B/X/Y item and every permanent upgrade.",
       "tier": "silver",
@@ -209,7 +221,7 @@
       "origin": "original"
     },
     {
-      "id": "COH-018",
+      "id": "COH-019",
       "name": "Heart of the Song",
       "description": "Reach 16 heart containers.",
       "tier": "silver",
@@ -219,18 +231,6 @@
       "secret": false,
       "origin": "original",
       "notes": "The Treasure Charm shows the areas of the map that still have chests or Pieces of Heart."
-    },
-    {
-      "id": "COH-019",
-      "name": "Eight-Piece Set",
-      "description": "Find all 8 unique weapons in a single playthrough.",
-      "tier": "silver",
-      "type": "collection",
-      "verification": "The in-game achievement \"Eight Sharps\" is unlocked in the Achievements menu.",
-      "missable": true,
-      "secret": false,
-      "origin": "original",
-      "notes": "Do this in Story Mode and switch heroes, because some of the weapons belong to one hero. Collect the weapons of Hyrule Castle before you beat Octavo, and those of the last area before the final boss: it is not confirmed that you can go back. If you miss one, start a new save file."
     },
     {
       "id": "COH-020",
@@ -246,6 +246,18 @@
     },
     {
       "id": "COH-021",
+      "name": "Eight-Piece Set",
+      "description": "Find all 8 unique weapons in a single playthrough.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The in-game achievement \"Eight Sharps\" is unlocked in the Achievements menu.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "Do this in Story Mode and switch heroes, Cadence included, because some of the weapons seem to belong to one hero. Collect the weapons of Hyrule Castle before you beat Octavo, and those of the last area before the final boss: it is not confirmed that you can go back. If you miss one, start a new save file."
+    },
+    {
+      "id": "COH-022",
       "name": "No Overworld, No Encore",
       "description": "Complete the game in Dungeon Mode.",
       "tier": "gold",
@@ -257,7 +269,7 @@
       "notes": "Dungeon Mode came in a free update and leaves out the overworld."
     },
     {
-      "id": "COH-022",
+      "id": "COH-023",
       "name": "One Take Only",
       "description": "Complete the game in Permadeath Mode.",
       "tier": "gold",
@@ -269,7 +281,7 @@
       "notes": "Choose the mode when you create the save file. A game over ends the run and you start again with a new file."
     },
     {
-      "id": "COH-023",
+      "id": "COH-024",
       "name": "Standing Ovation",
       "description": "Earn every other trophy.",
       "tier": "platinum",
@@ -288,7 +300,7 @@
           "id": "COHKP-001",
           "name": "Look, No Blade",
           "description": "Complete the game as Impa without any regular weapon attack.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "challenge",
           "verification": "The in-game achievement \"Spearmaster\" is unlocked in the Achievements menu.",
           "missable": false,
