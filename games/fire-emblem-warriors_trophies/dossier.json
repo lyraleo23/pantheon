@@ -1,0 +1,1532 @@
+{
+  "game": "Fire Emblem Warriors",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Badge total: 46 used badges (Serenes) vs probably 49 (three Awakening map badges).",
+    "Classic to Casual switch: one-way (weak source) vs unconfirmed.",
+    "Anna's Mementos: 160 with DLC and 100 without are derived counts, no source states a total.",
+    "Scope of the badges The Great Uniter, Super Friend, Historic Hero, Lord of the Chronicles and Art Aficionado: with or without DLC is unconfirmed.",
+    "Celica's unlock map: wikis agree on Together to the End, some guides give other names."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Platforms and release",
+      "detail": "Nintendo Switch and New Nintendo 3DS. JP 2017-09-28, NA/EU 2017-10-20. Wikipedia states the Switch version also runs on Switch 2 with better performance.",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No native system achievements",
+      "detail": "Neither Switch nor Switch 2 has a console-wide achievement/trophy system. The game has its OWN in-game achievement list, called Badges (see below).",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "https://shacknews.com/article/143808/nintendo-switch-2-achievement-trophy",
+        "https://opencritic.com/news/15025/nintendo-switch-2-wont-have-system-wide-achievements-unsurprisingly"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Premonition: Interwoven Destinies",
+      "detail": "Tutorial/opening. Rowan or Lianna (player's choice) is playable.",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "CL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Prologue: Crumbling Peace",
+      "detail": "Boss: Outrealm Fiend.",
+      "spoiler": false,
+      "confidence": "medium",
+      "sources": [
+        "CL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 1: Home in Ruins",
+      "detail": "Boss: two Outrealm Fiends.",
+      "spoiler": false,
+      "confidence": "medium",
+      "sources": [
+        "CL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 2: Woodlands Encounter",
+      "detail": "Boss: Frederick. Chrom and Lissa join mid-chapter, Frederick on clear. Mementos: (1) defeat 1,000 enemies; (2) reach Frederick within 5 minutes.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "RPG",
+        "MEM",
+        "https://fireemblemwiki.org/wiki/Woodlands_Encounter"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 3: Dragon Valley Temple",
+      "detail": "Boss: Validar. Memento 2: rescue Curate without Robin's or Cordelia's HP below 50%.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 4: Hero-King of the Desert",
+      "detail": "Boss: Marth (masked; the chapter list writes 'Marth (Lucina)'). Cordelia joins on clear. Memento 2: seize all other enemy forts before the Arena entrance.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "MEM",
+        "https://fireemblemwiki.org/wiki/Hero-King_of_the_Desert"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 5: The Dragon's Table",
+      "detail": "Boss: Validar, plus possessed Robin. On clear: the unchosen twin, male Robin and Lucina become playable. Unlocks History Mode and Free Play. First Master Seal. Memento 2: defeat Validar before Robin is defeated without Chrom's HP below 60%.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "DT",
+        "RPG",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 6: Hoshidan Princess",
+      "detail": "Boss: Hinoka. Hinoka and Sakura join. Memento 2: reach Hinoka before any Sky Knights infiltrate your base.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "CH",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 7: Hoshidan Prince",
+      "detail": "Boss: Takumi, who joins. Memento 2: defeat Oboro before Samurai reach her.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "CH",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 8: High Prince Ryoma",
+      "detail": "Listed boss: Hero (generic class). Memento 2: control 8+ allied forts within 10 minutes. Has a keyed chest holding a Master Seal.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM",
+        "SEAL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 9: Nohrian Princess",
+      "detail": "Boss: Camilla. Camilla and Elise join. Memento 2: rescue Myrmidon without cooling any lava.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "CH",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 10: Nohrian Prince",
+      "detail": "Boss: Leo, who joins. Memento 2: defeat Cavalier without Darios's HP below 60%.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "CH",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 11: Crown Prince Xander",
+      "detail": "Listed boss: Falcon Knight. Memento 2: defeat 3+ of Xander's attackers while two Mercenary guards survive. Keyed chest with Master Seal.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM",
+        "SEAL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 12: An Orchestrated Battle",
+      "detail": "Listed bosses: Paladin, Spear Master. Memento 2: defeat the Archer and Cavalier disturbing the balance.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 13: What Happened to Corrin",
+      "detail": "Boss: Iago. Corrin (female), Ryoma, Xander join; their three Gleamstones are obtained. Memento 2: make Iago retreat within 5 minutes. Iago drops a Master Seal.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "CH",
+        "MEM",
+        "https://fireemblemwiki.org/wiki/What_Happened_to_Corrin"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 14: Sieging the Citadel",
+      "detail": "Boss: Outrealm Fiend. Marth, Caeda, Tiki join on clear. Memento 2: seize all forts on the way to the Castle Tower without Darios's HP below 80%.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "CH",
+        "MEM",
+        "https://fireemblemwiki.org/wiki/Sieging_the_Citadel"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 15: Taking the World Tree",
+      "detail": "Boss: Gharnef (drops Master Seal). Memento 2: find the real Gharnef within 5 minutes of Shadows appearing.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM",
+        "SEAL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 16: The Imprisoned Prince",
+      "detail": "Listed bosses: Outrealm Fiend, three Manaketes. Memento 2: rescue Darios while controlling 8+ allied forts.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 17: Royal Blood",
+      "detail": "Boss: Darios. Memento 2: stop four Chaos Dragon statues without any ally injured.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 18: Chaos Dragon's Might",
+      "detail": "Boss: Darios (drops Master Seal). Memento 2: reduce Darios to 50% HP or less while 2+ Dark Crystals remain.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM",
+        "SEAL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 19: Reclaiming Home",
+      "detail": "Listed boss: Fafnir (class). Memento 2: defeat all three Outrealm Sentries within 5 minutes of their appearance.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "CL",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 20: Clash at the World Tree",
+      "detail": "Final boss of the chapter: a Shadow of the chosen twin. Memento 2: defeat the three Mages controlling the Wall of Darkness without ally injuries. A first-time chest NE of N Tree Fort is labelled Great Festal on the wiki page (the fetch summary was muddled about its contents).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Clash_at_the_World_Tree",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Endgame: Chaos Dragon Velezark",
+      "detail": "Final boss: Velezark. Memento 2: reduce Velezark to 50% HP or less within 10 minutes.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "MEM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapterCount",
+      "name": "Story Mode total: 23 battles",
+      "detail": "Premonition + Prologue + Chapters 1-20 + Endgame.",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "CL",
+        "https://www.gamerevolution.com/?p=352673"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "choice",
+      "name": "Rowan or Lianna",
+      "detail": "Chosen at new game. For the first five chapters the chosen twin is force-deployed and the other is an assisting NPC; after Chapter 5 both are freely usable. No long-term story consequence. Not missable.",
+      "spoiler": false,
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "ROWAN",
+        "DT",
+        "RPG"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "story",
+      "name": "Gleamstones (5)",
+      "detail": "Story MacGuffins placed in the Shield of Flames, from Chrom, Ryoma, Xander, Corrin and Marth. Ryoma (red), Xander (purple), Corrin (white) come in Chapter 13; one remains entering Chapter 14. Awarded by story progress, not collectibles the player hunts.",
+      "trackable": "No counter found.",
+      "spoiler": true,
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Gleamstone",
+        "https://fireemblemwiki.org/wiki/What_Happened_to_Corrin",
+        "https://fireemblemwiki.org/wiki/Sieging_the_Citadel"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Single ending",
+      "detail": "Darios breaks free of Velezark, returns the Shield of Flames and falls to his death; the twins defeat Velezark, the heroes return home, and Rowan and Lianna both become rulers of Aytolis. No alternate endings found.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "WP",
+        "ROWAN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Easy / Normal / Hard / Lunatic",
+      "detail": "Easy, Normal, Hard available from the start; Lunatic unlocks after completing Story Mode once. Enemy level vs Normal: Easy -5, Hard +5, Lunatic +20.",
+      "trackable": "Badges exist for finishing Story Mode (any), on Hard, and on Lunatic. No per-chapter clear-by-difficulty record confirmed.",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "DIFF",
+        "BADGE",
+        "https://gamefaqs.gamespot.com/boards/204209-fire-emblem-warriors/75963149"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Classic / Casual",
+      "detail": "Classic: fallen units stay unusable until revived for gold and materials (they are not lost forever). Casual: they return after each battle.",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "https://gamefaqs.gamespot.com/boards/204209-fire-emblem-warriors/75899720"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Classic to Casual switch is one-way",
+      "detail": "Can switch Classic to Casual during play (reviving fallen units), not back. Based on pre-release interview coverage. No badge for Classic found in the badge list.",
+      "spoiler": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.siliconera.com/2017/08/10/fire-emblem-warriors-shares-permadeath-support-strategic-elements/",
+        "BADGE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rank",
+      "name": "Mission rank (B to S)",
+      "detail": "Results screen grades Clear Time, Enemies Defeated and Damage Taken; overall S needs S in all three. Standard S: time 15:00 or less, 2,000+ KOs, damage taken 80% or less (A: 30 min / 1,000 / 120%). Some special mission types use other thresholds. The wiki does not say whether Story chapters differ from History maps. 3DS thresholds are lower.",
+      "trackable": "Results screen after each mission; the wiki says a screen then scrolls through the highest ranks earned for completed missions.",
+      "spoiler": false,
+      "confidence": "medium",
+      "sources": [
+        "RES",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "badge",
+      "name": "Twin Heroes",
+      "detail": "Finish Story Mode.",
+      "trackable": "Badge list in the Records Hall.",
+      "spoiler": false,
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "BADGE",
+        "https://strategywiki.org/wiki/Fire_Emblem_Warriors/Badges (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "badge",
+      "name": "Beyond the Trials",
+      "detail": "Finish Story Mode on Hard.",
+      "trackable": "Badge list.",
+      "spoiler": false,
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "BADGE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "badge",
+      "name": "Legendary Lunatic",
+      "detail": "Finish Story Mode on Lunatic.",
+      "trackable": "Badge list.",
+      "spoiler": false,
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "BADGE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "badge",
+      "name": "Other campaign-relevant badges (systems scout should own the full list)",
+      "detail": "Mighty Warrior (1,000+ KOs in one battle), King of Combat (100,000+ total KOs), The Great Uniter (become allies with all characters), Collectomania (complete one illustration), Art Aficionado (complete all illustrations), Badge Master, Master of Records (includes DLC badges). 'Seeker of Truth' and 'Hero of a Hundred Songs' are listed as UNUSED and must not be relied on.",
+      "spoiler": false,
+      "confidence": "medium",
+      "sources": [
+        "BADGE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible",
+      "name": "Anna's Mementos, Story Mode: 40",
+      "detail": "2 each in Chapter 2 through Chapter 20 and the Endgame (20 battles); none in Premonition, Prologue or Chapter 1. Memento 1 of each: defeat 1,000 enemies. Memento 2: chapter-specific objective, only after clearing the story once, on Hard or Lunatic. Anna appears on the map and must be talked to (dodge button next to her) to receive it. History Mode has more mementos (not this beat).",
+      "trackable": "Pieces fill in illustrations (illustration completion feeds badges). No per-chapter Story memento counter confirmed.",
+      "spoiler": false,
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MEM",
+        "https://fireemblemwiki.org/wiki/Woodlands_Encounter"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible",
+      "name": "Story Mode Master Seals: 6",
+      "detail": "Ch5 (defeat Validar and Robin), Ch8 (keyed chest), Ch11 (keyed chest), Ch13 (Iago), Ch15 (Gharnef), Ch18 (Darios).",
+      "trackable": "Inventory item, consumed on use; no collection counter.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "SEAL",
+        "DT"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible",
+      "name": "Treasure chests in story maps",
+      "detail": "Maps contain keyed/unkeyed chests with a first-time item, after which they give random weapons; some have thieves that try to loot them (e.g. Chapter 4). No total count and no in-game chest counter found.",
+      "trackable": "None found.",
+      "spoiler": false,
+      "confidence": "low",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Hero-King_of_the_Desert",
+        "https://fireemblemwiki.org/wiki/Clash_at_the_World_Tree"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "joins",
+      "name": "Story roster",
+      "detail": "Rowan/Lianna (start), Chrom, Lissa, Frederick (Ch2), Cordelia (Ch4), other twin, Robin (male), Lucina (Ch5), Sakura, Hinoka (Ch6), Takumi (Ch7), Camilla, Elise (Ch9), Leo (Ch10), Corrin (female), Ryoma, Xander (Ch13), Marth, Caeda, Tiki (Ch14). Female Robin (Invisible Ties) and male Corrin (Ties That Bind) are History Mode unlocks.",
+      "trackable": "Heroes roster; badge The Great Uniter.",
+      "spoiler": true,
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "CH",
+        "RPG",
+        "DT"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Unlocks after clearing Story Mode",
+      "detail": "Lunatic difficulty; second (Hard/Lunatic) Memento objectives; History maps for Lyn ('Noble Lady of Caelin') and Celica ('Together to the End').",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "DIFF",
+        "MEM",
+        "CH",
+        "RPG"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Anna as playable character",
+      "detail": "Unlocked by completing her memento illustration, which adds a History Mode stage that must be beaten.",
+      "spoiler": true,
+      "confidence": "low",
+      "sources": [
+        "RPG"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Story Mode length",
+      "detail": "Roughly 10-20 hours; one guide says 12-15.",
+      "spoiler": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.gamerevolution.com/?p=352673",
+        "https://www.nintendoworldreport.com/review/45689/fire-emblem-warriors-switch-review"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "history-mode",
+      "name": "Invisible Ties",
+      "detail": "Base game. Unlocks after Story Chapter 5. 19 rows in the normal-map table including the finale. Clearing it gives a female Robin costume (for male Robin). Anna map: 'Warriors against Fate'. 5 Space-Time Distortions: First Challenge, Next Challenge, Final Challenge, Tiki's Request, It's a Disaster (some also require Story Chapters 8, 14 or 16).",
+      "trackable": "See trackableStats (History Mode).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Invisible_Ties_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode",
+      "name": "The Path Is Yours",
+      "detail": "Base game. Unlocks after Story Chapter 13. About 20 rows in the normal-map table. Clearing both 'Embrace the Dark' and 'In the White Light' clears the map and unlocks male Corrin (costume). Anna map: 'The Path is Yours'. 4 distortions: Caeda's Inquiry, Freddy Bear, Pitiful Bandits, Lesson in Love.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_The_Path_Is_Yours_(Warriors)",
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode",
+      "name": "The Dark Pontifex",
+      "detail": "Base game. Unlocks after Story Chapter 15. 20 rows in the normal-map table including the finale. Reward: Exalted Falchion's Scroll. Anna map: 'Fight of the Hero-King'. 4 distortions: A Princely Feud, Face the Magic, Lissa vs. Xander, Good News.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_The_Dark_Pontifex_(Warriors)",
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode",
+      "name": "Noble Lady of Caelin",
+      "detail": "Base game. Unlocks after clearing Story Mode once. About 20 rows including the finale. Clearing the finale unlocks Lyn; Sol Katti is also listed as a reward. Anna map: 'Distant Light'. 4 distortions: Elise and Iago, Two Blessings, Enter a Hero, A Plain Assault.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Noble_Lady_of_Caelin_(Warriors)",
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode",
+      "name": "Together to the End",
+      "detail": "Base game. Unlocks after clearing Story Mode once. 20 rows including the finale (boss Darios). Clearing the finale unlocks Celica; Lady Sword is its S-Rank bonus. Anna map: 'Within the Heart'. 4 distortions: A Slippery Axe, Beastly Battle, Dragon Tamer, Celica's Chaos.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Together_to_the_End_(Warriors)",
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode (free update)",
+      "name": "Hero Challenge",
+      "detail": "Added in free update Ver. 1.2.0. Unlocks after Story Chapter 5. 21 stage rows (Targeted Elimination 12 through Rendezvous Disruption 6); no distortions listed, no Anna map. Rewards include iron weapons with Warrior Gift/Warrior+ unlocked, Armorbane weapons, Elite weapons. The badge list found has no Hero Challenge clear badge.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Update_History_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Hero_Challenge_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode (Fates DLC)",
+      "name": "Grief / Land of Gods / Cold Reception",
+      "detail": "Require Fates DLC pack and Story Chapter 5. Grief: 20 rows incl. finale, Anna map 'A Burdened Heart', distortions Here and Now, Chrom & Azura, Songstress, Azura's Wish. Rewards: Bond Charm, Nohr Noble and Maid costumes (Grief); Oboro's Spear, Butler costume (Land of Gods); Niles's Bow, Hoshido Noble costume (Cold Reception).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Warriors",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Grief_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode (Shadow Dragon DLC)",
+      "name": "A Brush in the Teeth / Princess Minerva / Knorda Market",
+      "detail": "Require Shadow Dragon pack and Story Chapter 5. A Brush in the Teeth has 19 maps plus finale, Anna map 'Warriors of Conviction', distortions Navarre & Niles, Navarre's Request, A Caring Person, Clear Roles. Rewards include Wing Spear, Wo Dao, Divinestone, Anna's Bow, Bride/Bridegroom/Vibrant Dress/Swordmaster costumes.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_A_Brush_in_the_Teeth_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode (Awakening DLC)",
+      "name": "Scion of Legend / Emmeryn / Caravan Dancer",
+      "detail": "Require Awakening pack and Story Chapter 5. Scion of Legend has 19 maps plus finale, Anna map 'Love's Many Forms', distortions Not Really OK, Problem, Take My Sword, You Heard Me, Traitor. Rewards include Lissa's Axe, Missiletainn, Thoron, Tharja's Hex, Frederick's Axe, Cordelia's Lance, Olivia's Blade, Sage/Dark Flier/Exalt costumes.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Scion_of_Legend_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "history-mode rules",
+      "name": "Space-Time Distortions",
+      "detail": "Appear on a History map only after that map is cleared; each has its own condition (S-rank 5 battles, S-rank finale, clear all battles, S-rank all battles, all without counting distortions; some also need Story chapters). S rank is judged on time, enemies defeated and damage taken.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/History_Mode",
+        "Serenes Forest History Mode guides"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character unlock",
+      "name": "Lyn",
+      "detail": "Clear the final map of History Mode 'Noble Lady of Caelin' (needs Story Mode cleared once).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Noble_Lady_of_Caelin_(Warriors)",
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character unlock",
+      "name": "Celica",
+      "detail": "Clear the final map 'Together to the End' in the History Mode chapter of the same name (needs Story Mode cleared once). Some community guides give other map names; the wikis agree on this one.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Together_to_the_End_(Warriors)",
+        "https://fireemblemwiki.org/wiki/List_of_History_Mode_maps_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character unlock",
+      "name": "Anna",
+      "detail": "Complete any one illustration that has an Anna map (all 20 of its mementos), then clear that Lv. 80+ Anna map in the matching History chapter. Only the first one is needed; later ones give other rewards (Anna's Purse on the base ones checked).",
+      "trackable": "Illustration Gallery shows illustrations.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Anna's_Mementos_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_-_Invisible_Ties_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "roster",
+      "name": "32 playable characters (23 without DLC)",
+      "detail": "Story (20): Rowan, Lianna, Chrom, Lissa, Frederick, Cordelia, Lucina, Robin, Sakura, Hinoka, Takumi, Elise, Camilla, Leo, Ryoma, Xander, Corrin, Marth, Caeda, Tiki. History Mode (3): Anna, Lyn, Celica. DLC (9): Azura, Oboro, Niles (Fates); Navarre, Minerva, Linde (Shadow Dragon); Owain, Tharja, Olivia (Awakening). Male/female Robin and Corrin count as one each (alternate costume).",
+      "trackable": "Warrior Gallery shows unlocked characters only; no X/Y counter confirmed. Badge 'The Great Uniter' = allies with all characters (whether DLC is required is unconfirmed).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem_Warriors",
+        "https://wiki.serenesforest.net/index.php/Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Anna's Mementos",
+      "detail": "8 illustrations x 20 pieces = 160 with all DLC (40 from Story Mode: 2 each in Chapters 2-20 and Endgame; 120 from History Mode). Base game without DLC is derived as 5 illustrations = 100 pieces. No source states a total; 160 is a count of wiki tables. Earned by meeting a map objective, then pressing B next to Anna. Second Story memento per chapter needs one Story clear and Hard or Lunatic. Temple offerings upgrade at 5, 10, 25 and 50 total.",
+      "trackable": "Per-map objective visible on battle preparation screen and pause menu (forum claim, low). Completed illustrations in Illustration Gallery. No numeric total counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Anna's_Mementos_(Warriors)",
+        "https://fireemblemwiki.org/wiki/Anna's_Mementos",
+        "https://forums.serenesforest.net/topic/78784-hystory-mode-annas-memories/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "illustrations",
+      "name": "Eight memento illustrations",
+      "detail": "Warriors against Fate, The Path Is Yours, Fight of the Hero-King, Distant Light, Within the Heart (base); A Burdened Heart (Fates), Warriors of Conviction (Shadow Dragon), Love's Many Forms (Awakening). Badges 'Collectomania' (one illustration) and 'Art Aficionado' (all illustrations).",
+      "trackable": "Illustration Gallery.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Anna's_Mementos",
+        "Serenes Forest History Mode guides"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "Records Hall (Extras menu)",
+      "detail": "Reported contents: Warrior Gallery (models, costumes, weapons; unlocked characters only), Illustration Gallery, Sound Gallery, Movie Gallery, Badge List. Past support conversations also viewable. Exact menu hierarchy comes from one review and search summaries.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2017/10/18/review-fire-emblem-warriors-nintendo-switch/",
+        "https://koei.fandom.com/wiki/Fire_Emblem_Warriors (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "in-game achievements",
+      "name": "Badges (Badge List)",
+      "detail": "The game's medal system is called Badges, shown in the Badge List under Extras, in Bronze/Silver/Gold tiers. Serenes lists 46 used badges plus 2 unused ('Hero of a Hundred Songs', 'Seeker of Truth'). That list omits clear badges for Scion of Legend, Emmeryn and Caravan Dancer, which Fandom/GameFAQs (search summaries only) say exist, added in 1.5.0. So the full DLC total is probably 49, NOT confirmed.",
+      "trackable": "Badge List; whether it shows numeric progress toward thresholds is unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Badge_List_(Warriors)",
+        "https://gamefaqs.gamespot.com/3ds/204444-fire-emblem-warriors/faqs/78997/badge-list",
+        "https://fewarriors.fandom.com/wiki/Badges"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "badge names and conditions",
+      "name": "Badge List (Serenes, 46 used)",
+      "detail": "Mighty Warrior (1,000 KOs in one battle); Awoken Power (500+ at once with Awakening); King of Combat (100,000 total KOs); Midas Touch (over 1,000,000 total gold); Armed and Dangerous (1,000 weapons); Treasure Trove (100 rare materials); Healing Hands (heal allies 100 times); Mega Medic (heal 3+ at once); Critical Mass (500 Critical Hits/Rushes); Underdog Overload (defeat 10 enemies at disadvantage); Air-athon (dash 10 km flying); Marathon Mates (dash 20 km paired up); Twin Heroes (finish Story); Beyond the Trials (finish Story on Hard); Legendary Lunatic (finish Story on Lunatic); Art Aficionado (all illustrations); Collectomania (one illustration); Make the Convoy Cry (max of one material type); Protector of the Kingdom (Rowan and Lianna Lv. 99); The Great Uniter (allies with all characters); Super Friend (support A with all); Proof of Bonds (two characters' support to A); Blessed Be (all blessing types); Fully Awakened (all Awakening bonuses); A Gift from Anna (over 100 amiibo presents); The Three Pegasus Sisters (Triangle Attack); Memories of Crests (make all crest types); Journeyman (an S rank in History Mode); Historic Hero (clear all History battles); Lord of the Chronicles (all History battles S rank); Invisible Ties, The Path Is Yours, The Dark Pontifex, Noble Lady of Caelin, Together to the End, Grief, Land of Gods, Cold Reception, A Brush in the Teeth, Princess Minerva, Knorda Market (clear that History map); Limit Breaker (Lv. 110); Extreme Limit Breaker (Lv. 130); Ultimate Limit Breaker (Lv. 150); Badge Master (all badges); Master of Records (all badges including DLC).",
+      "trackable": "Badge List.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Badge_List_(Warriors)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "co-op",
+      "name": "Local co-op (2 players)",
+      "detail": "Switch only. Split screen on one console, one Joy-Con each or another controller; works in Story and History Mode; reported to open after Chapter 1. New 3DS has no co-op.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fire-Emblem-Warriors-1175315.html",
+        "https://www.co-optimus.com/game/4809/nintendo-switch/fire-emblem-warriors.html",
+        "https://twinfinite.net/guides/fire-emblem-warriors-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Season Pass",
+      "detail": "Fates DLC Pack (Dec 2017), Shadow Dragon DLC Pack (Feb 2018), Awakening DLC Pack (Mar 2018), plus Season Pass exclusive Bride Lucina costume. Each pack: 3 characters, 3 History maps, costumes (incl. broken-armor models), weapons, Bond Charm.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Downloadable_Content_(Warriors)",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Warriors"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo presents",
+      "detail": "Extras menu, Presents. Up to 5 scans per day, each figure once per day. Marth, Corrin, Lucina, Celica give a sword; Robin a tome; Ike, Roy, Alm a random weapon; Chrom gives Chrom's Training Sword and Tiki gives Tiki's Tear; others give random weapon, material or gold. Badge 'A Gift from Anna' needs over 100 amiibo presents (at least 20 real days at 5 per day) and requires owning amiibo.",
+      "trackable": "Only via the badge; no scan counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Amiibo_(Warriors)",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fire-Emblem-Warriors-1175315.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "combat",
+      "name": "Weapon Triangle",
+      "detail": "Swords beat Axes, Axes beat Lances, Lances beat Swords. Advantage shows a 'Down' symbol and a gold Stun Gauge; disadvantage shows 'Up'. Bows and Tomes have minor disadvantages against some enemy types.",
+      "trackable": "On-screen icons only; no counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://www.fireemblemwiki.org/wiki/Fire_Emblem_Warriors"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Stun Gauge",
+      "detail": "Appears on enemies stronger than Outpost Captains under certain conditions; depleting it gives an automatic Critical Hit (Critical Rush).",
+      "trackable": "Gauge over the enemy. No stun-break counter found (badge 'Critical Mass' counts 500+ Critical Hits/Rushes).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Pair Up",
+      "detail": "ZR+B next to an ally or via pause menu; ZR+X swaps Vanguard and Support. Vanguard receives stat boosts from the Support unit.",
+      "trackable": "HUD. Badge 'Marathon Mates' counts 20 km dashed in Pair Up; no visible distance counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://www.gematsu.com/2017/08/fire-emblem-warriors-details-hinoka-takui-camilla-leo-pair-system-magic-attacks"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Dual Strike / Dual Guard / Dual Special",
+      "detail": "Dual Strike gauge fills by dealing/taking damage (faster at higher support); ZR+Y calls the Support unit and can break guard. Dual Guard gauge blocks the next attack. Dual Special needs both units to hold at least one full Warrior Gauge bar (press A).",
+      "trackable": "HUD gauges. 75 Dual Special KOs is an in-battle condition for some Anna's Mementos. No lifetime Dual counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://segmentnext.com/fire-emblem-warriors/items"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Awakening / Awakening Gauge",
+      "detail": "Gauge at least half full, press R. Grants buffs including full weapon triangle advantage; ends with an area attack. Sp slows drain.",
+      "trackable": "HUD. Badge 'Awoken Power' = 500+ enemies at once using Awakening; 'Fully Awakened' = invoke all Awakening bonuses.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Badge_List_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Warrior Gauge / Warrior Special",
+      "detail": "Fills by dealing damage; each full bar allows a Warrior Special (A). Warrior Tonics refill it.",
+      "trackable": "HUD only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Triangle Attack (true version)",
+      "detail": "Caeda, Cordelia and Hinoka at A+ with one another and deployed together; Caeda's Awakening finisher calls the other two.",
+      "trackable": "Awards badge 'The Three Pegasus Sisters'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Hints_and_Secrets_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "support",
+      "name": "Support ranks (C, B, A, A+)",
+      "detail": "Raised by fighting in Pair Up (captain kills, Dual Specials), healing with items and some Story objectives; limited gains per battle; never decreases. Every pair can reach at least A; only A+ pairs have a conversation. C gives Silver materials, B Gold, A Essences (needed for skill sharing). No marriage/S rank.",
+      "trackable": "Per character: Convoy > Select Character > Status > Support. No global 'supports X/Y' counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://www.fireemblemwiki.org/wiki/Fire_Emblem_Warriors",
+        "Siliconera supports article (search summary only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "support",
+      "name": "Support (Bond) conversations",
+      "detail": "136 A+ pairs with conversations with all DLC: 83 base game + 53 DLC, excluding Robin/Corrin gender variants (one gender unlocks both in the log).",
+      "trackable": "Replayable in the Warrior Gallery (per Serenes wiki; exact menu path not confirmed). No conversation counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.fireemblemwiki.org/wiki/List_of_supports_in_Fire_Emblem_Warriors",
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "camp",
+      "name": "Crest Market",
+      "detail": "Camp menu. Materials + gold buy Crests in three trees per unit: Attack, Defense, Boost. Boost tree as of Feb 2018 wiki: 11 crests for most units (Surge, Skill I-V, Mastery, Sanctuary, Talent I-III), 10 for Chrom and Lucina, 9 for Robin, Lissa, Frederick, Cordelia; may predate 1.5.0 additions. Attack crests unlock full combo strings.",
+      "trackable": "Per-character crest trees. No global crest completion counter confirmed. Badge 'Memories of Crests' = make every type of crest.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Crest_Market_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Boost_Crests_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class change",
+      "name": "Surge Crest / Master Seal",
+      "detail": "Promotion at Lv. 15+ costs 1 Master Seal + 5,000 gold at the Crest Market (Boost tree). Keeps level, adds stats, changes appearance/class title, opens more crests; some units gain staves.",
+      "trackable": "Character's class title / crest tree. No 'promoted X/Y' counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Boost_Crests_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class change",
+      "name": "Master Seal supply",
+      "detail": "Finite: 6 Story (chapter rewards Ch. 5, 13, 15, 18; chests Ch. 8, 11) + 17 base History S-rank events (Invisible Ties 3, The Path Is Yours 3, The Dark Pontifex 3, Noble Lady of Caelin 4, Together to the End 4) + 9 DLC History events = 32 total (my sum). Without DLC = 23. The 32 matches the 32-character full roster.",
+      "trackable": "Item count in inventory only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://segmentnext.com/fire-emblem-warriors/items",
+        "https://www.fireemblemwiki.org/wiki/Master_Seal"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "camp",
+      "name": "Training Grounds",
+      "detail": "Spend gold to level a character, only up to the level of your current strongest character. Lv.10 from 1 about 14,638 G total; Lv.150 about 15,207,807 G total.",
+      "trackable": "Character level.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Training_Grounds_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "camp",
+      "name": "Smithy",
+      "detail": "Reforge (move an attribute from donor weapon to an empty slot; donor destroyed; same weapon type only), Remove Attributes (50,000 G each), Appraise hidden attribute (10 G per remaining KO), Sell. Up to 100 of each weapon type. Special weapons cannot be sold or used as donors.",
+      "trackable": "Weapon list/details. No 'forge count' found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Smithy_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "weapon",
+      "name": "Weapon attributes and hidden KO unlocks",
+      "detail": "Up to 6 attribute slots; bows add innate Wingslayer (7th), personal weapons add True Power (8th). Hidden unlock by KOs with that weapon: 2,000 (Healing/Warrior/Awaken Gift), 2,500 (Fury Builder), 3,000 (Armor Strike), 4,000 (Critical/Antiair Focus), 5,000 (the '+' attributes), 6,000 (Legendary), 10,000 (True Power).",
+      "trackable": "Appraise shows/charges by remaining KOs, implying a per-weapon KO count; on-screen display not directly confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Weapon_Attributes_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Smithy_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "weapon",
+      "name": "Weapon ranks",
+      "detail": "E through S. S rank added in 1.3.0 (e.g. Hero Sword). Drop rank, power and slots are random; a character can only equip weapons of their type and a rank they qualify for.",
+      "trackable": "Weapon list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Swords_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Update_History_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "weapon",
+      "name": "Personal / special / Legendary weapons",
+      "detail": "Each character has a personal weapon (e.g. Rowan: Enliron, Lianna: Faccina, shared by the twins; Corrin: Yato; Chrom: Falchion). Might rises to 240 with True Power and 720 after Divine Favor. 'Legendary Sword/Lance/Axe/Bow/Tome' and 'Legendarystone' carry the 1.5.0 Legendary attribute. Personal weapons unlock via specific chapters, challenges or amiibo.",
+      "trackable": "Weapon list. No collection counter or weapon gallery counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Swords_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Hints_and_Secrets_(Warriors)",
+        "https://www.fireemblemwiki.org/wiki/Legendary_Sword"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "camp",
+      "name": "Temple - Blessings",
+      "detail": "61 blessings including update and DLC ones; one-map effects bought with materials + gold; most unlock through Anna's Mementos (25 or 50). Slay needs Fates DLC, Focus and Gen need Shadow Dragon DLC, Spirit needs Awakening DLC.",
+      "trackable": "Temple list. Badge 'Blessed Be' = make each blessing once, excluding update/DLC blessings.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.fireemblemwiki.org/wiki/Blessings_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Temple_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "camp",
+      "name": "Level Reset (Temple)",
+      "detail": "Added 1.5.0, after Story Mode clear. Resets to Lv. 1 keeping crests and promotion, for 1,000,000 gold, returning 1 gold material per 10 levels and 1 silver per 5 levels.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Temple_(Warriors)",
+        "https://benoitren.be/switchpatchnotes/fireemblemwarriors.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "camp",
+      "name": "Revival of fallen units (Classic)",
+      "detail": "Classic mode: fallen units are revived with gold and materials at the Temple; no permanent loss. Community figure about 300,000 G + 10 gold materials. Casual revives automatically/easily.",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors",
+        "GameSpot review",
+        "GameFAQs boards (cost, user posts, low)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "level",
+      "name": "Level cap",
+      "detail": "150 on version 1.5.0 (110 in 1.3.0, 130 in 1.4.0). Launch cap of 99 is inferred, not directly confirmed.",
+      "trackable": "Character level. Badges 'Protector of the Kingdom' (Rowan and Lianna 99), 'Limit Breaker' 110, 'Extreme Limit Breaker' 130, 'Ultimate Limit Breaker' 150.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://benoitren.be/switchpatchnotes/fireemblemwarriors.html",
+        "https://wiki.serenesforest.net/index.php/Update_History_(Warriors)",
+        "https://wiki.serenesforest.net/index.php/Badge_List_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Badge List (in-game achievements)",
+      "detail": "46 active badges: Mighty Warrior (1,000 KOs in one battle); Awoken Power (500 with Awakening); King of Combat (100,000 total KOs); Midas Touch (1,000,000 total gold); Armed and Dangerous (1,000 weapons); Treasure Trove (100 rare materials); Healing Hands (heal allies 100 times); Mega Medic (heal 3+ at once); Critical Mass (500 crits); Underdog Overload (defeat 10 at disadvantage); Air-athon (10 km flying); Marathon Mates (20 km in Pair Up); Twin Heroes (finish Story); Beyond the Trials (Hard); Legendary Lunatic (Lunatic); Collectomania (1 illustration); Art Aficionado (all illustrations); Make the Convoy Cry (max one material); Protector of the Kingdom; The Great Uniter (all characters); Proof of Bonds (two characters at A); Super Friend (A with all characters); Blessed Be; Fully Awakened; A Gift from Anna (100 amiibo presents); The Three Pegasus Sisters; Historic Hero (all History battles); Lord of the Chronicles (all History S rank); Journeyman (an S rank in History); Memories of Crests; Badge Master; one clear badge each for Invisible Ties, The Path Is Yours, The Dark Pontifex, Noble Lady of Caelin, Together to the End, Grief, Land of Gods, Cold Reception, A Brush in the Teeth, Princess Minerva, Knorda Market; Limit Breaker; Extreme Limit Breaker; Ultimate Limit Breaker; Master of Records (all badges incl. DLC). Wiki also lists 2 unused: Hero of a Hundred Songs, Seeker of Truth.",
+      "trackable": "Extras > Records Hall > Badge List. Whether locked badges show conditions or numeric progress is NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Badge_List_(Warriors)",
+        "https://thecandidgamer.com/game-glossary-nintendo-warriors"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Anna's Mementos / illustrations",
+      "detail": "160 mementos with all DLC: 40 Story (two per stage, Ch. 2-20 and Endgame) + 120 History (two per marked stage). Illustrations take 20 pieces each, so 8 with all DLC and 5 (100 pieces) base - the 8/5 split is derived. First memento in a battle at 1,000 KOs; second by 1,200 KOs, 5 forts or 75 Dual Special KOs. Story second mementos need Hard/Lunatic replay after first clear. Completing an illustration unlocks a hard battle; the first such clear unlocks Anna.",
+      "trackable": "Illustrations fill piece by piece in the gallery; requirements shown in the battle menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Anna%27s_Mementos_(Warriors)",
+        "https://segmentnext.com/fire-emblem-warriors/items",
+        "https://wiki.serenesforest.net/index.php/History_Mode_Guide_(Warriors)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "RNG elements",
+      "detail": "Level-up stat growth is fixed. Weapon drops (rank, power, slots, attributes) are random; blessings skew them. Recovery item quality is affected by Luck. Which illustration piece you get is random without duplicates.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Gameplay_(Warriors)",
+        "community post on illustration pieces (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Save files",
+      "detail": "Three save files.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs Q&A (search summary; page not fetchable)",
+        "GBAtemp save-editing thread (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable system content found",
+      "detail": "No source reports anything permanently unavailable; Story and History battles are replayable, Classic deaths are revivable, supports never decrease. Absence of evidence, not a confirmation.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "inference from the sources above"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "In-game Badges (achievement list, includes Story clear on Hard and Lunatic)",
+      "where": "Records Hall",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Mission rank (time, KOs, damage, overall)",
+      "where": "Results screen at end of mission; highest ranks scroll on a screen after the main story and History maps",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Illustration completion (from Anna's Mementos)",
+      "where": "Illustration gallery (exact menu name not confirmed)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Cutscene movies viewed/available",
+      "where": "Records Hall (Movie Gallery)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "History Mode cleared battles",
+      "where": "History map screen: defeated battles show as dimmed, non-animated sprites. No percentage or X/Y counter confirmed.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "History Mode battle rank and results (enemies defeated, damage taken)",
+      "where": "History Mode; Ver. 1.1.0 added display of enemies defeated and damage-taken rate. Exact screen and whether best rank stays visible per map are unconfirmed.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Badges earned",
+      "where": "Badge List in Extras/Records Hall",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Completed illustrations",
+      "where": "Illustration Gallery",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Unlocked characters and costumes",
+      "where": "Warrior Gallery (unlocked only)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Anna's Memento objective for the current map",
+      "where": "Battle preparation screen and pause menu",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Badges earned",
+      "where": "Extras > Records Hall > Badge List (numeric progress toward thresholds unconfirmed)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Support rank per pair",
+      "where": "Convoy > Select Character > Status > Support",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Unlocked support conversations",
+      "where": "Warrior Gallery replay list (no total counter confirmed)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Illustration pieces",
+      "where": "Illustration gallery in Records Hall (visual)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-battle KOs, clear time, damage taken and B-S ranks",
+      "where": "Battle HUD, pause menu, results screen; History Mode ranks on map",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Pause-menu KO total differs from HUD counter (includes other units per a user post)",
+      "where": "Pause screen vs HUD bottom right",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-weapon KOs toward hidden attribute",
+      "where": "Weapon details / Smithy Appraise",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Character level",
+      "where": "Status / character select",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "New 3DS version: lower-quality assets, fewer enemies, reduced mission and rank requirements, no co-op. Switch has 2-player and performance/graphics settings. Content otherwise mostly identical.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "DLC (Fates, Shadow Dragon, Awakening packs) adds characters such as Azura, Oboro, Niles, Navarre, Minerva, Linde, Owain, Tharja, Olivia. Several appear as non-playable units in story chapters without DLC. Master of Records badge includes DLC badges.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "A free update added character level reset at the Temple after clearing Story Mode (single search summary).",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "New 3DS version has no local co-op; runs only on New 3DS / New 2DS XL.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Free updates: 1.1.0 (DLC menu, History Mode stats display), 1.2.0 (Hero Challenge map, Lianna/Rowan costumes), 1.3.0 (Fates compatibility, level cap 110), 1.4.0 (Shadow Dragon, cap 130), 1.5.0 (Awakening, cap 150, Level Reset after Story clear). 1.2.1 was New 3DS only.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Level-cap badges (Lv. 110/130/150) depend on updates; whether they are obtainable without owning DLC is unconfirmed.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "New 3DS received a lowered S-rank kill requirement in History Mode in the 1.3.0 era (single search summary).",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Japanese voice pack (free DLC in the West) not available on New 3DS.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "1.1.0 (19 Oct 2017): DLC menu, weapon list sorting, History Mode enemies-defeated and damage-taken stats, free Japanese voice pack, fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.0 (17 Nov 2017): Hero Challenge History map, Lianna/Rowan costumes with Broken Armor, Armor Strike attribute, new blessings, multi-weapon selling. 1.2.1 is listed as New 3DS only.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.3.0 (21 Dec 2017): Fates pack support (Azura, Oboro, Niles), level cap 110, S weapon rank, Fury Builder, new blessings and crests.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.4.0 (14/15 Feb 2018): Shadow Dragon pack support (Navarre, Minerva, Linde), level cap 130, Critical Focus and Antiair Focus, new blessings and crests, Crest Confirmation setting.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.5.0 (28/29 Mar 2018): Awakening pack support (Owain, Tharja, Olivia), level cap 150, Legendary attribute, Level Reset, Continuous Blessings setting, new blessings and crests, video capture, UI changes, fixes. Latest version found.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Some mission and ranking requirements were reduced by patches, so older guides may quote different thresholds.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Switch only: local co-op. New 3DS has dual voice as DLC. Otherwise mechanically the same per Wikipedia.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "DLC matters for counts: conversations (83 vs 136), Master Seals (23 vs 32), illustrations (5 vs 8), some blessings and badges (Grief through Knorda Market are DLC History maps).",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Three Hopes (2022) sources dominate many searches; none of its systems are included here.",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Whether the game records Story chapter clears or ranks per difficulty (chapter select icons etc.). Not confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether a Lunatic Story clear also awards Beyond the Trials (Hard), and whether difficulty may be changed mid-campaign while still earning the Hard/Lunatic badges.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether story-finish badges require every chapter on that difficulty or only the Endgame.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Story chapters can be replayed with the rank recorded (Free Play unlocks after Ch5, but its exact relationship to story chapters and second Memento objectives was not confirmed).",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Story Mode ranks use the same thresholds as History maps.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact Gleamstone acquisition chapters for Chrom and Marth.",
+      "scout": "a"
+    },
+    {
+      "gap": "Full chest list per story map, and whether an unopened first-time chest item remains obtainable on replay.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether badge progress (e.g. total KOs toward 100,000) is shown as a numeric counter.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether a new save file or New Game is needed to choose the other twin; no evidence of New Game Plus.",
+      "scout": "a"
+    },
+    {
+      "gap": "Where the per-chapter Memento status is displayed in game.",
+      "scout": "a"
+    },
+    {
+      "gap": "Official confirmation of the Classic/Casual switching rule.",
+      "scout": "a"
+    },
+    {
+      "gap": "Boss names for chapters listing only a generic class (Ch8, 11, 12, 19) come from the wiki chapter table and may not be the named victory target; verify per chapter before naming them.",
+      "scout": "a"
+    },
+    {
+      "gap": "Several sites (Koei wikis, StrategyWiki, GameFAQs, Fandom) returned 403/402 and could not be read directly.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact total badge count (46 in Serenes list; possibly 49 with three Awakening map badges). Bronze/Silver/Gold assignment per badge not captured. GameFAQs, Fandom, StrategyWiki and Koei wiki refused direct fetches.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the Badge List shows progress (e.g. total KOs, gold, weapons collected, heals, dash distance) toward thresholds. No statistics screen was confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the game shows any overall completion percentage, History Mode X/Y count, or per-map S-rank marker.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether there is a numeric Anna's Memento counter; no official total found (160 and base 100 are derived).",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact per-chapter battle counts: row counts came from a small summarising model over wiki tables and should be treated as approximate (19-21 per chapter). Land of Gods, Cold Reception, Princess Minerva, Knorda Market, Emmeryn, Caravan Dancer were not counted.",
+      "scout": "b"
+    },
+    {
+      "gap": "Which History badges count DLC maps: whether 'Historic Hero' and 'Lord of the Chronicles' include DLC maps, Hero Challenge and Space-Time Distortions.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether 'The Great Uniter', 'Super Friend' and 'Art Aficionado' require DLC characters/illustrations.",
+      "scout": "b"
+    },
+    {
+      "gap": "No missable side content found; not positively confirmed that nothing is missable (e.g. effect of Level Reset or New Game on records).",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact in-game labels of the Extras submenus (Records Hall, gallery names) are not verified against an official source.",
+      "scout": "b"
+    },
+    {
+      "gap": "Could not confirm any lifetime statistics screen (total KOs, play time, total gold, weapons collected, distance dashed, heals, crits). Badges with cumulative thresholds may have no visible counter.",
+      "scout": "c"
+    },
+    {
+      "gap": "Could not confirm whether the Badge List shows locked conditions or progress.",
+      "scout": "c"
+    },
+    {
+      "gap": "Could not confirm where play time is shown (save file screen or otherwise).",
+      "scout": "c"
+    },
+    {
+      "gap": "Could not confirm the exact menu name/path for replaying conversations, or any 'X of Y' counter for conversations, illustrations, weapons or crests.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact number of save slots is only weakly sourced (3).",
+      "scout": "c"
+    },
+    {
+      "gap": "Launch level cap (99) not directly confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total number of crests across all characters and trees, including 1.5.0 additions and Owain/Tharja/Olivia, not found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Full list of personal weapons and unlock conditions not compiled; how Divine Favor is obtained not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Which characters can equip which weapon ranks, and when, not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "amiibo presents: daily limits and rates not researched; 'A Gift from Anna' (100 presents) appears to require amiibo scanning, verify before building on it.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether 'Super Friend' means A with every other character from one unit or every unit is ambiguous in the source; likewise 'The Great Uniter' scope with DLC.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether badges such as Badge Master depend on update-added content (Lv. 110/130/150) not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Many pages (StrategyWiki, GameFAQs, Fandom, SuperCheats, Koei wikis) refused fetches, and no official manual was found.",
+      "scout": "c"
+    }
+  ]
+}
