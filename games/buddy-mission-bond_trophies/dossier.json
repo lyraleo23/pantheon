@@ -1,0 +1,1060 @@
+{
+  "game": "Buddy Mission Bond",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Mission count: 19 with the prologue #0 vs 18 without it.",
+    "S rank: gauge completely full vs one or two mistakes allowed.",
+    "Hidden ending rank requirement: A or higher on all 19 missions vs S on all vs staged thresholds of 6, 12 and 19.",
+    "Hidden ending code: +AAA typed as is vs AAA and then the + button.",
+    "Mission 18 investigation rounds: 4 vs 5.",
+    "Recall lowers the gauge vs plain review tool.",
+    "After the true ending: nothing unlocks vs more side episodes unlock."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Main story: Mission 0 to Mission 18 (19 missions)",
+      "detail": "Numbered #0 to #18. Japanese Wikipedia and some reviews say '18 missions', apparently not counting #0. Use '19 missions (0-18)'. Clearing one unlocks the next.",
+      "trackable": "Story/mission select lists missions; a clear rank is awarded per mission.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/",
+        "https://www.famitsu.com/news/202101/29213462.html",
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 0 ふたりのヒーロー",
+      "detail": "EN (unofficial): Two Heroes. Investigation + infiltration (Warehouse No. 13, 13番倉庫; front route and back-door route).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission0/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 1 犬と野獣",
+      "detail": "EN: The Dog and the Beast. Investigation (2 rounds) + infiltration (cargo ship; タラップルート gangway, 搬入口ルート loading entrance).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission1/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 2 暗闇に射す……",
+      "detail": "EN: Shining into the Darkness... Prison investigation, ending in a 'last choice' (ラストチョイス). No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 3 空飛ぶニンジャジャン!?",
+      "detail": "EN: The Flying Ninja-Jan!? (ニンジャジャン is an in-game hero name; rendering uncertain). Special investigation (特殊捜査) + last choice. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission3/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 4 難破船上のランデブー",
+      "detail": "EN: Rendezvous on the Wrecked Ship. Investigation + infiltration (airship crew floor; 貨物ルート cargo, ショールート show, the latter requires Mokuma).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission4/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 5 ミカグラ島の大花火",
+      "detail": "EN: The Great Fireworks of Mikagura Island. Special investigation; climax is defusing a bomb. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission5/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 6 レッドダイヤをすりかえろ",
+      "detail": "EN: Swap the Red Diamond. Investigation + infiltration (Akkardo Theater staff floor; 業者ルート contractor, のぞき見ルート peeping, the latter requires Chesley/チェズレイ).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission6/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 7 賭けるのはお前の命だ",
+      "detail": "EN: What You Wager Is Your Life. Special investigation (find the underground casino entrance) + last choice including a timed X-button entry. No route-based infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission7/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 8 カジノ・ベトレイヤル",
+      "detail": "EN: Casino Betrayal. Special investigation (password hunt) + crossword last choice. No separate infiltration section described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission8/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 9 ゲーム・オブ・フォー",
+      "detail": "EN: Game of Four. Investigation (5 rounds) + infiltration (underground casino; カジノルート casino, 従業員ルート employee). Climax: showdown with イアン (Ian).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission9/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 10 消えた歌姫",
+      "detail": "EN: The Vanished Diva. Special investigation (1 round) + last choice. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission10/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 11 神楽と忍びと死に至る罪",
+      "detail": "EN: Kagura, Shinobi and the Deadly Sin. Special investigation (karakuri lock) + last choice. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission11/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 12 20年分のおやすみ",
+      "detail": "EN: Twenty Years' Worth of Goodnights. Investigation (5 rounds; not all spots fit in one playthrough) + infiltration (Maika Castle マイカ城; 現役忍者ルート active ninja, 元城住みルート former castle resident). Climax: showdown with フウガ (Fuga).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission12/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 13 流星は留まらない",
+      "detail": "EN: The Shooting Star Does Not Stay. Special investigation (identify the DISCARD boss) + last choice. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission13/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 14 葬送曲14番「幻影」",
+      "detail": "EN: Requiem No. 14 'Phantom'. Investigation (4 rounds) + infiltration (ACE head office 51F; 狂化実験ルート berserk experiment, 隕石研究ルート meteorite research).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission14/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 15 父の失望、子の絶望",
+      "detail": "EN: A Father's Disappointment, a Child's Despair. Special investigation (1 round) + last choice. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission15/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 16 喪失",
+      "detail": "EN: Loss. Special investigation + last choice with a button action. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission16/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 17 ヒーローの相棒",
+      "detail": "EN: The Hero's Partner. Special investigation (find the floor where Aaron is held) + last choice. No infiltration described.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission17/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission",
+      "name": "Mission 18 BOND",
+      "detail": "Final mission. Investigation (all four, in pairs) + infiltration on two routes run simultaneously by two pairs: ブロッサムルート (Blossom) and マイカルート (Maika). Location is around the メテオフロート (Meteor Float) / undersea museum. Investigation round count conflicts: gameline says 4, mikan-partners says 5.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission18/",
+        "https://www.mikan-partners.com/バディミッション-bond-switch-攻略メモ　mission18",
+        "https://tgbus.com/news/148621"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mechanic",
+      "name": "Mission loop: conversation / 捜査 (investigation) / 潜入 (infiltration)",
+      "detail": "Investigation: pick a buddy pair, spend action points per spot, rounds have a target count and overrunning lowers the gauge. Infiltration: pick a pair, 3D routes opened by investigation results, QTEs, no time limit. Not every mission has all parts: infiltration with routes appears only in #0, 1, 4, 6, 9, 12, 14, 18 (8 missions, inferred from the absence on the other walkthrough pages). Wikipedia says each mission has all three phases, which conflicts with the per-mission walkthroughs.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://gameline.jp/buddymission-bond/",
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mechanic",
+      "name": "ヒーローゲージ (Hero Gauge) and クリアランク (clear rank)",
+      "detail": "Gauge rises/falls with choices and performance; gauge at mission clear sets the rank. Tiers S, A, B, C are referenced by unlock tables. S is reported to require a full gauge. Thresholds for A/B/C unknown. Green-background choices do not affect it.",
+      "trackable": "Rank shown when a mission is cleared.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND",
+        "https://gameline.jp/buddymission-bond/system-guide/",
+        "https://gameline.jp/buddymission-bond/mission16/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mechanic",
+      "name": "Failure / game over",
+      "detail": "Mistakes in infiltration let you retry the action at once, at a gauge cost; no game over found. No story bad end was found in any source. Behaviour at an empty gauge unknown. Absence of bad ends is NOT positively confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/system-guide/",
+        "web search summaries of player blogs"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mechanic",
+      "name": "Replay",
+      "detail": "Cleared missions can be replayed from story select, needed for better ranks and other buddy pairs/routes. Skip mode (R) can be set to read-only or all. Story content gated by rank or pair choice is therefore recoverable, not permanently missable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/post-game/",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "climax",
+      "name": "No traditional boss battles",
+      "detail": "Climaxes are confrontations with QTEs and deduction 'last choices'. Named confrontations found: Ian (#9), Fuga (#12). Antagonist side: DISCARD, ファントム (Phantom, also called エドワード Edward). Climax of #18 not described by any walkthrough fetched.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/mission9/",
+        "https://gameline.jp/buddymission-bond/mission12/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Normal ending (Mission 18 BOND)",
+      "detail": "SPOILER. Reached by clearing #18 as played the first time. Edward/Phantom jumps. Sources differ in detail on what follows.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kimaguri.hatenablog.com/entry/2022/05/14/210318",
+        "https://archive.juliet-project.com/?p=6980"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "True ending: ANOTHER #18 'ALL BONDS' (アナザーエンド / 真エンド)",
+      "detail": "SPOILER. Alternate replay of #18, reported as read-only (no investigation or infiltration). Shiki (シキ) is revealed alive; Shiki, Ian and Edward survive. Requirements: clear #18; read 'もうひとつの道へ' episodes 1-4; open Mission 18 BOND again in story select; a message 'あるミッションに変化が起きています' (a change has occurred in a mission) is shown; enter the code at the prompt. Code written as '+AAA'; one Chinese guide reads it as typing AAA then pressing the + button.",
+      "trackable": "Appears as a separate Another #18 entry to the right of #18 (namu wiki, unfetched search snippet).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/true-ending/",
+        "https://www.mikan-partners.com/バディミッション-bond-switch-攻略メモ　mission18",
+        "https://tgbus.com/news/148621",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Side episode series もうひとつの道へ (To Another Path), 10 episodes",
+      "detail": "1 発端 (The Beginning): after clearing #18. 2 幻にさようなら (Farewell to the Phantom): 6 A-or-higher ratings + ep1. 3 幼い頃僕たちは (When We Were Little): 12 A-or-higher + ep2. 4 すべてを救うために (To Save Everything): 19 A-or-higher (i.e. every mission #0-18) + ep3. Episodes 5-10 unlock through clearing Another 18.",
+      "trackable": "Listed among side episodes.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/post-game/",
+        "https://gameline.jp/buddymission-bond/true-ending/",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Final buddy episodes and アルバム (Album)",
+      "detail": "After #18 the title menu gains an Album (event stills, movies, BGM). The last buddy episode of each pair (e.g. Luke & Aaron #16 別れ, Farewell) needs #18 cleared and all the pair's other episodes. Episodes set after #18 act as the epilogue.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/post-game/",
+        "https://ameblo.jp/pagupagu14/entry-12830205295.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "credits",
+      "name": "Staff roll",
+      "detail": "A staff roll exists (one player cites it). Ending theme reported as 'Meteorite' by Celeina Ann after #18. Whether credits replay after Another 18, or can be skipped, is unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://archive.juliet-project.com/?p=6980",
+        "https://www.youtube.com/watch?v=NaRaUB49D2U (title seen in search only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "trial",
+      "name": "Free demo (体験版): Mission 0 and 1",
+      "detail": "Save data carries over to the full game (manual saves, not autosave).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://x.com/BDMBOND_INFO/status/1387996235496259588",
+        "https://game.watch.impress.co.jp/docs/news/1300313.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "buddy episodes",
+      "name": "バディエピソード (Buddy Episodes; scout rendering)",
+      "detail": "81 in total across the 6 pairings of the four leads: ルーク&アーロン (Luke & Aaron) has 16, the other five pairs have 13 each (16 + 5x13 = 81). The total of 81 is stated by two player blogs. The per-pair split comes from a search excerpt whose page was not opened; only the figure of 16 for Luke & Aaron is corroborated by guide sites.",
+      "trackable": "Listed in the game per pair; selecting an entry shows its unlock condition (see trackableStats). No 'x/81' counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "confidenceNotes": "Total 81: high. Split 16/13/13/13/13/13: medium.",
+      "sources": [
+        "https://note.com/mo_trngs_icon/n/n7cd5686ea040",
+        "https://note.com/am0126/n/n12ef48840fb8",
+        "https://mikandaisuki.com/game/bond-18-episode-release",
+        "https://gameline.jp/buddymission-bond/post-game/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "buddy episodes",
+      "name": "Buddy Episode unlock conditions",
+      "detail": "Set per episode: mission clear rank, and/or investigating a given spot with a given pair, and/or clearing infiltration with a given pair. Which of the two infiltration routes is taken can also matter. Episodes are read between missions. Example: ひとりぼっちのクリスマス (Lonely Christmas; scout rendering), Luke & Aaron, unlocks on clearing Mission #1.",
+      "trackable": "Condition text is viewable in-game on each entry.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://www.famitsu.com/news/202101/29213462.html",
+        "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%87%E3%82%A3%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3_BOND",
+        "https://mikandaisuki.com/game/bond-related-episodes-release"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "buddy episodes",
+      "name": "Final Buddy Episode of each pair",
+      "detail": "Needs Mission 18 cleared plus every other episode of that pair unlocked AND read. Unlocks once they are read; Mission 18 does not need replaying if already cleared.",
+      "trackable": "Appears in the pair's list.",
+      "missable": false,
+      "confidence": "medium",
+      "spoiler": false,
+      "sources": [
+        "https://mikandaisuki.com/game/bond-18-episode-release",
+        "https://gameline.jp/buddymission-bond/post-game/",
+        "https://hyperts.net/badybond-memo/ (search excerpt only; page returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side episodes",
+      "name": "サイドエピソード (Side Episodes; scout rendering)",
+      "detail": "62 episodes about supporting characters and incidents, reported as grouped into 9 series. Unlocked mainly by mission clear rank; some need a specific infiltration pair. Unknown whether the 62 includes the 10 episodes of もうひとつの道へ.",
+      "trackable": "Separate list in-game. No 'x/62' counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/mo_trngs_icon/n/n7cd5686ea040",
+        "https://w.atwiki.jp/gcmatome/pages/8396.html (search excerpt only; page returned 403)",
+        "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%87%E3%82%A3%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3_BOND"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side episode series",
+      "name": "エドワードの絆 (Edward's Bond) / アラナの絆 (Alana's Bond)",
+      "detail": "Famitsu: エドワードの絆 first unlocks by clearing Mission #0 at rank A or higher; アラナの絆 by clearing Mission #1 at rank S or higher.",
+      "trackable": "Side episode list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/202101/29213462.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side episode series",
+      "name": "Other series names (not verified in Japanese)",
+      "detail": "A search excerpt of a Korean wiki, rendered back into Japanese, listed: 結ばれた絆, ブロッサムの絆, ナデシコの絆, スイの絆, マイカの絆, イアンの絆, もうひとつの道へ (with エドワード and アラナ this makes 9). The excerpt wrote 縁 rather than 絆. Do NOT quote these names in trophy text without checking in-game.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://ja.namu.wiki/w/%EB%B2%84%EB%94%94%20%EB%AF%B8%EC%85%98%20BOND (search excerpt only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "post-game side series",
+      "name": "もうひとつの道へ (To Another Path; scout rendering)",
+      "detail": "10 episodes. Ep1 発端: clear Mission 18. Ep2 幻にさようなら: 6 missions at rank A or higher and ep1 read. Ep3 幼い頃僕たちは: 12 at A or higher and ep2 read. Ep4 すべてを救うために: all 19 missions (0-18) at A or higher and ep3 read. Ep5-10 open after clearing the hidden scenario.",
+      "trackable": "Appears in the side episode list after Mission 18; locked entries reportedly shown as '？' at the bottom.",
+      "missable": false,
+      "confidence": "medium",
+      "confidenceNotes": "Existence and ep4 gating the hidden scenario: high. All-A requirement: medium (two sources). Exact 6/12/19 thresholds, ep titles 2-3 and the count of 10: single source (gameline.jp).",
+      "spoiler": true,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/true-ending/",
+        "https://gameline.jp/buddymission-bond/post-game/",
+        "https://ameblo.jp/facercircle/entry-12662363508.html",
+        "https://mikandaisuki.com/game/bond-18-episode-release"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hidden scenario",
+      "name": "Another 18 ALL BONDS (title as shown by sources; the true ending)",
+      "detail": "After reading ep4 of もうひとつの道へ, select Mission 18 from story select; a code entry appears. Code is +AAA, entered with the Switch buttons. One wiki calls it a 4-digit password, which is consistent with four inputs.",
+      "trackable": "Story select / mission menu. How its completion is marked is unknown.",
+      "missable": false,
+      "confidence": "high",
+      "confidenceNotes": "Existence and code: high. Exact on-screen title: medium.",
+      "spoiler": true,
+      "sources": [
+        "https://gameline.jp/buddymission-bond/true-ending/",
+        "https://www.mikan-partners.com/%E3%83%90%E3%83%87%E3%82%A3%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3-bond-switch-%E6%94%BB%E7%95%A5%E3%83%A1%E3%83%A2%E3%80%80mission18",
+        "https://note.com/shikinai1209/n/n4b7c9365b09c",
+        "https://tgbus.com/news/148621 (search excerpt only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "アルバム (Album)",
+      "detail": "Added to the title menu after clearing the game. Views seen event stills/photos, movies and BGM/music. A player reports the situational BGM 'MIX' versions are not included. No voice gallery or voice list was found.",
+      "trackable": "Entries visible in the Album. No total, counter or percentage confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "confidenceNotes": "Album and its three content types: high. Missing MIX tracks: low. No total counts known.",
+      "sources": [
+        "https://www.momotoyuin.com/entry/BOND",
+        "https://gameline.jp/buddymission-bond/post-game/",
+        "https://seniri.hatenablog.com/entry/2021/05/07/033444",
+        "https://h1g.jp/buddymissionbond/?%E3%82%AF%E3%83%AA%E3%82%A2%E5%BE%8C (search excerpt only; page returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rank",
+      "name": "Mission clear rank from ヒーローゲージ (Hero Gauge; scout rendering)",
+      "detail": "Ranks reported include S, A, B, C. There are 19 missions (#0-#18). Gauge falls on wrong choices, exceeding the target number of investigation rounds, picking the wrong character, and QTE failures. Some choices (green frame, or with no gauge shown) and Thinking Time do not affect it (single source). Several sources say full episode unlock needs S on missions plus in-mission conditions; not every episode needs S.",
+      "trackable": "Rank shown at mission clear.",
+      "missable": false,
+      "confidence": "high",
+      "confidenceNotes": "Rank system: high. 'All S needed for 100%': medium.",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%87%E3%82%A3%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3_BOND",
+        "https://www.famitsu.com/news/202101/29213462.html",
+        "https://kentworld-blog.com/archives/bodymissionbond-review.html",
+        "http://mytdeco.livedoor.blog/archives/9484706.html",
+        "https://gameline.jp/buddymission-bond/system-guide/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "investigation / infiltration collectibles",
+      "name": "None found",
+      "detail": "No source describes optional collectibles (chests, documents, items) in 捜査 (SEARCH) or 潜入 (SNEAK). 捜査手帳 (investigation notebook) is a clue reference, not a documented collection. Absence of evidence only.",
+      "trackable": "None known.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://gameline.jp/buddymission-bond/mission1/",
+        "https://www.gamespark.jp/article/2021/02/05/105865.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigames",
+      "name": "None found",
+      "detail": "No standalone minigame mode found. Interactive segments are QTE battles during infiltration, search-mode spotting and Thinking Time, all inside the story.",
+      "trackable": "None known.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%87%E3%82%A3%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3_BOND"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements / titles",
+      "name": "None found",
+      "detail": "No in-game achievement, title or medal list is mentioned by any source seen.",
+      "trackable": "None known.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "multiple searches, no hits"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion time",
+      "name": "Full completion",
+      "detail": "Player reports vary: about 30h (true end and all episodes), 35-36h, 42h, and an estimate of 50h. A blogger says reading everything takes about two passes of the missions.",
+      "trackable": "Play time display not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.momotoyuin.com/entry/BOND",
+        "https://contacos.hatenadiary.jp/entry/2021/05/25/181844",
+        "https://room-shiki.hatenablog.com/entry/2024/02/20/100000",
+        "https://ga-m.com/n/buddy-mission-bond-clear-jikan-play-complete/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "structure",
+      "name": "ミッション (Mission, main story)",
+      "detail": "18 main missions (MISSION #1-#18), plus a prologue MISSION #0 (used in the demo). Each mission is built from a conversation part, an investigation part (捜査パート) and an infiltration part (潜入パート). At least one source says some chapters have no infiltration, so not every mission has all three.",
+      "trackable": "Mission select screen, styled like a shelf of comic volumes. Whether each volume shows its rank there was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND",
+        "https://www.yukkun20.com/index.php/review/44693/",
+        "https://kamkrgame.hatenablog.com/entry/20220905/1662311311",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rank",
+      "name": "クリアランク (clear rank)",
+      "detail": "Given at the end of each mission from the amount of ヒーローゲージ (Hero Gauge) left. S is the top grade, then A, B and so on downwards. The lowest grade and the numeric thresholds are unknown. S sources conflict: one says the gauge must be completely full; another says 1-2 mistakes still allow S. A search summary of Chinese-language pages mentioned 'gauge 90 or more = S', which could not be verified on any page.",
+      "trackable": "Shown at mission clear. Persistent display of the best rank per mission is not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND",
+        "https://www.momotoyuin.com/entry/BOND",
+        "https://kentworld-blog.com/archives/bodymissionbond-review.html",
+        "https://tsurega-meshi.com/switch/buddymission-bond-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "gauge",
+      "name": "ヒーローゲージ (Hero Gauge)",
+      "detail": "Shown top right. Raised by correct marked choices, good partner selection in investigation and correct password entry in infiltration. Lowered by wrong choices, failed investigation, exceeding the target round count, and command or QTE mistakes in infiltration. Green-background choices do not affect it, and mistakes during シンキングタイム (Thinking Time) do not lower it. At least one review says there is a 'relief measure' after boss QTE failures; details unknown.",
+      "trackable": "On-screen gauge during missions.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/review/1302587.html",
+        "https://gameline.jp/buddymission-bond/system-guide/",
+        "https://dengekionline.com/articles/64696/",
+        "https://coccocackling.hatenablog.com/entry/2022/05/02/225947"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "investigation",
+      "name": "捜査パート (investigation), 行動力 (action points) and rounds",
+      "detail": "Pick two of the four members. Each gives 3 action points (6 per round), and moving between map spots spends them. Members can be swapped between rounds. There is a target round count, and going over it lowers the gauge. Certain members are required for certain information. A wrong dialogue choice causes investigation failure. Special investigations allow only one round and require three pieces of information.",
+      "trackable": "捜査手帳 (investigation notebook) records information. 思い出す (recall) reviews earlier information.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/review/1302587.html",
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND",
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "deduction",
+      "name": "シンキングタイム (Thinking Time) and サーチ (search mode)",
+      "detail": "Before investigating, the team plans routes by answering three-choice questions with no time limit; wrong answers do not lower the Hero Gauge. Search mode: move a cursor over an image or video, pick out clues with A, leave with B; the game warns if clues remain. One source says search-mode clues also affect the gauge. No counter of failed deductions or of perfect searches was found.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/system-guide/",
+        "https://game.watch.impress.co.jp/docs/review/1302587.html",
+        "https://www.thefamicast.com/2021/01/buddy-mission-bond-gameplay-tips-quick.html",
+        "https://hazakishiori.com/archives/19172"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "infiltration",
+      "name": "潜入パート (infiltration)",
+      "detail": "Two members move through a 3D area. Only routes unlocked during investigation are available; there are usually two routes per mission, some requiring specific members. No time limit. Actions include opening locks, entering key codes, using investigation information and items, and QTE/command battles. No individual named 'infiltration skills' list or skill levels were found. One third-party snippet says the game never reaches game over (not verified on the page itself).",
+      "trackable": "No counter of routes cleared or QTE results was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://game.watch.impress.co.jp/docs/review/1302587.html",
+        "https://hazakishiori.com/archives/19172",
+        "https://dengekionline.com/articles/64696/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "pairs",
+      "name": "バディ (six pairings)",
+      "detail": "Luke & Aaron, Luke & Mokuma, Luke & Chesley, Aaron & Mokuma, Aaron & Chesley, Mokuma & Chesley. Pair selection in investigation and infiltration changes dialogue and controls which Buddy Episodes unlock. No bond level, affinity meter or friendship rank was found in any source; progression per pair appears to be the set of unlocked Buddy Episodes only.",
+      "trackable": "Buddy Episode menu, grouped by pairing.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aq2fa/mission/index.html",
+        "https://contacos.hatenadiary.jp/entry/2021/05/25/181844",
+        "https://mikandaisuki.com/game/bond-related-episodes-release"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "バディエピソード (Buddy Episodes)",
+      "detail": "81 in total. A search summary breaks this down as Luke & Aaron 16 and the other five pairs 13 each (breakdown is low confidence). Unlocked by mission clear rank and/or clearing investigation or infiltration with specific pairs. The last episode of each pair unlocks after all its other episodes have been opened and read.",
+      "trackable": "Episode menu shows each episode and its unlock condition (all conditions are visible after one clear of the mission). Unread entries carry a NEW marker. No numeric 'x/81' counter or completion percentage was confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/mo_trngs_icon/n/n7cd5686ea040",
+        "https://mikandaisuki.com/game/bond-related-episodes-release",
+        "https://mikandaisuki.com/game/bond-18-episode-release",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html",
+        "https://hyperts.net/badybond-memo/ (search snippet only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "サイドエピソード (Side Episodes)",
+      "detail": "62 in total, reportedly in 9 groups (group count low confidence). Short stories about supporting characters, unlocked mainly by mission clear rank.",
+      "trackable": "Episode menu; locked entries with hidden conditions show as ？？？. No numeric counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/mo_trngs_icon/n/n7cd5686ea040",
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hidden content",
+      "name": "もうひとつの道へ (Toward Another Path) side episodes and Another #18",
+      "detail": "After clearing Mission 18, a side episode set 'もうひとつの道へ' appears (about 10 entries, per one player), with further entries shown as ？？？ until more missions are rated A or better (one Chinese guide: 6 A-or-higher, then 12 A-or-higher). After reading episode 4, selecting Mission 18 opens a password input screen (four characters per two sources). The correct code opens a new Mission 18 with a changed ending. Requirement conflicts: 'all scenarios rank A or higher' (one blog) vs 'S in every mission needed for the true ending' (another blog) vs the 6/12 A thresholds.",
+      "trackable": "Side Episode list (？？？ entries). No separate clear marker confirmed.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mikan-partners.com/バディミッション-bond-switch-攻略メモ　mission18",
+        "https://ameblo.jp/pacpacpacpacpacpac/entry-12655594782.html",
+        "https://ameblo.jp/facercircle/entry-12662363508.html",
+        "https://mikandaisuki.com/game/bond-18-episode-release",
+        "https://www.douban.com/group/topic/248177719/ (search snippet only)",
+        "https://www.yukkun20.com/index.php/review/44693/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "アルバム (Album)",
+      "detail": "Added to the title screen after clearing the game. Replays stills/photos, movies and music the player has seen.",
+      "trackable": "Album screen. No entry totals, completion rate or percentage confirmed.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://h1g.jp/buddymissionbond/?クリア後 (search snippet only, page returned 403)",
+        "https://www.momotoyuin.com/entry/BOND"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "replay",
+      "name": "Mission replay / chapter select",
+      "detail": "Cleared missions can be replayed to improve rank or unlock episodes. Replaying a mission is needed for some pair-specific episodes. A mission generally has to be completed for its unlocks to apply. Some players report a second full pass is effectively forced.",
+      "trackable": "Mission select screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dengekionline.com/articles/64696/",
+        "https://www.momotoyuin.com/entry/BOND",
+        "https://room-shiki.hatenablog.com/entry/2024/02/20/100000"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Save files and autosave",
+      "detail": "10 manual save slots plus 1 autosave. Saving is possible almost anywhere; guides recommend saving before investigation and before infiltration. Demo (体験版) save data can be transferred to the full game from Ver.1.0.1. Cloud save (セーブデータお預かり) is supported.",
+      "trackable": "Save/load screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kentworld-blog.com/archives/bodymissionbond-review.html",
+        "https://hyperts.net/badybond-memo/ (search snippet only)",
+        "https://mikandaisuki.com/game/bond-related-episodes-release",
+        "https://www.perfectly-nintendo.com/?p=515505",
+        "https://store-jp.nintendo.com/item/software/D70010000012243"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Skip and difficulty",
+      "detail": "環境設定 (settings) offers a skip mode including 既読 (read-only text) that runs up to the next choice or button prompt and speeds replays. No difficulty selection and no option to skip or ease QTE/infiltration was found in any source; this absence is not confirmed officially.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameline.jp/buddymission-bond/system-guide/",
+        "https://kentworld-blog.com/archives/bodymissionbond-review.html",
+        "https://contacos.hatenadiary.jp/entry/2021/05/25/181844"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "Low ranks, wrong pairs or the unchosen route can be recovered by replaying the mission. No source reports content that becomes permanently unavailable. This is an absence of evidence, not an official statement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kentworld-blog.com/archives/bodymissionbond-review.html",
+        "https://dengekionline.com/articles/64696/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "No RNG system found",
+      "detail": "No source mentions random drops, random events or chance-based outcomes. Scout inference.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "inference"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "playtime",
+      "name": "Completion time (community)",
+      "detail": "Main story about 25-40 hours; all episodes about 30-50+ hours depending on voice skipping.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ga-m.com/n/buddy-mission-bond-clear-jikan-play-complete/",
+        "https://tsurega-meshi.com/switch/buddymission-bond-review",
+        "https://www.momotoyuin.com/entry/BOND",
+        "https://contacos.hatenadiary.jp/entry/2021/05/25/181844"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "platform",
+      "name": "Switch only; no native achievement list",
+      "detail": "Released 2021-01-29 in Japan by Nintendo (developer Koei Tecmo / Ruby Party). No PC, PlayStation, mobile or remaster release found. Switch has no system-level achievements, and no in-game achievement/trophy list was found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/バディミッション_BOND",
+        "https://en.wikipedia.org/wiki/Buddy_Mission_Bond",
+        "https://www.nintendo.com/jp/switch/aq2fa/products/soft.html"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Clear rank per mission (S/A/B/C)",
+      "where": "Shown at mission clear. That it persists on story select was not confirmed; unlock conditions depend on stored ranks.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Unlocked buddy and side episodes, with unlock conditions",
+      "where": "Buddy episode / side episode lists (title > story select); conditions shown on locked entries.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "COMPLETE marking",
+      "where": "One player reports having made everything show COMPLETE; what exactly carries the mark and on which screen is unknown.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Play time",
+      "where": "Save data (one player cites 34:07 from the save).",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Total episode counts: 81 buddy (Luke & Aaron 16, other five pairs 13 each), 62 side (9 kinds)",
+      "where": "Player blog tally, not an on-screen counter. Cross-check with the side-content scout.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Mission clear rank (per mission)",
+      "where": "Mission result screen. Whether the best rank stays visible on the mission/story select was not confirmed.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Episode unlock state and condition text",
+      "where": "Buddy Episode list: selecting an entry shows its condition before a mission starts (mid-mission: save and return to the top screen).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Locked side episodes shown as '？'",
+      "where": "Bottom of the side episode list after Mission 18.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "'Complete marks' (コンプリートマーク), 3 of them meaning full clear",
+      "where": "One blog sentence: 'このゲームはコンプリートマークが3個付いたら全クリ'. It does not say which screen or what each mark stands for (possibly main/buddy/side, which is speculation). Highest-priority item to verify.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Album contents (stills, movies, music)",
+      "where": "Title menu > Album after clearing. No counter or percentage confirmed.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Overall completion percentage",
+      "where": "None found.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Hero Gauge",
+      "where": "Top right of screen during missions",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Mission clear rank",
+      "where": "Shown at mission clear (persistence on mission select unconfirmed)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Action points and round count versus target",
+      "where": "Investigation map",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Episode unlock state and unlock conditions",
+      "where": "Buddy Episode / Side Episode menus",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "NEW (unread) markers on episodes",
+      "where": "Episode menus",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Album contents (photos/stills, movies, music)",
+      "where": "Album on title screen, after clearing",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Play time",
+      "where": "Save data (one player quotes a time at last save; exact screen not confirmed)",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch only, released 2021-01-29 in Japan; no other platform versions found.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "No game updates or DLC affecting the campaign were found; this was not exhaustively checked. Drama CDs are separate products, not game content.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive, Japan only, released 2021-01-29. No other platform version found.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Only update found is Ver.1.0.1 (2021-01-28): carries demo save data into the full game and fixes issues. It adds no episodes. Official support page returned 403 on fetch; this rests on search excerpts of it.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "No paid DLC and no free added in-game episodes were found.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "The official site's '2021.6.21 デジタルコミック第2弾を追加' is a website digital comic, not in-game content.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Extra stories exist outside the game (drama CD 'Extra Episode' series, birthday episodes on the official X account, event-viewing additions). Do not count them as game content.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "A free demo covers Mission #0 and #1; its save carries over, including unlocked side episodes' progress per news coverage.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver.1.0.1 (Japan, 2021-01-28, day before release): demo save transfer and unspecified fixes. No later update was found. The installed version is shown on the in-game options page.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "A demo (体験版) covering MISSION #0 and #1 was distributed.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "The Japanese eShop page lists Japanese only. An Asian release with Traditional Chinese (official title 搭檔任務 秘密搜查組) and Korea followed on 2021-08-20. Whether the Japanese SKU contains those languages is unknown. No English version.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Switch 2: the store page has a compatibility-status section whose result did not load; compatibility status unconfirmed.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Official Nintendo pages do not list mission titles; the full 0-18 title list comes mainly from one walkthrough site (gameline.jp). Several titles also appeared in a search snippet of the h1g.jp wiki, which refused fetching (403).",
+    "[a] What the mission-clear screen displays beyond the rank (score, gauge value, unlocked-episode list, rank history) was not confirmed.",
+    "[a] Whether story select shows the best rank per mission, and whether a replay with a lower rank overwrites it.",
+    "[a] What COMPLETE marks and where; whether there is any overall completion percentage (none found).",
+    "[a] Absence of bad ends / game over is not positively confirmed; behaviour when the Hero Gauge empties is unknown.",
+    "[a] Rank thresholds for A, B, C.",
+    "[a] Mission 18 investigation round count: 4 (gameline) vs 5 (mikan-partners).",
+    "[a] Infiltration absence in missions 2, 3, 5, 7, 8, 10, 11, 13, 15, 16, 17 is inferred from walkthrough pages not mentioning it.",
+    "[a] Exact input of the true-ending code ('+AAA' typed vs. AAA then + button).",
+    "[a] Whether Another 18 awards a clear rank or has its own completion mark, and the unlock order of もうひとつの道へ episodes 5-10.",
+    "[a] Exact Mission 18 climax and normal-ending content; credits behaviour.",
+    "[a] Atwiki, namu wiki, pixiv and hyperts pages returned 403 and were not read directly.",
+    "[b] Whether any x/81, x/62, percentage or completion-mark counter exists in-game, and where. The only lead is one blog's 'three complete marks'.",
+    "[b] Album totals: number of stills, movies and tracks; whether unseen slots are shown blank (so the player can see what is missing); whether 100% album requires both route/branch choices.",
+    "[b] Whether digital comic or voice content exists inside the game menu (none found).",
+    "[b] Exact Japanese names and per-series counts of the 9 side episode series.",
+    "[b] Whether 62 side episodes includes もうひとつの道へ (10).",
+    "[b] Whether 81/62 counts include any demo-only or post-true-ending entries.",
+    "[b] Full per-episode unlock table: h1g.jp, hyperts.net, atwiki and namu.wiki pages returned 403 and were not read.",
+    "[b] Whether the game records read/unread status in a visible way (relevant since final buddy episodes require reading).",
+    "[b] Whether best rank is kept per mission and shown on mission select.",
+    "[b] Optional collectibles in SEARCH/SNEAK: none found, not proven absent.",
+    "[b] Whether the game tracks play time, QTE results or choice variations.",
+    "[c] No completion percentage, 'x of y' episode counter, album completion rate or completion checkmark/crown could be confirmed anywhere. Assume no numeric counter until checked in-game. This is the most important unknown.",
+    "[c] Whether the mission select screen displays the best rank per mission (needed for any 'all S' trophy to be trackable).",
+    "[c] Whether replaying a mission and scoring lower overwrites the stored rank or unlocks.",
+    "[c] Exact rank scale (lowest grade) and gauge thresholds for S/A/B. Sources conflict on whether S needs a full gauge.",
+    "[c] Requirements for Another #18 conflict: all A or higher, all S, or 6 then 12 A-or-higher. The exact password was not reliably confirmed (one guide shows a garbled value).",
+    "[c] Whether all missions, including MISSION #0 and missions without infiltration (and late-story ones, spoiler: Mission 16 does something scripted with the gauge), receive a rank.",
+    "[c] Album totals (number of stills, movies, tracks) and whether locked slots are visible.",
+    "[c] Buddy episode per-pair breakdown (16/13/13/13/13/13) and side episode group count (9) come from weak sources. Whether the 62 side episodes include the もうひとつの道へ set is unknown.",
+    "[c] No statistics screen for QTE successes, mistakes, routes taken, investigation rounds or retries was found; existence unconfirmed either way.",
+    "[c] Whether there are any difficulty, QTE-assist or skip-infiltration options.",
+    "[c] Whether using 思い出す (recall) lowers the Hero Gauge: one search summary said it does, another source describes it as a free review tool.",
+    "[c] Whether there are updates after Ver.1.0.1: Nintendo's official update page returned 403.",
+    "[c] Pages that could not be read (403/404/bot check): h1g.jp wiki, hyperts.net guide, atwiki game catalog, NamuWiki (ja/en), Bahamut forum guides, Douban guide, Pixiv. Claims from them rest on search snippets only."
+  ]
+}
