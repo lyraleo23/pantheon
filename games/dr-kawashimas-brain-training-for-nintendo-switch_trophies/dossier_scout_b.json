@@ -1,0 +1,198 @@
+{
+  "beat": "side content",
+  "game": "Dr Kawashima's Brain Training for Nintendo Switch",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "stamps",
+      "name": "Daily stamp on the Stamp Calendar (JP: ハンコカレンダー)",
+      "detail": "Training on a day adds a stamp to that date. The stamp count, which equals the number of days stamped, gates the training unlocks. The day boundary is 04:00 (play before 03:59 counts as the previous day; fan sources only).",
+      "trackable": "Calendar screen, one stamp per trained date. Can be viewed by month or week (one review). No confirmed all-time numeric stamp total.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/as3ma/everyday/index.html", "https://eikyuhozon.com/braintraining.html", "https://gertlushgaming.co.uk/review-dr-kawashimas-brain-training-nintendo-switch/"]
+    },
+    {
+      "category": "stamps",
+      "name": "Second stamp / multiple trainings in one day",
+      "detail": "Official JP page: after stamping, doing a DIFFERENT training lets you stamp the calendar again, and the number of trainings done that day is shown at the bottom right of the date. Repeating the same training gives nothing. Extra trainings do not appear to add to the unlock count (that is days). The exact visual upgrade and its thresholds are unknown; DS-game 'big stamp' rules must not be assumed.",
+      "trackable": "Small number at bottom right of the calendar date.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/as3ma/everyday/index.html", "https://eikyuhozon.com/braintraining.html"]
+    },
+    {
+      "category": "stamps",
+      "name": "Stamp design editor (JP: 設定 > ハンコデザイン)",
+      "detail": "The player can design their own calendar stamp. This is the only drawing feature found. It is not confirmed whether it is available from day 1 or unlocked by a stamp count (English Wikipedia-derived search summary lists it as an unlock; no threshold found).",
+      "trackable": "No counter. The custom stamp is visible on the calendar.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/jp/switch/as3ma/everyday/index.html", "https://eikyuhozon.com/braintraining.html", "https://gertlushgaming.co.uk/review-dr-kawashimas-brain-training-nintendo-switch/", "https://miketendo64.com/2020/01/14/review-dr-kawashimas-brain-training-for-nintendo-switch-nintendo-switch/"]
+    },
+    {
+      "category": "unlock-schedule",
+      "name": "Stamp unlock table (JAPANESE version)",
+      "detail": "From start: 計算25 (Calculations x25), 新聞音読 (newspaper reading), 数独 (Sudoku). Stamps: 1 細菌撲滅 (Germ Buster); 2 二重課題 (Dual Task); 3 名曲演奏 (Masterpiece Recital); 5 指計算 (Finger Calculations); 7 直前写真; 9 指体操 (Finger Drills); 11 漢字合成 (Japan-only kanji task); 13 計算100 (Calculations x100); 15 人数数え (Head Count); 17 瞬間記憶. 13 items, 14 with Working Memory. The European unlock ORDER is not confirmed and the European line-up differs (Kanji and Japanese newspaper tasks are localised).",
+      "trackable": "Training menu shows locked slots (13 slots, per a search summary of a fan wiki).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://xneo.jp/brain-training-switch/", "https://menokenkou.work/noutoreura/", "https://eikyuhozon.com/braintraining.html"]
+    },
+    {
+      "category": "unlock-schedule",
+      "name": "Full unlock takes about 2.5 to 3 weeks of daily play",
+      "detail": "Table tops out at 17 stamps (JP). Nintendo World Report: everything seen after 18 days. Another review: almost 3 weeks without changing the console clock. Some reviews say the game starts with only two minigames, which conflicts with the JP table's three.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["http://www.nintendoworldreport.com/review/52510/dr-kawashimas-brain-training-for-nintendo-switch-switch-review", "https://futurefive.co.nz/story/game-review-dr-kawashima-s-brain-training-for-nintendo-switch"]
+    },
+    {
+      "category": "sudoku",
+      "name": "Sudoku: 100 puzzles, three difficulties",
+      "detail": "Nintendo UK: 100 puzzles across three difficulty levels. JP Wikipedia: 116 total of which 16 are practice (consistent with 100 + 16). One JP blog split: 28 beginner, 36 intermediate, 36 advanced (single source, sums to 100). Some puzzles are supplied by Nikoli. English difficulty labels vary between reviews (Basic/Intermediate/Hard, or Easy/Intermediate/Hard); exact in-game labels unconfirmed. Conflicts: Vooks says about 60 grids each for Basic and Intermediate; Miketendo says '60+ rounds'; Exion says 'well over a hundred'. Use 100.",
+      "trackable": "Vooks reports the game shows a percentage complete for Sudoku (screen not specified). Solve time is recorded per JP blog. Per-puzzle clear marks: not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Dr-Kawashima-s-Brain-Training-for-Nintendo-Switch-1656777.html", "https://ja.wikipedia.org/wiki/脳を鍛える大人のNintendo_Switchトレーニング", "https://kusano-k.hatenablog.com/entry/2020/05/06/005729"]
+    },
+    {
+      "category": "sudoku",
+      "name": "Sudoku completion percentage display",
+      "detail": "Single review: the game shows percentage-complete for Sudoku so you can pace yourself. It is unclear whether it is per difficulty or overall, and on which screen.",
+      "trackable": "Probably the Sudoku puzzle/difficulty selection screen, unconfirmed.",
+      "confidence": "low",
+      "sources": ["https://www.vooks.net/dr-kawashimas-brain-training-for-nintendo-switch-review/"]
+    },
+    {
+      "category": "sudoku",
+      "name": "Highest difficulty is locked",
+      "detail": "A fan wiki (read only through a search snippet; the page refused fetch) says advanced unlocks after solving 20 intermediate puzzles. Vooks: Hard still locked after five days.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://h1g.jp/noutore_switch/?数独 (search snippet)", "https://www.vooks.net/dr-kawashimas-brain-training-for-nintendo-switch-review/"]
+    },
+    {
+      "category": "sudoku",
+      "name": "Sudoku assist mode and mistake penalty",
+      "detail": "Optional mode that checks each digit as written; alternative is checking when the grid is full. One JP blog: each mistake adds 20 minutes and the fifth mistake ends the puzzle. Exion says you can fail three times. The failure limit CONFLICTS; do not build on it. Handwriting recognition errors are widely reported.",
+      "confidence": "low",
+      "sources": ["https://kentworld-blog.com/archives/noutore-switch-review.html", "https://exionvault.com/review-kbts/"]
+    },
+    {
+      "category": "germ-buster",
+      "name": "Germ Buster (JP: 細菌撲滅)",
+      "detail": "Dr. Mario-style: drag capsules with stylus or finger, line up four of one colour horizontally or vertically, clear all germs; capsules piling to the top is failure. Unlocks at 1 stamp (JP). Pausing is possible.",
+      "trackable": "Appears in the training menu once unlocked. Nintendo frames it as relaxation; a JP blog says it is not evaluated.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/as3ma/traning/index.html", "https://eikyuhozon.com/braintraining.html", "https://xneo.jp/brain-training-switch/"]
+    },
+    {
+      "category": "germ-buster",
+      "name": "Germ Buster difficulty levels",
+      "detail": "One JP fan page: three difficulties (easy, normal, hard). JP Wikipedia-derived summaries say only Sudoku and Germ Buster have selectable difficulty. No source found for numbered stages, a level counter, score or high-score record.",
+      "trackable": "No level record or high-score screen confirmed.",
+      "confidence": "low",
+      "sources": ["https://eikyuhozon.com/braintraining.html", "https://miketendo64.com/2020/01/14/review-dr-kawashimas-brain-training-for-nintendo-switch-nintendo-switch/"]
+    },
+    {
+      "category": "quick-play",
+      "name": "Two-player games: Bird Watching, Box Counting, Flag Raising",
+      "detail": "JP: 野鳥数え, 箱数え, 旗上げ (対戦脳トレ). Local only, one Joy-Con each, TV/tabletop. Not part of Daily Training. English spellings vary slightly (Bird Watching / Birdwatching / Bird Counting).",
+      "trackable": "No win count, record or completion display found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/as3ma/traning/index.html", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Dr-Kawashima-s-Brain-Training-for-Nintendo-Switch-1656777.html", "http://www.nintendoworldreport.com/review/52510/dr-kawashimas-brain-training-for-nintendo-switch-switch-review"]
+    },
+    {
+      "category": "quick-play",
+      "name": "One-player Quick Play: Rock-Paper-Scissors based brain age check, Finger Calculations, Finger Drills",
+      "detail": "All three need the right Joy-Con IR camera. Six Quick Play activities in total (3 solo, 3 versus). One review says solo Quick Play scores are not saved and these do not give a calendar stamp.",
+      "trackable": "None; scores reportedly not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["http://www.nintendoworldreport.com/review/52510/dr-kawashimas-brain-training-for-nintendo-switch-switch-review", "https://www.nintybuzz.com/2020/01/23/review-dr-kawashimas-brain-training-for-nintendo-switch/", "https://gertlushgaming.co.uk/review-dr-kawashimas-brain-training-nintendo-switch/"]
+    },
+    {
+      "category": "unlockable",
+      "name": "Working Memory Training (EN patch notes: Working Memory Challenge)",
+      "detail": "Added in Ver. 1.2.0. Unlocks by scoring Brain Age 20 in a Brain Age Check AFTER updating, or by an alternative method hinted in game (a JP blog says tapping a hidden professor in Daily Training). JP blog: limited to three plays per day. Overlaps with systems/campaign beats.",
+      "trackable": "Appears in Daily Training once unlocked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Dr-Kawashima-s-Brain-Training-for-Nintendo-Switch-1706546.html", "https://www.nintendo.com/jp/switch/as3ma/traning/index.html", "https://kusano-k.hatenablog.com/entry/2020/05/06/005729"]
+    },
+    {
+      "category": "unlockable",
+      "name": "Masterpiece Recital song list",
+      "detail": "Starts with one piece and unlocks a new one each day played, '49 more' (implying 50). Single source. May belong to the systems/campaign beat.",
+      "trackable": "Presumably the song selection screen; not confirmed.",
+      "confidence": "low",
+      "sources": ["https://exionvault.com/review-kbts/"]
+    },
+    {
+      "category": "unlockable",
+      "name": "Menu music change on Brain Age 20",
+      "detail": "Menu BGM changes for that day. No wallpapers or other cosmetic unlockables were found.",
+      "trackable": "No counter.",
+      "confidence": "low",
+      "sources": ["https://ja.wikipedia.org/wiki/脳を鍛える大人のNintendo_Switchトレーニング"]
+    },
+    {
+      "category": "online",
+      "name": "Brain Training World Championship (JP: 世界一斉脳トレ大会)",
+      "detail": "Added in Ver. 1.2.0 to Daily Training; first held 15-16 February 2020. Weekly, Saturday 16:00 to Sunday 16:00 JST. Four training events, two attempts each. Requires paid Nintendo Switch Online. Results: world ranking and same-age-group ranking, published Monday (one source says next day). Shown as graph plus vehicle rank (walking, bicycle, car, bullet train, airplane, rocket). A special Kawashima Cup ran in July 2020. A JP blog listed round 330 for 6 June 2026; status at 28 December 2026 not confirmed.",
+      "trackable": "In-game ranking screen after results are released. No confirmed cumulative participation counter.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Dr-Kawashima-s-Brain-Training-for-Nintendo-Switch-1706546.html", "https://en.wikipedia.org/wiki/Dr_Kawashima's_Brain_Training_for_Nintendo_Switch", "https://eikyuhozon.com/braintraining.html", "https://yu-yoshirin.blog.jp/archives/52351602.html"]
+    },
+    {
+      "category": "online",
+      "name": "Brain Training Email",
+      "detail": "Added in Ver. 1.1.0, found under Settings on the Daily Training menu. Emails the previous day's record to one family-group member, once a day, not sent for days without play. Sender needs paid Nintendo Switch Online.",
+      "trackable": "No in-game counter found.",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/as3ma/everyday/index.html", "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Dr-Kawashima-s-Brain-Training-for-Nintendo-Switch-1706546.html"]
+    },
+    {
+      "category": "online",
+      "name": "Friend rankings",
+      "detail": "Compare brain age and training records with friends (NSO). Can be turned on or off. JP reviewer notes some self-reported tasks make it unreliable.",
+      "trackable": "In-game ranking screen.",
+      "confidence": "medium",
+      "sources": ["https://dengekionline.com/articles/13889/", "https://kentworld-blog.com/archives/noutore-switch-review.html", "https://www.nintendo.com/jp/switch/as3ma/products/soft.html"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Stamps per date (which days trained)", "where": "Stamp Calendar", "confidence": "high" },
+    { "stat": "Number of trainings done on a given day", "where": "Bottom right of the calendar date", "confidence": "high" },
+    { "stat": "Score history per training and Brain Age history", "where": "Graph screens", "confidence": "high" },
+    { "stat": "Sudoku percentage complete", "where": "Screen not specified (presumably Sudoku selection)", "confidence": "low" },
+    { "stat": "Sudoku solve time", "where": "Records/graph (exact screen unconfirmed)", "confidence": "low" },
+    { "stat": "Best score per exercise (scoreboard)", "where": "Per-exercise record screen", "confidence": "medium" },
+    { "stat": "World Championship world and age-group ranking, vehicle rank", "where": "Championship results screen", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Updates: Ver. 1.1.0 (Brain Training Email), Ver. 1.2.0 (13 February 2020: World Championship, Working Memory, handwriting improvements, '1 Stroke' option for writing 5), Ver. 1.3.0 (June 2025: Switch 2 gameplay adjustments). Date conflict for 1.1.0: Nintendo UK page shows 03/01/20, Perfectly Nintendo shows 12/13 February 2020.", "confidence": "high" },
+    { "note": "Switch Lite has no detachable Joy-Con or IR camera: Rock-Paper-Scissors test, Finger Calculations, Finger Drills and the three versus games need separately supplied Joy-Con. On Switch 2, Joy-Con 2 lack the IR camera, so the IR exercises need original Switch Joy-Con.", "confidence": "high" },
+    { "note": "Regional line-up differs. JP has Kanji Synthesis and newspaper reading; the English review list is Calculations x25, Calculations x100, Low to High, Germ Buster, Dual Task, Photographic Memory, Head Count, Reading Aloud, Sudoku, Masterpiece Recital, Finger Calculations, Finger Drills, Word Scramble (13).", "confidence": "medium" },
+    { "note": "DLC: none found. Free demo: none found for this title (absence not proven).", "confidence": "low" },
+    { "note": "Touch stylus is bundled with packaged copies; finger input also works.", "confidence": "high" }
+  ],
+  "gaps": [
+    "European/English unlock order and stamp thresholds. The stamp table is from Japanese sources only.",
+    "Whether the game shows a numeric total stamp count anywhere. Only calendar stamps and per-day training count are confirmed.",
+    "Any reward tied to stamp totals beyond 17 (e.g. 30, 50, 100). None found.",
+    "Stamp editor unlock requirement, if any.",
+    "Appearance and thresholds of the second or upgraded stamp; no source uses a 'double stamp' rule for this version.",
+    "Sudoku: per-puzzle clear marks, the exact screen of the completion percentage, the official per-difficulty split, exact English difficulty names, unlock rules for intermediate and advanced, and whether the 16 practice puzzles count towards completion.",
+    "Sudoku mistake limit: sources conflict (three vs five).",
+    "Germ Buster: difficulty names, stage or level numbering, whether clears, levels or high scores are recorded anywhere. No counter confirmed.",
+    "Whether versus Quick Play games track wins or records.",
+    "Whether the World Championship is still running as of 28 December 2026 and whether there is a participation count or medal collection. Online trophies would depend on a paid service.",
+    "Public free demo, DLC, wallpapers, photo features: nothing found.",
+    "h1g.jp wiki and the Nintendo Life review returned HTTP 403, so their content is known only via search snippets."
+  ]
+}
