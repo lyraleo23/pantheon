@@ -1,0 +1,82 @@
+{
+  "beat": "campaign",
+  "game": "Famicom Detective Club: The Missing Heir",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "rpg1": "https://www.rpgsite.net/feature/11123-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-1",
+    "rpg2": "https://www.rpgsite.net/feature/11124-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-2",
+    "rpgrev": "https://www.rpgsite.net/review/11108-famicom-detective-club-2021-review",
+    "appT": "https://appmedia.jp/fc_dc/6405508",
+    "appList": "https://appmedia.jp/fc_dc/6387202",
+    "app11": "https://appmedia.jp/fc_dc/6407029",
+    "jawiki": "https://ja.wikipedia.org/wiki/ファミコン探偵倶楽部_消えた後継者",
+    "enwiki": "https://en.wikipedia.org/wiki/Famicom_Detective_Club",
+    "kmz": "https://www.kmzwakr.net/g81.html",
+    "sg": "https://sourcegaming.info/2024/09/26/review-famicom-detective-club-trilogy-switch/",
+    "nin": "https://www.nintendo.com/store/products/famicom-detective-club-the-missing-heir-switch/",
+    "atwiki": "https://w.atwiki.jp/gcmatome/pages/8541.html (read only via search summary; direct fetch 403)",
+    "monozuki": "https://monozukigame.hatenadiary.com/entry/2021/06/04/100000",
+    "konn": "https://thekonnetwork.com/famicom-detective-club-the-missing-heir-review/",
+    "laurie": "https://laurietom.blogspot.com/2021/09/vn-talk-famicom-detective-club-missing.html",
+    "opr": "https://operationrainfall.com/2021/06/09/review-famicom-detective-club-the-missing-heir/",
+    "imdb": "https://www.imdb.com/title/tt10931414/fullcredits/ (search summary only)"
+  },
+  "findings": [
+    { "category": "structure", "name": "Prologue / tutorial (unnumbered)", "detail": "Order: Amachi's room (stranger's room), accident site, top of the cliff (meet Ayumi), Utsugi Detective Agency. Ends with Remember and entering the protagonist's name. RPGSite calls it 'Intro', AppMedia 'チュートリアル'; the on-screen English label, if any, is unconfirmed.", "trackable": "Not confirmed.", "missable": false, "spoiler": false, "confidence": "high", "sources": ["rpg1", "appT", "appList", "kmz"] },
+
+    { "category": "chapter", "name": "Chapter 1: The Ayashiro Family", "detail": "Myoujin Station, Ayashiro Residence, Kiku's bedroom, Kumada Clinic, Kagura Temple. Question the family; examine the burn mark on the tatami. The save command (Quit Investigation) is first usable from Myoujin Station.", "missable": false, "spoiler": false, "confidence": "high", "sources": ["rpg1", "appList"] },
+    { "category": "chapter", "name": "Chapter 2: The Last Will", "detail": "The will is the focus; Ayashiro living room, station, clinic, temple.", "missable": false, "spoiler": "mild", "confidence": "high", "sources": ["rpg1", "appList"] },
+    { "category": "chapter", "name": "Chapter 3: The First Murder", "detail": "Examine the body; storage space, clinic, cliff, Kagura Temple. A key and a phone are found.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg1", "appList"] },
+    { "category": "chapter", "name": "Chapter 4: The Curse", "detail": "Ayashiro Corporation, station, residence, clinic, Amachi's apartment / top of the cliff. A talisman is obtained.", "missable": false, "spoiler": "mild", "confidence": "high", "sources": ["rpg1", "appList"] },
+    { "category": "chapter", "name": "Chapter 5: The Second Victim", "detail": "Hanging victim at the hillside; Kanda Law Firm, station, clinic.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "appList"] },
+    { "category": "chapter", "name": "Chapter 6: The Wandering Corpse", "detail": "Local legends; Ayashiro grave at Kagura Temple; cliff top; Amachi's apartment; Yatsuka Village.", "missable": false, "spoiler": "mild", "confidence": "high", "sources": ["rpg2", "appList"] },
+    { "category": "chapter", "name": "Chapter 7: The Other Successor", "detail": "Postcard and Yuri's photo; old woman in Yatsuka; cyanide lead at the clinic.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "appList"] },
+    { "category": "chapter", "name": "Chapter 8: Cause of Death", "detail": "Newspaper archive poison book; high heels at the cliff top; gravestone at Kagura Temple. A deduction answer at the agency is 'Kanda'.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "appList"] },
+    { "category": "chapter", "name": "Chapter 9: Symbol of the Successor", "detail": "Tobacco cases, hand mirror, file at Kanda Law Firm, button at the cliff top.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "appList"] },
+    { "category": "chapter", "name": "Chapter 10: Resurrected Memories", "detail": "Show the burn and question Motoko at Yatsuka apartment; open the doll and talisman case at the agency.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "appList"] },
+    { "category": "chapter", "name": "Chapter 11: The Vanished Successor", "detail": "Show the key and type the answer 'Storage'; storage-house maze; secret room; gold seal and folded paper; ending.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "app11", "appList"] },
+
+    { "category": "set piece", "name": "Storage-house maze (Chapter 11)", "detail": "The only first-person, grid-movement exploration found in the sources. Up/down move forward/back one square; left/right turn 90 degrees. Remember turns on the flashlight; Remember near the wall drawing shows the mirror map. Walls are pushed in the order Horse, Rabbit, Bird, after examining the letter/paper by the horse picture. Leads to a room with a small shrine and the gold seal. A menu button sequence can back out to the state before entering (kmz only).", "trackable": "No in-game maze counter or map completion found.", "missable": false, "spoiler": "yes", "confidence": "high", "sources": ["rpg2", "app11", "kmz"] },
+    { "category": "set piece", "name": "Name entry and typed-answer prompts", "detail": "The protagonist is player-named at the end of the prologue. Some progression requires typing a keyword (e.g. 'Storage' in Chapter 11). Total number of typed prompts is unknown.", "missable": false, "spoiler": "mild", "confidence": "medium", "sources": ["appT", "kmz", "rpg2"] },
+    { "category": "set piece", "name": "End-of-chapter deduction at Utsugi Detective Agency (Speculate)", "detail": "RPGSite says Speculate is used at the agency at the end of each chapter. Not verified that every chapter has one, and no score or penalty for wrong answers was found.", "trackable": "No accuracy score found.", "missable": false, "spoiler": false, "confidence": "medium", "sources": ["rpg1"] },
+
+    { "category": "cast", "name": "Protagonist (player-named) and Ayumi Tachibana", "detail": "Protagonist: amnesiac 17-year-old assistant detective of the Utsugi Detective Agency. Ayumi Tachibana: fellow agency member.", "spoiler": false, "confidence": "high", "sources": ["enwiki", "jawiki", "konn"] },
+    { "category": "cast", "name": "Amachi; Shunsuke Utsugi; Zenzou Tanabe; Kiku Ayashiro", "detail": "Amachi finds the protagonist after the cliff fall. Utsugi heads the agency. Zenzou (also spelled Zenzo) Tanabe is the Ayashiro butler. Kiku is the dead family matriarch. Spelling of Zenzou/Zenzo in the official localization not verified against game text.", "spoiler": false, "confidence": "medium", "sources": ["rpg2", "enwiki", "jawiki", "konn"] },
+    { "category": "cast", "name": "Akira Ayashiro; Kanji Ayashiro; Kaori Ayashiro; Jiro Ayashiro; Azusa Kasuga; Akane Yamazaki; Yuri Ayashiro; Kazuto Ayashiro", "detail": "Ayashiro family and household. Yuri is the vanished daughter; Kazuto is her half-brother. Japanese names confirmed; romanisations come from community/secondary sources.", "spoiler": "mild", "confidence": "medium", "sources": ["jawiki", "imdb", "konn", "laurie", "rpg2"] },
+    { "category": "cast", "name": "Kyonosuke Kanda; Dr. Kumada; Motoko Yamamoto", "detail": "Kanda is the family lawyer (Kanda Law Firm). Kumada runs Kumada Clinic. Motoko is questioned in Chapter 10. Minor names in the Japanese cast list include Genshin, Heikichi, Yukiko Fujimiya, Reiko Ishino.", "spoiler": "mild", "confidence": "medium", "sources": ["jawiki", "imdb", "rpg2"] },
+
+    { "category": "ending", "name": "Single linear ending", "detail": "No branching or alternate endings reported. SPOILER: the mastermind is lawyer Kyonosuke Kanda, who posed as 'Amachi', seeking revenge for his parents (Akira Ayashiro is involved as his accomplice and is later killed, per secondary sources). The protagonist is revealed as Yuri's son and the rightful heir; Kazuto arrives and Kanda is caught; the protagonist declines the inheritance, leaving it to Kazuto.", "spoiler": "major", "confidence": "high", "sources": ["jawiki", "laurie"] },
+    { "category": "game over", "name": "No game over / no fail state", "detail": "Progress simply stalls until the right command is chosen. No alternate outcomes found.", "spoiler": false, "confidence": "high", "sources": ["sg", "rpg1"] },
+    { "category": "post-credits", "name": "Return to the agency", "detail": "Switch remake replaces the original sunset still under the credits with a scene of the protagonist returning by train to the office and Ayumi greeting him. No playable epilogue or extra chapter found. Whether this plays during or after the staff roll is not firmly established.", "spoiler": "yes", "confidence": "medium", "sources": ["jawiki", "https://tvtropes.org/pmwiki/pmwiki.php/VisualNovel/FamicomDetectiveClubTheMissingHeir (search summary only)"] },
+    { "category": "post-clear unlock", "name": "Music Mode", "detail": "Soundtrack player unlocked on the title screen after clearing the game once. It is the only post-clear unlock reported.", "trackable": "Appears on the title screen. No track count or per-track unlock found.", "missable": false, "spoiler": false, "confidence": "high", "sources": ["rpgrev", "jawiki", "opr", "monozuki"] },
+    { "category": "missable", "name": "No chapter select; optional dialogue may be passed over", "detail": "You cannot start from an arbitrary chapter. No permanently missable collectible or achievement-like content was found. Optional lines in a passed scene presumably need a manual save or replay; that last point is inference.", "missable": false, "spoiler": false, "confidence": "medium", "sources": ["monozuki", "atwiki"] },
+    { "category": "length", "name": "About 7.5 hours main story", "detail": "HowLongToBeat figure relayed by third parties: 7.5 h main, about 9 h completionist. Reviews range from about 5 to 11 hours.", "confidence": "medium", "sources": ["konn", "https://www.dekudeals.com/items/famicom-detective-club-the-missing-heir (search summary)", "rpgrev", "sg"] }
+  ],
+  "trackableStats": [
+    { "stat": "Chapter number and title (11 chapters)", "where": "Shown as chapter divisions in the game. Whether the current chapter is printed on the save-file screen was NOT confirmed.", "confidence": "medium" },
+    { "stat": "Game cleared (binary)", "where": "Title screen: Music Mode appears after the first clear.", "confidence": "high" },
+    { "stat": "Notepad (auto-logged case and character notes)", "where": "Notepad submenu during investigation. No entry count, total or completion percentage found.", "confidence": "medium" },
+    { "stat": "Backlog of the current scene's text", "where": "X button. Not a progress statistic.", "confidence": "medium" },
+    { "stat": "Save slots: 3 manual plus 1 autosave at chapter start", "where": "Save/load menu (manual save via Quit Investigation). Loading shows a short synopsis. Slot count comes from a single wiki read only through a search summary.", "confidence": "low" },
+    { "stat": "Completion percentage, collectibles, bestiary-like screens, clear time, play time in game", "where": "None found in any source. Absence is not proven.", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "The 2021 remake is on Nintendo Switch only (also listed as supported on Switch 2 through compatibility). No PC, mobile or other-console release of the remake was found. The 1988 FDS original and its GBA/Wii/Wii U/3DS re-releases are a different, Japan-only product.", "confidence": "high" },
+    { "note": "No native achievements or trophies: Nintendo Switch has no system-level achievement feature, and no in-game achievement system was found for this title.", "confidence": "high" },
+    { "note": "Remake changes: 11 chapters with subtitles, full Japanese voice acting with no English dub, English text, revised text, added event art, Notepad, read-text skip and forced skip, original-console audio option, protagonist-name carryover from series save data, new ending visuals, Music Mode.", "confidence": "high" },
+    { "note": "Sold individually or bundled with The Girl Who Stands Behind. RPGSite says carryover from that game only carries the name.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Official English name of the unnumbered prologue, and whether the game labels it on screen.",
+    "Whether save files display chapter number, play time or any progress figure.",
+    "Exact save slot count and behaviour of the chapter-start autosave (single weak source).",
+    "Whether the Notepad has a fixed number of entries or any visible completion state.",
+    "Whether Music Mode shows a track count.",
+    "Whether every chapter ends with a Speculate deduction, how many typed-answer prompts exist, and whether wrong answers have any tracked consequence.",
+    "Exact timing of the return-to-agency scene relative to the staff roll, and the title-screen state afterwards.",
+    "Official English spellings of minor characters (Genshin, Heikichi, etc.) and Zenzou vs Zenzo, not checked against in-game text.",
+    "Exact location names beyond those in the walkthrough summaries. 'Hillside'/'Hillback villager' wording is unverified.",
+    "GameFAQs, TV Tropes, Nintendo Fandom and StrategyWiki could not be fetched (403/402), so no full in-game transcript check was possible.",
+    "The RPGSite and AppMedia pages were read through an automated summariser, not verbatim; quoted strings such as 'Storage' should be checked before use in descriptions."
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "beat": "systems",
+  "game": "Fire Emblem Warriors: Three Hopes",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "SF-ACH": "https://wiki.serenesforest.net/index.php/Achievements_(Three_Hopes)",
+    "SF-CAMP": "https://wiki.serenesforest.net/index.php/Camp_(Three_Hopes)",
+    "SF-NGP": "https://wiki.serenesforest.net/index.php/New_Game_Plus_(Three_Hopes)",
+    "SF-SMITH": "https://wiki.serenesforest.net/index.php/Blacksmith_(Three_Hopes)",
+    "SF-CLASSAB": "https://wiki.serenesforest.net/index.php/Class_Abilities_(Three_Hopes)",
+    "FEW-GAME": "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors:_Three_Hopes",
+    "FEW-NGP": "https://fireemblemwiki.org/wiki/New_Game%2B",
+    "FEW-MORALE": "https://fireemblemwiki.org/wiki/Morale",
+    "FEW-SUPPORT": "https://fireemblemwiki.org/wiki/Support",
+    "FEW-TRIANGLE": "https://fireemblemwiki.org/wiki/Weapon_triangle",
+    "TA": "https://few3h.triangleattack.com (pages: classes, combat_arts, battalions, adjutants, base_camp, training_instructor, facilities_master, reward_master; several are DEMO-based)",
+    "GAMERIV": "https://gameriv.com/fire-emblem-warriors-three-hopes-how-to-get-all-achievements-and-rewards/",
+    "SAM": "https://samurai-gamers.com/fire-emblem-warriors-three-hopes/",
+    "NIN-UK": "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Fire-Emblem-Warriors-Three-Hopes-2231561.html",
+    "PN": "https://www.perfectly-nintendo.com/fire-emblem-warriors-three-hopes-switch-software-updates"
+  },
+  "findings": [
+    {
+      "category": "achievements-system",
+      "name": "In-game Achievements and Awards (Reward Master)",
+      "detail": "The game has its own achievement list at base camp, run by the Reward Master in the Command Center. Six tabs: Battle Prep, Equipment, War Map, Story, Growth, Combat. Rewards unlock by total number of achievements completed, from 3 up to 450 (450 = Chalice of Beginnings). Progress carries over to New Game Plus. Available from Chapter 4.",
+      "trackable": "Yes. Reward Master screen shows achievements and claimable awards. Whether each entry shows a live numeric progress bar was NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["SF-ACH", "TA reward_master", "SAM all-awards-list", "GAMERIV"]
+    },
+    {
+      "category": "achievements-counts",
+      "name": "Combat achievements (highest tier per group, as listed on Serenes Forest)",
+      "detail": "Fierce Fighter 100,000 enemies; General Crusher 1,500 generals; Warrior Special Aficionado 30,000 enemies; Partner Special Aficionado 10,000 enemies; Awakening Expert 50 Awakenings; Arts and Magic Wielder 15,000,000 damage; Critical Rusher 20,000 enemies; Student of Arts and Magic 100 arts/magic leveled; Master of Arts and Magic 100 maxed; Armor Breaker 100; Demon/Golem/Titanus/Giant Slayer 10 each; per weapon type 'is Better than' and 'Payback' 30,000 enemies; Effective Flying Slayer 120, Armored 30 (possibly incomplete), Cavalry 200; Fire Caster 1,000,000 burn damage; Ice Caster 5,000 Frozen; Lightning Caster 6,000,000 shock damage; Wind Caster 7,500 Windtorn; Dark Caster 7,500 Spellbound; Light Caster 30,000 HP absorbed; Perfect Guarder 100; Perfect Dodger 100.",
+      "trackable": "These are stats the game counts for the Reward Master.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SF-ACH (single source, read through a summarizing fetch tool)"]
+    },
+    {
+      "category": "achievements-counts",
+      "name": "Growth and Story achievements",
+      "detail": "Growth: one 'Master' achievement per class (Serenes lists Mortal Savant, Trickster, Falcon Knight, Dark Knight, Holy Knight, Great Knight, Wyvern Lord, War Master, Bow Knight, Gremory, Dancer, Asura, Enlightened One, Emperor, Great Lord, Barbarossa); Ability Hunter up to 200 unique abilities; Level 30 Hero and Level 50 Hero up to 20 units; Level 70 Hero 5 units; Level 99 Hero 1 unit; Level 120 Hero 1 unit. Story: Warrior of the Scarlet Blaze, Warrior of the Azure Gleam, Warrior of the Golden Wildfire, Walker of All Paths, Friend of the Ashen Demon (recruit Byleth).",
+      "trackable": "Reward Master.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SF-ACH", "GAMERIV"]
+    },
+    {
+      "category": "achievements-counts",
+      "name": "Battle Prep, War Map and Equipment achievements (tier 1-2 only shown)",
+      "detail": "Battle Prep: expand each facility past 25%; Facility Champion (all facilities 100%); spend 5,000G; cook 10 times; learn 10 recipes (higher tiers reported up to all 32 recipes, weak source); train, volunteer, gift 10 times; max morale 5 times; C and B support with 5 pairs, A once; special gift from an ally. War Map: 10 survey spots, S Rank on 10 quests, 100,000G earned, 10 wins, 10% side quests, 10 renown. Equipment: Weapon Repairer (up to 75), Weapon Forger (up to 100), weapon collectors up to 26 swords / 21 lances / 20 axes / 14 bows / 9 gauntlets / 19 tomes, Accessory Hobbyist up to 50, one per Hero's Relic plus Guardian of the Heroes' Relics. These lists show only early tiers for many groups; higher tiers exist.",
+      "trackable": "Reward Master. UI shows facility expansion as a percentage-based condition; whether the percentage is displayed per facility was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GAMERIV", "SF-ACH (Battle Prep and War Map tabs empty there)", "SAM all-achievements-list-3"]
+    },
+    {
+      "category": "classes",
+      "name": "Class tiers and exam seals",
+      "detail": "Four tiers: Beginner (Myrmidon, Soldier, Fighter, Monk; no seal), Intermediate (Intermediate Seal), Advanced (Advanced Seal), Master (Master Seal). The next tier requires mastering the prerequisite class. Certification is done through the Training Instructor; units switch freely among unlocked classes. Some classes are character-exclusive (e.g. Asura for Shez, Emperor for Edelgard, Great Lord for Dimitri, Barbarossa for Claude, Enlightened One for Byleth, Saint for Rhea, Death Knight for Jeritza). A third-party database lists 53 classes in total.",
+      "trackable": "Class list per unit in class-change menu. No collection counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-GAME", "TA classes"]
+    },
+    {
+      "category": "class-mastery",
+      "name": "Class mastery: three stars per class",
+      "detail": "Each class has three mastery levels (stars). Total class EXP to full mastery: Beginner 150, Intermediate 900, Advanced 2,700, Master 6,000. Stars grant abilities, combat arts and magic, which persist. Class EXP from battle and Training Grounds sessions.",
+      "trackable": "Stars exist per unit per class; exact screen where they are shown was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["TA classes", "TA training_instructor (demo)"]
+    },
+    {
+      "category": "level",
+      "name": "Level cap 99, raised to 120",
+      "detail": "Maximum level is 120; 99 before a Tactics Instructor/Academy upgrade. Training Grounds paid levelling reportedly stops at 99. Achievements require one unit at 99 and one at 120. No separate 'merit' system was found.",
+      "trackable": "Unit level on status screen; Level Hero achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SF-ACH", "GameFAQs community thread via search", "gamerguides snippet via search"]
+    },
+    {
+      "category": "class-actions",
+      "name": "Class actions and personal Unique Actions",
+      "detail": "Each class has a class action (e.g. Mage casts a chargeable magic attack), with 'Ploy' and 'Wisdom' abilities that modify it (Archer's, Mage's, Pegasus Knight's, Thief's, etc.). Mounted classes can dismount for a second moveset. Each character also has a personal Unique Action Ability (e.g. Divine Pulse for Byleth, Azure Lightning for Dimitri), which certain weapon attributes can replace.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["FEW-GAME", "https://fireemblemwiki.org/wiki/Unique_Action_Ability", "TA weapon_attributes"]
+    },
+    {
+      "category": "combat-arts",
+      "name": "Combat arts, magic and durability",
+      "detail": "89 combat arts (Swords 20, Lances 19, Axes 19, Bows 17, Gauntlets 14), each level 1-3, levelled by dealing damage with it. Arts consume weapon durability (base 10/15/20, some 40; -2 per level) and have cooldowns. Two combat arts can be equipped. Durability is restored after battle; purple pot drops restore it mid-battle.",
+      "trackable": "Arts/magic level is counted by the Student/Master of Arts and Magic achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["TA combat_arts", "FEW-GAME", "https://fireemblem.fandom.com/wiki/Combat_Art (search snippet)"]
+    },
+    {
+      "category": "weapon-advantage",
+      "name": "No classic weapon triangle; Buster abilities and advantage arrows",
+      "detail": "Fire Emblem Wiki states the traditional weapon triangle is absent and replaced by class 'Buster' abilities (Sword/Lance/Axe/Bow/Gauntlet/Tome/Cavalry Buster) that give advantage, shown as arrows; higher advantage exposes the stun gauge more easily. Wikipedia describes this loosely as a weapon triangle. A named 'Edge' system could not be confirmed (only the Venom Edge weapon attribute appeared).",
+      "trackable": "No counter beyond the per-weapon-type advantage achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["FEW-TRIANGLE", "SF-CLASSAB", "Game8 archives/379851 (search snippet)"]
+    },
+    {
+      "category": "combat",
+      "name": "Stun gauge and Critical Rush",
+      "detail": "Attacks can reveal an enemy stun gauge; depleting it allows a Critical Rush. Perfect Guards, combat arts, magic, effective damage and follow-ups expose it. Monsters have multiple HP bars and four stun gauges.",
+      "trackable": "Critical Rusher and Armor Breaker achievements.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-GAME", "SF-ACH"]
+    },
+    {
+      "category": "combat",
+      "name": "Awakening, Warrior Special, Partner Special",
+      "detail": "Separate Awakening and Warrior gauges. Leaving the Awakened state grants a free Warrior Special. If the lead unit has an adjutant, using a Warrior Special makes the adjutant perform theirs first at no gauge cost (Partner Special).",
+      "trackable": "Achievements count Awakenings used and enemies defeated with Warrior/Partner Specials.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-GAME", "TA adjutants", "SF-ACH"]
+    },
+    {
+      "category": "adjutants",
+      "name": "Adjutants",
+      "detail": "Assigned in battle via orders/command menu (R+A shortcut per Fire Emblem Wiki; one demo-era source says L menu). Give stat bonuses, have a Guard gauge and a Follow-Up gauge; support rank C/B/A improves them.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-GAME", "TA adjutants"]
+    },
+    {
+      "category": "strategies",
+      "name": "Strategies and persuasion (Strategy Resources)",
+      "detail": "Side quests and captured war-map territory earn Strategy Resources, spent on main-battle strategies from battle preparation, including persuading certain enemy commanders to defect (e.g. Persuade Shamir, 20). Byleth becomes unrecruitable that playthrough if fought at the enemy base gate. Strategy resources apply only to main quests.",
+      "trackable": "Strategy resource total shown in battle preparation; no lifetime count of strategies or recruits confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["Game8 archives/380030 (search snippet)", "gamerguides recruitment pages (search snippets)", "FEW-GAME"]
+    },
+    {
+      "category": "support",
+      "name": "Support ranks C, B, A only",
+      "detail": "No A+ or S rank. Not every rank has a conversation (ranks with one show three dots above the letter). Edelgard, Dimitri and Claude cannot support each other. Peer training of arts/spells needs at least C. Some conversations are route-locked or can be missed.",
+      "trackable": "Ranks shown in the support menu; no per-route total or completion percentage confirmed. Achievements count pairs at C/B/A.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["FEW-GAME", "FEW-SUPPORT"]
+    },
+    {
+      "category": "morale",
+      "name": "Morale levels 0-3",
+      "detail": "+5/+10/+15% damage at levels 1-3. Raised one level by expedition, gift, volunteering, shared meal, some survey spots, battle MVP. Resets at end of each chapter. In Casual, a fallen unit loses a level.",
+      "trackable": "Morale icon on the unit; Moodmaker achievements.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-MORALE", "GAMERIV"]
+    },
+    {
+      "category": "base-camp",
+      "name": "Camp Rank E, D, C, B, A, S",
+      "detail": "Activity and Training points 3/4/5/6/7/8 by rank. Facility upgrades needed for next rank: 10 (E), 20 (D), 20 (C), 20 (B), 20 (A); S is max. That implies 90 upgrades to reach S. Upgrades bought from the Facilities Master with materials and gold; some are story-gated.",
+      "trackable": "Press +/- at camp and open Camp Info for rank and points; facility menu counts down upgrades to the next rank.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SF-CAMP", "TA facilities_master", "Game8 archives/379565 (search snippet)"]
+    },
+    {
+      "category": "base-camp",
+      "name": "Facilities",
+      "detail": "Upgradeable areas named in achievements: Training Grounds, Blacksmith, Recreation Quarter, Marketplace, Tactics Academy, Supply Depot, Battalion Guild. Training Grounds has 22 upgrades (two sources); Recreation Quarter 12 and Marketplace 20 (one demo-era source). Staff include Training Instructor, Kitchen Master, Chore Master, Facilities Master, Reward Master, Armorer, Item Shopkeeper.",
+      "trackable": "Facility expansion reaching 100% is an achievement (Facility Champion).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GAMERIV", "SAM facility-upgrade-list", "TA facilities_master"]
+    },
+    {
+      "category": "cooking",
+      "name": "32 cooking recipes",
+      "detail": "Mostly unlocked by Recreation Quarter upgrades, some from survey spots. Meal buffs last the chapter.",
+      "trackable": "Culinary Dabbler achievements count recipes learned.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["search snippet citing Fandom achievement list"]
+    },
+    {
+      "category": "blacksmith",
+      "name": "Forge, Repair, Reforge, Unleash",
+      "detail": "Rusted weapons are repaired with 10 of a material plus gold; Hero's Relics and Sacred Weapons can be Unleashed (15,000G + 10 Umbral Steel or Mythril, later in the game).",
+      "trackable": "Weapon Repairer (75) and Forger (100) achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SF-SMITH", "gamerguides (search snippet)"]
+    },
+    {
+      "category": "battalions",
+      "name": "Battalions",
+      "detail": "Each grants an advantage against a weapon or unit type and has endurance; its ability is lost for the battle when endurance empties. Charm slows depletion. A third-party database lists 161 battalions (ability levels 1-10); several are also Achievement-count rewards.",
+      "trackable": "No collection counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["FEW-GAME", "TA battalions (count is single source)"]
+    },
+    {
+      "category": "mission-rank",
+      "name": "Battle S Rank",
+      "detail": "Ranked on clear time, enemies defeated and damage taken (typically 30%); thresholds vary per battle. S in all three gives overall S. Quests can be replayed at the Record Keeper.",
+      "trackable": "Requirements shown on the quest menu; rank shown at results. 'S Rank Battler' achievement counts S ranks. Vanguard Whistle clears are marked D rank.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["Game Rant / fluxus snippets via search", "SAM battle guides", "FEW-NGP"]
+    },
+    {
+      "category": "new-game-plus",
+      "name": "New Game Plus carry-over",
+      "detail": "Keeps convoy (items, weapons, resources), gold, renown, class mastery/abilities/arts/magic, Tactics Instructor upgrades, camp upgrades. Unit levels optional per unit; supports keep-or-reset as a whole. Merc Whistle does not carry over (the accessory obtained does). Anna's shop restocks. Gatekeeper unlocks in NG+ after two routes cleared; Record Keeper replays missions from any completed route; paralogues 'Cycles of Nostalgia' and 'Eagles, Lions, and Deer' are NG+ only.",
+      "trackable": "Achievements persist.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-NGP", "SF-NGP"]
+    },
+    {
+      "category": "renown",
+      "name": "Renown shop (Shez's journal, 'Spend Renown')",
+      "detail": "Earned from chores and some war-map events. Stat boosters early. After clearing any route: Rhea, Sothis (60 each), Arval (60, needs a clear with Byleth recruited); Sublime Creator Sword, Dark Creator Sword, Athame, Ridill, Asclepius, Experience Gem, Knowledge Gem (15 each); crest 'Sign' accessories (6 each, availability by routes cleared); Vanguard Whistle (3, instantly clears a side quest without special restrictions).",
+      "trackable": "Renown balance in the journal; Renowned Mercenary achievements count total earned.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["FEW-NGP", "SF-NGP", "https://www.thegamer.com/fire-emblem-warriors-three-hopes-awards-renown-grind-guide/"]
+    },
+    {
+      "category": "item",
+      "name": "Merc Whistle",
+      "detail": "One-time item given to a character with A support with Shez, who returns an accessory letting Shez use their ability. One per playthrough; regiving to the same character in NG+ overwrites.",
+      "trackable": "No counter.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["FEW-NGP", "search snippets from several guides"]
+    },
+    {
+      "category": "missable",
+      "name": "Chapter-bound content",
+      "detail": "Completing a chapter's main quest closes its remaining side quests and survey spots (a clock icon marks expiring paralogues). Route-exclusive content and failed recruitments are lost for that playthrough. NG+ and Record Keeper replays recover some of it; which exactly was not confirmed.",
+      "trackable": "War map.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["FEW-GAME", "GameFAQs threads via search"]
+    },
+    {
+      "category": "modes",
+      "name": "Classic/Casual and difficulty",
+      "detail": "Classic has permadeath for most fallen units; Casual does not. The mode is chosen at the start and cannot be changed retroactively. Maddening difficulty unlocks after one clear.",
+      "trackable": "No confirmed clear-by-difficulty record.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/Fire_Emblem_Warriors:_Three_Hopes", "segmentnext/twinfinite snippets via search"]
+    },
+    {
+      "category": "save",
+      "name": "Save slots and bookmark saves",
+      "detail": "8 manual slots plus autosave (after battles/chapters). Mid-battle bookmark save from the System menu: Casual keeps it on load, Classic returns to title and deletes it on reload.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["gamerguides starting-a-new-game snippet", "Game8 archives/379525 snippet"]
+    },
+    {
+      "category": "records",
+      "name": "Records Hall (title screen)",
+      "detail": "Holds the Music Player (tracks unlock through play) and movies/events by route.",
+      "trackable": "Music unlocks visible there; no total count confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/Music_Player_of_Fire_Emblem_Warriors:_Three_Hopes (search snippet)", "https://fireemblemwiki.org/wiki/Movies_of_Fire_Emblem_Warriors:_Three_Hopes (search snippet)"]
+    },
+    {
+      "category": "bonus",
+      "name": "Save data bonuses and amiibo",
+      "detail": "Save data from Fire Emblem: Three Houses or Fire Emblem Warriors (2017) gives 5,000 Gold, 50 Smithing Stones, 5 Owl Feathers each, once per playthrough; amiibo up to five scans a day. External dependencies, unsuitable as trophy requirements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["digitaltrends/twinfinite snippets via search"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Achievement list and number completed (awards up to 450)", "where": "Reward Master, base camp Command Center", "confidence": "high" },
+    { "stat": "Camp Rank (E to S), Activity and Training points", "where": "+/- at camp, Camp Info", "confidence": "medium" },
+    { "stat": "Facility upgrades remaining to next camp rank", "where": "Facility upgrade menu", "confidence": "medium" },
+    { "stat": "Support rank per pair (C/B/A)", "where": "Support menu", "confidence": "medium" },
+    { "stat": "Class mastery stars per unit", "where": "Game data; exact screen unconfirmed", "confidence": "low" },
+    { "stat": "Morale level per unit", "where": "Unit icon", "confidence": "high" },
+    { "stat": "Battle rank and S rank requirements", "where": "Quest menu and results screen", "confidence": "medium" },
+    { "stat": "Renown balance", "where": "Shez's journal", "confidence": "high" },
+    { "stat": "Cumulative combat counts (enemies, generals, Critical Rushes, Awakenings, etc.)", "where": "Behind Reward Master achievements; live numeric progress display unconfirmed", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Ver. 1.0.0: base release (worldwide June 24, 2022). Switch exclusive; no PC or other platform version.", "confidence": "high" },
+    { "note": "Ver. 1.0.1 (June 23 or 24, 2022): fixed freezes, save screen hang, battle progression stalls, a Partner Special that could fail to end, lock-on with horizontal Joy-Con.", "confidence": "high" },
+    { "note": "Ver. 1.0.2 (Nov 6 NA / Nov 7 EU-JP, 2022), latest: fixed demo save import freeze, wrong route end credits, battalion equip freeze, battle progression block. Bug fixes only.", "confidence": "high" },
+    { "note": "No DLC or content update found in the version history.", "confidence": "medium" },
+    { "note": "Demo (June 2022) progress carries into the full game. Sources disagree on whether it covers 3 (Wikipedia) or 4 (Fire Emblem Wiki) chapters.", "confidence": "medium" },
+    { "note": "Wikipedia says it runs on Switch 2 with improved performance and load times; not verified officially.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Total number of in-game achievements. Rewards reach 450, so at least 450 exist, but no complete list was retrieved. Serenes Forest has empty Battle Prep and War Map tabs and GameRiv lists only early tiers (148). Do not state a total.",
+    "Whether the Reward Master shows numeric progress (e.g. 3,000/10,000) per achievement, or only completed/locked. This matters for counter-based trophies; needs a screenshot or video check.",
+    "Whether any lifetime statistics screen (enemies defeated, play time, battles fought) exists outside the achievements list. None found.",
+    "Total number of support conversations or support pairs, per route and overall. Whether a support log/gallery with a completion count exists.",
+    "Where class mastery stars are displayed, and whether there is any mastered-class count beyond per-class Master achievements. Number of Class Master achievements may exceed the 16 listed by Serenes.",
+    "Total facility upgrades (only the 90 needed for S rank is derived), per-facility totals for Blacksmith, Tactics Academy, Supply Depot, Battalion Guild, and whether 100% exceeds 90 upgrades.",
+    "Total number of battalions obtainable per playthrough and whether the 161 count is accurate; no in-game collection screen confirmed.",
+    "Totals for weapons, accessories, tomes/spells: achievement top tiers (26/21/20/14/9/19 weapons, 50 accessories) are not confirmed to equal the full item list.",
+    "No 'Edge' system confirmed. No 'merit' system found. Exact class action list per class and its input not confirmed.",
+    "Orders (commanding allies) were only confirmed to exist; command list not researched in detail.",
+    "Level-up and drop RNG behaviour (fixed or random growths, seeded drops of weapon attributes) not confirmed. Weapon attributes on battle drops appear random (inference).",
+    "Whether difficulty can be changed mid-playthrough (sources loose), and whether Classic/Casual or Maddening clears are recorded anywhere.",
+    "Which missed paralogues or survey spots can be recovered through Record Keeper replays.",
+    "Game8, GamerGuides, Fandom and GameFAQs pages refused direct fetch; facts from them come from search snippets."
+  ]
+}

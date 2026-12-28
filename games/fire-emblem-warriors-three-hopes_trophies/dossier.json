@@ -1,0 +1,1838 @@
+{
+  "game": "Fire Emblem Warriors: Three Hopes",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Achievement tier thresholds differ between sources; total never confirmed (rewards reach 450).",
+    "Classic to Casual switch: possible in Settings vs never.",
+    "Gatekeeper unlock: two of three routes cleared vs third playthrough.",
+    "Highest difficulty name: Maddening (most guides) vs Lunatic or Maniac.",
+    "Endings: one per route plus an alternate one for Scarlet Blaze (movie list) vs six endings (search summary).",
+    "Coming Clean: needs Byleth (wiki) vs opens after the first chapter of Part 2 (GameRant).",
+    "Demo length: three vs four chapters."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Nintendo Switch only",
+      "detail": "Worldwide release 2022-06-24. Playable on Switch 2 with improved performance and load times. Developed by Omega Force.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors:_Three_Hopes",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No native system achievements",
+      "detail": "The Switch has no system-level achievement system.",
+      "trackable": "Not applicable.",
+      "confidence": "high",
+      "sources": [
+        "general platform knowledge (not separately searched)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "demo",
+      "name": "Free demo with save carry-over",
+      "detail": "Released 2022-06-08; progress carries to the full game. Sources disagree on its length (first three chapters vs. first four chapters of each route).",
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors:_Three_Hopes",
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "protagonist",
+      "name": "Shez",
+      "detail": "Player chooses gender and may change the name.",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "house choice",
+      "name": "Black Eagles (Edelgard) = Scarlet Blaze; Blue Lions (Dimitri) = Azure Gleam; Golden Deer (Claude) = Golden Wildfire",
+      "detail": "One route per playthrough. Chapters 0-2 are shared; Chapter 3 is house-specific and named differently per house. The exact moment of the choice is not pinned down: the Fire Emblem Wiki places enrollment at Shez's arrival at the monastery, before the Chapter 2 battle; Segmentnext says 'during Chapter 2'.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors:_Three_Hopes",
+        "https://fireemblemwiki.org/wiki/Three_Houses_(Three_Hopes_chapter)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter list (shared)",
+      "name": "Ch0 Crossed Roads; Ch1 A Chance Encounter; Ch2 Three Houses",
+      "detail": "Ch0 is the tutorial/prologue; its only battle is 'The Dawning', against Byleth (as enemy). Ch2 battle map is 'Reversal of Fortune', boss Wild Demon Beast.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors:_Three_Hopes",
+        "https://fireemblemwiki.org/wiki/Crossed_Roads",
+        "https://fireemblemwiki.org/wiki/Three_Houses_(Three_Hopes_chapter)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter list",
+      "name": "Scarlet Blaze",
+      "detail": "Ch3 The Shadows of Adrestia; 4 The Struggle Commences; 5 Skirmish in the Fog; 6 Bridge of Betrayal; 7 The Triumph of Valor; 8 The Maiden's Peril; 9 Unrest in Enbarr; 10 Shifting History; 11 Heroic Bloodlines; 12 The Rising Darkness; 13 Severing the Past; 14A A Clash of Ambitions (no Byleth) OR 14B Torment of the Eagle and Lion (Byleth recruited); [Byleth only: 15 The Hour of Vengeance; 16 Into the Chasm]; Final Chapter: A Path Forward.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter list",
+      "name": "Azure Gleam",
+      "detail": "Ch3 Crisis in Fhirdiad; 4 To War!; 5 Skirmish in the Fog; 6 Conspiracy in the Air; 7 The King Awakens; 8 The Blood-Stained Lance; 9 Reunion at the Fortress City; 10 Fanaticism; 11 Reprisal; 12 A Trick of the Goddess; 13 Clash of Torment; 14 The Absent Emperor; [Byleth only: 15 The Hour of Vengeance; 16 Into the Chasm]; Final Chapter: The End of Tragedy.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter list",
+      "name": "Golden Wildfire",
+      "detail": "Ch3 The Battle for the Locket; 4 To War!; 5 The Golden Guardian; 6 The Leader's Stratagem; 7 A Contest of Beasts; 8 What Makes a King; 9 The End of the Alliance; 10 Love and Loss; 11 The Sword Swings Wide; 12 Two Kings; 13 Darkness Attacks; 14 A Symbol of the Past; [Byleth only: 15 The Hour of Vengeance; 16 Into the Chasm]; Final Chapter: Field of Beginnings.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter count",
+      "name": "16 per route without Byleth; 18 with Byleth",
+      "detail": "Without Byleth: Chapters 0-14 (15 numbered) + Final Chapter = 16. With Byleth: 0-16 + Final = 18. Paralogues are separate and not included (side-content beat). The same count applies to all three routes.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors:_Three_Hopes",
+        "https://inverse.com/gaming/fire-emblem-warriors-three-hopes-how-long-to-beat-hours-chapters-game-length"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret branch",
+      "name": "Recruit Byleth (and Jeralt) -> Chapters 15 and 16",
+      "detail": "Recruiting Byleth is the only condition for the two extra chapters on each route. Jeralt joins under the same conditions (Byleth must be recruited). Recruitment battles: Scarlet Blaze Ch10 'Shifting History'; Azure Gleam Ch12 'A Trick of the Goddess'; Golden Wildfire Ch10 'Love and Loss'. A few guides say Ch12 for Scarlet Blaze; Serenes Forest, Fire Emblem Wiki, RPGSite and Game Rant say Ch10.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://wiki.serenesforest.net/index.php/Recruitment_(Three_Hopes)",
+        "https://fireemblemwiki.org/wiki/Byleth",
+        "https://rpgsite.net/feature/13019-fire-emblem-warriors-three-hopes-byleth-true-ending-how-to-recruit-byleth-and-unlock-the-secret-end"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret branch condition",
+      "name": "Scarlet Blaze Ch10",
+      "detail": "Battle 'Subjugation of the Western Kingdom'. Do not kill Jeralt/Byleth. Guides: take the strongholds around Baron Mateus without killing him, use the 'Resonant Lightning' strategy to draw out Alois, defeat Alois then Rodrigue before Byleth arrives. Exact step order differs between guides.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Shifting_History",
+        "https://gamerant.com/fire-emblem-warriors-three-hopes-how-to-recruit-every-character/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret branch condition",
+      "name": "Azure Gleam Ch12",
+      "detail": "Battle 'The Conquest of Hevring'. Use 'Locate Ambushers' and avoid triggering the ambushers, kill Fleche, defeat Randolph without fighting Byleth or Jeralt.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/A_Trick_of_the_Goddess",
+        "https://rpgsite.net/feature/13019-fire-emblem-warriors-three-hopes-byleth-true-ending-how-to-recruit-byleth-and-unlock-the-secret-end"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret branch condition",
+      "name": "Golden Wildfire Ch10",
+      "detail": "Battle 'Ambush on the Federation King' (shown as '???' at first). Protect Claude's retreat, ignore the 'face and defeat Byleth' side mission, defeat Fleche before Byleth reaches her, without defeating Byleth or Jeralt.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Love_and_Loss",
+        "https://gamerant.com/fire-emblem-warriors-three-hopes-how-to-recruit-every-character/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "story consequence",
+      "name": "Jeralt's fate",
+      "detail": "If Jeralt is slain, Byleth later appears as a Sothis-possessed enemy (documented on the Azure Gleam Ch14 'The Absent Emperor' page). If recruited, Jeralt is a Holy Knight ally.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/The_Absent_Emperor",
+        "https://wiki.serenesforest.net/index.php/Jeralt_(Three_Hopes)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "NG+ unlockable",
+      "name": "Arval recruitable",
+      "detail": "In NG+, from a clear where Byleth was recruited, bought for 60 Renown via 'Spend Renown' in Shez's quarters journal.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/fire-emblem-warriors-three-hopes-how-to-recruit-every-character/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Byleth (Silverheart) - Ch0 'The Dawning'",
+      "detail": "All routes.",
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Crossed_Roads"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Wild Demon Beast - Ch2 'Reversal of Fortune'",
+      "detail": "All routes.",
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Three_Houses_(Three_Hopes_chapter)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Scarlet Blaze Ch14A 'Showdown at Ailell': Dimitri, Claude, Byleth",
+      "detail": "No-Byleth branch.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/A_Clash_of_Ambitions"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Scarlet Blaze Ch14B 'Showdown at Ailell: Scarlet Blaze': Dimitri, Seteth",
+      "detail": "Byleth branch.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Torment_of_the_Eagle_and_Lion"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Golden Wildfire Ch14 'A Symbol of the Past': Dimitri, Rhea, Byleth",
+      "detail": "Byleth is presumably an enemy only when not recruited; the source does not say how the Byleth branch differs.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/A_Symbol_of_the_Past"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Ch15 'Struggling Against Shadows': Solon",
+      "detail": "Byleth branch only, all routes. Infobox also lists Shez as a boss.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/The_Hour_of_Vengeance"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Ch16 'Escape from Zahras': Epimenides (Arval)",
+      "detail": "Secret-branch boss, identical on all routes. The two other house lords are playable here. S rank reward: Aymr (SB), Ichor Scroll (AG), Blutgang (GW).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Into_the_Chasm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Scarlet Blaze Final 'The Defense of Garreg Mach': Rhea and Thales",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/A_Path_Forward"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Azure Gleam Final (The End of Tragedy): Thales and Edelgard",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/The_End_of_Tragedy",
+        "Neoseeker search snippet"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Golden Wildfire Final (Field of Beginnings): Rhea (becomes the Immaculate One)",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Field_of_Beginnings"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "One ending per route, with a Byleth-dependent secret path",
+      "detail": "Ending movies: 'A Smoldering Scarlet Blaze' (no Byleth) / 'A Smoldering Scarlet Blaze (Alternate Path)' (Byleth); 'A Lingering Azure Gleam'; 'A Crackling Golden Wildfire'. Each route also has a 'Finale: <route>' credits movie. The movie list shows an alternate final movie ONLY for Scarlet Blaze. One search summary of the wiki claims 'six endings, two per route', which conflicts with the movie list. Do not design around six distinct endings.",
+      "trackable": "Movies unlock when encountered and can be rewatched (Events menu / Records Hall on title screen).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Movies_of_Fire_Emblem_Warriors:_Three_Hopes",
+        "https://fireemblemwiki.org/wiki/Multiple_endings"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Easy, Normal, Hard, Maddening",
+      "detail": "Maddening unlocks after clearing the game once on any difficulty. Naming conflict: Samurai Gamers calls the top tier 'Lunatic' and one Fire Emblem Wiki stat table says 'Maniac'; most English guides say 'Maddening'. Difficulty can be changed at any time outside battle.",
+      "trackable": "No evidence the game records which difficulty a route or battle was cleared on.",
+      "confidence": "medium",
+      "sources": [
+        "https://twinfinite.net/guides/how-to-unlock-maddening-difficulty-in-fire-emblem-warriors-three-hopes/",
+        "https://samurai-gamers.com/fire-emblem-warriors-three-hopes/game-difficulty-17/",
+        "https://fireemblemwiki.org/wiki/Torment_of_the_Eagle_and_Lion"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Classic / Casual",
+      "detail": "Chosen at new game. Conflict: several guides say Classic can be switched to Casual in Settings > Game Settings (one-way, never back); Game8 and GamerGuides say it can never be changed. Permadeath reportedly only takes effect from Chapter 4.",
+      "trackable": "No evidence the game records that a route was cleared entirely in Classic. A Classic-only trophy would be unverifiable if the one-way switch exists.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kotaku.com/fire-emblem-warriors-three-hopes-classic-casual-switch-1849134084",
+        "https://game8.co/games/fire-emblem-warriors-three-hopes/archives/379226"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "battle rank",
+      "name": "S Rank",
+      "detail": "Each battle has its own three thresholds: clear time, enemies defeated, damage taken. Examples: Ch2 'Reversal of Fortune' 12:00 / 600 / 40%; many small battles 7:00 / 500 / 30%; larger ones up to 25:00 / 1,800 / 60%. S rank gives a per-battle item reward. Some War Map survey spots require S rank.",
+      "trackable": "Requirements are shown in-game for the battle (including when replaying). NOT confirmed that the best rank achieved is stored or displayed per battle afterwards, or that any S-rank total exists.",
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Three_Houses_(Three_Hopes_chapter)",
+        "https://screenrant.com/fire-emblem-warriors-three-hopes-repeat-missions-guide/",
+        "Neoseeker walkthroughs",
+        "Samurai Gamers battle guides"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "replay",
+      "name": "Record Keeper battle replay",
+      "detail": "Camp NPC available from Chapter 5; replays completed battles (from Chapter 2 onward) with units at current level. Main battles are otherwise one per playthrough.",
+      "confidence": "medium",
+      "sources": [
+        "https://screenrant.com/fire-emblem-warriors-three-hopes-repeat-missions-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "new game plus",
+      "name": "New Game+",
+      "detail": "Unlocked by clearing any route on any difficulty: load the cleared save. Carries over: character levels (chosen per character, optional), supports (all or nothing), convoy, gold, renown, mastered classes. Merc Whistle does not carry over (if already given to a character, that character's special accessory carries over instead). Anna's shop and Spend Renown items restock. Unlocks NG+-only units (wiki names Rhea, Sothis, Arval, Gatekeeper) and Crest Signs. Guides also list facility levels as carrying over (single-search claim, low).",
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/New_Game%2B",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Game length",
+      "detail": "HowLongToBeat (as cited by Inverse): about 33 h main, 42 h 100%. Game8: about 33 h for one direct Azure Gleam run. Other guides say 20-25 h main for one route. No reliable per-route breakdown; three full routes would likely be far more than the HLTB figure (inference).",
+      "confidence": "low",
+      "sources": [
+        "https://inverse.com/gaming/fire-emblem-warriors-three-hopes-how-long-to-beat-hours-chapters-game-length",
+        "https://game8.co/games/fire-emblem-warriors-three-hopes/archives/380482"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue-total",
+      "name": "22 paralogue names across all routes",
+      "detail": "Fire Emblem Wiki lists 22. Datamine lists 21 named plus Eagles, Lions, and Deer events under an oddly labelled block. No single run can see all of them.",
+      "confidence": "high",
+      "sources": [
+        "FEW-Par",
+        "DM"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (multiple routes)",
+      "name": "Unsettling Truths",
+      "detail": "Raphael, Ignatz, Lorenz. Wiki: chapter 9. GameRant: recruit all three; appears a few chapters later on Golden Wildfire.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (multiple routes)",
+      "name": "The Ashen Wolves' Reunion",
+      "detail": "Yuri, Balthus, Hapi, Constance. Wiki: chapter 12. Recruit all four.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze and Golden Wildfire only)",
+      "name": "Mercenary Complications",
+      "detail": "Leonie, Shamir. Wiki: chapter 8 or chapter 14 depending on route. Recruit both.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze and Golden Wildfire only)",
+      "name": "A Reason to Fight",
+      "detail": "Jeralt, Byleth, Leonie. Wiki: chapter 13. Recruit all three, so it depends on the Byleth recruitment.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (multiple routes)",
+      "name": "Eagles, Lions, and Deer",
+      "detail": "Gatekeeper. Requires the Gatekeeper (post-game bonus unit). Wiki: chapter 4.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (multiple routes)",
+      "name": "Cycles of Nostalgia",
+      "detail": "Arval. New Game+ content. Wiki: chapter 11 or 13. GameRant: buy Arval with Renown, then do NOT recruit Byleth on that run.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze)",
+      "name": "An Incurable Shut-In",
+      "detail": "Bernadetta, Monica. Chapter 7. Keep both alive.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze)",
+      "name": "A Grand Day for the Opera Company",
+      "detail": "Dorothea, Manuela. Chapter 7. Keep both alive.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze)",
+      "name": "The Seiros Snare",
+      "detail": "Petra, Jeritza, Hubert. Chapter 8.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze)",
+      "name": "A Noble Among Nobles",
+      "detail": "Ferdinand, Lorenz, Constance. Chapter 8. Recruit Lorenz and Constance.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze)",
+      "name": "Enshrouded Memories",
+      "detail": "Edelgard, Lysithea, Hapi. Chapter 12. Recruit Lysithea and Hapi.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Scarlet Blaze)",
+      "name": "Like Cats and Dogs",
+      "detail": "Caspar, Linhardt. Chapter 14. Keep both alive.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Azure Gleam)",
+      "name": "Wildflowers for the Future",
+      "detail": "Dedue, Ingrid, Felix. Chapter 8. Keep all alive.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Azure Gleam)",
+      "name": "The Saints' Forge",
+      "detail": "Seteth, Flayn, Rhea (GameRant also lists Cyril). Chapter 9. Keep Seteth and Flayn alive.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Azure Gleam)",
+      "name": "Love and Hate in Wartime",
+      "detail": "Ashe, Yuri, Catherine. Chapter 10. Recruit Yuri; keep Ashe and Catherine alive.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Azure Gleam)",
+      "name": "Raiders from the North",
+      "detail": "Dimitri, Sylvain, Rodrigue. Chapter 11. Keep Sylvain and Rodrigue alive.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Azure Gleam)",
+      "name": "A Night of Wonder",
+      "detail": "Mercedes, Annette, Constance. Chapter 12. Recruit Constance.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Azure Gleam)",
+      "name": "Evil's Bane and Love's Protection",
+      "detail": "Catherine, Shamir, Jeralt (GameRant also lists Alois and Gustave). Chapter 13. Recruit Shamir, Jeralt and Byleth.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Golden Wildfire)",
+      "name": "Right Where They're Wanted",
+      "detail": "Holst, Hilda, Balthus. Chapter 7. Recruit Balthus.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Golden Wildfire)",
+      "name": "What Lies Within",
+      "detail": "Hilda, Marianne. Chapter 10.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Golden Wildfire)",
+      "name": "Coming Clean",
+      "detail": "Claude. Chapter 11. Wiki says Byleth must be recruited; GameRant says only that it opens after the first chapter of Part 2. Conflict.",
+      "confidence": "low",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue (Golden Wildfire)",
+      "name": "Under the Protection of the Golden Deer",
+      "detail": "Lysithea. Chapter 14.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par",
+        "GR-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-rule",
+      "name": "Deployment and rewards",
+      "detail": "Only Shez and the focus characters can be deployed. Battalion rewards for completion and for S rank.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "roster",
+      "name": "Playable per route: Scarlet Blaze 27, Azure Gleam 29, Golden Wildfire 22 (including Shez, excluding the 4 bonus units)",
+      "detail": "Wiki counts match a hand count of the Serenes recruitment tables.",
+      "confidence": "high",
+      "sources": [
+        "FEW-Main",
+        "SF-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "roster",
+      "name": "Unique playable characters: 44 (40 route units + Rhea, Sothis, Arval, Gatekeeper)",
+      "detail": "Derived by the scout as the union of the Serenes tables. No source states this total.",
+      "confidence": "medium",
+      "sources": [
+        "SF-Recruit",
+        "FEW-Main"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "route-exclusive characters",
+      "name": "Scarlet Blaze only: Edelgard, Hubert, Ferdinand, Caspar, Monica, Manuela",
+      "detail": "Derived from the recruitment tables. All join automatically.",
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "route-exclusive characters",
+      "name": "Azure Gleam only: Dimitri, Dedue, Felix, Annette, Sylvain, Ingrid, Rodrigue, Seteth, Flayn, Catherine",
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "route-exclusive characters",
+      "name": "Golden Wildfire only: Claude, Hilda, Holst",
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit method",
+      "name": "Persuade strategy",
+      "detail": "Enable the Persuade strategy before battle (costs strategy resources), fill the gauge during battle by holding Right on the D-Pad, then defeat the target. Without it the unit does not join. Record Keeper replays cannot recruit missed characters.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "RPGS-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruits Scarlet Blaze",
+      "name": "Ch4 Constance, Hapi; Ch5 Ashe; Ch6 Lorenz, Ignatz, Balthus; Ch7 Raphael (deploy Ignatz), Lysithea, Marianne; Ch8 Mercedes (deploy Jeritza); Ch9 Shamir; Ch10 Yuri, Byleth, Jeralt; Ch12 Leonie (requires Byleth recruited; escort)",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "SG-Recruit",
+        "RPGS-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruits Azure Gleam",
+      "name": "Ch4 Petra, Hapi; Ch5 Dorothea; Ch6 Bernadetta; Ch9 Shamir (rescue), Catherine (auto after Gwendal), Yuri; Ch10 Lorenz, Raphael, Ignatz, Marianne (choose 'Recruit them to your team'), Balthus (rescue); Ch11 Linhardt, Constance; Ch12 Byleth, Jeralt; Ch13 Jeritza (persuade Death Knight with Mercedes deployed)",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruits Golden Wildfire",
+      "name": "Ch4 Linhardt; Ch5 Balthus (Holst auto-joins at chapter end); Ch6 Bernadetta; Ch7 Petra; Ch9 Hapi, Constance; Ch10 Yuri, Byleth, Jeralt; Ch11 Ashe; Ch13 Dorothea (escort)",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "SF-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret recruit",
+      "name": "Byleth (with Jeralt)",
+      "detail": "Special in-battle steps: Scarlet Blaze ch10, Azure Gleam ch12, Golden Wildfire ch10. Fighting Byleth or Jeralt the wrong way loses the chance until a reload or a new run. Reported to be required for the best ending and extra chapters on each route (campaign beat should confirm).",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "RPGS-Byleth",
+        "SF-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret character",
+      "name": "Rhea and Sothis",
+      "detail": "Bought with 60 Renown each at Personal Quarters after clearing at least one route (NG+). Usable only in replays, with no supports, per RPGSite.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Renown",
+        "SG-Recruit",
+        "RPGS-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret character",
+      "name": "Arval",
+      "detail": "60 Renown; requires a clear with Byleth recruited.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Renown",
+        "SG-Recruit",
+        "RPGS-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret character",
+      "name": "Gatekeeper",
+      "detail": "CONFLICT: RPGSite says awarded for completing at least two of the three routes; Samurai Gamers says recruit on the third playthrough.",
+      "confidence": "low",
+      "sources": [
+        "RPGS-Recruit",
+        "SG-Recruit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "camp",
+      "name": "Base camp facilities",
+      "detail": "Opens after chapter 3. Personal Quarters (appearance, documents, Renown, Arval), Strategist, Facility Master (building resources + gold), Reward Master, Training Instructor (class training, level adjustment, mock battles), Kitchen Master, Chore Master, Item Shopkeeper, Record Keeper.",
+      "confidence": "medium",
+      "sources": [
+        "FEW3H",
+        "SG-RM"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "camp",
+      "name": "Meals",
+      "detail": "Cook and eat with two allies for 1 Activity Point; support gain plus battle effects for the chapter; up to 5 meal effects active.",
+      "confidence": "medium",
+      "sources": [
+        "FEW3H",
+        "SF-Camp"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "camp",
+      "name": "Chores (volunteering)",
+      "detail": "Shez plus two helpers, 1 Activity Point. Results Good (+1 Renown), Great (+2), Perfect (+2 per wiki).",
+      "confidence": "medium",
+      "sources": [
+        "FEW3H",
+        "FEW-Renown"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "camp",
+      "name": "Expeditions",
+      "detail": "Invite an ally at C support or higher after conquering a new region; 1 Activity Point. Three multiple-choice prompts; all correct is a Perfect Conversation (unlocks free Observe). A gift can be given afterwards.",
+      "confidence": "medium",
+      "sources": [
+        "SF-Exp",
+        "FEW3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "camp",
+      "name": "Camp level E to S",
+      "detail": "Raised by story progress and facility upgrades. Activity and Training points rise from 3 (E) to 8 (S). Upgrades to next rank: 10 at E, 20 at D through A.",
+      "confidence": "medium",
+      "sources": [
+        "SF-Camp"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Achievements",
+      "detail": "Tiered in-game achievement list. Categories include Story, Growth, Combat, Equipment, Battle Prep, War Map (exact in-game category set not verified). Total is NOT confirmed; guides estimate about 450 based on the reward track. Carries across New Game+.",
+      "trackable": "Pause menu in base camp, War Map or battle; also at the Reward Master.",
+      "confidence": "medium",
+      "sources": [
+        "SF-Ach",
+        "SG-RM",
+        "SG-Ach"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Reward Master awards: 46 reward thresholds",
+      "detail": "At 3, then every 10 from 10 to 450 achievements. Final reward: Chalice of Beginnings (450). Other rewards are seals, stat boosters, ores, bullion, Owl Feathers and battalions (e.g. Retinue of the Goddess 400, Einherjar 440). Unlocks after the chapter 3 main battle.",
+      "trackable": "Reward Master.",
+      "confidence": "medium",
+      "sources": [
+        "SG-Awards",
+        "SF-Ach"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Named achievements",
+      "detail": "Warrior of the Scarlet Blaze / Azure Gleam / Golden Wildfire (complete route); Walker of All Paths (complete all chapters); Friend of the Ashen Demon (recruit Byleth); Guardian of the Heroes' Relics (all 16 Hero's Relics). Sublime Creator Sword is NG+ only, which affects weapon-collection tiers.",
+      "confidence": "medium",
+      "sources": [
+        "SF-Ach"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Other achievement series seen",
+      "detail": "Topographer / Genius Topographer (survey spots), S Rank Battler, Side Quest Savant, Culinary Dabbler, Culinary Commander, Unselfish Volunteer, Generous Soul (gifts), Sightseer (first expedition), Smooth Talker (first perfect expedition), Anna's Loyal Customer, Victorious Warrior, weapon Collector series, Accessory Hobbyist. Tier thresholds conflict between sources; do not use numbers without checking in game.",
+      "confidence": "low",
+      "sources": [
+        "SG-Ach",
+        "search snippets of guide pages"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Records Hall (title screen)",
+      "detail": "Includes Events (with movies) and Music Player. 38 movies (some shared; four gender variants of some; some depend on Byleth/Jeralt outcomes). 118 songs, unlocked by hearing them. Story scenes differ with and without Byleth.",
+      "trackable": "Entries visible in Records Hall; no completion counter or percentage confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Movies",
+        "FEW-Music"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Record Keeper",
+      "detail": "Camp NPC, from chapter 5, replays past main battles and paralogues (used to retry S ranks).",
+      "confidence": "medium",
+      "sources": [
+        "screenrant / gamerguides search results",
+        "forums.serenesforest.net"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "renown",
+      "name": "Renown sources",
+      "detail": "Main quests 10 each; unfinished side quests 2 each at chapter end; chores +1/+2. Carries over to NG+.",
+      "trackable": "Current Renown shown on the Camp Info screen.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Renown",
+        "SF-Camp"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "renown",
+      "name": "Renown shop",
+      "detail": "Stat boosters: 9 at 3 Renown and 9 at 6 Renown, once per playthrough, restocked in NG+. After a clear: Rhea/Sothis/Arval 60 each (once per save); Sublime Creator Sword, Dark Creator Sword, Athame, Ridill, Asclepius, Experience Gem, Knowledge Gem 15 each; route-dependent Dragon Signs 6 each; Vanguard Whistle (cost not captured).",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Renown"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "war map",
+      "name": "Side battles",
+      "detail": "Optional battles on the War Map with first-clear and S-rank rewards; can grant extra Activity/Training points. Capturing regions yields strategy resources (about 10 per region). Unfinished side quests convert to Renown at chapter end, so they appear not to carry over.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Renown",
+        "SF-Camp",
+        "gamerguides search results"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "war map",
+      "name": "Surveying spots",
+      "detail": "In captured regions. Rewards are gated by conditions such as S rank in the region or clearing all its side missions; some unlock strategies. Total count not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/fire-emblem-warriors-three-hopes/archives/379782 (search snippet)",
+        "gamerguides search results"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "war map",
+      "name": "S rank",
+      "detail": "Each battle is ranked, S highest, with a separate S-rank reward. Replayable via Record Keeper.",
+      "confidence": "medium",
+      "sources": [
+        "gamerant / guide search results",
+        "FEW-Par"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "merchant",
+      "name": "Anna (wandering merchant)",
+      "detail": "Appears on the War Map from about chapter 5-6 as a surveying-spot style icon; finding her brings her shop to base camp. Guides disagree on the exact first chapter. No separate Three Hopes feature literally called 'Mysterious Merchant' was found.",
+      "confidence": "low",
+      "sources": [
+        "gamerguides search results"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Documents: 33",
+      "detail": "Blue sparkles in base camp. 33 distinct entries in total, including nation/route variants (e.g. Empire / Kingdom / Alliance Nobles), so a single run probably sees fewer than 33. New ones appear by chapter; unpicked ones remain available later.",
+      "trackable": "Re-read in Personal Quarters. No counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "FEW-Docs",
+        "DM",
+        "TG-Docs",
+        "FEW3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Lost items",
+      "detail": "No Three Houses style lost-item return system was found; camp sparkles are documents. Absence not positively confirmed.",
+      "confidence": "low",
+      "sources": [
+        "FEW3H",
+        "TG-Docs"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gifts",
+      "name": "Gifts",
+      "detail": "Bought from the Item Shopkeeper (stock expands with facility upgrades), also from surveying spots, chores and expeditions. Owl Feathers are liked by everyone.",
+      "confidence": "medium",
+      "sources": [
+        "RPGS-Gifts"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "co-op",
+      "name": "Local split-screen co-op, 2 players",
+      "detail": "Unlocks around chapter 4; single Joy-Con works; no online co-op.",
+      "confidence": "medium",
+      "sources": [
+        "https://twinfinite.net/guides/fire-emblem-warriors-three-hopes-how-to-play-local-co-op/",
+        "https://progameguides.com/fire-emblem-warriors-three-hopes/when-does-two-player-co-op-unlock-in-fire-emblem-warriors-three-hopes"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo Presents",
+      "detail": "From chapter 3, Bonuses menu; up to 5 different amiibo per day; random rewards, mostly gold; Fire Emblem figures give better ones.",
+      "confidence": "medium",
+      "sources": [
+        "SG-amiibo"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus",
+      "name": "Save data bonus",
+      "detail": "Fire Emblem Warriors and/or Fire Emblem: Three Houses save data each grant 5,000 gold, 50 Smithing Stones, 5 Owl Feathers. External save dependency; unsuitable as a requirement.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2022/06/26/fire-emblem-warriors-th-bonuses/",
+        "https://www.nintendo.com/store/products/fire-emblem-warriors-three-hopes-114394/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus",
+      "name": "Demo",
+      "detail": "Released June 8 2022, up to chapter 4 of each route; progress transfers. No save bonus for the demo.",
+      "confidence": "high",
+      "sources": [
+        "FEW-Main",
+        "https://miketendo64.com/2022/06/26/fire-emblem-warriors-th-bonuses/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No DLC",
+      "detail": "Wiki trivia states it has no downloadable content. The Ashen Wolves are base-game characters.",
+      "confidence": "medium",
+      "sources": [
+        "FEW-Main"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-system",
+      "name": "In-game Achievements and Awards (Reward Master)",
+      "detail": "The game has its own achievement list at base camp, run by the Reward Master in the Command Center. Six tabs: Battle Prep, Equipment, War Map, Story, Growth, Combat. Rewards unlock by total number of achievements completed, from 3 up to 450 (450 = Chalice of Beginnings). Progress carries over to New Game Plus. Available from Chapter 4.",
+      "trackable": "Yes. Reward Master screen shows achievements and claimable awards. Whether each entry shows a live numeric progress bar was NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SF-ACH",
+        "TA reward_master",
+        "SAM all-awards-list",
+        "GAMERIV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements-counts",
+      "name": "Combat achievements (highest tier per group, as listed on Serenes Forest)",
+      "detail": "Fierce Fighter 100,000 enemies; General Crusher 1,500 generals; Warrior Special Aficionado 30,000 enemies; Partner Special Aficionado 10,000 enemies; Awakening Expert 50 Awakenings; Arts and Magic Wielder 15,000,000 damage; Critical Rusher 20,000 enemies; Student of Arts and Magic 100 arts/magic leveled; Master of Arts and Magic 100 maxed; Armor Breaker 100; Demon/Golem/Titanus/Giant Slayer 10 each; per weapon type 'is Better than' and 'Payback' 30,000 enemies; Effective Flying Slayer 120, Armored 30 (possibly incomplete), Cavalry 200; Fire Caster 1,000,000 burn damage; Ice Caster 5,000 Frozen; Lightning Caster 6,000,000 shock damage; Wind Caster 7,500 Windtorn; Dark Caster 7,500 Spellbound; Light Caster 30,000 HP absorbed; Perfect Guarder 100; Perfect Dodger 100.",
+      "trackable": "These are stats the game counts for the Reward Master.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SF-ACH (single source, read through a summarizing fetch tool)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements-counts",
+      "name": "Growth and Story achievements",
+      "detail": "Growth: one 'Master' achievement per class (Serenes lists Mortal Savant, Trickster, Falcon Knight, Dark Knight, Holy Knight, Great Knight, Wyvern Lord, War Master, Bow Knight, Gremory, Dancer, Asura, Enlightened One, Emperor, Great Lord, Barbarossa); Ability Hunter up to 200 unique abilities; Level 30 Hero and Level 50 Hero up to 20 units; Level 70 Hero 5 units; Level 99 Hero 1 unit; Level 120 Hero 1 unit. Story: Warrior of the Scarlet Blaze, Warrior of the Azure Gleam, Warrior of the Golden Wildfire, Walker of All Paths, Friend of the Ashen Demon (recruit Byleth).",
+      "trackable": "Reward Master.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SF-ACH",
+        "GAMERIV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements-counts",
+      "name": "Battle Prep, War Map and Equipment achievements (tier 1-2 only shown)",
+      "detail": "Battle Prep: expand each facility past 25%; Facility Champion (all facilities 100%); spend 5,000G; cook 10 times; learn 10 recipes (higher tiers reported up to all 32 recipes, weak source); train, volunteer, gift 10 times; max morale 5 times; C and B support with 5 pairs, A once; special gift from an ally. War Map: 10 survey spots, S Rank on 10 quests, 100,000G earned, 10 wins, 10% side quests, 10 renown. Equipment: Weapon Repairer (up to 75), Weapon Forger (up to 100), weapon collectors up to 26 swords / 21 lances / 20 axes / 14 bows / 9 gauntlets / 19 tomes, Accessory Hobbyist up to 50, one per Hero's Relic plus Guardian of the Heroes' Relics. These lists show only early tiers for many groups; higher tiers exist.",
+      "trackable": "Reward Master. UI shows facility expansion as a percentage-based condition; whether the percentage is displayed per facility was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GAMERIV",
+        "SF-ACH (Battle Prep and War Map tabs empty there)",
+        "SAM all-achievements-list-3"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Class tiers and exam seals",
+      "detail": "Four tiers: Beginner (Myrmidon, Soldier, Fighter, Monk; no seal), Intermediate (Intermediate Seal), Advanced (Advanced Seal), Master (Master Seal). The next tier requires mastering the prerequisite class. Certification is done through the Training Instructor; units switch freely among unlocked classes. Some classes are character-exclusive (e.g. Asura for Shez, Emperor for Edelgard, Great Lord for Dimitri, Barbarossa for Claude, Enlightened One for Byleth, Saint for Rhea, Death Knight for Jeritza). A third-party database lists 53 classes in total.",
+      "trackable": "Class list per unit in class-change menu. No collection counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-GAME",
+        "TA classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class-mastery",
+      "name": "Class mastery: three stars per class",
+      "detail": "Each class has three mastery levels (stars). Total class EXP to full mastery: Beginner 150, Intermediate 900, Advanced 2,700, Master 6,000. Stars grant abilities, combat arts and magic, which persist. Class EXP from battle and Training Grounds sessions.",
+      "trackable": "Stars exist per unit per class; exact screen where they are shown was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "TA classes",
+        "TA training_instructor (demo)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "level",
+      "name": "Level cap 99, raised to 120",
+      "detail": "Maximum level is 120; 99 before a Tactics Instructor/Academy upgrade. Training Grounds paid levelling reportedly stops at 99. Achievements require one unit at 99 and one at 120. No separate 'merit' system was found.",
+      "trackable": "Unit level on status screen; Level Hero achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SF-ACH",
+        "GameFAQs community thread via search",
+        "gamerguides snippet via search"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class-actions",
+      "name": "Class actions and personal Unique Actions",
+      "detail": "Each class has a class action (e.g. Mage casts a chargeable magic attack), with 'Ploy' and 'Wisdom' abilities that modify it (Archer's, Mage's, Pegasus Knight's, Thief's, etc.). Mounted classes can dismount for a second moveset. Each character also has a personal Unique Action Ability (e.g. Divine Pulse for Byleth, Azure Lightning for Dimitri), which certain weapon attributes can replace.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "FEW-GAME",
+        "https://fireemblemwiki.org/wiki/Unique_Action_Ability",
+        "TA weapon_attributes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat-arts",
+      "name": "Combat arts, magic and durability",
+      "detail": "89 combat arts (Swords 20, Lances 19, Axes 19, Bows 17, Gauntlets 14), each level 1-3, levelled by dealing damage with it. Arts consume weapon durability (base 10/15/20, some 40; -2 per level) and have cooldowns. Two combat arts can be equipped. Durability is restored after battle; purple pot drops restore it mid-battle.",
+      "trackable": "Arts/magic level is counted by the Student/Master of Arts and Magic achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "TA combat_arts",
+        "FEW-GAME",
+        "https://fireemblem.fandom.com/wiki/Combat_Art (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "weapon-advantage",
+      "name": "No classic weapon triangle; Buster abilities and advantage arrows",
+      "detail": "Fire Emblem Wiki states the traditional weapon triangle is absent and replaced by class 'Buster' abilities (Sword/Lance/Axe/Bow/Gauntlet/Tome/Cavalry Buster) that give advantage, shown as arrows; higher advantage exposes the stun gauge more easily. Wikipedia describes this loosely as a weapon triangle. A named 'Edge' system could not be confirmed (only the Venom Edge weapon attribute appeared).",
+      "trackable": "No counter beyond the per-weapon-type advantage achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "FEW-TRIANGLE",
+        "SF-CLASSAB",
+        "Game8 archives/379851 (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Stun gauge and Critical Rush",
+      "detail": "Attacks can reveal an enemy stun gauge; depleting it allows a Critical Rush. Perfect Guards, combat arts, magic, effective damage and follow-ups expose it. Monsters have multiple HP bars and four stun gauges.",
+      "trackable": "Critical Rusher and Armor Breaker achievements.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-GAME",
+        "SF-ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Awakening, Warrior Special, Partner Special",
+      "detail": "Separate Awakening and Warrior gauges. Leaving the Awakened state grants a free Warrior Special. If the lead unit has an adjutant, using a Warrior Special makes the adjutant perform theirs first at no gauge cost (Partner Special).",
+      "trackable": "Achievements count Awakenings used and enemies defeated with Warrior/Partner Specials.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-GAME",
+        "TA adjutants",
+        "SF-ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "adjutants",
+      "name": "Adjutants",
+      "detail": "Assigned in battle via orders/command menu (R+A shortcut per Fire Emblem Wiki; one demo-era source says L menu). Give stat bonuses, have a Guard gauge and a Follow-Up gauge; support rank C/B/A improves them.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-GAME",
+        "TA adjutants"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "strategies",
+      "name": "Strategies and persuasion (Strategy Resources)",
+      "detail": "Side quests and captured war-map territory earn Strategy Resources, spent on main-battle strategies from battle preparation, including persuading certain enemy commanders to defect (e.g. Persuade Shamir, 20). Byleth becomes unrecruitable that playthrough if fought at the enemy base gate. Strategy resources apply only to main quests.",
+      "trackable": "Strategy resource total shown in battle preparation; no lifetime count of strategies or recruits confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "Game8 archives/380030 (search snippet)",
+        "gamerguides recruitment pages (search snippets)",
+        "FEW-GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "support",
+      "name": "Support ranks C, B, A only",
+      "detail": "No A+ or S rank. Not every rank has a conversation (ranks with one show three dots above the letter). Edelgard, Dimitri and Claude cannot support each other. Peer training of arts/spells needs at least C. Some conversations are route-locked or can be missed.",
+      "trackable": "Ranks shown in the support menu; no per-route total or completion percentage confirmed. Achievements count pairs at C/B/A.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "FEW-GAME",
+        "FEW-SUPPORT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "morale",
+      "name": "Morale levels 0-3",
+      "detail": "+5/+10/+15% damage at levels 1-3. Raised one level by expedition, gift, volunteering, shared meal, some survey spots, battle MVP. Resets at end of each chapter. In Casual, a fallen unit loses a level.",
+      "trackable": "Morale icon on the unit; Moodmaker achievements.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-MORALE",
+        "GAMERIV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "base-camp",
+      "name": "Camp Rank E, D, C, B, A, S",
+      "detail": "Activity and Training points 3/4/5/6/7/8 by rank. Facility upgrades needed for next rank: 10 (E), 20 (D), 20 (C), 20 (B), 20 (A); S is max. That implies 90 upgrades to reach S. Upgrades bought from the Facilities Master with materials and gold; some are story-gated.",
+      "trackable": "Press +/- at camp and open Camp Info for rank and points; facility menu counts down upgrades to the next rank.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SF-CAMP",
+        "TA facilities_master",
+        "Game8 archives/379565 (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "base-camp",
+      "name": "Facilities",
+      "detail": "Upgradeable areas named in achievements: Training Grounds, Blacksmith, Recreation Quarter, Marketplace, Tactics Academy, Supply Depot, Battalion Guild. Training Grounds has 22 upgrades (two sources); Recreation Quarter 12 and Marketplace 20 (one demo-era source). Staff include Training Instructor, Kitchen Master, Chore Master, Facilities Master, Reward Master, Armorer, Item Shopkeeper.",
+      "trackable": "Facility expansion reaching 100% is an achievement (Facility Champion).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GAMERIV",
+        "SAM facility-upgrade-list",
+        "TA facilities_master"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "cooking",
+      "name": "32 cooking recipes",
+      "detail": "Mostly unlocked by Recreation Quarter upgrades, some from survey spots. Meal buffs last the chapter.",
+      "trackable": "Culinary Dabbler achievements count recipes learned.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "search snippet citing Fandom achievement list"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "blacksmith",
+      "name": "Forge, Repair, Reforge, Unleash",
+      "detail": "Rusted weapons are repaired with 10 of a material plus gold; Hero's Relics and Sacred Weapons can be Unleashed (15,000G + 10 Umbral Steel or Mythril, later in the game).",
+      "trackable": "Weapon Repairer (75) and Forger (100) achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SF-SMITH",
+        "gamerguides (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "battalions",
+      "name": "Battalions",
+      "detail": "Each grants an advantage against a weapon or unit type and has endurance; its ability is lost for the battle when endurance empties. Charm slows depletion. A third-party database lists 161 battalions (ability levels 1-10); several are also Achievement-count rewards.",
+      "trackable": "No collection counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "FEW-GAME",
+        "TA battalions (count is single source)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mission-rank",
+      "name": "Battle S Rank",
+      "detail": "Ranked on clear time, enemies defeated and damage taken (typically 30%); thresholds vary per battle. S in all three gives overall S. Quests can be replayed at the Record Keeper.",
+      "trackable": "Requirements shown on the quest menu; rank shown at results. 'S Rank Battler' achievement counts S ranks. Vanguard Whistle clears are marked D rank.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "Game Rant / fluxus snippets via search",
+        "SAM battle guides",
+        "FEW-NGP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "new-game-plus",
+      "name": "New Game Plus carry-over",
+      "detail": "Keeps convoy (items, weapons, resources), gold, renown, class mastery/abilities/arts/magic, Tactics Instructor upgrades, camp upgrades. Unit levels optional per unit; supports keep-or-reset as a whole. Merc Whistle does not carry over (the accessory obtained does). Anna's shop restocks. Gatekeeper unlocks in NG+ after two routes cleared; Record Keeper replays missions from any completed route; paralogues 'Cycles of Nostalgia' and 'Eagles, Lions, and Deer' are NG+ only.",
+      "trackable": "Achievements persist.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-NGP",
+        "SF-NGP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "renown",
+      "name": "Renown shop (Shez's journal, 'Spend Renown')",
+      "detail": "Earned from chores and some war-map events. Stat boosters early. After clearing any route: Rhea, Sothis (60 each), Arval (60, needs a clear with Byleth recruited); Sublime Creator Sword, Dark Creator Sword, Athame, Ridill, Asclepius, Experience Gem, Knowledge Gem (15 each); crest 'Sign' accessories (6 each, availability by routes cleared); Vanguard Whistle (3, instantly clears a side quest without special restrictions).",
+      "trackable": "Renown balance in the journal; Renowned Mercenary achievements count total earned.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "FEW-NGP",
+        "SF-NGP",
+        "https://www.thegamer.com/fire-emblem-warriors-three-hopes-awards-renown-grind-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "item",
+      "name": "Merc Whistle",
+      "detail": "One-time item given to a character with A support with Shez, who returns an accessory letting Shez use their ability. One per playthrough; regiving to the same character in NG+ overwrites.",
+      "trackable": "No counter.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-NGP",
+        "search snippets from several guides"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Chapter-bound content",
+      "detail": "Completing a chapter's main quest closes its remaining side quests and survey spots (a clock icon marks expiring paralogues). Route-exclusive content and failed recruitments are lost for that playthrough. NG+ and Record Keeper replays recover some of it; which exactly was not confirmed.",
+      "trackable": "War map.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "FEW-GAME",
+        "GameFAQs threads via search"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "modes",
+      "name": "Classic/Casual and difficulty",
+      "detail": "Classic has permadeath for most fallen units; Casual does not. The mode is chosen at the start and cannot be changed retroactively. Maddening difficulty unlocks after one clear.",
+      "trackable": "No confirmed clear-by-difficulty record.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors:_Three_Hopes",
+        "segmentnext/twinfinite snippets via search"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Save slots and bookmark saves",
+      "detail": "8 manual slots plus autosave (after battles/chapters). Mid-battle bookmark save from the System menu: Casual keeps it on load, Classic returns to title and deletes it on reload.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "gamerguides starting-a-new-game snippet",
+        "Game8 archives/379525 snippet"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Records Hall (title screen)",
+      "detail": "Holds the Music Player (tracks unlock through play) and movies/events by route.",
+      "trackable": "Music unlocks visible there; no total count confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Music_Player_of_Fire_Emblem_Warriors:_Three_Hopes (search snippet)",
+        "https://fireemblemwiki.org/wiki/Movies_of_Fire_Emblem_Warriors:_Three_Hopes (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bonus",
+      "name": "Save data bonuses and amiibo",
+      "detail": "Save data from Fire Emblem: Three Houses or Fire Emblem Warriors (2017) gives 5,000 Gold, 50 Smithing Stones, 5 Owl Feathers each, once per playthrough; amiibo up to five scans a day. External dependencies, unsuitable as trophy requirements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "digitaltrends/twinfinite snippets via search"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Routes cleared (per save lineage)",
+      "where": "On the New Game+ load screen, a cleared save shows a sprite of that route's house leader; sprites are kept through further NG+ cycles. So one NG+ chain can show all three leaders. A separate fresh new game would not inherit them.",
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/New_Game%2B"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Cleared with Byleth recruited",
+      "where": "Cleared save also shows an Arval sprite.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/New_Game%2B"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Ending / story movies seen",
+      "where": "Records Hall on the title screen / Events menu. Unlocked by encountering each movie. No confirmation of a completion counter, or whether unlocks are shared across save files.",
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Movies_of_Fire_Emblem_Warriors:_Three_Hopes"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "S rank requirements per battle",
+      "where": "Battle information (shown before/at the battle and on replay). Stored best rank NOT confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://screenrant.com/fire-emblem-warriors-three-hopes-repeat-missions-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Achievements (per-achievement progress and completion)",
+      "where": "Pause menu (camp, War Map, battle) and Reward Master",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Renown total",
+      "where": "Camp Info screen / Personal Quarters",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Camp level, upgrades remaining to next level, strategy resources, active meal effects",
+      "where": "+/- menu, Camp Info",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Events/movies and music unlocked",
+      "where": "Title screen Records Hall (list; no counter confirmed)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Collected documents",
+      "where": "Personal Quarters (list; no counter confirmed)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Support log",
+      "where": "A 'Support Log' data category exists in the datamine; in-game location not verified",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Achievement list and number completed (awards up to 450)",
+      "where": "Reward Master, base camp Command Center",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Camp Rank (E to S), Activity and Training points",
+      "where": "+/- at camp, Camp Info",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Facility upgrades remaining to next camp rank",
+      "where": "Facility upgrade menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Support rank per pair (C/B/A)",
+      "where": "Support menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Class mastery stars per unit",
+      "where": "Game data; exact screen unconfirmed",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Morale level per unit",
+      "where": "Unit icon",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Battle rank and S rank requirements",
+      "where": "Quest menu and results screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Renown balance",
+      "where": "Shez's journal",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Cumulative combat counts (enemies, generals, Critical Rushes, Awakenings, etc.)",
+      "where": "Behind Reward Master achievements; live numeric progress display unconfirmed",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Single platform (Nintendo Switch); Switch 2 compatibility improves performance and load times only, per Wikipedia.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "No DLC is known. The Ashen Wolves appear in the base game.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive; no platform differences.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.0.1 was a bug-fix patch; a November 2022 update also fixed progression bugs. No new content was found in either (full patch notes page could not be fetched).",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.0.0: base release (worldwide June 24, 2022). Switch exclusive; no PC or other platform version.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.1 (June 23 or 24, 2022): fixed freezes, save screen hang, battle progression stalls, a Partner Special that could fail to end, lock-on with horizontal Joy-Con.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.2 (Nov 6 NA / Nov 7 EU-JP, 2022), latest: fixed demo save import freeze, wrong route end credits, battalion equip freeze, battle progression block. Bug fixes only.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No DLC or content update found in the version history.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Demo (June 2022) progress carries into the full game. Sources disagree on whether it covers 3 (Wikipedia) or 4 (Fire Emblem Wiki) chapters.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Wikipedia says it runs on Switch 2 with improved performance and load times; not verified officially.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Could not confirm the game stores or displays the best rank earned per battle, or any total of S ranks. Do not assume an 'S rank everything' trophy is verifiable.",
+      "scout": "a"
+    },
+    {
+      "gap": "Could not confirm any overall completion percentage, chapter counter or route-completion screen beyond the NG+ save sprites and the movie list.",
+      "scout": "a"
+    },
+    {
+      "gap": "Could not confirm the game records difficulty or Classic/Casual per cleared route.",
+      "scout": "a"
+    },
+    {
+      "gap": "Top difficulty English name (Maddening vs. Lunatic/Maniac) not confirmed by an official source.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Classic can be switched to Casual mid-game: sources conflict.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact point and UI of the house choice not confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Byleth recruitment step sequences come from unofficial strategies; Fire Emblem Wiki says they may not work for everyone. Serenes Forest describes a generic 'Persuade' strategy recruitment mechanic (Strategy Resources, hold Right on D-Pad), which appears to apply to other recruits rather than Byleth's route-specific method; not verified either way.",
+      "scout": "a"
+    },
+    {
+      "gap": "Main bosses for most mid-game chapters (3-13) were not collected; Ch13 boss lists not confirmed per route.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Azure Gleam and Golden Wildfire endings change at all with Byleth recruited, beyond the added Chapters 15-16: the movie list shows no alternate ending for them.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether there are per-character epilogue or paired-ending cards: not found.",
+      "scout": "a"
+    },
+    {
+      "gap": "No reliable per-route length figures.",
+      "scout": "a"
+    },
+    {
+      "gap": "Game8, GamerGuides, GameSpot and Koei Wiki blocked direct fetching; claims from them rest on search snippets.",
+      "scout": "a"
+    },
+    {
+      "gap": "Total number of achievements and the exact category names. The roughly 450 figure is inferred from the reward track; Serenes wiki captured only 293 across four categories, without Battle Prep or War Map.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact tier thresholds for collection, survey, meal, support and S-rank achievements (sources conflict; Fandom and Game8 lists were blocked).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether there is an achievement for paralogues, documents, full recruitment or all side battles.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the game shows any completion percentage or counters for side battles, survey spots, paralogues, documents, recruits, movies or music. None confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "Total counts of side battles and surveying spots, per chapter or per route.",
+      "scout": "b"
+    },
+    {
+      "gap": "Per-run document count and whether any document is missable (only TheGamer says they stay available).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether paralogues and side battles expire at chapter or part end; whether unit death in Classic mode removes paralogues.",
+      "scout": "b"
+    },
+    {
+      "gap": "Which of the two battalions per paralogue is the S-rank reward.",
+      "scout": "b"
+    },
+    {
+      "gap": "Gatekeeper unlock condition (sources conflict).",
+      "scout": "b"
+    },
+    {
+      "gap": "Cycles of Nostalgia conditions, and the Coming Clean Byleth requirement (sources conflict).",
+      "scout": "b"
+    },
+    {
+      "gap": "Full Records Hall menu (supports viewer, library or glossary not confirmed).",
+      "scout": "b"
+    },
+    {
+      "gap": "Anna's exact first appearance and trigger.",
+      "scout": "b"
+    },
+    {
+      "gap": "Number of recipes, chore types, expedition locations and facility upgrades in total.",
+      "scout": "b"
+    },
+    {
+      "gap": "Total number of in-game achievements. Rewards reach 450, so at least 450 exist, but no complete list was retrieved. Serenes Forest has empty Battle Prep and War Map tabs and GameRiv lists only early tiers (148). Do not state a total.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the Reward Master shows numeric progress (e.g. 3,000/10,000) per achievement, or only completed/locked. This matters for counter-based trophies; needs a screenshot or video check.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether any lifetime statistics screen (enemies defeated, play time, battles fought) exists outside the achievements list. None found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total number of support conversations or support pairs, per route and overall. Whether a support log/gallery with a completion count exists.",
+      "scout": "c"
+    },
+    {
+      "gap": "Where class mastery stars are displayed, and whether there is any mastered-class count beyond per-class Master achievements. Number of Class Master achievements may exceed the 16 listed by Serenes.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total facility upgrades (only the 90 needed for S rank is derived), per-facility totals for Blacksmith, Tactics Academy, Supply Depot, Battalion Guild, and whether 100% exceeds 90 upgrades.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total number of battalions obtainable per playthrough and whether the 161 count is accurate; no in-game collection screen confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Totals for weapons, accessories, tomes/spells: achievement top tiers (26/21/20/14/9/19 weapons, 50 accessories) are not confirmed to equal the full item list.",
+      "scout": "c"
+    },
+    {
+      "gap": "No 'Edge' system confirmed. No 'merit' system found. Exact class action list per class and its input not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Orders (commanding allies) were only confirmed to exist; command list not researched in detail.",
+      "scout": "c"
+    },
+    {
+      "gap": "Level-up and drop RNG behaviour (fixed or random growths, seeded drops of weapon attributes) not confirmed. Weapon attributes on battle drops appear random (inference).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether difficulty can be changed mid-playthrough (sources loose), and whether Classic/Casual or Maddening clears are recorded anywhere.",
+      "scout": "c"
+    },
+    {
+      "gap": "Which missed paralogues or survey spots can be recovered through Record Keeper replays.",
+      "scout": "c"
+    },
+    {
+      "gap": "Game8, GamerGuides, Fandom and GameFAQs pages refused direct fetch; facts from them come from search snippets.",
+      "scout": "c"
+    }
+  ]
+}

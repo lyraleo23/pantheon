@@ -1,0 +1,97 @@
+{
+  "beat": "campaign",
+  "game": "Fire Emblem Warriors",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "CL": "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem_Warriors",
+    "CH": "https://fireemblemwiki.org/wiki/List_of_characters_in_Fire_Emblem_Warriors",
+    "MEM": "https://fireemblemwiki.org/wiki/Anna%27s_Memento",
+    "RES": "https://fireemblemwiki.org/wiki/Results",
+    "DIFF": "https://fireemblemwiki.org/wiki/Lunatic_Mode",
+    "BADGE": "https://wiki.serenesforest.net/index.php/Badge_List_(Warriors)",
+    "DT": "https://fireemblemwiki.org/wiki/The_Dragon%27s_Table_(Warriors)",
+    "RPG": "https://www.rpgsite.net/feature/6215-fire-emblem-warriors-character-guide-how-to-unlock-all-the-best-characters-plus-class-and-weapon-information",
+    "WP": "https://en.wikipedia.org/wiki/Fire_Emblem_Warriors",
+    "SEAL": "https://segmentnext.com/fire-emblem-warriors-master-seal-locations",
+    "ROWAN": "https://fireemblemwiki.org/wiki/Rowan"
+  },
+  "findings": [
+    {"category": "platform", "name": "Platforms and release", "detail": "Nintendo Switch and New Nintendo 3DS. JP 2017-09-28, NA/EU 2017-10-20. Wikipedia states the Switch version also runs on Switch 2 with better performance.", "spoiler": false, "confidence": "high", "sources": ["WP", "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors"]},
+    {"category": "platform", "name": "No native system achievements", "detail": "Neither Switch nor Switch 2 has a console-wide achievement/trophy system. The game has its OWN in-game achievement list, called Badges (see below).", "spoiler": false, "confidence": "high", "sources": ["https://shacknews.com/article/143808/nintendo-switch-2-achievement-trophy", "https://opencritic.com/news/15025/nintendo-switch-2-wont-have-system-wide-achievements-unsurprisingly"]},
+
+    {"category": "chapter", "name": "Premonition: Interwoven Destinies", "detail": "Tutorial/opening. Rowan or Lianna (player's choice) is playable.", "spoiler": false, "confidence": "high", "sources": ["CL"]},
+    {"category": "chapter", "name": "Prologue: Crumbling Peace", "detail": "Boss: Outrealm Fiend.", "spoiler": false, "confidence": "medium", "sources": ["CL"]},
+    {"category": "chapter", "name": "Chapter 1: Home in Ruins", "detail": "Boss: two Outrealm Fiends.", "spoiler": false, "confidence": "medium", "sources": ["CL"]},
+    {"category": "chapter", "name": "Chapter 2: Woodlands Encounter", "detail": "Boss: Frederick. Chrom and Lissa join mid-chapter, Frederick on clear. Mementos: (1) defeat 1,000 enemies; (2) reach Frederick within 5 minutes.", "spoiler": true, "confidence": "high", "sources": ["CL", "RPG", "MEM", "https://fireemblemwiki.org/wiki/Woodlands_Encounter"]},
+    {"category": "chapter", "name": "Chapter 3: Dragon Valley Temple", "detail": "Boss: Validar. Memento 2: rescue Curate without Robin's or Cordelia's HP below 50%.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM"]},
+    {"category": "chapter", "name": "Chapter 4: Hero-King of the Desert", "detail": "Boss: Marth (masked; the chapter list writes 'Marth (Lucina)'). Cordelia joins on clear. Memento 2: seize all other enemy forts before the Arena entrance.", "spoiler": true, "confidence": "high", "sources": ["CL", "MEM", "https://fireemblemwiki.org/wiki/Hero-King_of_the_Desert"]},
+    {"category": "chapter", "name": "Chapter 5: The Dragon's Table", "detail": "Boss: Validar, plus possessed Robin. On clear: the unchosen twin, male Robin and Lucina become playable. Unlocks History Mode and Free Play. First Master Seal. Memento 2: defeat Validar before Robin is defeated without Chrom's HP below 60%.", "spoiler": true, "confidence": "high", "sources": ["CL", "DT", "RPG", "MEM"]},
+    {"category": "chapter", "name": "Chapter 6: Hoshidan Princess", "detail": "Boss: Hinoka. Hinoka and Sakura join. Memento 2: reach Hinoka before any Sky Knights infiltrate your base.", "spoiler": true, "confidence": "high", "sources": ["CL", "CH", "MEM"]},
+    {"category": "chapter", "name": "Chapter 7: Hoshidan Prince", "detail": "Boss: Takumi, who joins. Memento 2: defeat Oboro before Samurai reach her.", "spoiler": true, "confidence": "high", "sources": ["CL", "CH", "MEM"]},
+    {"category": "chapter", "name": "Chapter 8: High Prince Ryoma", "detail": "Listed boss: Hero (generic class). Memento 2: control 8+ allied forts within 10 minutes. Has a keyed chest holding a Master Seal.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM", "SEAL"]},
+    {"category": "chapter", "name": "Chapter 9: Nohrian Princess", "detail": "Boss: Camilla. Camilla and Elise join. Memento 2: rescue Myrmidon without cooling any lava.", "spoiler": true, "confidence": "high", "sources": ["CL", "CH", "MEM"]},
+    {"category": "chapter", "name": "Chapter 10: Nohrian Prince", "detail": "Boss: Leo, who joins. Memento 2: defeat Cavalier without Darios's HP below 60%.", "spoiler": true, "confidence": "high", "sources": ["CL", "CH", "MEM"]},
+    {"category": "chapter", "name": "Chapter 11: Crown Prince Xander", "detail": "Listed boss: Falcon Knight. Memento 2: defeat 3+ of Xander's attackers while two Mercenary guards survive. Keyed chest with Master Seal.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM", "SEAL"]},
+    {"category": "chapter", "name": "Chapter 12: An Orchestrated Battle", "detail": "Listed bosses: Paladin, Spear Master. Memento 2: defeat the Archer and Cavalier disturbing the balance.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM"]},
+    {"category": "chapter", "name": "Chapter 13: What Happened to Corrin", "detail": "Boss: Iago. Corrin (female), Ryoma, Xander join; their three Gleamstones are obtained. Memento 2: make Iago retreat within 5 minutes. Iago drops a Master Seal.", "spoiler": true, "confidence": "high", "sources": ["CL", "CH", "MEM", "https://fireemblemwiki.org/wiki/What_Happened_to_Corrin"]},
+    {"category": "chapter", "name": "Chapter 14: Sieging the Citadel", "detail": "Boss: Outrealm Fiend. Marth, Caeda, Tiki join on clear. Memento 2: seize all forts on the way to the Castle Tower without Darios's HP below 80%.", "spoiler": true, "confidence": "high", "sources": ["CL", "CH", "MEM", "https://fireemblemwiki.org/wiki/Sieging_the_Citadel"]},
+    {"category": "chapter", "name": "Chapter 15: Taking the World Tree", "detail": "Boss: Gharnef (drops Master Seal). Memento 2: find the real Gharnef within 5 minutes of Shadows appearing.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM", "SEAL"]},
+    {"category": "chapter", "name": "Chapter 16: The Imprisoned Prince", "detail": "Listed bosses: Outrealm Fiend, three Manaketes. Memento 2: rescue Darios while controlling 8+ allied forts.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM"]},
+    {"category": "chapter", "name": "Chapter 17: Royal Blood", "detail": "Boss: Darios. Memento 2: stop four Chaos Dragon statues without any ally injured.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM"]},
+    {"category": "chapter", "name": "Chapter 18: Chaos Dragon's Might", "detail": "Boss: Darios (drops Master Seal). Memento 2: reduce Darios to 50% HP or less while 2+ Dark Crystals remain.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM", "SEAL"]},
+    {"category": "chapter", "name": "Chapter 19: Reclaiming Home", "detail": "Listed boss: Fafnir (class). Memento 2: defeat all three Outrealm Sentries within 5 minutes of their appearance.", "spoiler": true, "confidence": "medium", "sources": ["CL", "MEM"]},
+    {"category": "chapter", "name": "Chapter 20: Clash at the World Tree", "detail": "Final boss of the chapter: a Shadow of the chosen twin. Memento 2: defeat the three Mages controlling the Wall of Darkness without ally injuries. A first-time chest NE of N Tree Fort is labelled Great Festal on the wiki page (the fetch summary was muddled about its contents).", "spoiler": true, "confidence": "medium", "sources": ["https://fireemblemwiki.org/wiki/Clash_at_the_World_Tree", "MEM"]},
+    {"category": "chapter", "name": "Endgame: Chaos Dragon Velezark", "detail": "Final boss: Velezark. Memento 2: reduce Velezark to 50% HP or less within 10 minutes.", "spoiler": true, "confidence": "high", "sources": ["CL", "MEM"]},
+    {"category": "chapterCount", "name": "Story Mode total: 23 battles", "detail": "Premonition + Prologue + Chapters 1-20 + Endgame.", "spoiler": false, "confidence": "high", "sources": ["CL", "https://www.gamerevolution.com/?p=352673"]},
+
+    {"category": "choice", "name": "Rowan or Lianna", "detail": "Chosen at new game. For the first five chapters the chosen twin is force-deployed and the other is an assisting NPC; after Chapter 5 both are freely usable. No long-term story consequence. Not missable.", "spoiler": false, "missable": false, "confidence": "high", "sources": ["ROWAN", "DT", "RPG"]},
+    {"category": "story", "name": "Gleamstones (5)", "detail": "Story MacGuffins placed in the Shield of Flames, from Chrom, Ryoma, Xander, Corrin and Marth. Ryoma (red), Xander (purple), Corrin (white) come in Chapter 13; one remains entering Chapter 14. Awarded by story progress, not collectibles the player hunts.", "trackable": "No counter found.", "spoiler": true, "missable": false, "confidence": "medium", "sources": ["https://fireemblemwiki.org/wiki/Gleamstone", "https://fireemblemwiki.org/wiki/What_Happened_to_Corrin", "https://fireemblemwiki.org/wiki/Sieging_the_Citadel"]},
+    {"category": "ending", "name": "Single ending", "detail": "Darios breaks free of Velezark, returns the Shield of Flames and falls to his death; the twins defeat Velezark, the heroes return home, and Rowan and Lianna both become rulers of Aytolis. No alternate endings found.", "spoiler": true, "confidence": "medium", "sources": ["WP", "ROWAN"]},
+
+    {"category": "difficulty", "name": "Easy / Normal / Hard / Lunatic", "detail": "Easy, Normal, Hard available from the start; Lunatic unlocks after completing Story Mode once. Enemy level vs Normal: Easy -5, Hard +5, Lunatic +20.", "trackable": "Badges exist for finishing Story Mode (any), on Hard, and on Lunatic. No per-chapter clear-by-difficulty record confirmed.", "spoiler": false, "confidence": "high", "sources": ["DIFF", "BADGE", "https://gamefaqs.gamespot.com/boards/204209-fire-emblem-warriors/75963149"]},
+    {"category": "mode", "name": "Classic / Casual", "detail": "Classic: fallen units stay unusable until revived for gold and materials (they are not lost forever). Casual: they return after each battle.", "spoiler": false, "confidence": "high", "sources": ["WP", "https://gamefaqs.gamespot.com/boards/204209-fire-emblem-warriors/75899720"]},
+    {"category": "mode", "name": "Classic to Casual switch is one-way", "detail": "Can switch Classic to Casual during play (reviving fallen units), not back. Based on pre-release interview coverage. No badge for Classic found in the badge list.", "spoiler": false, "confidence": "low", "sources": ["https://www.siliconera.com/2017/08/10/fire-emblem-warriors-shares-permadeath-support-strategic-elements/", "BADGE"]},
+
+    {"category": "rank", "name": "Mission rank (B to S)", "detail": "Results screen grades Clear Time, Enemies Defeated and Damage Taken; overall S needs S in all three. Standard S: time 15:00 or less, 2,000+ KOs, damage taken 80% or less (A: 30 min / 1,000 / 120%). Some special mission types use other thresholds. The wiki does not say whether Story chapters differ from History maps. 3DS thresholds are lower.", "trackable": "Results screen after each mission; the wiki says a screen then scrolls through the highest ranks earned for completed missions.", "spoiler": false, "confidence": "medium", "sources": ["RES", "https://fireemblemwiki.org/wiki/Fire_Emblem_Warriors"]},
+
+    {"category": "badge", "name": "Twin Heroes", "detail": "Finish Story Mode.", "trackable": "Badge list in the Records Hall.", "spoiler": false, "missable": false, "confidence": "high", "sources": ["BADGE", "https://strategywiki.org/wiki/Fire_Emblem_Warriors/Badges (search snippet only)"]},
+    {"category": "badge", "name": "Beyond the Trials", "detail": "Finish Story Mode on Hard.", "trackable": "Badge list.", "spoiler": false, "missable": false, "confidence": "medium", "sources": ["BADGE"]},
+    {"category": "badge", "name": "Legendary Lunatic", "detail": "Finish Story Mode on Lunatic.", "trackable": "Badge list.", "spoiler": false, "missable": false, "confidence": "medium", "sources": ["BADGE"]},
+    {"category": "badge", "name": "Other campaign-relevant badges (systems scout should own the full list)", "detail": "Mighty Warrior (1,000+ KOs in one battle), King of Combat (100,000+ total KOs), The Great Uniter (become allies with all characters), Collectomania (complete one illustration), Art Aficionado (complete all illustrations), Badge Master, Master of Records (includes DLC badges). 'Seeker of Truth' and 'Hero of a Hundred Songs' are listed as UNUSED and must not be relied on.", "spoiler": false, "confidence": "medium", "sources": ["BADGE"]},
+
+    {"category": "collectible", "name": "Anna's Mementos, Story Mode: 40", "detail": "2 each in Chapter 2 through Chapter 20 and the Endgame (20 battles); none in Premonition, Prologue or Chapter 1. Memento 1 of each: defeat 1,000 enemies. Memento 2: chapter-specific objective, only after clearing the story once, on Hard or Lunatic. Anna appears on the map and must be talked to (dodge button next to her) to receive it. History Mode has more mementos (not this beat).", "trackable": "Pieces fill in illustrations (illustration completion feeds badges). No per-chapter Story memento counter confirmed.", "spoiler": false, "missable": false, "confidence": "medium", "sources": ["MEM", "https://fireemblemwiki.org/wiki/Woodlands_Encounter"]},
+    {"category": "collectible", "name": "Story Mode Master Seals: 6", "detail": "Ch5 (defeat Validar and Robin), Ch8 (keyed chest), Ch11 (keyed chest), Ch13 (Iago), Ch15 (Gharnef), Ch18 (Darios).", "trackable": "Inventory item, consumed on use; no collection counter.", "spoiler": true, "confidence": "medium", "sources": ["SEAL", "DT"]},
+    {"category": "collectible", "name": "Treasure chests in story maps", "detail": "Maps contain keyed/unkeyed chests with a first-time item, after which they give random weapons; some have thieves that try to loot them (e.g. Chapter 4). No total count and no in-game chest counter found.", "trackable": "None found.", "spoiler": false, "confidence": "low", "sources": ["https://fireemblemwiki.org/wiki/Hero-King_of_the_Desert", "https://fireemblemwiki.org/wiki/Clash_at_the_World_Tree"]},
+
+    {"category": "joins", "name": "Story roster", "detail": "Rowan/Lianna (start), Chrom, Lissa, Frederick (Ch2), Cordelia (Ch4), other twin, Robin (male), Lucina (Ch5), Sakura, Hinoka (Ch6), Takumi (Ch7), Camilla, Elise (Ch9), Leo (Ch10), Corrin (female), Ryoma, Xander (Ch13), Marth, Caeda, Tiki (Ch14). Female Robin (Invisible Ties) and male Corrin (Ties That Bind) are History Mode unlocks.", "trackable": "Heroes roster; badge The Great Uniter.", "spoiler": true, "missable": false, "confidence": "high", "sources": ["CH", "RPG", "DT"]},
+    {"category": "postgame", "name": "Unlocks after clearing Story Mode", "detail": "Lunatic difficulty; second (Hard/Lunatic) Memento objectives; History maps for Lyn ('Noble Lady of Caelin') and Celica ('Together to the End').", "spoiler": true, "confidence": "medium", "sources": ["DIFF", "MEM", "CH", "RPG"]},
+    {"category": "postgame", "name": "Anna as playable character", "detail": "Unlocked by completing her memento illustration, which adds a History Mode stage that must be beaten.", "spoiler": true, "confidence": "low", "sources": ["RPG"]},
+    {"category": "length", "name": "Story Mode length", "detail": "Roughly 10-20 hours; one guide says 12-15.", "spoiler": false, "confidence": "low", "sources": ["https://www.gamerevolution.com/?p=352673", "https://www.nintendoworldreport.com/review/45689/fire-emblem-warriors-switch-review"]}
+  ],
+  "trackableStats": [
+    {"stat": "In-game Badges (achievement list, includes Story clear on Hard and Lunatic)", "where": "Records Hall", "confidence": "medium"},
+    {"stat": "Mission rank (time, KOs, damage, overall)", "where": "Results screen at end of mission; highest ranks scroll on a screen after the main story and History maps", "confidence": "medium"},
+    {"stat": "Illustration completion (from Anna's Mementos)", "where": "Illustration gallery (exact menu name not confirmed)", "confidence": "low"},
+    {"stat": "Cutscene movies viewed/available", "where": "Records Hall (Movie Gallery)", "confidence": "low"}
+  ],
+  "versionNotes": [
+    {"note": "New 3DS version: lower-quality assets, fewer enemies, reduced mission and rank requirements, no co-op. Switch has 2-player and performance/graphics settings. Content otherwise mostly identical.", "confidence": "medium"},
+    {"note": "DLC (Fates, Shadow Dragon, Awakening packs) adds characters such as Azura, Oboro, Niles, Navarre, Minerva, Linde, Owain, Tharja, Olivia. Several appear as non-playable units in story chapters without DLC. Master of Records badge includes DLC badges.", "confidence": "high"},
+    {"note": "A free update added character level reset at the Temple after clearing Story Mode (single search summary).", "confidence": "low"}
+  ],
+  "gaps": [
+    "Whether the game records Story chapter clears or ranks per difficulty (chapter select icons etc.). Not confirmed.",
+    "Whether a Lunatic Story clear also awards Beyond the Trials (Hard), and whether difficulty may be changed mid-campaign while still earning the Hard/Lunatic badges.",
+    "Whether story-finish badges require every chapter on that difficulty or only the Endgame.",
+    "Whether Story chapters can be replayed with the rank recorded (Free Play unlocks after Ch5, but its exact relationship to story chapters and second Memento objectives was not confirmed).",
+    "Whether Story Mode ranks use the same thresholds as History maps.",
+    "Exact Gleamstone acquisition chapters for Chrom and Marth.",
+    "Full chest list per story map, and whether an unopened first-time chest item remains obtainable on replay.",
+    "Whether badge progress (e.g. total KOs toward 100,000) is shown as a numeric counter.",
+    "Whether a new save file or New Game is needed to choose the other twin; no evidence of New Game Plus.",
+    "Where the per-chapter Memento status is displayed in game.",
+    "Official confirmation of the Classic/Casual switching rule.",
+    "Boss names for chapters listing only a generic class (Ch8, 11, 12, 19) come from the wiki chapter table and may not be the named victory target; verify per chapter before naming them.",
+    "Several sites (Koei wikis, StrategyWiki, GameFAQs, Fandom) returned 403/402 and could not be read directly."
+  ]
+}

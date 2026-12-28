@@ -1,0 +1,1522 @@
+{
+  "game": "Fire Emblem: Fortune's Weave",
+  "platform": "Nintendo Switch 2",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Number of Notable Deeds: 107 or 108 (Fextralife) vs 53, called incomplete (other guides) vs 418 entries (save editor). Thresholds above the first steps come from one fan wiki.",
+    "Part II Chapter 4 title: The Storming of Dagsion vs The Battle of Alcineus Span.",
+    "Part III Fourth Section title: ...Monarchs and the People vs ...Monarchs and of People.",
+    "Endings: one final ending (most sources) vs five endings (one fan wiki, uncorroborated).",
+    "Paralogue date windows and the number of paralogues per path differ between guides.",
+    "Casual or Classic: cannot change during a run vs can change through Descend Again."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Nintendo Switch 2 exclusive",
+      "detail": "No other platform version announced.",
+      "confidence": "high",
+      "sources": [
+        "Nintendo US and AU pages above"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No system-level achievements on Switch 2",
+      "detail": "Nintendo stated this in April 2025; no later reversal found. Individual games may have in-game milestone systems; here that is 'Notable Deeds'.",
+      "confidence": "high",
+      "sources": [
+        "https://www.videogameschronicle.com/news/switch-2-wont-have-achievements-nintendo-confirms/",
+        "https://shacknews.com/article/143808/nintendo-switch-2-achievement-trophy"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "protagonist",
+      "name": "Cai, Dietrich, Theodora, Leda",
+      "detail": "Four Heroes ('Flame Lords'), each with a Part I path and a Part II war. Progress is kept separately per Hero; you can switch between them at the Obelisk Chamber.",
+      "trackable": "Per-Hero completion shows in Notable Deeds (Part I) and on the save file (Part II).",
+      "confidence": "high",
+      "sources": [
+        "Nintendo US Direct article",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "protagonist",
+      "name": "Eshmel",
+      "detail": "Player-created/renamable avatar who travels back in time (mostly to 1449, from 1454) to gather the four Heroes against Balor. Aided by Fortuna; tasked by Sothis.",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Prologue: Descent + Interlude 'The Weaver of Causality' + Part I (4 paths x 12 chapters) + Part II: War (6 chapters per Hero) + Part III: Salvation (6 sections)",
+      "detail": "Not branching routes to different finales: four parallel paths converge in a single Part III.",
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Fortune's_Weave",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Prologue: Descent",
+      "detail": "1 'The White Bird' (alt. 'Descent'); 2 'The Ruined Land' (boss: Lind).",
+      "confidence": "medium",
+      "sources": [
+        "fireemblemwiki chapter list"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Part I: Cai's Path",
+      "detail": "1 Uproar in Ribeira (Nero); 2 Road to the Capital (Whill); 3 Partings and Hope (Goliath); 4 Festival of the Strong (Zarcone); 5 Cai's Battle (Benditz); 6 To the Land of Cybele (Nuzzuo); 7 Opposed Agendas (Hong Hua, Inyoni); 8 Unyielding Feelings (Buccar, Olympia, Sirocco, Mu, Leda, Demonic Beast); 9 Mystery at Aurora's Temple (Zenzele); 10 Precious Time (Lilian, Lysander, Tobias, Bonaventure, Theodora); 11 Dagda's Cauldron (Gervasio, Harrison); 12 Just One Wish (Castor, Dante, Jester, Gaitz, Goliath, Bertrand).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "fireemblemwiki chapter list (boss names single-source; titles corroborated by fireemblemwiki main page and Game8 snippets)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Part I: Dietrich's Path",
+      "detail": "1 A Stranger Comes to Dagda (Tarek); 2 Sacrifice and Strife (Redears, Randa, Tsuze); 3 The Grand Megalith (Anatolia); 4 Brute Force (Majide, Benditz); 5 The Essence of a Warrior (Mars, Hannibal); 6 Instinct and Reason (Alexandra); 7 Gazing at the Rose Moon (Nathan, Creek); 8 Cetus, the Sea Tyrant (Cetus); 9 The Legend of the White Egg (Zenon); 10 The Mediator of Nuwa (Anatolia, Sha Lan, Dadao, Halvin, Nezha); 11 Twisted Love (Bertrand, Gaitz, Jester, Dante, Goliath); 12 Mars, Bringer of War (Mars).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "fireemblemwiki chapter list and main page"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Part I: Theodora's Path",
+      "detail": "1 Theodora, the Iron Bastion (Diego, Bahr Vahn); 2 Dyan's Uprising (Dyan, Huver); 3 Tumult at the Imperial Capital (Idi); 4 Unlikely Allegiances (Zarcone); 5 An Ominous Clash (Bartholomé); 6 The Treasure Hunter (Bahr Vahn); 7 A Voice from the Darkness (Alexandra); 8 Rendezvous with Troy (Nuzzuo); 9 To the Forbidden Land (Digamma); 10 The Queen and the Merchant (Talimun, Ursula, Simon, Fianna, Ludia); 11 A Sudden Turn (Ultand, Peter, Tialla, Cai); 12 The War of Zanbar (Klapka, Dyan).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "fireemblemwiki chapter list and main page"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Part I: Leda's Path",
+      "detail": "1 The Vengeful Dancer (Bjor); 2 Battle at Coris Mine (Balboa); 3 The Rose of Caelus (Olympia); 4 The Indelible Past (Lechner); 5 Women at Battle (Jasmine); 6 The Soaring Maiden (Alexandra); 7 Rose of Retribution (Maria, Lechner); 8 Shape of the Conspiracy (Hong Hua, Inyoni); 9 Discordance (Buccar, Demonic Beast, Ultand, Peter, Tialla, Cai); 10 A Father's Request and a Daughter's Wish (Tobias, Bonaventure, Theodora); 11 Banquet of the Risen Dead (Martila, Guillermo); 12 Revenge's End (Bertrand).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "fireemblemwiki chapter list and main page"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Part II: War",
+      "detail": "1 The Battle of Klytius Plains (rout, no named boss per RPG Site); 2 Showdown at Agris Stronghold (Lind, Ianuarius); 3 Beyond the Salt Road (Gilchris); 4 The Storming of Dagsion (Lind); 5 Divine Emperor Dagda (Dagda, two forms); 6 The Underworld Incarnate (Lyrah). Essentially identical for all four Heroes; dialogue, hub facility and recruits differ. The fireemblemwiki list also shows a 7th entry 'Flight from Dagsion' with no boss.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.rpgsite.net/guide/21325-fire-emblem-fortunes-weave-part-2-war-walkthrough",
+        "fireemblemwiki chapter list"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapters",
+      "name": "Part III: Salvation",
+      "detail": "Sections: First 'The Liberation of Dagsion' (Dagda); Second 'True Strength' (Breza and others); Third 'The Inheritors' (Shenlo, Anatolia, Sha Lan); Fourth 'The Hopes of Monarchs and the People' (includes 'Battle vs. Hanno'); Fifth 'Song of the Living' (includes Drake, 'Battle vs. Cohen', 'Battle vs. Mahadu'); Sixth 'To the Edge of Twilight' ('Lyrah', 'Balor's Last Stand', 'Malice's End' vs. Underworld Pillar). Each section alternates Free Time and a Mission Time ending in an Underworld Gate battle.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "fireemblemwiki chapter list",
+        "https://allthings.how/fire-emblem-fortune-s-weave-part-3-salvation-arc-guide/",
+        "https://fortunesweave.co.uk/chapters/shared/3/6"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Part I path clear (x4)",
+      "detail": "Each pays a Notable Deed: 'Completed Cai's / Dietrich's / Theodora's / Leda's Path in Part I' (5,000 Karma Shards each). Exact in-game punctuation not verified.",
+      "trackable": "Notable Deeds menu (Pale Raven's Perch in Dagsion, or Shrine of Causality).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds",
+        "https://fortunesweave.online/deeds/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Part II war clear per Hero",
+      "detail": "After one War path is cleared the others can be skipped (less EXP and Skill EXP). A Hero's Part I units need that Hero's War path completed or skipped to take part in Part III.",
+      "trackable": "Save file gains a sparkle per Hero after their war (player/community report). Whether a skipped war counts for the sparkle is unknown.",
+      "confidence": "medium",
+      "sources": [
+        "rpgsite Part II walkthrough",
+        "fortunesweave.co.uk/guide/new-game-plus",
+        "fortunesweave.online/postgame/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Part III unlock: Door of Destiny",
+      "detail": "Back of the Obelisk Chamber, opens after any one Part II route. All four are NOT required. Flame Lords whose routes you finished join automatically.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "allthings.how Part III guide",
+        "rpgsite Part II walkthrough",
+        "game8 snippet (archives/618791)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Divine Classes",
+      "detail": "From Part III Fourth Section, after five Keys of the Diadem and repairing the Temple of the Diadem. (Systems scout scope; listed as a campaign gate.)",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "allthings.how Part III guide",
+        "fortunesweave.online/postgame/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Balor",
+      "detail": "Final boss. 'Balor's Last Stand': three HP bars; shield drops only with both gates destroyed. Followed by a short dungeon and 'Malice's End' (Underworld Pillar). Eshmel's defeat loses the battle.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "fireemblemwiki chapter list",
+        "fortunesweave.co.uk/chapters/shared/3/6",
+        "game8 snippet (archives/626050)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Dagda; Lyrah",
+      "detail": "Dagda: Part II ch.5 and again Part III First Section. Lyrah: Part II ch.6 and Part III Sixth Section (two phases in Part III).",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "fireemblemwiki chapter list",
+        "rpgsite Part II walkthrough"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "optional content (paralogues)",
+      "name": "Nine Part I paralogues",
+      "detail": "Diversionary Tactics (Leda; boss Atlas Bear); Missing Brave-Warrior Statue (Theodora; Golem); Friendly Match with Brigid's King (Bertrand; Peppe); Secret of the Vanished Carriage (Talimun; Harpiya); Golden Secret (Anna; Vinicius, Abnormal Giant; wiki main page attributes it to 'Solel'); Queen of the Erased (Anatolia; Pentkehydra); Great Escape (Cai; Centurio); Sealed-Off Past (Dietrich; Titanus); Orchel's Regret (Orchel; Jarcham). Count is 9 total; availability differs per path.",
+      "trackable": "A paralogue clear flag exists in save data and a 'Complete 1 paralogue' Notable Deed exists. No in-game 9-paralogue checklist or counter confirmed.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "fireemblemwiki chapter list",
+        "https://fortunesweave.online/paralogues/",
+        "https://github.com/stephenjayakar/fortune_weave_save_editing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Paralogue date windows",
+      "detail": "Each paralogue has an in-game date deadline; at least one (Dietrich path, 9/18) is open a single day; Inn auto-activities can skip past deadlines. Recoverable via chapter Replay at the cost of redoing chapters. Exact windows conflict between guides.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "fortunesweave.online/paralogues/",
+        "search summary of pockettactics / keengamer / gametyrant"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Recruitment cutoff at Door of Destiny",
+      "detail": "Characters not recruited before Part III cannot be newly recruited there (patch 1.2.0 adds Anna as recruitable during Salvation, DLC/patch exception). Chapter Replay still allows going back. Heroes can join Part III as uncontrollable-class guests via their paralogues without their full paths.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://readdork.com/gaming/fire-emblem-fortunes-weave-point-of-no-return-recruitment-cutoff-574c33d578/",
+        "https://mynintendonews.com/2026/12/16/the-meaty-fire-emblem-fortunes-weave-version-1-2-0-now-available-patch-notes/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Normal / Hard",
+      "detail": "Two difficulties. Hard can be lowered to Normal at any time (Shrine of Causality, Obelisk Chamber). Normal can be raised to Hard only by replaying the Prologue (Descend Again). No Lunatic/Maddening selectable, although datamined placeholders and save-format value 2=Lunatic exist. Because of the free lowering, a 'clear on Hard' trophy cannot be verified unless the game records it, and no such record was found.",
+      "trackable": "Stored in the save header; NOT confirmed shown on any screen. No Hard-specific Notable Deed found.",
+      "confidence": "high",
+      "sources": [
+        "http://www.nintendoworldreport.com/review/78186/fire-emblem-fortunes-weave-switch-2-review",
+        "fortunesweave.co.uk/guide/new-game-plus",
+        "fortune_weave_save_editing README",
+        "https://outputlag.com/news/fire-emblem-fortunes-weave-datamine-seven-playable-characters-maddening/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Casual / Classic",
+      "detail": "Classic = permadeath. Applies to the whole run; one save file per profile. Community reports say it cannot be toggled mid-run; Descend Again reportedly allows changing mode and difficulty.",
+      "trackable": "Stored in save data; display on screen not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "nintendoworldreport review",
+        "gamefaqs board 81202067 (search summary)",
+        "fortunesweave.co.uk/guide/new-game-plus"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending structure",
+      "detail": "Each Hero's Part I path has its own ending; Part III holds the single final ending, followed by a post-credits audio scene (Sothis speaking to Balor). After Balor falls and before the closing cutscene there is an S-Rank partner choice for Eshmel, which changes a partner scene/epilogue. A fan wiki claims five endings (Standard, Sacrifice, Empire, True, Golden); this is uncorroborated and should NOT be used.",
+      "spoiler": true,
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "gamefaqs Q&A 662473 (search summary)",
+        "fortunesweave.co.uk/chapters/shared/3/6",
+        "https://cpstesters.com/fire-emblem-fortunes-weave-true-ending-explained/",
+        "https://gamingtrend.com/reviews/fire-emblem-fortunes-weave-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Fighting Balor with Eshmel alone",
+      "detail": "Marketing/wiki states the player may face Balor without recruiting the four Heroes, much harder. No source confirmed a distinct ending, record or reward for doing so.",
+      "spoiler": true,
+      "confidence": "low",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune's_Weave",
+        "https://www.getjar.com/article/fire-emblem-fortunes-weave-direct-reveals-true-protagonist"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Character endings (paired and solo)",
+      "detail": "A datamine/fan database lists 97 paired and 88 solo in-game endings. No in-game gallery confirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://fortunesweave.co.uk/wiki/endings"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "No New Game+; Clear Save + chapter Replay",
+      "detail": "After Part III credits a Clear Save from just before the final battle allows replaying any chapter. Replaying the Prologue on it unlocks two extra scenes. Support levels, temple Bless Levels, Notable Deeds and Boons of Salvation persist across replays; map exploration and subquests carry only when replaying from Chapter 1. There is no separate post-game campaign.",
+      "trackable": "Clear Save has its own icon on the save menu (described also as a glowing bird emblem).",
+      "confidence": "high",
+      "sources": [
+        "https://www.rpgsite.net/guide/21394-fire-emblem-fortunes-weave-new-game-guide-what-carries-over-how-replay-function-works",
+        "fortunesweave.co.uk/guide/new-game-plus",
+        "fortunesweave.online/postgame/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "Expansion Pass (not base game)",
+      "detail": "Wave 1 four weapons (out); Wave 2 'Godly Aid' 2026-12-15/16 adds god allies in Part III and outfits; Wave 3 (2027) adds new stories around Bertrand, Talimun, Anatolia and Orchel. Campaign content will therefore grow in 2027.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/my/news/article/6rSkiAMFwxqlZ11Ldm1H2t",
+        "https://www.nintendo.com/au/games/nintendo-switch-2/fire-emblem-fortunes-weave/",
+        "search summary of srpgguides / game8 for wave contents"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Playtime",
+      "detail": "Fastest to credits (one Part I path, II, III) about 45-50 h; main story commonly about 80 h; thorough/all paths 120-200 h. Estimates vary widely.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.videogameschronicle.com/guide/how-long-to-beat-fire-emblem-fortunes-weave-and-part-lengths/ (search summary)",
+        "game8 archives/624499 (search summary)",
+        "nintendoworldreport review"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Routes and parts",
+      "detail": "Prologue, Interlude, Part I with four paths (Cai, Dietrich, Theodora, Leda; 12 chapters each), Part II War (6 chapters), Part III Salvation (6 chapters). Player character is Eshmel.",
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hub",
+      "name": "Dagsion",
+      "detail": "Capital hub used between Heroic Games matches: Arena (training), Shopping Arcade, Temple Row (temple service, blessings), Certification Exams, Quests, Recruit, Inns. Outside it: world map with towns, Skirmish battles and dungeons.",
+      "confidence": "high",
+      "sources": [
+        "Nintendo Direct news article"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Weekly activities",
+      "detail": "Arena Training, Temple Service, Meal Sharing (Inn: lord plus two guests, up to 3 meals a week per one source; guest needs a gift first), feeding the Pale Raven, gifts, fortune-telling (Anatolia), bathing at the thermae, tending stable animals. Limits reset weekly. Fishing is a random Search action, not a minigame. No dedicated minigame (fishing, cooking, cards) was found.",
+      "trackable": "No lifetime counter confirmed for any activity, except that Notable Deeds tracks several of them (train, shop, temple, inn, gift, certify).",
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623749 (search snippet)",
+        "https://kingy.wiki/games/fortunes-weave/support-and-meals",
+        "https://allthings.how/fire-emblem-fortune-s-weave-all-fish-locations-by-rarity/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "tournament",
+      "name": "Heroic Games",
+      "detail": "The story tournament in Dagsion, presided over by Solel. Its matches are the chapter battles with free time between them. No separate optional arena ladder or tournament record list was found. Some chapters let you watch other Arena matches on certain days for skill EXP.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Heroic_Games",
+        "https://allthings.how/fire-emblem-fortune-s-weave-every-weekly-missable-event/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Diversionary Tactics (Leda's paralogue)",
+      "detail": "Dietrich (Ch.9) and Theodora (Ch.10); 9/2-9/8. Talk to Leda at Lower Temple Row. Reward Silver Shield, 20,000G, 150 Renown.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/fortunes-weave/miscellaneous/paralogues/",
+        "https://www.rpgsite.net/guide/21387-fire-emblem-fortunes-weave-paralogues-how-to-access-all-paralogue-battles-and-where-to-find-them"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Missing Brave-Warrior Statue (Theodora's paralogue)",
+      "detail": "Dietrich only (Ch.9); starts 9/3, deadline 9/15. Talk to Bonaventure. Reward Pilum.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Friendly Match with Brigid's King (Bertrand's paralogue)",
+      "detail": "Cai and Theodora 9/17-9/25; Dietrich 9/17 only. Talk to Gabriel outside the Arena. Reward Extra Large Bullion.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Secret of the Vanished Carriage (Talimun's paralogue)",
+      "detail": "Cai, Dietrich, Theodora; from 9/17, deadline 10/12, with a gap when Talimun is away. Reward Cleansing Blade.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Golden Secret (Anna's paralogue)",
+      "detail": "Cai and Theodora 9/24-10/5; Dietrich 9/29-10/5. Talk to Anna at Dagsion Summit. Reward Orichalcum. Prerequisite for recruiting Anna in Part III (ver. 1.2.0).",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Fortune%27s_Weave"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Queen of the Erased (Anatolia's paralogue)",
+      "detail": "Dietrich (Ch.11) and Leda (Ch.10); 10/5-10/17. Reward Electron Agitator.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Great Escape (Cai's paralogue)",
+      "detail": "Dietrich, Theodora, Leda; 10/16-10/22. Talk to Cai. Reward Gem Box.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Sealed-Off Past (Dietrich's paralogue)",
+      "detail": "Theodora and Leda; from 10/16. Talk to Fabio near the Arena. Reward Salamander. Deadline differs between sources (10/24 to 11/1).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Orchel's Regret (Orchel's paralogue)",
+      "detail": "All four paths; from 10/18. Cai's window ends about 10/21, others 10/24-10/27. Reward Healing Staff.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue",
+      "name": "Paralogue count and coverage",
+      "detail": "9 paralogues, all in Part I. No single path can do all 9 (e.g. Missing Brave-Warrior Statue is Dietrich only, and no path offers its own lord's paralogue), so completing all 9 needs at least two paths. The Fire Emblem Wiki overview lists only 8.",
+      "trackable": "No in-game paralogue counter confirmed. Notable Deeds has a 'complete 1 paralogue' entry; no 'all paralogues' deed found.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "Serenes Forest paralogues",
+        "RPG Site paralogues",
+        "https://fortunesweave.co.uk/sidequests"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruitment",
+      "name": "Total playable characters (base game)",
+      "detail": "Serenes Forest: 63 unique. Prologue 3 (Eshmel, Hong Hua, Troy). Part I 50 (includes the 4 lords): Cai, Tialla, Peter, Ultand, Gaitz, Jester, Goliath, Dante, Dietrich, Fabio, Esmeralda, Mikaela, Diego, Loretta, Seteth, Ninae, Theodora, Bonaventure, Tobias, Lilian, Lysander, Ursula, Ludia, Simon, Fianna, Leda, Buccar, Sirocco, Olympia, Mu, Sha Lan, Nezha, Dadao, Halvin, Guzran, Yang Jie, Io, Peppe, Noctula, Sofia, Catania, Nydine, Zarcone, Majide, Benditz, Inyoni, Jasmine, Alexandra, Nuzzuo, Kiroc. Part II 2 (Creek, Nathan; conditional). Part III 8 (Bertrand, Orchel, Talimun, Anatolia, Centurio, Aswan, Tahonia, Klapka). The Serenes list does not include Anna (added by ver. 1.2.0) or DLC Aurora, Jurah, Smyrnos.",
+      "trackable": "No in-game recruited-X-of-Y counter confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/fortunes-weave/characters/recruitment/",
+        "https://outputlag.com/guides/fire-emblem-fortunes-weave-recruitment-guide-all-characters/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruitment",
+      "name": "Part I recruitment rules",
+      "detail": "46 non-lord Part I recruits (Output Lag, agrees with Serenes 50 minus 4 lords). Each needs a first gift, Support Level with the path's lord, Renown rank and usually an extra condition (quest, gold, item, paralogue, dialogue answer). Anyone not recruited by the end of Part I on a path is missed on that path. Path-locked examples: Bonaventure and Tobias (Theodora only), Gaitz (Dietrich only). No single path gets everyone.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "Output Lag recruitment guide"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruitment",
+      "name": "Automatic and mandatory joins by path",
+      "detail": "Cai: Cai, Tialla, Peter, Ultand; mandatory Guzran. Dietrich: Dietrich, Fabio, Esmeralda, Mikaela; mandatory Yang Jie. Theodora: Theodora, Bonaventure, Tobias, Lilian, Lysander; mandatory Sofia. Leda: Leda, Buccar, Sirocco, Mu, Olympia; mandatory Catania.",
+      "confidence": "medium",
+      "sources": [
+        "Serenes Forest recruitment"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruitment",
+      "name": "Part III recruits",
+      "detail": "Bertrand, Orchel, Talimun, Anatolia join only if their Part I paralogues were done. Centurio needs the 'Rescue Centurio' subquest. Aswan and Tahonia join after the battle vs. Hanno. Klapka joins after the battle vs. Mahadu if Mahadu survived and Theodora's causality was secured. A lord whose path you did not secure but whose paralogue you did joins with limited capacity. Anna needs Golden Secret and her shop bought out (ver. 1.2.0).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "Serenes Forest recruitment",
+        "Serenes Forest paralogues",
+        "Fire Emblem Wiki DLC page"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "quest",
+      "name": "Side quest categories",
+      "detail": "Fire Emblem Wiki groups: Part I Subquests (about 80 or more visible), Paralogues, Kindness (about 26, dated), Challenge Letters / Dread Warrior Challenges (9, Dietrich, Renown-gated), Send Supplies (14, all expire 10/24), Perform / Dance (e.g. 'Dance for Twalinn', 'Dance for Osiris', 'Dance for Rebuilt Villages', 'Dance for Rebuilt Cities'), drink recipes ('Simple Drink Recipes', 'Captains' Drink Recipes', 'Popular Drink Recipes', 'Elegant Drink Recipes'), Part III Subquests and Special Quests. A fan tracker counts 130 quests; no verified in-game total.",
+      "trackable": "The game has quests with deadlines, but no completion percentage or X/Y quest counter was confirmed.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_quests_in_Fire_Emblem:_Fortune%27s_Weave",
+        "https://fortunesweave.co.uk/sidequests"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "part III activity",
+      "name": "Rebuilding and Relief Points",
+      "detail": "In Part III Relief Points replace Renown. Most quests are material deliveries that rebuild locations (e.g. Arena Construction Effort: 3 Building Materials, unlocks training). Part III quests expire on 6/6, end of Part III.",
+      "trackable": "Relief Points are a shown resource; no rebuild completion percentage confirmed.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://www.rpgsite.net/guide/21433-fire-emblem-fortunes-weave-part-iii-salvation-walkthrough",
+        "https://fortunesweave.co.uk/sidequests"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Keys of the Diadem",
+      "detail": "5 keys, Part III, each in a chest in Heretics' Cave, Cougar Woodlands, Giant's-Print Fort, Sand-Shadow Fort, Enno Isle. Each opens one sealed chamber in the Temple of the Diadem (divine license items).",
+      "trackable": "Keys are items; no dedicated X/5 counter confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://www.thegamer.com/fire-emblem-fortunes-weave-divine-classes-key-of-the-diadem-locations/",
+        "https://allthings.how/fire-emblem-fortune-s-weave-all-key-of-the-diadem-locations/",
+        "https://www.rpgsite.net/guide/21400-fire-emblem-fortunes-weave-dungeons-all-dungeons-in-game-how-to-navigate-them-all-keys-diadem"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Dungeons and treasure chests",
+      "detail": "Serenes Forest Part I table: 32 dungeons, 88 chests (one dungeon has 0). Part II/III totals not tabulated. Some dungeons need Renown, a ship or a specific lord.",
+      "trackable": "One guide says each dungeon displays its chest count; not independently verified. No global X/Y confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/fortunes-weave/miscellaneous/dungeons/",
+        "search snippet on in-dungeon chest count (guide not identified)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "supports",
+      "name": "Support system",
+      "detail": "Numeric Support Levels: C conversation at level 2, B at 3, A at 4; max level 5. S-type paired conversation only with Eshmel (needs Support 5 and viewed A, per one source). Some pairs lack a C or an A. Support Levels carry across all paths and replays.",
+      "trackable": "Viewed conversations replay from Memories at the Shrine of Causality (Obelisk Chamber). No viewed X/Y counter or total pair count found.",
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/fire-emblem-fortunes-weave-support-level-guide/",
+        "https://allthings.how/fire-emblem-fortune-s-weave-support-level-rewards-bonuses-and-conversations/",
+        "https://fortunesweave.co.uk/guide/new-game-plus"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "in-game achievement list",
+      "name": "Notable Deeds",
+      "detail": "In-game milestone list that pays Karma Shards. Viewed and claimed at a Pale Raven's Perch or at the Shrine of Causality. Fextralife lists 107 entries: Battle 55, Allies 4, Bases 17, The World Map 12, Item 4, Other 15. Many are tiered counts.",
+      "trackable": "The list itself is the tracker. Whether it shows current/target progress or a total completion figure is not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds",
+        "https://fortunesweave.co.uk/wiki/notable-deeds",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/623431 (search snippet)",
+        "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/notable-deeds"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "in-game achievement list",
+      "name": "Notable Deeds total of 107",
+      "detail": "Single-source count; another guide documents only 53 and calls its list incomplete. Ver. 1.2.0 may have added entries. Do not use the total without in-game verification.",
+      "confidence": "low",
+      "sources": [
+        "Fextralife"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "in-game achievement list",
+      "name": "Notable Deeds sample entries",
+      "detail": "Verbatim from fortunesweave.co.uk (marked unverified there): 'Defeated 10 foes in battle.', 'Completed Cai's Path in Part I.'. Paraphrased entries: watch C/B and A supports; obtain 10/50/100/200 ore; playtime 10/20/30 hours; complete 1 paralogue; reach skill C/B/A/S 3 times; maximize a skill 3 times; reach Bless Lv 2; maximize a blessing; complete each of the four Part I paths (5,000 shards each); open all chests in a set number of Part III dungeons.",
+      "confidence": "low",
+      "sources": [
+        "https://fortunesweave.co.uk/wiki/notable-deeds",
+        "Fextralife",
+        "Game8 search snippet"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "Memories (Shrine of Causality)",
+      "detail": "Replays cutscenes, support conversations and music up to current progress. Unlock timing differs between sources (music early in the Prologue; the rest after Part I).",
+      "trackable": "No completion count confirmed. A fan wiki cites 142 songs unlocked by hearing them; not verified as a shown counter.",
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/626067 (search snippet)",
+        "https://fireemblemwiki.org/wiki/Sound_Room",
+        "https://fireemblemwiki.org/wiki/User:Fastesthe1/Music_of_Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "replay",
+      "name": "Boons of Salvation, chapter replay, Clear Save",
+      "detail": "No mode called New Game+. Chapter bookmarks allow replay; each lord's progress is separate and switchable from the Obelisk Chamber. Boons of Salvation are permanent upgrades bought with Karma Shards at the Shrine of Causality. Support Levels carry over.",
+      "trackable": "The Replay screen reportedly shows pips per playthrough (unverified).",
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/guide/new-game-plus",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/624227"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Optional scenes and events (Dietrich's path)",
+      "detail": "Serenes Forest lists dated, location-triggered scenes in Part I Chapters 4, 5, 6, 8, 10, 12. Speaking to Fabio in Ch.12 upgrades the Answerer to Answerer Arisen. Other paths not yet documented there.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/fortunes-weave/miscellaneous/missable-events/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "Online features",
+      "detail": "Single player (1 player). The only Nintendo Switch Online feature listed is Save Data Cloud. Guides report no online multiplayer or online battle mode. Nintendo Switch Online offers themed profile icons (not an in-game feature).",
+      "confidence": "medium",
+      "sources": [
+        "https://store.nintendo.com/en-ie/fire-emblem-fortunes-weave-70010000126930",
+        "https://nintendoeverything.com/fire-emblem-fortunes-weave-icons-added-to-nintendo-switch-online/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "No amiibo support",
+      "detail": "No amiibo functionality reported.",
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/632470 (search snippet)",
+        "https://gamefaqs.gamespot.com/switch-2/559193-fire-emblem-fortunes-weave/answers/662446-is-there-amiibo-support"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Expansion Pass",
+      "detail": "USD 34.99; waves not sold separately. Wave 1 (2026-10-14): Prototype I, V, VII, XI weapons. Wave 2 (2026-12-15): Aurora, Smyrnos, Jurah (join in Part III) and outfits. Wave 3 (no date found): new story content with Bertrand, Talimun, Orchel, Anatolia, new recruits and classes. NOT yet released as of 2026-12-28 as far as found.",
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Fortune%27s_Weave"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "free update",
+      "name": "Free updates",
+      "detail": "1.0.1 (9/16): extra Fire Emblem weapons. 1.1.0 (10/14): Expansion Pass support. 1.2.0 (12/15 or 12/16): Anna recruitable in Part III, Change Look, 3,000 Karma Shards through Notable Deeds, accessories. Also Heroes and Shadows crossover item sets.",
+      "confidence": "medium",
+      "sources": [
+        "Fire Emblem Wiki DLC page",
+        "https://outputlag.com/guides/fire-emblem-fortunes-weave-1-2-0-update/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "combat",
+      "name": "Matches",
+      "detail": "Grid-based turn-based arena/map battles. Source wording also mentions flanking and boss fights.",
+      "trackable": "No match counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Clashes",
+      "detail": "Party-based turn-based combat during real-time dungeon exploration with a squad of four. Blaze Arts and gambits cannot be used in Clashes (guide claim).",
+      "trackable": "'Clashes won' is a Notable Deed category.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune's_Weave",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/620517"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Attack Link / Recovery Link / Mixed Link",
+      "detail": "Two-member team-up commands in Clashes.",
+      "trackable": "Each is a Notable Deed category.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds",
+        "https://fortunesweave.online/deeds/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Blaze Arts",
+      "detail": "Lord-specific super moves that cost HP and fill a blaze gauge. Halfway gives a temporary boost; a full gauge (Burst) halves the unit's max HP for the rest of the battle.",
+      "trackable": "'Used Blaze Arts' 10/20 times is a Notable Deed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Fire-Emblem-Fortune-s-Weave-2915498.html",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Combat Arts",
+      "detail": "Weapon arts; they consume weapon durability. Sources say normal attacks do not consume durability. Equip slots can be increased by class-level items; base slot count unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune's_Weave",
+        "https://howtovideogame.com/fire-emblem-fortunes-weave-weapon-repair/",
+        "https://fortunesweave.wiki.fextralife.com/Abilities"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Gambits and Battalions",
+      "detail": "Theodora-exclusive per guides. Battalions are recruited from World Map settlements; only infantry can equip one; Authority rank must meet the battalion level.",
+      "trackable": "'Used a gambit 10 times' is a Notable Deed. No battalion collection counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/621282",
+        "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/gambits"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Crests",
+      "detail": "Return in this game (hereditary combat bonuses, shown in ability list/forecast). Full Crest and Relic lists not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Fortune%27s_Weave",
+        "https://thegameswiki.com/fire-emblem-fortunes-weave/wiki/crests"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rewind",
+      "name": "Fortuna's Blessing",
+      "detail": "Battle menu > Invoke Blessing. Rewinds to any earlier point of the battle. Normal: free and unlimited. Hard: 5 Divine Sand per use, drawn from the same pool as other divine blessings. Also offered on the Game Over screen if enough Sand remains. Available in Casual and Classic. Never call it Divine Pulse.",
+      "trackable": "No rewind-usage counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Turn_rewind",
+        "https://fireemblem.fandom.com/wiki/Blessings",
+        "https://negaimemo.hatenadiary.com/entry/2026/10/06/004955",
+        "https://allthings.how/casual-vs-classic-in-fire-emblem-fortune-s-weave-explained/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "resource",
+      "name": "Divine Sand (天刻の白沙)",
+      "detail": "Pays for divine blessings in battle. Has a carry cap (number not found) and recovers with main quest progress. Blessings cost more on Hard.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamewith.jp/fefw/577108"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "blessing",
+      "name": "Temple blessings: Aurora, Mars, Smyrnos, Jurah, Kalla, Credna",
+      "detail": "Six gods; raise Bless Level by volunteering/service at their temple. Fortuna's Blessing is separate and has no levels.",
+      "trackable": "Bless Level meter per god; Notable Deeds for reaching Bless Lv 2 and maxing a blessing. Bless Levels carry across replays.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Blessings",
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds",
+        "https://www.rpgsite.net/guide/21394-fire-emblem-fortunes-weave-new-game-guide-what-carries-over-how-replay-function-works"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Class tiers",
+      "detail": "Pre-class (Commoner, Noble: 2), Beginner 5, Specialty 12, Advanced 17, Master 16, Divine 8 = 58 certifiable + 2 pre-classes (60 total). Base game plus current patch; Expansion Pass Wave 3 (2027) will add classes. Recommended level / Renown per tier: Beginner Lv5 R1, Specialty Lv20 R4, Advanced Lv35 R8, Master Lv45; each needs a matching license. Divine classes need special items (item names unverified by the source) and open late in Part III.",
+      "trackable": "A certification screen/board exists; whether it shows a certified/total count in-game is NOT confirmed (a fan site's '0 of 60' counter is the site's own, not the game's).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Beginner classes: Diviner, Gladiator, Hunter, Ornius Rider, Soldier",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Specialty classes: Archer, Armored Knight, Armored Ornius Rider, Brigand, Charioteer, Light Cavalry, Myrmidon, Priest, Pugilist, Rogue, Shaman, Wing Soldier",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Advanced classes: Bardinger, Bishop, Blacksmith, Caladrius, Cataphract, Dancer, Dragoon, Dreadnought, Elephant Rider, Forest Knight, Guardian, Ovate, Ranger, Shido, Sniper, Troubadour, Warrior",
+      "detail": "Blacksmith entry is marked unverified by the source.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Master classes: Battlemaster, Bau Lord, Bow Adept, Bow Knight, Castle Knight, Celestial Trooper, Druid, Great Knight, High Savant, Orichaldia, Sentinel, Shadow Seeker, Sword Master, Valkyrium, War Monk, Wiseman",
+      "detail": "Bau Lord marked unverified by the source.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "classes",
+      "name": "Divine classes: The Apsara, The Avatar, The Blade, The Calamity, The Cavalier, The Eternal, The Godhand, The Trident",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fortunesweave.co.uk/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skills",
+      "name": "Skill (proficiency) categories",
+      "detail": "Sword, Spear, Axe, Bow, Gauntlet (Brawling), Black Magic, White Magic, Infantry, Rider, Heavy, Flier, Authority. Ranks go up to S+ (guide claim). Class mastery skills and weapon-rank abilities exist.",
+      "trackable": "Shown on unit screens (rank letters); Notable Deeds for reaching C/B/A/S 3 times each and maxing a skill 3 times.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.rpgsite.net/guide/21395-fire-emblem-fortunes-weave-notable-deeds-boons-salvation-how-to-spend-karma-shards-all-boons-available",
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "weapons",
+      "name": "Blacksmith: Repair and Refine Weapon",
+      "detail": "In Dagsion's Shopping Arcade and some settlements. Broken weapons are not destroyed; repair costs gold + Smithing Stones; refining uses gold + ores (mostly from dungeon deposits) and raises Might. One source says unlock at Renown 4.",
+      "trackable": "No refine/forge counter or weapon collection screen found. Ore obtained is a Notable Deed (10/50/100/200).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/619348",
+        "https://howtovideogame.com/fire-emblem-fortunes-weave-weapon-repair/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "support",
+      "name": "Support Levels 1-5 and conversations C / B / A / Pair End",
+      "detail": "C at support level 2, B at 3, A at 4; level 5 leads to the Pair End (needs Part III cleared). Some pairs lack a given conversation. No A+ found. English guides disagree whether the level-5 scene is called 'S'; only Eshmel (protagonist) reaches it, choosing one partner at the end of the story.",
+      "trackable": "Per-character support list; conversations replayable at Shrine of Causality > Memories. No global completion % found. Support levels are global across replays.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamewith.jp/fefw/580438",
+        "https://gamerant.com/fire-emblem-fortunes-weave-support-level-guide/",
+        "https://bondcodex.com/paired-endings/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "support",
+      "name": "Bird Time",
+      "detail": "Mechanic by which Eshmel raises support with recruited characters (one guide: the only way in Part I).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem:_Fortune's_Weave"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Notable Deeds (偉業録)",
+      "detail": "In-game achievement list paying karma shards. Global across paths. Categories include defeats, avoids, crits, assists, Blaze Arts, gambits, clashes/skirmishes won, Links, support conversations watched, training, shop spending, gifts, ore, search spots, play time, paralogue, skill ranks, blessings, and completing each of Cai's / Dietrich's / Theodora's / Leda's Paths in Part I (5,000 shards each). The most complete list found has 107 entries and may still omit Lord-specific deeds; two other sites list only 53 and say they are incomplete. TOTAL COUNT UNCONFIRMED.",
+      "trackable": "YES: list with claimable rewards at any Pale Raven's Perch in Dagsion or the Shrine of Causality (Obelisk Chamber); unachieved entries can be reviewed. Whether a numeric progress (x/y) or overall n/total is shown is NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds",
+        "https://fortunesweave.co.uk/wiki/notable-deeds",
+        "https://gamewith.jp/fefw/579590",
+        "https://gamewith.jp/fefw/578346"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Notable Deed thresholds (107-entry list)",
+      "detail": "Foes defeated up to 250; attacks avoided up to 250; crits up to 40; assists up to 30; clashes won up to 40; skirmishes won 5/10; Attack Links up to 75; turns of individual actions up to 50; search spots up to 75; ore up to 200; play time 10/20/30 h; C-support watched 5/10, B 5, A 5; 10 certification exams; 10 gifts; 1 paralogue. Single fan wiki for the upper thresholds.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://fortunesweave.wiki.fextralife.com/Notable_Deeds"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Boons of Salvation",
+      "detail": "Permanent perks bought with karma shards (EXP, class EXP, skill EXP, discounts, dungeon evasion, rich deposits); higher tiers require more Part I Paths cleared. Purchases cannot be refunded/reassigned.",
+      "trackable": "Purchase menu at Shrine of Causality. Total number of boons and total shard cost not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.rpgsite.net/guide/21395-fire-emblem-fortunes-weave-notable-deeds-boons-salvation-how-to-spend-karma-shards-all-boons-available",
+        "https://negaimemo.hatenadiary.com/entry/2026/10/06/004955"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Renown",
+      "detail": "Raised through quests; gates licenses, recruits and battalion quality. One guide says rank 12 is the cap on every route.",
+      "trackable": "Renown rank shown in-game.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://allthings.how/fire-emblem-fortune-s-weave-how-to-get-renown-and-reach-rank-12/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Character level cap",
+      "detail": "99, from a single forum recollection only. Do not build on this.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81192990"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hub",
+      "name": "Shrine of Causality (因果の祭壇) menu",
+      "detail": "Memories (movie viewing, event viewing, sound room, support conversation viewing); Notable Deeds; Boons of Salvation; Merge Causality (unlocks in Part III; 300 shards per merge per a JP source; merged unit takes the higher of each stat); a post-clear 'よすがの聖櫃' that generates items/animals obtained in Part I; difficulty change (Hard to Normal). No records/statistics (戦績) entry listed.",
+      "trackable": "Memories lists viewed scenes; completion count/percentage not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamewith.jp/fefw/578346",
+        "https://game8.co/games/Fire-Emblem-Fortunes-Weave/archives/629932"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Normal / Hard",
+      "detail": "Only two difficulties; no Maddening. Hard to Normal can be changed at the Shrine of Causality. Normal to Hard requires replaying the Prologue (Descend Again), which keeps each Lord's progress.",
+      "trackable": "No record of which difficulty was used to clear was found. Because difficulty can be switched mid-game, a 'clear on Hard' condition is not verifiable from the save.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://nintendoeverything.com/fire-emblem-fortunes-weave-difficulty-modes-detailed/",
+        "https://gamewith.jp/fefw/578346",
+        "https://negaimemo.hatenadiary.com/entry/2026/10/06/004955"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Casual / Classic (permadeath)",
+      "detail": "Classic: fallen units are lost; Casual: they return after battle. Sources report switching via Descend Again (Prologue replay).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://negaimemo.hatenadiary.com/entry/2026/10/06/004955",
+        "https://allthings.how/casual-vs-classic-in-fire-emblem-fortune-s-weave-explained/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "newgameplus",
+      "name": "No New Game+; Replay from Any Chapter",
+      "detail": "A chapter-start bookmark is kept per Lord. Replaying keeps Support Levels, temple Bless Levels, Notable Deeds and Boons of Salvation; other progress after that point (levels, items) reverts. Replaying from Chapter 1 also keeps map exploration and subquest completion. Finish one Part I path before starting another so progress carries. Replaying Part I Chapter 12 updates that Lord's Part II starting party. Unit versions from different routes can later be merged (Merge Causality).",
+      "trackable": "Save menu gains a new icon on the Clear Save.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.rpgsite.net/guide/21394-fire-emblem-fortunes-weave-new-game-guide-what-carries-over-how-replay-function-works",
+        "https://www.pockettactics.com/fire-emblem-fortunes-weave/new-game-plus"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Single save slot per user profile",
+      "detail": "Developer-explained design choice; autosave-based. Level-up stat gains reportedly cannot be rerolled on the spot.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.thegamer.com/fire-emblem-fortunes-weave-single-save-slot-explained/",
+        "https://www.player.one/fire-emblem-fortunes-weave-has-only-one-save-file-players-can-replay-chapters-164145"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Level-up growth rates and hit/crit RNG",
+      "detail": "Stat growth uses per-character percentage growth rates (fan datamine). Community claims that level-up results are fixed/preset against reloading are unverified.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://eoddb.com/fefw/characters",
+        "https://gamefaqs.gamespot.com/boards/559193-fire-emblem-fortunes-weave/81192383"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Run-local missables, recoverable by chapter replay",
+      "detail": "Developers reportedly state nothing is permanently missable. Within a run: paralogues and events tied to calendar date/time, recruitment closes at the Door of Destiny before Part III, and some hidden scenes chain (e.g. Dietrich chapter 10 scene requires Fabio's chapter 5 scene; Part III Fortuna scenes gate later ones). Classic deaths are undone by chapter replay.",
+      "trackable": "Triggered scenes appear under Memories > View Events.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.player.one/fire-emblem-fortunes-weave-has-only-one-save-file-players-can-replay-chapters-164145",
+        "https://fortunesweave.co.uk/wiki/hidden-events",
+        "https://readdork.com/gaming/fire-emblem-fortunes-weave-point-of-no-return-recruitment-cutoff-574c33d578/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "postgame",
+      "name": "Clear Save",
+      "detail": "After Part III credits the game loads just before the final boss and the whole game can be replayed. Replaying the Prologue on a Clear Save unlocks two extra scenes.",
+      "trackable": "Clear Save icon in save menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.rpgsite.net/guide/21394-fire-emblem-fortunes-weave-new-game-guide-what-carries-over-how-replay-function-works"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Part I path completion, per Hero (4)",
+      "where": "Notable Deeds menu: Pale Raven's Perch (Dagsion) or Shrine of Causality",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Completed at least one paralogue (1-step Deed only, not x/9)",
+      "where": "Notable Deeds menu",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Playtime milestones (Deeds at 10/20/30 h; a reviewer saw one at 80 h)",
+      "where": "Notable Deeds menu",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Notable Deeds total: fan lists show 53+ deeds; a save editor reports 418 milestone entries (probably tiers). True total unknown.",
+      "where": "Notable Deeds menu, with progress counters and claim states (per save editor)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Part II war completed, per Hero",
+      "where": "Sparkle on the save file",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Game cleared (Part III)",
+      "where": "Clear Save icon on save menu",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Connected playthrough progress across chapters",
+      "where": "Replay screen: diamond pips along the bottom",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Difficulty / Casual-Classic",
+      "where": "Stored in save data; on-screen display NOT confirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Notable Deeds list (milestones claimed)",
+      "where": "Pale Raven's Perch in Dagsion, or Shrine of Causality in the Obelisk Chamber",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Karma Shards balance",
+      "where": "Spent on Boons of Salvation at the Shrine of Causality",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Renown rank (Parts I-II) / Relief Points (Part III)",
+      "where": "Hub progression resource; exact screen not confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Support Level per character pair",
+      "where": "Character support information; exact screen not confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Viewed supports, cutscenes, music (no count confirmed)",
+      "where": "Memories, Shrine of Causality",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Chest count per dungeon",
+      "where": "Reportedly displayed for the dungeon",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Notable Deeds achieved/claimable (defeats, avoids, crits, links, clashes, ore, play time, path clears, etc.)",
+      "where": "Pale Raven's Perch or Shrine of Causality. Threshold entries only; live numeric progress NOT confirmed.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Karma shards balance",
+      "where": "Deeds/Boons menus",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Viewed events, movies, support conversations, music",
+      "where": "Shrine of Causality > Memories. No total/percentage confirmed.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Support level per pair / support list",
+      "where": "Character support list",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Renown rank",
+      "where": "In-game renown display (exact screen not confirmed)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Temple Bless Level per god",
+      "where": "Temple / blessing menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Unit level, class, skill ranks",
+      "where": "Unit screens",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Global completion percentage",
+      "where": "NOT FOUND - assume none",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-unit battle records (kills, deployments)",
+      "where": "NOT FOUND",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Single platform (Switch 2); no platform differences.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.2.0 (15/16 Dec 2026): Wave 2 support, 3,000 Karma Shard gift claimed from Notable Deeds, Anna recruitable during Salvation, Golden Secret replay bug fixed, Change Look moved to Inventory, building icons for subquests on the map.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Unofficial PC ports/emulator save editors exist; ignore them for design.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Switch 2 exclusive; no other platform version.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Current version 1.2.0. Guides written before 2026-12-15 omit Anna recruitment, Wave 2 units and the added Karma Shards.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Expansion Pass Wave 3 is still pending and will add side content and recruits, changing totals.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.0.0 is the cartridge/base build (dated 2026-09-10 by Perfectly Nintendo).",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.1 (2026-09-16): distributes extra Fire Emblem series weapons as the story progresses; bug fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.0 (2026-10-14): Expansion Pass support and a 'DLC' eShop link on the title screen.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.2.0 (2026-12-15; some outlets 12-16): Expansion Pass Wave 2 support; 3,000 karma shards claimable from Notable Deeds; Fire Emblem Shadows accessories; Change Look under Inventory; Anna recruitable in Part III Salvation (limited facilities); new Boon changing protagonists' looks; Dash Method setting; forecast/threat range/skill colour display changes; fixes (Credna's Mallet vs armor, water reflections, missing music in a paralogue, replaying the Golden Secret paralogue, missing 'Restart from before Battle' option). Latest version as of 2026-12-28.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Expansion Pass Wave 1 (2026-10-14, paid): four weapons from quests from Chapter 4 on - Prototype VII (Cai), Prototype I (Dietrich), Prototype XI (Theodora), Prototype V (Leda). Base-game trophies must not require them.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Expansion Pass Wave 2 (paid): gods Aurora, Smyrnos, Jurah as allies in the final act (no EXP, level, class change or facilities) and four outfits.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Expansion Pass Wave 3 (paid, 2027): Heroic Games story content for Bertrand, Talimun, Anatolia, Orchel, new allies and unit classes. Not yet released.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Switch 2 exclusive; optional Joy-Con 2 mouse controls, switchable at any time.",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No in-game ending gallery, cutscene library or completion percentage was found; absence is not proven.",
+      "scout": "a"
+    },
+    {
+      "gap": "Could not confirm whether the save slot or any menu displays difficulty or Casual/Classic, or whether a Hard clear is recorded (no Hard Deed in fan lists, which are partial).",
+      "scout": "a"
+    },
+    {
+      "gap": "No in-game x/9 paralogue counter, chapter checklist or bestiary/boss list confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Full Notable Deeds list not obtained (Fandom, Game8 and Serenes Forest refused the fetch). Whether there are Deeds for Part II, Part III, game clear or boss defeats is unconfirmed; fan lists show none.",
+      "scout": "a"
+    },
+    {
+      "gap": "Which story bosses or field/dungeon bosses are optional (beyond paralogue bosses) is not established. World-map skirmishes, dungeons and Trial Clashes are left to the side-content scout.",
+      "scout": "a"
+    },
+    {
+      "gap": "Part II ch.4 title conflict: 'The Storming of Dagsion' (RPG Site, wiki chapter list, Nintendo Life snippet) vs 'The Battle of Alcineus Span' (wiki main page). Also whether 'Flight from Dagsion' is a playable 7th chapter.",
+      "scout": "a"
+    },
+    {
+      "gap": "Part III Fourth Section title: '...Monarchs and the People' vs '...Monarchs and of People'.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact conditions and effects of the final S-Rank choice (e.g. support level 5 requirement) are not verified; whether any alternate or bad ending exists is not established.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether fighting Balor without the Heroes is possible after Part III entry (entry itself requires one cleared War route, so at least one Hero would seem to join) is contradictory and unverified.",
+      "scout": "a"
+    },
+    {
+      "gap": "Paralogue route availability and date windows conflict between guides (e.g. Leda's count 4 vs 5).",
+      "scout": "a"
+    },
+    {
+      "gap": "No official Nintendo source found that states difficulty options or chapter structure; those rest on press and wikis.",
+      "scout": "a"
+    },
+    {
+      "gap": "No in-game completion percentage was found. Could not confirm any X/Y counter for quests, paralogues, recruits, supports, chests, music or cutscenes.",
+      "scout": "b"
+    },
+    {
+      "gap": "Could not confirm the exact number of Notable Deeds in version 1.2.0, their verbatim in-game wording, or whether the list shows numeric progress (Game8 page returned 403).",
+      "scout": "b"
+    },
+    {
+      "gap": "No bestiary, item compendium, fish log or character/unit record collection was found; absence is not proven.",
+      "scout": "b"
+    },
+    {
+      "gap": "Total side quest count per path and overall is unverified (fan tracker says 130; the wiki page is partly stubbed, Part III especially).",
+      "scout": "b"
+    },
+    {
+      "gap": "Total number of support pairs and conversations not found (the Fire Emblem Wiki supports list does not exist yet).",
+      "scout": "b"
+    },
+    {
+      "gap": "Part II and Part III dungeon and chest totals not found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Recruit conditions per path conflict across guides (Halvin, Ninae, Yang Jie, Sha Lan); whether Seteth, Simon and others are available on all four paths not checked individually.",
+      "scout": "b"
+    },
+    {
+      "gap": "Guest characters (Castor, Long, Maria, Solel) are not counted among recruits.",
+      "scout": "b"
+    },
+    {
+      "gap": "No Wave 3 release date found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Full list of Eshmel paired endings and whether the game records seen endings not confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "Optional or missable scenes for Cai, Theodora and Leda paths not documented in the sources read.",
+      "scout": "b"
+    },
+    {
+      "gap": "Total number of Notable Deeds (sources: 53 incomplete vs 107; Lord-specific deeds and any added in 1.2.0 not enumerated).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Notable Deeds show numeric progress or an overall n/total.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether there is any records/statistics screen (kills, battles, rewinds, deaths) outside Notable Deeds. None found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Memories, support viewer, sound room, class certification, items or battalions show a completion count.",
+      "scout": "c"
+    },
+    {
+      "gap": "Character level cap (99 is a single forum recollection).",
+      "scout": "c"
+    },
+    {
+      "gap": "Total support pairs and conversations (a JP list appears to be numbered to 64; not verified), and whether the end-of-game Eshmel pairing is officially called S rank.",
+      "scout": "c"
+    },
+    {
+      "gap": "Divine Sand maximum and how to raise it.",
+      "scout": "c"
+    },
+    {
+      "gap": "Number of skill/ability equip slots and Combat Art slots; max weapon refine level.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the game records clear difficulty or Classic/Casual on the clear save.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Casual/Classic can be changed outside Descend Again (no official statement).",
+      "scout": "c"
+    },
+    {
+      "gap": "Official patch notes for 1.2.0 were only read through summaries; the 12-15 vs 12-16 date differs by region.",
+      "scout": "c"
+    },
+    {
+      "gap": "Serenes Forest, Game8 (most pages), Fandom, Siliconera and Nintendo Life pages were blocked (403/402), so several claims rest on fan wikis.",
+      "scout": "c"
+    }
+  ]
+}
