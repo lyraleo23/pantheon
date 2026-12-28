@@ -55,7 +55,7 @@ Requires [Claude Code](https://claude.com/claude-code) and Node.js 18+.
 /pantheon Hollow Knight, Nintendo Switch
 ```
 
-That runs the whole pipeline: entry gate → mode selection → parallel research → your approval of the findings → design → validation → independent audit → generated files → commit.
+That runs the whole pipeline: entry gate → mode selection → parallel research → your approval of the findings → design → validation → independent audit → generated files → commit → pull request with that game.
 
 You'll be asked to confirm the research findings once, before the list is designed. That checkpoint costs thirty seconds and stops a single wrong fact from propagating into every trophy. Pass `--auto` to skip it.
 
@@ -63,7 +63,7 @@ You'll be asked to confirm the research findings once, before the list is design
 /pantheon-next 3 alta --auto
 ```
 
-Takes the next games from the queue of Nintendo exclusives without a list, one at a time. Games left out are in `games/fila_pulados.md`.
+Takes the next games from the queue of Nintendo exclusives without a list, one at a time, and opens a single pull request with the whole batch. Games left out are in `games/fila_pulados.md`.
 
 Manual operations:
 
