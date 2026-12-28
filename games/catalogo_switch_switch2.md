@@ -2433,7 +2433,7 @@
 | El Shaddai: Ascension of the Metatron | true | false | false | alta | false | 55,00 |
 | Embodiment of Scarlet Devil | true | true | false | alta | false | 62,99 |
 | Embracelet | true | false | false | baixa | ? | - |
-| Emio – The Smiling Man: Famicom Detective Club | true | false | false | alta | true | 279,90 |
+| Emio – The Smiling Man: Famicom Detective Club | true | false | true | alta | true | 279,90 |
 | Empire of Sin | true | false | false | média | false | 139,99 |
 | Enchanted in the Moonlight: Kiryu, Chikage & Yukinojo | true | false | false | baixa | ? | 99,00 |
 | Enchanted in the Moonlight: Miyabi, Kyoga & Samon | true | false | false | baixa | ? | 99,00 |
