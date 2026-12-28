@@ -1,0 +1,1457 @@
+{
+  "game": "Donkey Kong Country: Tropical Freeze",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Hard Mode in a Funky Mode file: only Funky selectable vs DK, partners or Funky.",
+    "Hard Mode unlock: clearing 7-1 to 7-3 vs also all letters and levels.",
+    "200% formula: with or without puzzle pieces.",
+    "Dioramas and music: beating the world boss vs all puzzle pieces of the K level.",
+    "Banana Juice effect differs between sources.",
+    "Hard Mode images: gallery section and unlock timing.",
+    "Secret exits of world 2: one or two."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Totals",
+      "detail": "7 islands. 63 level nodes = 57 non-boss levels + 6 bosses. The 57 = 36 main numbered levels (4+6+6+6+6+8), 12 secret A/B levels, 6 K temple levels, 3 Secret Seclusion levels. Totals are my sum of the Super Mario Wiki list, not a stated official figure.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 1: Lost Mangroves",
+      "detail": "In order as listed: 1-1 Mangrove Cove; 1-2 Shipwreck Shore; 1-3 Canopy Chaos; 1-4 Trunk Twister; 1-A Zip-Line Shrine (secret); 1-B Busted Bayou (secret); 1-K Swinger Flinger (temple); Boss: Big Top Bop. 8 nodes.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.mariowiki.com/Mysterious_relic"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 2: Autumn Heights",
+      "detail": "2-1 Windmill Hills; 2-2 Mountain Mania; 2-3 Horn Top Hop; 2-4 Sawmill Thrill; 2-5 Alpine Incline; 2-6 Wing Ding; 2-A Crumble Cavern (secret); 2-B Rodent Ruckus (secret); 2-K Bopopolis (temple); Boss: Mountaintop Tussle. 10 nodes.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.mariowiki.com/Crumble_Cavern"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 3: Bright Savannah",
+      "detail": "3-1 Grassland Groove; 3-2 Baobab Bonanza; 3-3 Frantic Fields; 3-4 Scorch 'n' Torch; 3-5 Twilight Terror; 3-6 Cannon Canyon; 3-A Rickety Rafters (secret); 3-B Bramble Scramble (secret); 3-K Precarious Pendulums (temple); Boss: Triple Trouble. 10 nodes.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.mariowiki.com/Mysterious_relic"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 4: Sea Breeze Cove",
+      "detail": "4-1 Deep Keep; 4-2 High Tide Ride; 4-3 Amiss Abyss; 4-4 Irate Eight; 4-5 Sea Stack Attack; 4-6 Current Capers; 4-A Rockin' Relics (secret); 4-B Shoal Atoll (secret); 4-K Spinning Spines (temple); Boss: Fugu Face-Off. 10 nodes.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.mariowiki.com/Mysterious_relic"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 5: Juicy Jungle",
+      "detail": "5-1 Harvest Hazards; 5-2 Reckless Ride; 5-3 Fruity Factory; 5-4 Panicky Paddles; 5-5 Jelly Jamboree; 5-6 Frosty Fruits; 5-A Beehive Brawl (secret); 5-B Jammin' Jams (secret); 5-K Platform Problems (temple); Boss: Punch Bowl. 10 nodes.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 6: Donkey Kong Island",
+      "detail": "6-1 Homecoming Hijinxs; 6-2 Seashore War; 6-3 Aqueduct Assault; 6-4 Blurry Flurry; 6-5 Forest Folly; 6-6 Cliffside Slide; 6-7 Frozen Frenzy; 6-8 Meltdown Mayhem; 6-A Dynamite Dash (secret); 6-B Icicle Arsenal (secret); 6-K Slippy Spikes (temple); Boss: Volcano Dome. 12 nodes.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.mariowiki.com/Mysterious_relic"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "island",
+      "name": "World 7: Secret Seclusion",
+      "detail": "Secret sky island. 7-1 Levitation Station; 7-2 Rocket Rails; 7-3 Crazy Clouds. No boss, no checkpoints. Clearing 7-1 opens 7-2 and 7-3. 5 puzzle pieces each.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Secret_Seclusion"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Pompy",
+      "detail": "World 1 boss, level 'Big Top Bop'.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Skowl",
+      "detail": "World 2 boss, 'Mountaintop Tussle'.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Ba-Boom",
+      "detail": "World 3 boss, 'Triple Trouble'.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Fugu",
+      "detail": "World 4 boss, 'Fugu Face-Off'.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Bashmaster",
+      "detail": "World 5 boss, 'Punch Bowl'.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Lord Fredrik",
+      "detail": "SPOILER. Final boss, World 6, 'Volcano Dome'.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Lord_Fredrik",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "How secret exits work",
+      "detail": "Hidden alternate exit in a level opens a new path on the island map to an A or B level. 10 secret exits open 10 of the 12 secret levels. 2-B and 6-B open by clearing 2-A and 6-A (2-B confirmed on wiki; 6-B from one guide). Sources are mostly Wii U era; same levels on Switch.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm",
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "1-2 Shipwreck Shore -> 1-A Zip-Line Shrine",
+      "detail": "Underwater, after the second checkpoint. Guide says Dixie.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "1-3 Canopy Chaos -> 1-B Busted Bayou",
+      "detail": "Near the end of the level, top right. Guide says Cranky or Dixie.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm",
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/1-3-engranajes-salvajes.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "2-4 Sawmill Thrill -> 2-A Crumble Cavern",
+      "detail": "Near the end of the mine cart section.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Crumble_Cavern",
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "3-5 Twilight Terror -> 3-A Rickety Rafters",
+      "detail": "One of two secret exits in 3-5. Underwater after the rocket barrel section; guide says Dixie.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "3-5 Twilight Terror -> 3-B Bramble Scramble",
+      "detail": "Second exit in 3-5. Guide says Dixie or Cranky.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "4-1 Deep Keep -> 4-A Rockin' Relics",
+      "detail": "Guide says Dixie.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "4-A Rockin' Relics -> 4-B Shoal Atoll",
+      "detail": "Guide says Cranky. One aggregator table mislabels the destination as Fugu Face-Off, which is the boss; 4-B per the wiki level list is Shoal Atoll.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "5-3 Fruity Factory -> 5-A Beehive Brawl",
+      "detail": "Just after the second checkpoint, high up.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "5-4 Panicky Paddles -> 5-B Jammin' Jams",
+      "detail": "Near the end, in a juice pool; guide says Dixie.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-exit",
+      "name": "6-7 Frozen Frenzy -> 6-A Dynamite Dash",
+      "detail": "Shortly after the second checkpoint; guide says Dixie or Cranky.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://retrolearnskorean.blogspot.com/2018/05/donkey-kong-country-tropical-freeze_7.html",
+        "https://www.videogamesblogger.com/2014/02/21/donkey-kong-country-tropical-freeze-secret-exits.htm"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "temple",
+      "name": "K (temple) levels and mysterious relics",
+      "detail": "Collecting all KONG letters in a world opens its K level (1-K to 6-K). Each K level rewards one mysterious relic piece: 6 total from temples.",
+      "trackable": "Where the game displays relics was not confirmed.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Mysterious_relic",
+        "https://www.mariowiki.com/KONG_Letters"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secret-world",
+      "name": "Secret Seclusion unlock",
+      "detail": "SPOILER. Requires 7 relic pieces: 6 from the K levels plus a 7th obtained by defeating Lord Fredrik and finishing the game.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Secret_Seclusion",
+        "https://www.mariowiki.com/Mysterious_relic"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending",
+      "detail": "SPOILER. Fredrik is knocked out of the volcano and crashes into the Snowmad fleet; DK blows Fredrik's horn and thaws the island. No alternate or multiple endings found in any source.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Lord_Fredrik",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Epilogue after credits",
+      "detail": "SPOILER. After the credits the Kongs open a wrapped present containing the final relic piece.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "WebSearch summary citing https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Hard Mode",
+      "detail": "Unlocked after clearing the three Secret Seclusion levels. Replays levels with one heart, no checkpoints, DK Barrel partners disabled (barrels still throwable). One source adds that all KONG letters and all levels are required. Clearing every level in Hard Mode is required for 200%.",
+      "trackable": "Per-level Hard Mode clear icon on the map.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Secret_Seclusion",
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/menu-mapa.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Diddy Kong",
+      "detail": "Barrel jetpack hover; peanut popgun. Kong POW turns on-screen enemies into Red Balloons.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Kong_POW",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Dixie Kong",
+      "detail": "Ponytail helicopter spin for extra height; swimming boost. Kong POW gives Gold Hearts.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Kong_POW",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Cranky Kong",
+      "detail": "Cane pogo bounce, safe on spikes. Kong POW gives Banana Coins.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Kong_POW",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ability",
+      "name": "Kong POW",
+      "detail": "Meter fills with bananas, ready at 100. Needs a partner; activated with L or R. Not usable on a vehicle, in a Barrel Cannon, or while holding an object.",
+      "trackable": "Meter at top left. No record of lifetime uses found.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Kong_POW"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ride",
+      "name": "Rambi",
+      "detail": "Found in Mountain Mania (2-2), Frantic Fields (3-3), Meltdown Mayhem (6-8).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Rambi"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ride",
+      "name": "Mine Cart",
+      "detail": "Trunk Twister (1-4), Sawmill Thrill (2-4), High Tide Ride (4-2), Rocket Rails (7-2).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Mine_Cart"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ride",
+      "name": "Rocket Barrel",
+      "detail": "Rodent Ruckus (2-B), Twilight Terror (3-5), Reckless Ride (5-2), Blurry Flurry (6-4), Rocket Rails (7-2).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://www.mariowiki.com/Rocket_Barrel"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Original Mode vs Funky Mode (choice locked per file)",
+      "detail": "Switch only. Mode is chosen when starting a new file and cannot be changed afterwards. In Funky Mode, Options lets you switch between Funky Kong and DK; that option does not work in Original Mode. Funky has more health (5 hit points per Wikipedia summary), double jump/hover, spike immunity, unlimited air, and takes no partner. Anything tied to one mode is only reachable on a file of that mode.",
+      "confidence": "high",
+      "missable": true,
+      "sources": [
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/menu-mapa.html",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "No missable campaign content found",
+      "detail": "Levels are replayable from the map; no source mentions anything that becomes permanently unavailable, apart from the per-file mode choice. Absence of evidence, not a confirmed statement.",
+      "confidence": "low",
+      "missable": false,
+      "sources": [
+        "no source states otherwise"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "levels",
+      "name": "Level total",
+      "detail": "63 levels including bosses and temple levels, excluding shops. 57 non-boss levels and 6 boss levels. Secret Seclusion (7th world) has 3 levels: 7-1 Levitation Station, 7-2 Rocket Rails, 7-3 Crazy Clouds.",
+      "trackable": "Listed per world in the world map Progress tab.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "kong_letters",
+      "name": "KONG letters",
+      "detail": "Four (K, O, N, G) in every non-boss level that is not a K temple level. By derivation that is 51 levels (57 non-boss minus 6 K levels), 204 letters. Secret Seclusion levels are counted among the 51 by the same rule; not checked level by level. Collecting all letters in every level of a world (A and B levels included) unlocks that world's K level.",
+      "trackable": "Per-level icon in the map Progress tab, only once all four are collected (red star; blue for Hard Mode). No game-wide letter counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW",
+        "GN-faq",
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "kong_letters",
+      "name": "KONG letter retention rule",
+      "detail": "All four must be banked in the same run and the level cleared; a checkpoint preserves those already picked up; quitting does not count.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GF-letters"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces",
+      "name": "Puzzle pieces, overall total",
+      "detail": "343 across 57 non-boss levels (5, 7 or 9 each; bosses have none). Sum computed from the per-level counts; world sums: W1 49, W2 53, W3 55, W4 57, W5 55, W6 59, W7 15. Two independent sources (MW, Gameranx) agree on per-level counts. Edition is the same level set on Wii U and Switch.",
+      "trackable": "No game-wide counter confirmed. Per-level completion icon in Progress tab; per-level found count on pause and Level Clear screens (see trackableStats).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "GX-w1",
+        "GX-w2",
+        "GX-w3",
+        "GX-w4",
+        "GX-w5",
+        "GX-w6",
+        "GX-w7"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 1 Lost Mangroves (49)",
+      "detail": "1-1 Mangrove Cove 9; 1-2 Shipwreck Shore 9; 1-3 Canopy Chaos 7; 1-4 Trunk Twister 5; 1-A Zip-Line Shrine 5; 1-B Busted Bayou 9; 1-K Swinger Flinger 5; boss level Big Top Bop 0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w1"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 2 Autumn Heights (53)",
+      "detail": "2-1 Windmill Hills 9; 2-2 Mountain Mania 7; 2-3 Horn Top Hop 5; 2-4 Sawmill Thrill 5; 2-5 Alpine Incline 5; 2-6 Wing Ding 5; 2-A Crumble Cavern 7; 2-B Rodent Ruckus 5; 2-K Bopopolis 5; boss level Mountaintop Tussle 0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w2"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 3 Bright Savannah (55)",
+      "detail": "3-1 Grassland Groove 9; 3-2 Baobab Bonanza 7; 3-3 Frantic Fields 5; 3-4 Scorch 'n' Torch 7; 3-5 Twilight Terror 5; 3-6 Cannon Canyon 5; 3-A Rickety Rafters 5; 3-B Bramble Scramble 7; 3-K Precarious Pendulums 5; boss level Triple Trouble 0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w3"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 4 Sea Breeze Cove (57)",
+      "detail": "4-1 Deep Keep 7; 4-2 High Tide Ride 5; 4-3 Amiss Abyss 9; 4-4 Irate Eight 5; 4-5 Sea Stack Attack 7; 4-6 Current Capers 5; 4-A Rockin' Relics 9; 4-B Shoal Atoll 5; 4-K Spinning Spines 5; boss level Fugu Face-Off 0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w4"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 5 Juicy Jungle (55)",
+      "detail": "5-1 Harvest Hazards 7; 5-2 Reckless Ride 5; 5-3 Fruity Factory 5; 5-4 Panicky Paddles 9; 5-5 Jelly Jamboree 7; 5-6 Frosty Fruits 5; 5-A Beehive Brawl 7; 5-B Jammin' Jams 5; 5-K Platform Problems 5; boss level Punch Bowl 0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w5"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 6 Donkey Kong Island (59)",
+      "detail": "6-1 Homecoming Hijinxs (also spelled Hijinx) 5; 6-2 Seashore War 5; 6-3 Aqueduct Assault 5; 6-4 Blurry Flurry 7; 6-5 Forest Folly 5; 6-6 Cliffside Slide 5; 6-7 Frozen Frenzy 5; 6-8 Meltdown Mayhem 5; 6-A Dynamite Dash 5; 6-B Icicle Arsenal 7; 6-K Slippy Spikes 5; boss level Volcano Dome 0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w6"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces_per_level",
+      "name": "World 7 Secret Seclusion (15) [SPOILER]",
+      "detail": "7-1 Levitation Station 5; 7-2 Rocket Rails 5; 7-3 Crazy Clouds 5.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "MW",
+        "GX-w7"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "puzzle_pieces",
+      "name": "Puzzle piece retention",
+      "detail": "Pieces persist across runs only if the level is cleared after collecting them.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GF-letters"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus_rooms",
+      "name": "Bonus rooms",
+      "detail": "Reached by hidden bonus barrels / passages; typically collect all bananas before the timer for a puzzle piece. No game-wide or per-level official count found. Example only: 2-A Crumble Cavern has 2 (community wiki).",
+      "trackable": "No bonus-room counter found. Treat as not trackable.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "MW",
+        "https://donkeykong.fandom.com/wiki/Crumble_Cavern"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret_exits",
+      "name": "Secret exits (10)",
+      "detail": "1-2 Shipwreck Shore -> 1-A; 1-3 Canopy Chaos -> 1-B; 2-4 Sawmill Thrill -> 2-A; 3-5 Twilight Terror -> 3-A; 3-5 Twilight Terror (second exit) -> 3-B; 4-1 Deep Keep -> 4-A; 4-A Rockin' Relics -> 4-B; 5-3 Fruity Factory -> 5-A; 5-4 Panicky Paddles -> 5-B; 6-7 Frozen Frenzy -> 6-A. 2-B unlocks by completing 2-A and 6-B by completing 6-A, making 12 A/B levels. See gaps for the 2-A conflict.",
+      "trackable": "No secret-exit counter or map marker confirmed. Progress is visible only as A/B levels appearing on the map / in the Progress list (unreached levels show question marks).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "VC",
+        "GX-w1",
+        "GX-w3",
+        "GX-w4",
+        "GX-w5",
+        "GX-w6",
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "temple_levels",
+      "name": "K temple levels (6) and mysterious relics [SPOILER]",
+      "detail": "1-K Swinger Flinger, 2-K Bopopolis, 3-K Precarious Pendulums, 4-K Spinning Spines, 5-K Platform Problems, 6-K Slippy Spikes. Secret Seclusion opens with 7 relics: one after the world 6 final boss, one from each K level.",
+      "trackable": "Levels listed in Progress tab; no relic counter screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW",
+        "GN-faq"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "shop",
+      "name": "Funky's Fly 'n' Buy items (Banana Coins)",
+      "detail": "Red Balloon 3; Green Balloon 7 (Switch: 'Bundle' in Funky Mode, 3 activations); Blue Balloon 5 (Bundle in Funky Mode; Funky Kong cannot use it); Heart Boost 15; Squawks 10 (points to puzzle pieces); Banana Juice 15; Crash Guard 10 (3 uses in Funky Mode); Diddy, Dixie or Cranky Kong Barrel 15; Capsule Toy Machine 5 per pull. One shop per world except Secret Seclusion, same stock and prices. No item is required for 100%. Funky gets an unspecified discount in Funky Mode, where Tawks runs the shop.",
+      "trackable": "No purchase history or shop statistic found. Items are equipped from the Inventory option at level entry (up to 3 in Original, 5 in Funky Mode).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW-shop",
+        "GN-access"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "figurines",
+      "name": "Figurine count and sets",
+      "detail": "42 on Switch, 41 on Wii U (extra one is Tawks, obtainable only in Funky Mode, so an Original Mode save should cap at 41 - inference). Five sets: Kong Family (10), Bosses (6), Snowmads 1 (10), Snowmads 2 (10), Snowmads 3 (6). Random pulls, duplicates possible; machine stops selling when every currently unlocked figurine is owned, new ones unlock after boss defeats.",
+      "trackable": "Figurines gallery under EXTRAS, grouped by set, each on a stand. Whether it shows an 'x/42' number or empty slots is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW-toys",
+        "MW-extras"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "figurines",
+      "name": "Figurine names and unlock condition [SPOILER]",
+      "detail": "Kong Family: Donkey Kong, Diddy Kong, Dixie Kong, Cranky Kong, Funky Kong, Rambi the Rhinoceros, Professor Chops (after Secret Seclusion is cleared), Mine Cart, Rocket Barrel, Tawks. Bosses: Pompy, Skowl, Ba-Boom, Fugu, Bashmaster, Lord Fredrik. Snowmads 1: Tucks, Speedy Tucks, Papa Painguin, Boom Bird, Tuff Tucks, Painguin Tucks, Pointy Tucks, Archy, Trench Tucks, Soary. Snowmads 2: Fluff, Tuff Fluff, Lemmington, Tuffton, Harey, Harold, Hootz, Blue Hootz, Hot Hootz, Puffton. Snowmads 3: Waldough, Walnut, Walbrick, Chum Chucker Charlie, Fish Poker Pops, Big Sphen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW-toys"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "Image Gallery (64 images)",
+      "detail": "Mostly one image per level for collecting all that level's puzzle pieces (57 levels), plus 7 that require Hard Mode completion. Section counts reported: Lost Mangroves 6, Autumn Heights 8, Bright Savannah 8, Sea Breeze Cove 8, Juicy Jungle 8, Donkey Kong Island 10, Hidden Kong Temple 6, Secret Seclusion 10. 57+7=64 is consistent. Which section holds the 7 Hard Mode images conflicts between sources (see gaps).",
+      "trackable": "Image Gallery in the Gallery / EXTRAS menu. Locked-slot or counter display unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW-extras",
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "Music Gallery (24 tracks)",
+      "detail": "Six sets of 4, one per main world, none for Secret Seclusion. MW-extras says each set unlocks by defeating that world's boss; GN-map/GN-faq attribute gallery unlocks generically to puzzle pieces.",
+      "trackable": "Music section of the gallery.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW-extras",
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "Dioramas (6) [conflicting unlock condition]",
+      "detail": "One per main world. MW-extras: defeat the world boss. GameFAQs and community wiki: defeat the boss AND collect all puzzle pieces in that world's K temple level. VGB (Wii U): collect all pieces in the K temple.",
+      "trackable": "Dioramas section of the gallery.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "MW-extras",
+        "GF-diorama",
+        "VGB"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "Credits entry",
+      "detail": "Gallery sections in the map menu: Miniatures, Illustrations, Music, Dioramas, Credits (appears after the world 6 final boss). Spanish labels translated; in-game English labels not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "time_attack",
+      "name": "Time Attack and medals",
+      "detail": "Unlocks per level after clearing it. Medals Bronze, Silver, Gold by three time limits, plus Shiny Gold for a faster hidden threshold inside gold that the game never displays. A no-damage run adds a heart to whatever medal is earned. Partner can be chosen (none in Funky Mode). Boss levels appear to have Time Attack (player video of Big Top Bop shiny gold). Medals do not count toward the save percentage. Sample thresholds, 1-1 Mangrove Cove: gold 1:50.00, silver 2:10.00, bronze 2:30.00.",
+      "trackable": "Best medal and time shown per level in the map Progress tab; result screen shows time, medal, best time and medal targets. No medal tally across the game found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW",
+        "GN-ta",
+        "GN-map",
+        "https://www.mariowiki.com/Mangrove_Cove",
+        "https://www.youtube.com/watch?v=2yi_8pGvhqg"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "leaderboards",
+      "name": "Time Attack online leaderboards",
+      "detail": "Choose online or offline. Online leaderboard per level with three views (Best, Friends, Similar times), showing medal, partner and time; replays watchable; after a run you can submit the time or watch your replay.",
+      "trackable": "Leaderboard screen; own entry highlighted in yellow.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GN-ta",
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Country:_Tropical_Freeze"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hard_mode",
+      "name": "Hard Mode [SPOILER]",
+      "detail": "Unlocks after clearing every level including Secret Seclusion. Chosen per level at level entry. One heart, no partners (Kong barrels empty), no shop items, no checkpoints. Original Mode: pick Donkey, Diddy, Dixie or Cranky solo. Funky Mode: Funky Kong only. KONG letters turn blue and are not needed for 200%.",
+      "trackable": "Per-level Hard Mode marker in Progress tab; level node turns green on the world map (red = not cleared, blue = cleared normally); blue star for Hard Mode KONG letters.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "GN-hard",
+        "GN-faq",
+        "GN-map"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion",
+      "name": "Completion percentage (100% / 200%)",
+      "detail": "100% for clearing every level in all seven worlds; up to 200% by clearing every level again in Hard Mode. Puzzle pieces and Time Attack medals do not count. MW ties Hard Mode unlock to KONG letters as well (needed anyway for the K levels and World 7).",
+      "trackable": "The game shows a percentage; the exact screen (presumably file select) is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GN-faq",
+        "MW"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "movement",
+      "name": "Roll Attack",
+      "detail": "Attack while moving; jumping out of a roll extends the jump. Some enemies are immune.",
+      "trackable": "Not counted.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "movement",
+      "name": "Ground Pound",
+      "detail": "Attack while standing; destroys obstacles, reveals hidden objects, stuns some enemies. Underwater the equivalents are Spin and Corkscrew.",
+      "trackable": "Not counted.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "movement",
+      "name": "Lift / Grab / Pluck",
+      "detail": "Hold to lift barrels or pull objects from the ground, release to throw.",
+      "trackable": "Not counted.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "movement",
+      "name": "Partner moves",
+      "detail": "Diddy Kong: Barrel Jet (hover), Jet Blast underwater. Dixie Kong: Helicopter Spin, Ponytail Propeller underwater. Cranky Kong: Cane Bounce (crosses spikes and thorns), Cane Swipe underwater. Shared: Kong Roll, Kong Corkscrew. Partners also have ranged attacks (usable solo only in multiplayer, or in Hard Mode when controlling a partner).",
+      "trackable": "Not counted.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Kong POW",
+      "detail": "Meter filled by bananas; needs a partner. Turns on-screen enemies into items: Diddy = Red Balloons, Dixie = Gold Hearts, Cranky = Banana Coins. In co-op both players press together. Funky Kong cannot take a partner outside co-op, so no solo Kong POW as Funky.",
+      "trackable": "Meter in HUD only. No usage counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME",
+        "MW_FUNKY"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "system",
+      "name": "Hearts and health",
+      "detail": "Original Mode: 2 hearts per Kong; solo damage hits the partner first. Hearts pickups restore 1. Heart Boost adds 1 for one level (one per character). Funky Mode: DK, Diddy, Dixie, Cranky and vehicles have 3; Funky Kong has 5.",
+      "trackable": "HUD.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_FUNKY",
+        "WIKIPEDIA"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "system",
+      "name": "Lives, Red Balloons, game over",
+      "detail": "100 bananas = 1 Red Balloon. Game over: Continue gives 4 Red Balloons; Quit returns to title. Confirmed in Wii U manual.",
+      "trackable": "Balloon count on world/island map.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "GN_ITEMS"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "item",
+      "name": "Funky's Fly 'n' Buy items",
+      "detail": "Red Balloon, Green Balloon (pit rescue), Blue Balloon (air refill), Heart Boost, Banana Juice (temporary invincibility), Crash Guard (mine cart / Rocket Barrel), Squawks (puzzle piece alert), Portable DD/DX/CK Barrels, Capsule Toy. Original Mode inventory: up to 3 items per level.",
+      "trackable": "Inventory on level menu. No purchase counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "NINTENDO_GAMEPLAY"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Funky Mode: character and abilities",
+      "detail": "Switch exclusive. Funky Kong: 5 hearts, double jump, slower descent, repeatable roll, spike immunity (cannot walk on spikes), unlimited breath, underwater corkscrew, no partner in solo play. The player may also choose Donkey Kong inside Funky Mode (map or pause menu, between levels, not mid-level).",
+      "trackable": "Not counted.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MW_SWITCH",
+        "MW_FUNKY",
+        "GN_MAP",
+        "WIKIPEDIA"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Funky Mode: item changes",
+      "detail": "Green/Blue Balloons become three-use bundles, Crash Guard three uses, Banana Juice five hits with no timer (see gaps: conflict), items usable mid-level, up to 5 items per level (single source). Shop is run by Tawks when playing as Funky Kong.",
+      "trackable": "Pause-menu Inventory in Funky Mode.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW_SWITCH",
+        "MW_FUNKY",
+        "GN_MODES",
+        "NINTENDO_GAMEPLAY"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Funky Mode: KONG letters persist",
+      "detail": "Letters need not all be gathered in one life/attempt; collected ones stay and show translucent on revisits. In Original Mode all four must be collected in one attempt.",
+      "trackable": "KONG icon on level summary.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW_SWITCH",
+        "MW_FUNKY",
+        "GN_MODES",
+        "MANUAL_WIIU"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Funky Mode: level skip",
+      "detail": "After losing 8 lives in one level a prompt opens the path to the next level. Leaving then does not save that level's puzzle pieces or letters; a red exclamation mark stays on the level until you finish it (hit the Slot Machine Barrel). Time Attack is unavailable for that level while marked.",
+      "trackable": "Red exclamation mark on the map.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GN_MODES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Mode is locked per file; progress is not shared",
+      "detail": "Original or Funky is chosen when a new file is created and cannot be changed. A Funky Mode file and an Original Mode file are independent.",
+      "trackable": "Per file.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendolife.com/reviews/nintendo-switch/donkey_kong_country_tropical_freeze",
+        "https://twinfinite.net/guides/donkey-kong-tropical-freeze-switch-how-to-play-as-funky-kong-what-abilities-he-has/",
+        "https://impulsegamer.com/donkey-kong-country-tropical-freeze-nintendo-switch-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Three save files with copy and erase",
+      "detail": "Game Select shows three slots. Autosave after important events such as clearing a level. Confirmed from Wii U manual text and screenshot only.",
+      "trackable": "Game Select screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MANUAL_WIIU"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Hard Mode: unlock",
+      "detail": "SPOILER. Clear every level including the secret seventh island Secret Seclusion (which needs the relics from the K temple levels, which need all KONG letters per world). Selected from each level's entry menu.",
+      "trackable": "Unlock message; option on level menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GN_HARD",
+        "MW_COMPLETION",
+        "VANDAL_200",
+        "MW_GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Hard Mode: rules",
+      "detail": "1 heart, no checkpoints, no items, no partner (Kong Barrels are empty throwables), one character chosen per level. Original Mode choice: Donkey, Diddy, Dixie or Cranky. KONG letters appear blue.",
+      "trackable": "Level pad turns green on the map when cleared; blue KONG icon if all letters taken in Hard Mode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GN_HARD",
+        "GN_MAP",
+        "MW_GAME"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Hard Mode inside Funky Mode: playable characters",
+      "detail": "CONFLICT. GuiasNintendo says only Funky Kong is selectable in a Funky Mode file; a GameFAQs user report (read via search summary) says DK, Diddy, Dixie or Funky can be chosen. Both agree on one heart and no checkpoints.",
+      "trackable": "Same green pads expected.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GN_HARD",
+        "https://gamefaqs.gamespot.com/boards/230458-donkey-kong-country-tropical-freeze/76578560"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "200% maximum per file",
+      "detail": "SPOILER. 100%: all levels and bosses, all KONG letters (non-boss, non-temple levels), temple levels, secret exits/paths, Secret Seclusion. Second 100%: every level in Hard Mode. Puzzle Pieces, figurines, Time Attack medals and blue Hard Mode KONG letters do NOT count.",
+      "trackable": "Percentage on Game Select (Wii U manual screenshot). Hard Mode completion shows the message \"You've achieved 200%! Hard mode? That wasn't so hard!\".",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MW_COMPLETION",
+        "MW_GAME",
+        "VANDAL_200"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "record",
+      "name": "Time Attack and medals",
+      "detail": "Unlocks per level after clearing it; single-player only; goal is the regular Slot Machine Barrel; choose the Kong Barrel type beforehand; no checkpoints; damage restarts per MW. Medals: bronze, silver, gold, plus a shiny gold for a hidden faster time. A heart marks a no-damage run. Does not unlock content or count to 200%.",
+      "trackable": "Medal and best time on island map level summary and on the Summary/Progress screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME",
+        "GN_MAP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "record",
+      "name": "Online Time Attack leaderboards",
+      "detail": "Global Top, Global Player, Friends Top (names from Wii U manual); replays; medal, partner, replay and no-damage icons. Upload only on beating your best time. Switch needs internet and linked Nintendo Account.",
+      "trackable": "LEADERBOARDS in each level's Time Attack menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "NINTENDO_GAMEPLAY",
+        "WIKIPEDIA"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collection",
+      "name": "Capsule Toy figurines: 42 on Switch",
+      "detail": "41 on Wii U; Tawks is the Switch and Funky Mode only addition (so an Original Mode file may max at 41). 5 Banana Coins per pull, random with duplicates; pool grows after each boss and after Secret Seclusion (Professor Chops).",
+      "trackable": "Figurines gallery in Extras. No numeric counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW_CAPSULE"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collection",
+      "name": "Image gallery: 64 artworks",
+      "detail": "By Puzzle Pieces (all pieces in a level); 7 of them (Funky's Fly 'n' Buy, Bubblegum Popgun, Secret Seclusion 6-10) are the reward for 200%. Per-world counts: 6, 8, 8, 8, 8, 10, Hidden Kong Temple 6, Secret Seclusion 10.",
+      "trackable": "Extras gallery.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW_EXTRAS",
+        "GN_MAP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collection",
+      "name": "Dioramas: 6; music: 24 tracks",
+      "detail": "One diorama and four tracks for each of the six main worlds. MW says unlocked by beating the world boss; GuiasNintendo says by Puzzle Pieces (conflict).",
+      "trackable": "Extras gallery.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW_EXTRAS",
+        "GN_MAP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "coop",
+      "name": "Local two-player co-op",
+      "detail": "P1 Donkey Kong, P2 Diddy, Dixie or Cranky. Separate health; downed player returns for 1 Red Balloon; P2 can ride on DK. No online co-op. Time Attack is solo only.",
+      "trackable": "No co-op statistic found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MANUAL_WIIU",
+        "MW_GAME",
+        "NINTENDO_STORE"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "Levels are replayable from the map and figurines stay obtainable. No source states this explicitly. The file's mode choice is the only irreversible decision.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "inference from MANUAL_WIIU and MW_CAPSULE"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Difficulty and grind",
+      "detail": "High difficulty is widely noted. Main hurdles: K temple levels, Hard Mode on every level (one hit, no checkpoints), shiny gold medals. Main grind: random figurines with duplicates (Banana Coins).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIKIPEDIA",
+        "MW_CAPSULE",
+        "VANDAL_200"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo only, no native achievements",
+      "detail": "Released on Wii U (February 2014) and Switch (May 3-4, 2018). No non-Nintendo release found; Nintendo consoles have no system achievement list and no in-game achievement menu appears in any source.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIKIPEDIA",
+        "MANUAL_WIIU"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Level cleared / open / locked state",
+      "where": "Island map node icons (official manual, Wii U edition)",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/eu/media/downloads/games_8/emanuals/wii_u_6/donkey_kong_country__tropical_freeze/ElectronicManual_WiiU_DonkeyKongCountryTropicalFreeze_EN.pdf (read via search excerpt only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "All KONG letters collected, per level",
+      "where": "Map level icon; all four must be taken in one run. Icon/star turns from red to blue when also collected in Hard Mode (blue letters not needed for 200%)",
+      "confidence": "high",
+      "sources": [
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/menu-mapa.html",
+        "https://www.mariowiki.com/KONG_Letters"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "All puzzle pieces collected, per level",
+      "where": "Map level icon",
+      "confidence": "high",
+      "sources": [
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/menu-mapa.html",
+        "manual"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Time Attack medal and time, per level",
+      "where": "Map level info (side content owns details)",
+      "confidence": "high",
+      "sources": [
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/menu-mapa.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Hard Mode clear, per level",
+      "where": "Map level icon",
+      "confidence": "medium",
+      "sources": [
+        "https://www.guiasnintendo.com/2c-switch/donkey-kong-country-tropical-freeze/guia-donkey-kong-country-tropical-freeze/menu-mapa.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Completion percentage up to 200%",
+      "where": "Reported as shown on the save file; exact screen not confirmed. A 200% message ('You've achieved 200%! Hard mode? That wasn't so hard!') appears and new Extras images unlock",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Country:_Tropical_Freeze",
+        "https://www.vintageisthenewold.com/faq/how-do-you-get-200-in-donkey-kong-tropical-freeze"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Island-complete indicator (flag, seal, percentage per island)",
+      "where": "Not confirmed to exist",
+      "confidence": "low",
+      "sources": [],
+      "scout": "a"
+    },
+    {
+      "stat": "Per-level markers: all KONG letters (star, blue if Hard Mode), all puzzle pieces, Time Attack medal with time, Hard Mode clear",
+      "where": "World map, press + , Progress tab (lists levels of the current world; unreached show question marks)",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Level node colour: red not cleared, blue cleared, green Hard Mode cleared",
+      "where": "World map",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Number of collectibles found in the current level",
+      "where": "Pause screen (left side) and Level Clear results screen. Source is Wii U; the Switch pause-menu guide does not mention it",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Completion percentage up to 200%",
+      "where": "Exact screen not confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Unlocked figurines, images, music, dioramas",
+      "where": "World map menu, Gallery (EXTRAS); no numeric counter confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "World leaderboard rank and time per level",
+      "where": "Time Attack leaderboard screen (online)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Completion percentage (max 200%)",
+      "where": "Game Select / file screen. Seen in Wii U manual screenshot; not directly verified on Switch.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Red Balloons and current world-level per file",
+      "where": "Game Select screen (read from a small Wii U manual screenshot)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Red Balloons and Banana Coins held",
+      "where": "World and island map HUD (current amounts, not lifetime totals)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Level state: locked / open / cleared / Hard Mode cleared",
+      "where": "Island map pads: black / red / blue / green",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "All KONG letters per level (blue if done in Hard Mode)",
+      "where": "Island map level summary icon and map menu Progress (Summary) screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "All Puzzle Pieces per level",
+      "where": "Island map level summary icon and Progress screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Time Attack medal, best time, no-damage heart",
+      "where": "Island map level summary and Progress screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Unlocked images, music, dioramas, figurines",
+      "where": "Extras / Gallery in the map menu (viewable items; numeric counter not confirmed)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Skipped level marker (Funky Mode)",
+      "where": "Red exclamation mark on the map",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Online rank per level",
+      "where": "Time Attack leaderboards (online only)",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch (May 2018) adds Funky Kong and Funky Mode; Wii U (2014) has neither. Level list is the same.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Secret exit locations, map manual legend and most level guides are partly or wholly from Wii U sources. The Spanish map-icon page is Switch specific.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch adds Funky Mode (Funky Kong playable). Mode is chosen when creating a save and cannot be changed.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Switch adds the Tawks figurine (Funky Mode only): 42 vs 41 on Wii U. Funky Kong figurine art also differs.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Funky Mode: shop run by Tawks with a discount, Green/Blue Balloons become 3-use Bundles, Crash Guard 3 uses, 5 inventory slots instead of 3, Hard Mode restricted to Funky Kong, no partner in Time Attack.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Level layouts and collectible counts are treated as identical on Wii U and Switch. Leaderboard uploads on Wii U used Nintendo Network; several Time Attack/medal details come from Wii U sources.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Funky Mode, Funky Kong, Tawks and the Tawks figurine are Switch only.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Switch bosses have fixed attack patterns in all modes (single wiki source).",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Only documented Switch patch is Ver. 1.0.2 (August 2018): fixes the route to stage 3-4 not opening after 3-3.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Switch 2: Nintendo's US store page says compatibility is supported with behaviour consistent with Switch; no Switch 2 Edition or Switch 2 update listed or announced in anything found (checked 2026-12-28).",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Controls differ: Wii U offers GamePad, Pro Controller, Wii Remote and Nunchuk; the official button tables cited here are Wii U. Switch layout not verified.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Wii U leaderboards used Nintendo Network, which Nintendo shut down in April 2024 (my recollection); irrelevant to Switch.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Switch store lists Save Data Cloud support.",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Whether the file select screen shows the completion percentage, and whether it also shows the mode, was not confirmed.",
+    "[a] No island-level completion indicator on the world map was confirmed. No per-island totals screen confirmed.",
+    "[a] Where the game displays relic pieces collected, and whether there is a relic counter, not confirmed.",
+    "[a] Whether Hard Mode is available on a Funky Mode file, whether Funky can be used in it, and whether 200% is reachable as Funky: not confirmed.",
+    "[a] Whether map icons or percentage differ between Funky and Original files, or between clearing with Funky vs DK: not confirmed.",
+    "[a] Whether Secret Seclusion levels have KONG letters: one Gameranx guide says four in every stage; Super Mario Wiki says letters are in all non-boss levels in general, but the Secret Seclusion pages do not spell it out, and the wiki 200% wording excludes temple and boss levels only.",
+    "[a] Exact 200% formula (whether puzzle pieces and time attack count) not confirmed officially. One wiki summary lists levels, temple levels, KONG letters and Hard Mode clears and does not mention puzzle pieces; other guides include pieces.",
+    "[a] Exact Hard Mode unlock condition: clearing 7-1 to 7-3 (most sources) vs one source also demanding all letters and all levels.",
+    "[a] Whether bosses have Hard Mode variants or must be cleared in Hard Mode was not confirmed.",
+    "[a] Required Kong for secret exits comes from a single guide; some exits may be reachable with other Kongs or Funky.",
+    "[a] Ride-level lists come from single wiki pages that were only partly read; Rambi list may be incomplete.",
+    "[a] World list and level order rest mainly on one wiki (Super Mario Wiki); order of A/B/K nodes is list order, not play order.",
+    "[b] No game-wide counter for puzzle pieces, KONG letters, secret exits, medals or figurines was confirmed. Only per-level icons are confirmed. Do not assume an 'x/343' or 'x/42' display exists.",
+    "[b] Where exactly the completion percentage is shown (file select or elsewhere) is unconfirmed.",
+    "[b] Whether the Progress tab or level entry panel shows a numeric puzzle piece count (e.g. 3/5) is unconfirmed; only an all-collected icon is confirmed on Switch.",
+    "[b] Whether the gallery shows locked slots, silhouettes or counts is unconfirmed.",
+    "[b] Diorama unlock condition conflicts: boss only (Mario Wiki) vs boss plus all K-level puzzle pieces (community) vs puzzle pieces (Spanish guide, generic).",
+    "[b] Music unlock: only Mario Wiki states boss defeat; Spanish guide says puzzle pieces generically.",
+    "[b] Hard Mode images: all agree on a set of 7, but Mario Wiki places them as Funky's Fly 'n' Buy, Gumball Popgun and 5 Secret Seclusion pieces (its section table implies 7 in Secret Seclusion), while the Spanish guide calls them the last seven 'Secret Temples' illustrations. Whether they unlock only at 200% or progressively per world in Hard Mode is also disputed (forum claim: one per world cleared in Hard Mode).",
+    "[b] Gameranx says World 2 has two secret exits but only describes the one in 2-4; Videochums lists 10 total with 2-B unlocked by completing 2-A. Whether 2-A -> 2-B and 6-A -> 6-B use a normal or hidden exit is unverified.",
+    "[b] Time Attack target times: only 1-1 confirmed. Shiny Gold thresholds are hidden in game and were not compiled.",
+    "[b] Whether boss and K levels all have Time Attack and Hard Mode entries was not confirmed level by level.",
+    "[b] Whether online leaderboards on Switch require a Nintendo Switch Online subscription is unconfirmed (recollection, low: they likely do). Whether offline runs record medals identically is supported only by a review snippet.",
+    "[b] No bonus room totals found.",
+    "[b] Hard Mode: whether Funky Mode and Original Mode saves award the same markers/percentage was not confirmed (no difference reported).",
+    "[b] Puzzle piece and KONG letter retention rules rest on a single forum thread.",
+    "[b] Exact English in-game labels of map menu tabs and gallery sections were not verified (translated from Spanish guide).",
+    "[b] No permanently missable collectible was found; this is absence of evidence, supported by free level replay. Mode-locked: Tawks (Funky saves only).",
+    "[c] Whether Funky Mode Time Attack times (especially as Funky Kong) share the same leaderboards and local records as Original Mode. Records are presumably per file, but leaderboard mixing is unconfirmed. Do not assume Funky times 'count' equally.",
+    "[c] Whether a Funky Mode file shows a distinct icon or marker on the file select screen, and whether its 200% looks any different from an Original Mode 200%.",
+    "[c] Whether a Funky Mode file uses the same 200% formula: no source states it explicitly. A forum mention of '200% Wii U + 200% Funky' refers to two separate slots, not a 400% total.",
+    "[c] Which characters are selectable for Hard Mode in a Funky Mode file (sources conflict), and whether clearing Hard Mode as Funky Kong counts toward 200% (no source says it does not).",
+    "[c] Switch file select contents (percentage, slot count) verified only from the Wii U manual; no Switch manual or screenshot obtained.",
+    "[c] Exact Switch button mapping: third-party charts disagree.",
+    "[c] Banana Juice conflict: Wii U manual says temporary invincibility on first damage; Mario Wiki says Funky Mode version blocks five hits with no timer; GuiasNintendo says 5 hits in Funky and 10 in Original. Avoid numeric claims.",
+    "[c] Funky Mode shop prices: GuiasNintendo says items are cheaper; not confirmed elsewhere.",
+    "[c] No evidence of any lifetime counter (enemies defeated, total bananas, Kong POW uses, deaths, play time, total KONG letters or Puzzle Pieces). Treat such counters as nonexistent unless verified in game.",
+    "[c] No confirmed overall numeric total for Puzzle Pieces or figurines on screen; only per-level icons and gallery contents.",
+    "[c] Maximum Red Balloon and Banana Coin capacity not confirmed.",
+    "[c] Whether online leaderboards require a paid Nintendo Switch Online membership (Nintendo's page footnote mentions only internet and Nintendo Account) and whether they are still live on Switch as of 2026-12.",
+    "[c] Whether co-op is allowed in Hard Mode, and whether P2 can partner Funky Kong in Funky Mode co-op.",
+    "[c] Dioramas/music unlock condition: boss defeat versus Puzzle Pieces (sources conflict).",
+    "[c] Whether the Tawks figurine is truly absent from an Original Mode file's machine."
+  ]
+}
