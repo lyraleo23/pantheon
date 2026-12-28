@@ -1,0 +1,106 @@
+{
+  "beat": "campaign",
+  "game": "BoxBoy! + BoxGirl!",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "jaWiki": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%B3%E3%83%9C%E3%83%BC%E3%82%A4!&%E3%83%8F%E3%82%B3%E3%82%AC%E3%83%BC%E3%83%AB!",
+    "ncl": "https://www.nintendo.com/jp/switch/asspa/index.html",
+    "enWiki": "https://en.wikipedia.org/wiki/BoxBoy!_%2B_BoxGirl!",
+    "switchaboo": "https://switchaboo.com (per-world 100% walkthroughs)",
+    "boxboyWiki": "https://boxboy.wiki/w/BOXBOY!_+_BOXGIRL!",
+    "playNintendo": "https://play.nintendo.com/news-tips/tips-tricks/boxboy-boxgirl-tips-tricks-hints/",
+    "4gamer": "https://www.4gamer.net/games/449/G044994/20190509098/",
+    "gamefaqs": "https://gamefaqs.gamespot.com/switch/258609-boxboy-plus-boxgirl/cheats (seen only as a search excerpt; direct fetch blocked)"
+  },
+  "findings": [
+    {"category": "mode", "name": "A Tale for One (ひとり旅 編)", "detail": "Single-player tale, available from the start. The player uses Qbby or Qucy (one at a time).", "missable": false, "confidence": "high", "sources": ["ncl", "enWiki", "jaWiki", "boxboyWiki"]},
+    {"category": "mode", "name": "A Tale for Two (ふたり旅 編)", "detail": "Qbby and Qucy together, 1 or 2 players. It CAN be played alone by switching between the two characters.", "missable": false, "confidence": "high", "sources": ["ncl", "enWiki", "jaWiki"]},
+    {"category": "mode", "name": "A Tall Tale (たてなが 編)", "detail": "Stars Qudy, a tall rectangular character who can stand upright or lie flat; the boxes follow that orientation. Unlocked by clearing A Tale for One. Minority sources (boxboy.wiki, Nintendo Wire) say clearing either A Tale for One or A Tale for Two unlocks it; the Japanese Nintendo page names only A Tale for One.", "missable": false, "confidence": "high", "sources": ["ncl", "jaWiki", "4gamer", "https://kotaku.com/boxboy-boxgirl-the-kotaku-review-1834343000", "conflicting: boxboyWiki, https://nintendowire.com/news/2019/04/25/review-boxboy-boxgirl/"]},
+    {"category": "count", "name": "Advertised total: 270 stages", "detail": "Official figure for the three tales. It does NOT match the per-world listing below, which sums to 254. What the other 16 are was not established. Do not use 270 as a count of world stages.", "missable": false, "confidence": "high", "sources": ["ncl", "playNintendo", "enWiki", "jaWiki", "4gamer"]},
+
+    {"category": "count", "name": "A Tale for One: 16 worlds, 112 stages", "detail": "Stages per world 1-16: 6,6,6,8,7,7,7,7,7,7,8,7,7,7,7,8. Worlds 1, 4, 11, 15 and 16 were cross-checked against Switchaboo and match. One search summary reported 111 solo stages.", "missable": false, "confidence": "medium", "sources": ["jaWiki", "switchaboo"]},
+    {"category": "count", "name": "A Tale for Two: 11 worlds, 73 stages", "detail": "Stages per world 1-11: 6,6,6,7,6,6,7,7,7,7,8. Worlds 9, 10 and 11 cross-checked and match.", "missable": false, "confidence": "medium", "sources": ["jaWiki", "switchaboo"]},
+    {"category": "count", "name": "A Tall Tale: 13 worlds, 69 stages", "detail": "Stages per world 1-13: 3,5,5,5,6,5,5,6,6,5,5,6,7. Worlds 1, 8 and 13 cross-checked and match.", "missable": false, "confidence": "medium", "sources": ["jaWiki", "switchaboo"]},
+    {"category": "count", "name": "World counts 16 / 11 / 13", "missable": false, "confidence": "high", "sources": ["jaWiki", "boxboyWiki", "switchaboo"]},
+
+    {"category": "worldNames", "name": "A Tale for One, worlds 1-16", "detail": "English names are taken from Switchaboo headings/URL slugs and may differ slightly from the in-game punctuation; Japanese names are from jaWiki. The name carries the gimmick.", "worlds": [
+      {"n": 1, "en": "The Beginning", "ja": "はじまりの場所", "gimmick": "basics", "stages": 6},
+      {"n": 2, "en": "Switch It Up", "ja": "スイッチで道をきりひらけ", "gimmick": "switches", "stages": 6},
+      {"n": 3, "en": "Box Up the Zappers", "ja": "ハコでふさいでキケンなビリビリ", "gimmick": "electric zappers", "stages": 6},
+      {"n": 4, "en": "Climbing Basics with Up Hook", "ja": "ひっかけて登れ！「ハコフック」", "gimmick": "Up Hook skill", "stages": 8},
+      {"n": 5, "en": "Dig for Victory", "ja": "砂ブロックをほり進め", "gimmick": "sand blocks", "stages": 7},
+      {"n": 6, "en": "Dodging Lasers", "ja": "かいくぐれレーザーの道", "gimmick": "lasers", "stages": 7},
+      {"n": 7, "en": "Spring to the Top", "ja": "スプリングジャンピング", "gimmick": "springs", "stages": 7},
+      {"n": 8, "en": "Do the Box Leg Hop", "ja": "ハコではねろ！「ハコホップ」", "gimmick": "Box Hop skill", "stages": 7},
+      {"n": 9, "en": "Fun with Warp Portals", "ja": "ワープホールで空間移動", "gimmick": "warp portals", "stages": 7},
+      {"n": 10, "en": "Platform Ride", "ja": "動くブロックに乗って", "gimmick": "moving platforms", "stages": 7},
+      {"n": 11, "en": "Slide Them Away", "ja": "まっすぐ飛ばせ！「ハコストレート」", "gimmick": "box sliding/straight-shot skill", "stages": 8},
+      {"n": 12, "en": "Dummy Block Driver", "ja": "ダミーブロックを押し進め", "gimmick": "dummy blocks", "stages": 7},
+      {"n": 13, "en": null, "ja": "つきさされブロックミサイル", "gimmick": "block missiles (English name not confirmed)", "stages": 7},
+      {"n": 14, "en": "Drifting Through Zero-G", "ja": "無重力スペースエリア", "gimmick": "zero gravity", "stages": 7},
+      {"n": 15, "en": "Slam Them Down!", "ja": "地面にうめよ！「ハコドロップ」", "gimmick": "Box Drop skill", "stages": 7},
+      {"n": 16, "en": "The Last World", "ja": "ザ・ラストワールド", "gimmick": "mix of earlier gimmicks", "stages": 8}
+    ], "missable": false, "confidence": "medium", "sources": ["jaWiki", "switchaboo"]},
+    {"category": "worldNames", "name": "A Tale for Two, worlds 1-11", "worlds": [
+      {"n": 1, "en": "Two Travelers Set Out", "ja": "ふたり旅のはじまり", "stages": 6},
+      {"n": 2, "en": "Switches to Shutters", "ja": "スイッチ押してひらけシャッター", "stages": 6},
+      {"n": 3, "en": "Once Zapped, Twice Boxed", "ja": "いっしょにふさげキケンなビリビリ", "stages": 6},
+      {"n": 4, "en": "Climb Together with Up Hook", "ja": "ひっかけて登れ！ふたりで「ハコフック」", "stages": 7},
+      {"n": 5, "en": "Two Can Spring to the Top", "ja": "スプリングツインジャンピング", "stages": 6},
+      {"n": 6, "en": "Qbby and Qucy Switches", "ja": "キュービィスイッチとキューシィスイッチ", "stages": 6},
+      {"n": 7, "en": "Dodging Laser à Deux", "ja": "飛び交うレーザーから守りあえ", "stages": 7},
+      {"n": 8, "en": "Slide Them Away Together", "ja": "まっすぐ飛ばせ！ふたりで「ハコストレート」", "stages": 7},
+      {"n": 9, "en": "A Platform Ride for Two", "ja": "ふたりを運ぶ動くブロック", "stages": 7},
+      {"n": 10, "en": "Warp Portal Peekaboo", "ja": "出会いと別れのワープホール", "stages": 7},
+      {"n": 11, "en": "The Last World x 2", "ja": "ふたりでラストワールド", "stages": 8}
+    ], "missable": false, "confidence": "medium", "sources": ["jaWiki", "switchaboo"]},
+    {"category": "worldNames", "name": "A Tall Tale, worlds 1-13", "worlds": [
+      {"n": 1, "en": "Go Qudy!", "ja": "ゆけ！キューディ", "stages": 3},
+      {"n": 2, "en": "Upstanding or Laid Back", "ja": "使い分けよタテとヨコ", "stages": 5},
+      {"n": 3, "en": "Go Long, Switch Hitter", "ja": "ながーいハコでスイッチ押して", "stages": 5},
+      {"n": 4, "en": "It's Raining Lasers", "ja": "せまりくるレーザーの雨", "stages": 5},
+      {"n": 5, "en": "Up Hook to the Heavens", "ja": "天まで届け！「ハコフック」", "stages": 6},
+      {"n": 6, "en": "The Zapper Zone", "ja": "ビリビリほういもう", "stages": 5},
+      {"n": 7, "en": "Spring to New Heights", "ja": "スプリングでさらなる高みへ", "stages": 5},
+      {"n": 8, "en": "Dig Deep in the Sand", "ja": "長くてもほれる砂ブロック", "stages": 6},
+      {"n": 9, "en": "Hoppity Hop", "ja": "高とび！「ハコホップ」", "stages": 6},
+      {"n": 10, "en": "Drill Blocks Incoming", "ja": "飛来するブロックミサイル", "stages": 5},
+      {"n": 11, "en": "Electro Block Ride", "ja": "長身運ぶビリビリブロック", "stages": 5},
+      {"n": 12, "en": "To the Skies in Zero-G", "ja": "スペースエリアで空のかなたへ", "stages": 6},
+      {"n": 13, "en": "The True Last World", "ja": "真・ラストワールド", "stages": 7}
+    ], "missable": false, "confidence": "medium", "sources": ["jaWiki", "switchaboo"]},
+
+    {"category": "structure", "name": "World progression", "detail": "Clearing every stage in a world opens the next. Crowns are not required to clear a stage.", "missable": false, "confidence": "medium", "sources": ["jaWiki (via search excerpt)"]},
+    {"category": "boss", "name": "No bosses identified", "detail": "No source mentions a boss fight. Each tale ends in a 'Last World' of puzzle stages; the story finale of A Tale for One follows stage 16-8 and involves a drill and an approaching meteor.", "missable": false, "confidence": "low", "sources": ["absence in searches", "boxboyWiki"]},
+    {"category": "ending", "name": "First (normal) ending", "detail": "Clearing A Tale for One without all four fragments equipped: the final drill needs a second box, the meteor hits the planet, credits roll, and the post-credits scene shows 'To be continued'.", "missable": false, "confidence": "medium", "sources": ["boxboyWiki", "https://www.giantbomb.com/forums/box-boy-box-girl-771555/those-endings-are-pretty-intense-especially-for-a--1870542/"]},
+    {"category": "ending", "name": "Second (true) ending", "detail": "Get all four fragment costume pieces, equip them all (the costume reads 'Miracle Boy'), then clear stage 16-8 of A Tale for One again. The fragments form a second box, the meteor is destroyed, and 'The End' appears. It can be done after the normal ending.", "missable": false, "confidence": "high", "sources": ["gamefaqs", "boxboyWiki", "https://boxboy.fandom.com/wiki/Miracle_Boy (search excerpt)", "https://www.youtube.com/watch?v=OTAt8BSmr7s (title/description only)"]},
+    {"category": "ending", "name": "Fragment requirements", "detail": "Fragment of Courage (head): all crowns and box targets in A Tale for One. Fragment of Affection (mouth) and Fragment of Bonds (eyes): all crowns and box targets in A Tale for Two. Fragment of Wishes (body): all crowns and box targets in A Tall Tale. So the true ending requires effectively 100% of the stage missions in all three tales. CONFLICT: the Fandom excerpt describes Courage as only finishing all A Tale for One levels. The exact split between the two co-op fragments is unexplained.", "missable": false, "confidence": "medium", "sources": ["gamefaqs", "https://boxboy.fandom.com/wiki/Miracle_Boy (search excerpt)"]},
+    {"category": "reward", "name": "Per-tale completion costumes", "detail": "Getting every crown and box target in a tale unlocks extra costumes/items (reported as King, Queen and Box-San for the respective campaigns).", "missable": false, "confidence": "low", "sources": ["https://www.gamespot.com/games/boxboy-plus-boxgirl/cheats/ (search excerpt)", "search excerpt"]},
+    {"category": "secret", "name": "Secret HAL room, one per tale", "detail": "In A Tale for One, reported in stage 1-1 left of the start, needing the Box+ and Jump+ helper items. Outside the campaign beat; unverified.", "missable": false, "confidence": "low", "sources": ["https://www.chaptercheats.com/cheats/switch/437597/BoxBoy-BoxGirl-Cheats.htm (search excerpt)"]},
+    {"category": "missable", "name": "Nothing missable found", "detail": "No source reports permanently missable content. The true ending is obtained by replaying 16-8 afterwards.", "missable": false, "confidence": "low", "sources": ["absence in searches"]}
+  ],
+  "trackableStats": [
+    {"stat": "Crown count and box target per stage", "where": "Stage selection screen, press Y", "confidence": "high", "source": "playNintendo"},
+    {"stat": "Boxes used so far in the current stage", "where": "In-stage menu", "confidence": "medium", "source": "playNintendo"},
+    {"stat": "Fragment pieces owned (4)", "where": "Costume pieces; equipping all four reads 'Miracle Boy'", "confidence": "medium", "source": "gamefaqs"},
+    {"stat": "World/tale completion marker (cleared vs perfect icons)", "where": "NOT CONFIRMED for the Switch version", "confidence": "low"},
+    {"stat": "Overall completion percentage or x/y stage total", "where": "NOT CONFIRMED; no source mentions one", "confidence": "low"}
+  ],
+  "versionNotes": [
+    {"note": "Switch exclusive (April 26, 2019); the fourth BoxBoy game. The 3DS games and the 3DS compilation BoxBoy! Hakozume BOX are different products; their manual (crown icons on world doors, Challenge Worlds) must not be applied here.", "confidence": "high"},
+    {"note": "A free demo exists. Switchaboo labels its World 1 pages 'demo', which suggests the demo covers World 1; demo save carry-over was not checked.", "confidence": "low"}
+  ],
+  "gaps": [
+    "270 advertised stages vs 254 from the world-by-world list (112 + 73 + 69). Unresolved. Unverified hypothesis: the 16 difference is Balloon Challenge stages (Switchaboo covers 7 of them but gives no total). The scout covering side content should check the Balloon Challenge count.",
+    "What the game shows when a stage, world or tale is complete on Switch: no source describes the stage-clear screen, world-door icons, tale-complete stamp or any percentage.",
+    "Whether A Tale for Two has its own ending cutscene and credits, and what A Tall Tale's ending shows. No source read describes either.",
+    "English name of A Tale for One World 13. Switchaboo's URL slug repeats World 12's 'Dummy Block Driver', which conflicts with the Japanese name (block missiles).",
+    "English world names are not verified against in-game text (URL slugs/headings from one guide site).",
+    "Per-world stage counts rest on one complete list (jaWiki), spot-checked on 11 of 40 worlds.",
+    "Whether A Tale for Two is available from the start: sources list no unlock condition, but none states it outright.",
+    "Whether clearing A Tale for Two alone also unlocks A Tall Tale (two minority sources say so).",
+    "Who the co-op characters are: boxboy.wiki says 'Box Dad and Box Mom', which conflicts with Nintendo and Wikipedia (Qbby and Qucy). Nintendo's version was used.",
+    "Whether the fragments need only crowns and box targets or anything else (e.g. opening a chest or buying them), and how they are delivered.",
+    "Boss or chase sequences: none documented, but no source states that there are none."
+  ]
+}
