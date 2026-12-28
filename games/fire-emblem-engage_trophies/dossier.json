@@ -1,0 +1,1956 @@
+{
+  "game": "Fire Emblem Engage",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Total of in-game Achievements: 747 (Serenes Forest) vs 765 (save editor) vs about 756 (wiki tally) vs about 403 (feengage.com).",
+    "Second Seal: level 10 required or not.",
+    "Jean, Anna and Seadall: missable or automatic.",
+    "Seadall joins in Chapter 15 vs Chapter 16.",
+    "Smithy opens in Chapter 5 vs Chapter 6; Arena in Chapter 4 vs 5; Ancient Well after Chapter 6 vs 7; Recreation in Chapter 7 vs 8.",
+    "Trials with difficulty 41+ after the story: Tempest Trials (scout B) vs Relay Trials (scout C).",
+    "Paralogue The Connector: after Chapter 22 vs Chapter 23.",
+    "Paralogue 8 name: The Azure Twin (all scouts); ring name: Azure Twins."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Nintendo Switch exclusive",
+      "detail": "Released January 20, 2023. Also runs on Switch 2 through backward compatibility; no Switch 2 Edition was found.",
+      "confidence": "high",
+      "sources": [
+        "WIKI",
+        "https://www.nintendo.com/us/store/products/fire-emblem-engage-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No native system achievements",
+      "detail": "Switch has no system-level achievements. The game has its OWN in-game Achievements list at the Somniel (systems beat); a save editor enumerates 765 entries.",
+      "confidence": "high",
+      "sources": [
+        "platform fact",
+        "EDIT (for the in-game list; the 765 count is medium)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapterList",
+      "name": "Main story: Prologue + Chapters 1-26 (27 maps)",
+      "detail": "Exact titles and bosses follow as separate entries. Sources saying '26 chapters' differ only in how they count the Prologue.",
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem_Engage"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Prologue: The Emblems",
+      "detail": "Boss: Sombron. Objective: rout.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "1: Awake at Last",
+      "detail": "No boss. Emblem Marth obtained.",
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "SFE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "2: Queen Lumera",
+      "detail": "Boss: Lumera (objective: defeat Lumera).",
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "3: Hostilities",
+      "detail": "Boss: Abyme.",
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "4: A Land in Bloom",
+      "detail": "Boss: Rodine.",
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "5: Retaking the Castle",
+      "detail": "Boss: Nelucce.",
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "6: The Stolen Ring",
+      "detail": "Boss: Teronda. Completing it opens the DLC entry points (see DLC entries).",
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "7: Dark Emblem",
+      "detail": "Boss: Hortensia.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "8: The Kingdom of Might",
+      "detail": "Boss: Ivy.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "9: A Clash of Forces",
+      "detail": "Boss: Ivy.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "10: The Fell Dragon Sombron",
+      "detail": "Bosses: Hyacinth and Corrupted Morion. MILESTONE: first six Emblem Rings lost at the end.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "SFE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "11: Retreat",
+      "detail": "Objective: Alear escapes. Listed boss: Veyle. Lucina and Lyn obtained on turn 6.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "SFE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "12: The Sentinels",
+      "detail": "No boss.",
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "13: Heroes of the Oasis",
+      "detail": "Bosses: Tetchie and Totchie.",
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "14: The Battle for Solm",
+      "detail": "Bosses: Hortensia, Zephia, Marni, Mauvier.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "15: Dancer in the Ruins",
+      "detail": "Objective: Seadall escapes. Boss listed only as a Corrupted unit.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "16: Seashore Travels",
+      "detail": "Bosses: Marni, Mauvier.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "17: Serenity in Ruin",
+      "detail": "Objective: defeat all six enemy commanders (Veyle, Corrupted Hyacinth, Zephia, Griss, Mauvier, Marni).",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "18: The Cold Voyage",
+      "detail": "Boss: Abyme.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "19: The Dead Town",
+      "detail": "Bosses: Marni, Mauvier.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "20: The Kingless Castle",
+      "detail": "Boss: Griss.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "21: The Return",
+      "detail": "Boss: Veyle. MILESTONE: Sombron takes all twelve Emblem Rings at the end.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "22: The Fell & the Divine",
+      "detail": "Objective: recover all Emblem Rings, then rout. Alear's Emblem ring (Ring of the Connector) obtained at the end. (WCH also lists Veyle as boss, which looks doubtful; do not use it.)",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "SFE",
+        "https://fireemblemwiki.org/wiki/The_Fell_%26_the_Divine"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "23: The Four Hounds",
+      "detail": "Bosses: Zephia, Griss.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "24: Recollections",
+      "detail": "Boss: past Alear.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "25: The Final Guardian",
+      "detail": "Boss: Corrupted Lumera.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "26: The Last Engage",
+      "detail": "Final boss Sombron, two phases: Fell Monarch (2 revival stones), then Great Fell Dragon / Fell Sombron (3 revival stones, summons 12 Dark Emblems).",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WCH",
+        "WLAST"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Marth - Ring of the Hero-King",
+      "detail": "Obtained Ch1 (mid-chapter). Lost end of Ch10. Returns in Ch21/22 (Veyle hands it back in Ch21, then Sombron takes all rings; recovered in Ch22). Paralogue 14.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Sigurd - Ring of the Holy Knight",
+      "detail": "Obtained end of Ch3. Lost end of Ch10. Regained end of Ch17. Lost end of Ch21, recovered in Ch22. Paralogue 9.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Celica - Ring of the Caring Princess",
+      "detail": "Obtained Ch4 (from Céline). Lost end of Ch10. Regained end of Ch20. Lost end of Ch21, recovered in Ch22. Paralogue 13.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Micaiah - Ring of the Dawn Maiden",
+      "detail": "Obtained Ch6 (from Yunaka). Lost end of Ch10. Regained end of Ch19. Lost end of Ch21, recovered in Ch22. Paralogue 11.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Roy - Ring of the Young Lion",
+      "detail": "Obtained Ch8 (from Diamant). Lost end of Ch10. Regained end of Ch19. Lost end of Ch21, recovered in Ch22. Paralogue 12.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Leif - Ring of the Sage Lord",
+      "detail": "Obtained end of Ch8. Lost end of Ch10. Regained end of Ch17. Lost end of Ch21, recovered in Ch22. Paralogue 10.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Lucina - Ring of the Exalt Princess",
+      "detail": "Obtained Ch11 turn 6. Lost end of Ch21, recovered in Ch22. Paralogue 3. Exact ring item name per Serenes summary.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Lyn - Ring of the Lady of the Plains",
+      "detail": "Obtained Ch11 turn 6 (from Ivy). Lost end of Ch21, recovered in Ch22. Paralogue 4.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Ike - Ring of the Radiant Hero",
+      "detail": "Obtained Ch13 (from Timerra). Lost end of Ch21, recovered in Ch22. Paralogue 5.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Byleth - Ring of the Instructor",
+      "detail": "Obtained end of Ch14. Lost end of Ch21, recovered in Ch22. Paralogue 6.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Corrin - Ring of the Crux of Fate",
+      "detail": "Obtained Ch15 (from Seadall). Lost end of Ch21, recovered in Ch22. Paralogue 7.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Eirika - Ring of the Azure Twins",
+      "detail": "Obtained Ch16 (from Rosado). Lost end of Ch21, recovered in Ch22. Paralogue 8.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE",
+        "WRET"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "emblem",
+      "name": "Alear - Ring of the Connector (13th, not one of the 12)",
+      "detail": "Obtained end of Ch22.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogueSummary",
+      "name": "15 base-game paralogues",
+      "detail": "12 Emblem paralogues (#3-#14) and 3 others (#1, #2, #15). Unlocked by story progress only; 'after Ch N' below. Emblem paralogues raise that Emblem's bond cap from 10 to 20; the matching Emblem is removed from your party during the map. Difficulty does not scale.",
+      "trackable": "Appear on the world map; no confirmed 'x/15' counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WPAR",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "1 Budding Talent",
+      "detail": "After Ch5. Tea-Field Village. Recruits Jean. Not an Emblem paralogue.",
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "2 Mysterious Merchant",
+      "detail": "After Ch6. Bandits' Hideout. Recruits Anna. Not an Emblem paralogue.",
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "3 The Exalt",
+      "detail": "After Ch11. Emblem paralogue: boss Emblem Lucina.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "4 The Lady of the Plains",
+      "detail": "After Ch12. Emblem paralogue: boss Emblem Lyn.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "5 The Radiant Hero",
+      "detail": "After Ch13. Emblem paralogue: boss Emblem Ike.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "6 The Instructor",
+      "detail": "After Ch14. Emblem paralogue: boss Emblem Byleth.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "7 The Crux of Fate",
+      "detail": "After Ch15. Emblem paralogue: boss Emblem Corrin.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "8 The Azure Twin",
+      "detail": "After Ch16. Emblem paralogue: boss Emblem Eirika.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "9 The Holy Knight",
+      "detail": "After Ch17. Emblem paralogue: boss Emblem Sigurd.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "10 The Sage Lord",
+      "detail": "After Ch17. Emblem paralogue: boss Emblem Leif.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "11 The Dawn Maiden",
+      "detail": "After Ch19. Emblem paralogue: boss Emblem Micaiah.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "12 The Young Lion",
+      "detail": "After Ch19. Emblem paralogue: boss Emblem Roy.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "13 The Caring Princess",
+      "detail": "After Ch20. Emblem paralogue: boss Emblem Celica.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "14 The Hero-King",
+      "detail": "After Ch22. Emblem paralogue: boss Emblem Marth.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCH",
+        "WPAR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue",
+      "name": "15 The Connector",
+      "detail": "After Ch22. Boss: Corrupted Barbarian, who drops the Pact Ring; his escaping is a Game Over. Some guides wrongly or differently say Ch23.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "SFP",
+        "WCON"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "6 Divine Paralogues (Expansion Pass)",
+      "detail": "The Ancestor (Tiki), The Brash General (Hector), The Lonely Heir (Veronica), The Radiant Strategist (Soren), The Doting Sister (Camilla), The Shepherd Exalt (Chrom and Robin). The Ancestor opens after Ch6; the other five open after completing it. Emblem of Rivals (Edelgard/Dimitri/Claude) has no paralogue. They scale with progress and can be replayed.",
+      "spoiler": false,
+      "confidence": "medium",
+      "sources": [
+        "WCH",
+        "WPAR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "Fell Xenologue (Expansion Pass side story, 6 chapters)",
+      "detail": "Dragons from Afar; Seeds of Unrest; Path to War; Clash of Queens; The Fell Heir (boss Nil); Seven Bracelets (boss Fell Nil). Needs the Ancient Well at the Somniel and Ch6 cleared.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "WCH",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem_Engage"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "bosses",
+      "name": "Mandatory vs optional",
+      "detail": "Mandatory: the story chapter bosses above (final: Sombron). Optional: the 12 Emblem bosses of paralogues #3-#14, the Corrupted Barbarian (#15), and DLC bosses.",
+      "spoiler": true,
+      "trackable": "No boss list or bestiary was found.",
+      "confidence": "medium",
+      "sources": [
+        "WCH",
+        "SFP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Normal / Hard / Maddening",
+      "detail": "Chosen at start. Can be LOWERED mid-game (bed in Alear's room at the Somniel) but never raised.",
+      "trackable": "A save-editing forum report says the file-select screen shows the difficulty; see trackableStats.",
+      "confidence": "high",
+      "sources": [
+        "WIKI",
+        "https://primagames.com/tips/how-to-change-difficulty-settings-in-fire-emblem-engage",
+        "https://progameguides.com/fire-emblem-engage/how-to-change-difficulty-in-fire-emblem-engage/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Classic / Casual",
+      "detail": "Classic: fallen units are lost permanently. Casual: they return after the map. Cannot be switched after starting.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI (definitions)",
+        "web search summaries (no switching)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "One story ending",
+      "detail": "Sombron dies; the Emblems say farewell, Marth last; Alear is later crowned Divine Dragon monarch at Lythos Castle. No route splits or alternate endings found.",
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "WLAST"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Pact Ring partner",
+      "detail": "Only one Pact Ring (from The Connector). It lets Alear reach the highest support level with one ally, who gets a unique paired entry in the ending. Given to someone at support A. Only Alear has paired endings. Sources say it cannot be re-given to another character. So 'see every partner' needs multiple saves or files.",
+      "spoiler": true,
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "WCON",
+        "https://www.siliconera.com/its-a-shame-fire-emblem-engage-lacks-paired-character-endings/",
+        "https://www.supercheats.com/fire-emblem-engage-walkthrough-guide/rank-s-guide",
+        "Japanese search summary (no reassigning)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Clear Data save",
+      "detail": "After the credits you are prompted to save. Loading it puts you at the Somniel just before the final battle (the final boss can be refought). No New Game Plus.",
+      "spoiler": true,
+      "trackable": "A Japanese guide says the save file gets a clear mark.",
+      "confidence": "high",
+      "sources": [
+        "WLAST",
+        "https://kamigame.jp/fe-engage/page/246325195231470605.html",
+        "web search (several guides)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Clear rewards and unlocks",
+      "detail": "Ten of each stat Crystal, 3 Armor Banes, 3 each Novice/Adept/Expert Books, and 100,000 G (Normal) / 120,000 G (Hard) / 150,000 G (Maddening). Unfinished paralogues and skirmishes stay available. Tower of Trials gains higher difficulty (reported 41+).",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "WLAST",
+        "web search summaries"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "recruitment_missable",
+      "name": "Jade (Ch9)",
+      "detail": "Talk with Alear or Diamant, or keep her alive.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "recruitment_missable",
+      "name": "Jean (paralogue Budding Talent)",
+      "detail": "Talk with Alear or keep him alive.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "recruitment_missable",
+      "name": "Anna (paralogue Mysterious Merchant)",
+      "detail": "Talk with Alear or keep her alive.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "recruitment_missable",
+      "name": "Lindon (Ch18)",
+      "detail": "Talk with Alear, Ivy or Hortensia.",
+      "spoiler": true,
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "recruitment_missable",
+      "name": "Saphir (Ch19)",
+      "detail": "Talk with Alear, Diamant or Alcryst, or keep her alive.",
+      "spoiler": true,
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SFR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "recruitment",
+      "name": "Other joins",
+      "detail": "Rest of the base cast joins automatically or through near-scripted steps (e.g. Seadall talks to Alear in Ch15; Ivy, Kagetsu, Zelkov arrive during Ch11; Hortensia at end of Ch14). In Classic, any recruit can be permanently lost by dying.",
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "SFR",
+        "WIKI"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Playtime",
+      "detail": "Main story about 30-60 h depending on source (commonly 35-50 h); completionist 80-100+ h.",
+      "confidence": "medium",
+      "sources": [
+        "web search of several outlets; no HowLongToBeat figure retrieved"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievements-system",
+      "name": "Achievements (in-game)",
+      "detail": "Checked and claimed at the Bulletin Board inside Café Terrace at the Somniel. Rewards are Bond Fragments only. Five categories: Ally, Battle, Somniel, Shop, System. Bulletin Board opens Chapter 3.",
+      "trackable": "Achievement list on the Bulletin Board. Numeric progress toward the next tier: not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/",
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-count",
+      "name": "Achievement totals (SF table)",
+      "detail": "Ally 87, Battle 167, Somniel 194, Shop 154, System 145 = 747. Ally 87 = 35 support-conversation + 35 deploy-5-times + 17 support-level/S rows. System 145 = 26 chapters + 15 paralogues + 4 Divine Paralogues + 64 Outrealm/Relay + 36 Tempest. The SF rows seen do NOT include the DLC allies, 2 of the 6 Divine Paralogues, or the Fell Xenologue rows that FEW lists, so 747 is probably NOT the current total with DLC. Do not build on an exact total.",
+      "trackable": "Bulletin Board",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/",
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-content",
+      "name": "Somniel achievement tiers",
+      "detail": "'Did activities' 1 to 100. Ring polishing 1 to 100. Create Bond Rings 1 to 5000. Meld 1 to 500. Obtain up to 1000 C / 100 B / 50 A / 10 S rank rings. Cook 1 to 100. Meal ranks G to SS (e.g. 'Make a rank SS meal 3 times'). Arena: fight ally / defeat ally / fight Emblem / defeat Emblem, each up to 100. Donations: each of 4 countries to level 5, max all, donate total 350000. Wake-up events: up to 30 C/B/A-support allies plus S-support ally. SF rows seen contain no fishing, animal, wyvern, strength training or Sommie achievements.",
+      "trackable": "Bulletin Board",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-content",
+      "name": "Other countable achievement tiers",
+      "detail": "Play time 12 to 240 hours. Change outfits/accessories up to 100 times. Buy up to 25 outfits/accessories at the boutique. Battle category has tiers for combats up to 5000 and enemies/thieves defeated up to 500.",
+      "trackable": "Bulletin Board",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "Relay Trials",
+      "detail": "Tower of Trials. Co-op, turns passed between players. Requires Nintendo Switch Online. 1 Relay Ticket every 24 hours (more via amiibo); joining needs no ticket. Maps unlock from Chapter 6 to 23. Achievements: take part up to 200, win up to 100.",
+      "trackable": "Only via achievements (no records screen confirmed).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/relay-trials/",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "Outrealm Trials",
+      "detail": "1v1 asynchronous, opponent is CPU-controlled; Quick Battle (6 preset maps) and Custom Battle. Requires Nintendo Switch Online. Achievements: take part up to 200, win up to 100.",
+      "trackable": "Only via achievements (no records screen confirmed).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/outrealm-trials/",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "trials",
+      "name": "Tempest Trials",
+      "detail": "Offline. Maps: Verdant Plain, Floral Field, Mountain Peak, Winter Forest (after Ch 11), Desert Dunes (Ch 13), Vicious Volcano (Ch 23). Difficulties 1-50; 41+ only after clearing the game. Achievements per map: any difficulty, 10, 20, 30, 40, 50.",
+      "trackable": "Achievements",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/tempest-trials/",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "facility",
+      "name": "Tower of Trials",
+      "detail": "Building that houses Tempest, Relay and Outrealm Trials; opens Chapter 6.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Strength Training",
+      "detail": "Training yard, Chapter 4. Three exercises: Push-Ups (Strength), Sit-Ups (HP), Squats (Dexterity); temporary buff for the next battle; multiple difficulties unlocked by story progress (incl. a hardest 'Iron Muscle' per one snippet). Once per battle cycle.",
+      "trackable": "No record/high-score screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/",
+        "https://www.gamepur.com/guides/how-strength-training-works-in-fire-emblem-engage"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Wyvern Ride",
+      "detail": "Rail shooter for score, north of the training yard, Chapter 11 (after Alear becomes Divine Dragon); uses Ivy's wyvern. Score ranks reportedly top out at SSS.",
+      "trackable": "Score shown per run (presumed); persistent high-score display not confirmed. No dedicated achievement found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/",
+        "https://game8.co/games/Fire-Emblem-Engage/archives/403388"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Fishing",
+      "detail": "Pond, after Chapter 8 (Diamant). Modest Rod at start, Sturdy Rod (Flea Market, after Ch 16), Supreme Rod (after Ch 20). 20 fish: Charwhal, Samian Herring, Big-Eyed Sardine, Sint Trout, Paffo Squid, Sammar Crab, Caria Carp, Myceen Eel, Gela Tail Sierra, Tieraden Trout, Matob Octopus, Smash-Head Ray, Chromatic Trout, Tipa Salmon, Mir Catfish, Valcamonic Cod, Monvill Bass, Canisaria Eel, Bisot Tuna, Enchan Tuna. Fish have sizes with no known effect.",
+      "trackable": "NO fish log, catalog or catch record found. Treat as untrackable until verified in game.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/fishing/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Arena",
+      "detail": "Next to Café Terrace, Chapter 5 (some guides say 4). Ally training (EXP/support) and Emblem training (Bond, costs Bond Fragments). 3 bouts per visit.",
+      "trackable": "Achievements (fights and wins vs allies and Emblems).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Cooking (Café Terrace meals)",
+      "detail": "From Chapter 6, order a meal for Alear and two partners. Meal quality ranks up to SS. SF lists 121 dish entries across cook regions, with duplicated names, so unique count is lower.",
+      "trackable": "Cook count and meal-rank counts via achievements. No recipe catalog confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/cafe-terrace/dishes/",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Ring polishing",
+      "detail": "Ring Chamber (Chapter 4); polishing Emblem Rings gives a small Bond gain.",
+      "trackable": "Achievements 1-100 polishes.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/",
+        "https://gameranx.com/features/id/431452/article/fire-emblem-engage-what-does-polishing-rings-do-tips-tricks/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gacha",
+      "name": "Bond Rings",
+      "detail": "Created in the Ring Chamber for Bond Fragments; random character and rank (C 60%, B 30%, A 7%, S 3%). Duplicates can be melded to raise rank. SF lists 123 named rings (10 per Emblem world x 12, plus Alfonse, Sharena, Anna); DLC rings not covered.",
+      "trackable": "Create/meld/rank-obtained counts via achievements. An in-game collection list of unique rings is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/weapons-items/bond-rings/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Farmyard / adopted animals",
+      "detail": "24 adoptable animals. Common (20): Elyosian Sheep, White Hop Rabbit, Hop Rabbit, Eastern Freecat, Western Freecat, Southern Freecat, Northern Freecat, Firenese Cat, Brodian Cat, Elusian Cat, Solmic Cat, Calisson Chicken, Aura Eagle, Iris Owl, Panna Camel, Elyosian Pigeon, Elyosian Seagull, Elyosian Dog, Black Elyosian Dog, White Elyosian Dog. Rare (4): Mère Donkey, Rutile Marmot, Vervain Deer, Tartu Flamingo. Nation-specific ones need that country's donation level 2. Adopted during post-battle map exploration; they drop items.",
+      "trackable": "No animal catalog, counter or achievement found. Farmyard stable management exists, but whether it shows x/24 is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/animals/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Sommie",
+      "detail": "Feed, pet, dress up at the shrine (Chapter 4). Bond gauge max 100; at 100 a Sommie page is added to the Ally Notebook. Thresholds at 30, 60, 80 give item spawns.",
+      "trackable": "Circular Bond gauge on screen (0-100) and the Ally Notebook page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/sommie/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Ancient Well",
+      "detail": "Free update v1.3.0. Near training yard, after Chapter 6 (talk to Durthon first). Throw in up to 5 items, collect random items after a battle; 5 value tiers (up to 20,000G). Only source of novelty weapons: Biting Blade, Swirlance, Lollichop, Croissbow, Confectioknife, Tiramistorm, Treat, Scrollcake.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/ancient-well/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "facility",
+      "name": "Other Somniel facilities",
+      "detail": "Ring Chamber, Armory, Item Shop (Ch 4); Smithy, Boutique, amiibo Gazebo (Ch 5); Records Hall, Order Meal (Ch 6); Music Box, My Room, Bulletin Board (Ch 3); Flea Market (Ch 13); Fortune-Teller with Seadall (Ch 15, night); Stable/Orchard/Pool 'Refresh' support activities (v1.2.0+, Ch 7).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "donations",
+      "name": "Country donations",
+      "detail": "Firene, Brodia, Elusia, Solm: levels 1-5, costing 5,000 / 10,000 / 25,000 / 50,000 G for levels 2-5. Item packages and Bond Fragments on level-up. Lythos and Gradlon show the average of the four.",
+      "trackable": "Donation level per country at the Bulletin Board, plus achievements.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/donations/",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "characters",
+      "name": "Base-game recruitable characters (36 incl. Alear)",
+      "detail": "Alear, Vander, Clanne, Framme, Alfred, Etie, Boucheron, Céline, Chloé, Louis, Yunaka, Alcryst, Citrinne, Lapis, Diamant, Amber, Jade, Ivy, Kagetsu, Zelkov, Fogado, Pandreo, Bunet, Timerra, Panette, Merrin, Hortensia, Seadall, Rosado, Goldmary, Lindon, Saphir, Mauvier, Veyle, Jean, Anna.",
+      "trackable": "Ally Notebook / roster; no x/36 counter confirmed. 'Support conversation' and 'Deploy 5 times' achievements exist per ally.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/characters/recruitment/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable-recruit",
+      "name": "Jean (Paralogue 'Budding Talent', after Ch 5)",
+      "detail": "SF: talk with Alear, or survive. Some guides say he joins even if he falls.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://serenesforest.net/engage/characters/recruitment/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable-recruit",
+      "name": "Anna (Paralogue 'Mysterious Merchant', after Ch 6)",
+      "detail": "SF: talk with Alear, or survive. One guide says clearing the map recruits her. Whether the paralogue itself can ever expire was not established.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://serenesforest.net/engage/characters/recruitment/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable-recruit",
+      "name": "Jade (Ch 9), Lindon (Ch 18), Saphir (Ch 19)",
+      "detail": "Jade: talk with Alear or Diamant, or survive. Lindon: must be talked to with Alear, Ivy or Hortensia (defeating him loses him). Saphir: talk with Alear, Diamant or Alcryst, or survive. Guides say a missed unit is gone for that playthrough.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/characters/recruitment/",
+        "https://dotesports.com/general/news/all-fire-emblem-engage-missable-characters-and-how-to-recruit-them"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable-recruit",
+      "name": "Seadall (Ch 15)",
+      "detail": "Talk with Alear. Some guides list him as missable, others do not.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://serenesforest.net/engage/characters/recruitment/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "support",
+      "name": "Support system and Pact Ring",
+      "detail": "Supports C/B/A between allies; only Alear reaches S, via the Pact Ring, obtained by clearing Paralogue 'The Connector' (after Chapter 22). One Pact Ring recipient; the choice cannot be changed. Recipient needs A support with Alear. Some S supports are platonic.",
+      "trackable": "Ally Notebook entries and support conversation viewer (References menu); achievements: conversations per ally, B/A with up to 35 allies, 'See a S conversation'. No library completion percentage found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Fire-Emblem-Engage/archives/403031",
+        "https://primagames.com/tips/how-to-get-the-pact-ring-in-fire-emblem-engage",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogues",
+      "name": "Base-game paralogues (15)",
+      "detail": "Budding Talent, Mysterious Merchant, The Exalt, The Lady of the Plains, The Radiant Hero, The Instructor, The Crux of Fate, The Azure Twin, The Holy Knight, The Sage Lord, The Dawn Maiden, The Young Lion, The Caring Princess, The Hero-King, The Connector.",
+      "trackable": "One achievement each.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Expansion Pass Wave 1 (Jan 20, 2023)",
+      "detail": "Emblem bracelet Edelgard/Dimitri/Claude and Emblem Tiki, plus support items and accessories.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Engage",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/60861/p/897/c/950"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Wave 2 (Feb 8, 2023)",
+      "detail": "Emblems Hector, Soren, Camilla.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Engage"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Wave 3 (Mar 7-8, 2023)",
+      "detail": "Emblem Chrom/Robin bracelet and Emblem Veronica. Released alongside free v1.3.0.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Engage"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Wave 4: Fell Xenologue (Apr 4-5, 2023)",
+      "detail": "Six chapters: Dragons from Afar, Seeds of Unrest, Path to War, Clash of Queens, The Fell Heir, Seven Bracelets. Five new allies: Nel, Rafal (Nil), Zelestia, Gregory, Madeline, who become usable in the main story after completion. New classes Enchanter and Mage Cannoneer. Accessible after Chapter 6.",
+      "trackable": "One achievement per chapter; support/deploy achievements for the five allies.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Achievements",
+        "https://en.wikipedia.org/wiki/Fire_Emblem_Engage",
+        "https://www.siliconera.com/you-can-keep-fell-xenologue-characters-in-fire-emblem-engage-dlc/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Divine Paralogues (6)",
+      "detail": "The Ancestor, The Brash General, The Radiant Strategist, The Doting Sister, The Lonely Heir, The Shepherd Exalt.",
+      "trackable": "One achievement each.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo Gazebo",
+      "detail": "Chapter 5. Fire Emblem amiibo (Marth, Ike, Lucina, Robin, Roy, Corrin, Alm, Celica, Chrom, Tiki, Byleth) give a Fashion Ticket and Music Ticket on first scan (Emblem outfits and music); Emblem outfits/music are also obtainable without amiibo by reaching high Bond Level (SF: 20) with the Emblem. Up to 5 scans per 24 hours; non-FE amiibo give random items.",
+      "trackable": "Not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/amiibo-gazebo/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "emblem",
+      "name": "Emblem Rings (base game)",
+      "detail": "Marth, Celica, Sigurd, Leif, Roy, Lyn, Eirika (with Ephraim), Ike, Micaiah, Lucina, Corrin, Byleth = 12, plus Alear's own Emblem ring listed separately. DLC Emblem Bracelets (7): Tiki, Edelgard/Dimitri/Claude, Hector, Soren, Camilla, Chrom/Robin, Veronica.",
+      "trackable": "Ring Chamber lists Emblems held.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Emblem_Rings"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bond level",
+      "name": "Bond Level",
+      "detail": "Max 20 per unit per Emblem. Capped at 10 until that Emblem's Paralogue is cleared. Raised by fighting with the ring equipped, Arena fights against the Emblem (Bond Fragments) and ring polishing. Bond conversations at levels 5, 10 and 20; bond exp stops until the pending conversation is viewed. Cumulative bond exp for Lv20 = 2,080. Cumulative Bond Fragment cost listed as 6,900 at Lv20.",
+      "trackable": "Shown per unit per Emblem in game (unit/ring screens). Exact screen not confirmed. No aggregate 'all bonds' counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Emblem_Rings",
+        "https://fireemblemwiki.org/wiki/Paralogue"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skills",
+      "name": "SP and Skill Inheritance",
+      "detail": "1 SP per 1 EXP with an Emblem Ring/Bracelet; 1 SP per 2 EXP with a Bond Ring. Inherit in Ring Chamber (and, from ver. 1.3.0, at the Arena). Requires Bond Level 5 minimum with the Emblem (individual skills may need higher; not confirmed). Unlimited skills learnable, only 2 equipped. Engage skills and Engage attacks cannot be inherited; some sync skills are excluded.",
+      "trackable": "SP total per unit and learned skills visible on unit; no global counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Emblem_Rings",
+        "https://fireemblemwiki.org/wiki/Somniel",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/60860"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Weapon triangle / Break",
+      "detail": "Sword > Axe > Lance > Sword. Initiating with triangle advantage and dealing damage inflicts Break (target cannot counter; lasts that combat and one more, or until next phase). Armored units, Unbreakable/Veteran skills and Fort/Protection Tile/Vines terrain are immune.",
+      "trackable": "Only through Achievements (number of breaks).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Break"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Smash weapons",
+      "detail": "Wielder acts second; on hit pushes the target back one space. A push into impassable terrain can inflict Break.",
+      "trackable": "Achievements count smash attacks (1-50).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Break",
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Chain Attack",
+      "detail": "Backup-class allies in range add a hit: fixed 80% hit, damage = 10% of target max HP (rounded down), no crits, no triangle Break, no EXP to the chain attacker. Chain Guard is a different mechanic (guard takes 20% of max HP).",
+      "trackable": "Achievements count chain attacks and chain attacks with 3-10 units.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Chain_attack"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class change",
+      "name": "Master Seal / Second Seal",
+      "detail": "Master Seal: base class to advanced class, needs level 10 and required weapon proficiency. Second Seal: any other class change (also needs proficiency); resets class level to 1. Advanced classes cap at level 20. Sources disagree on the exact level gate for Second Seal (some say level 10 required).",
+      "trackable": "Unit's class/level on status screen. No counter of classes used or promotions found (no class-change achievement seen).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.gamespot.com/articles/fire-emblem-engage-changing-classes-master-seals-and-second-seals-explained/1100-6510731",
+        "https://www.gamerguides.com/fire-emblem-engage/guide/classes/changing-classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "smithy",
+      "name": "Refine (forge) and Engrave",
+      "detail": "Smithy unlocks after/at Chapter 5 (one guide says Ch 6). Refine up to +5 with gold and Iron/Steel/Silver Ingots. Engrave: apply an owned Emblem's engraving to one weapon using Bond Fragments; each Emblem can be on only one weapon at a time (moving it removes it from the first).",
+      "trackable": "Weapon shows its +level and engraving. Achievements count total refinements (1-100), per weapon type (10-50) and engravings (1-100).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/",
+        "https://fireemblemwiki.org/wiki/Achievements",
+        "https://www.supercheats.com/fire-emblem-engage-walkthrough-guide/smithy-guide"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "donation",
+      "name": "Nation donation levels (Firene, Brodia, Elusia, Solm)",
+      "detail": "Levels 1-5 each, via the Bulletin Board. Cost 5,000 / 10,000 / 25,000 / 50,000 G = 90,000 per nation, 360,000 total. Level rewards include Bond Fragments x500/1,000/2,000/3,000 plus one-off gear (e.g. Firene L5 Venomous + Oceanic Set; Brodia L5 Divine Fist Art + Mica Set; Elusia L5 Nodus + Starry Set; Solm L5 Fragarach + Dusk Set). Lythos and Gradlon levels = average of the four, rounded down. Donation level raises skirmish Gold/Silver Corrupted odds and gold.",
+      "trackable": "Level per nation shown in the donation menu (in-menu display not directly verified). Achievements cover first donation, level tiers, all max and total gold donated (10,000 / 100,000 / 350,000).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/donations/",
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "support",
+      "name": "Support ranks",
+      "detail": "C, B, A, then an S-type rank available only between Alear and ONE partner via the Pact Ring (wiki character pages call it 'Ring Support'). Points from battling adjacent, staff/dance, gifts, Recreation, Arena together, meals. Alear has 40 possible Pact partners including 5 DLC (Nel, Rafal, Zelestia, Gregory, Madeline), so 35 base-game partners.",
+      "trackable": "Menu > Reference > Support/Bond lets you view conversations; speech-bubble icon marks pending ones. Bed 'Reminisce' replays them. No support completion counter or percentage found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Support",
+        "https://fireemblemwiki.org/wiki/Alear/Supports",
+        "https://gameshub.com/news/features/fire-emblem-engage-guide-everything-to-do-at-the-somniel-38770/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Pact Ring",
+      "detail": "Exactly one in the file, from Paralogue 'The Connector' (complete Chapter 22 to unlock). Single use, given to one ally; no way to reassign found. Seeing multiple S conversations would require reloading/another save.",
+      "trackable": "Achievement 'see an S-rank conversation' (1,000 Bond Fragments).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.fireemblemwiki.org/wiki/The_Connector",
+        "https://gamerguides.com/fire-emblem-engage/guide/paralogues/the-connector"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "In-game Achievements",
+      "detail": "Claimed at the Bulletin Board in Cafe Terrace (Somniel); pay Bond Fragments. Five categories: Ally, Battle, Somniel, Shop, System. Many tiered rows (several hundred; exact total not established).",
+      "trackable": "Achievement list on the Bulletin Board. Whether it shows numeric progress (x/y) or a completion total was NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/achievements/",
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Ally thresholds",
+      "detail": "A support conversation with each of 40 allies (5 DLC), +30 each; B-rank with 1-35 allies; A-rank with 1-35 allies; one S conversation (+1,000); deploy each ally 5 times (+100 each). DLC did not extend the 35-ally B/A caps.",
+      "trackable": "Achievement list.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Achievements",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Battle thresholds",
+      "detail": "Skirmishes 1-45; individual combats 50-5,000; enemy soldiers / Corrupted / thieves 1-500 each; staff uses 10-500; crits, Emblem engages, blocks, chain attacks, breaks up to 300; avoids 1-500; chain attacks of 3-10 units; smash attacks 1-50.",
+      "trackable": "Achievement list only; no separate statistics screen found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Somniel thresholds",
+      "detail": "Activities 1-100; Bond Rings created 1-5,000; melded 1-500; up to 10 S-rank rings; polishing 1-100; donations (above); cooking 1-100 and meal ranks G-SS; waking allies 1-100; Arena fights/defeats 1-100.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "Shop and System thresholds",
+      "detail": "Buy weapons/items/staves/outfits, sell, outfit changes 1-100, refine 1-100, engrave 1-100; play time 12-240 hours; clear Chapters 1-26; 15 Paralogues, 6 Divine Paralogues, 6 Fell Xenologue chapters (DLC); Outrealm and Relay Trials played 1-200 and won 1-100 (online); 6 Tempest Trials by difficulty.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Achievements",
+        "https://serenesforest.net/engage/somniel/achievements/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bond ring",
+      "name": "Bond Ring creation (gacha)",
+      "detail": "100 Bond Fragments per pull, 1,000 for 10, from a chosen Emblem's world; ranks C/B/A/S. Melding: 2 C -> B (100), 3 B -> A (1,000), 4 A -> S (10,000). Only S rings can grant a skill. Rates not found. Roll results can be re-rolled by reloading (community claim).",
+      "trackable": "Ring Chamber lists owned rings. No confirmed collection screen with total/percentage. Achievements count rings created, melded and S-rank count.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Bond_Ring"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skirmish",
+      "name": "Skirmishes (random)",
+      "detail": "From after Chapter 6, on previously cleared maps (not Ch 21 or 24). Spawn by real time (3-24 h, not on Maddening), battles completed (3 Normal / 5 Hard / 7 Maddening / 1 post-game), Relay/Outrealm trials or minigames. Enemy type (incl. Gold/Silver Corrupted) is random, weighted by nation donation level.",
+      "trackable": "Appear on world map; count only via achievement (1-45).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.fireemblemwiki.org/wiki/Skirmish"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "paralogue",
+      "name": "Base-game Paralogues (15)",
+      "detail": "Budding Talent (after Ch5, Jean); Mysterious Merchant (Ch6, Anna); The Exalt (Ch11); The Lady of the Plains (Ch12); The Radiant Hero (Ch13); The Instructor (Ch14); The Crux of Fate (Ch15); The Azure Twin (Ch16); The Holy Knight and The Sage Lord (Ch17 per table); The Dawn Maiden and The Young Lion (Ch19 per table); The Caring Princess (Ch20); The Hero-King and The Connector (Ch22). Stay open once unlocked until the end of the game; a guide says unfinished ones can still be done post-game.",
+      "trackable": "World map; achievements for clearing Paralogues.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Paralogue"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "paralogue",
+      "name": "Divine Paralogues (DLC, 6)",
+      "detail": "The Ancestor (after Ch6), The Brash General, The Lonely Heir, The Radiant Strategist, The Doting Sister, The Shepherd Exalt. Replayable after completion.",
+      "trackable": "Achievements.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Paralogue"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Optional recruits needing an action",
+      "detail": "Jean (Paralogue Budding Talent, must survive), Anna (Paralogue Mysterious Merchant, open middle chest, Alear talks, must survive), Jade (Ch9, talk with Alear or Diamant), Seadall (Ch16, talk after defeating every enemy, per one source), Lindon (Ch18, talk), Saphir (Ch19, Alear talks). Which of these are truly permanently missable vs. auto-joining, and whether talk-recruits join anyway after the map, is NOT established. Guides say 'six missable' but their lists were not fully retrieved.",
+      "trackable": "Roster; deploy/support achievements depend on recruiting them.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://www.denofgeek.com/games/fire-emblem-engage-recruit-every-character-guide",
+        "web search summaries of gamerevolution/primagames"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Classic mode deaths",
+      "detail": "Classic: fallen units are lost permanently. Casual: they return. Mode cannot be switched mid-run. This can block support/deploy achievements in that file.",
+      "trackable": "n/a",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "web search: primagames / gameranx difficulty guides"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Difficulty and Draconic Time Crystal",
+      "detail": "Normal / Hard / Maddening; can only be lowered after starting. Time Crystal rewind: unlimited on Normal, 10 per battle on Hard/Maddening (single search summary).",
+      "trackable": "Difficulty stored in save; reportedly shown in save list (community claim).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "web search: primagames / gameranx difficulty guides",
+        "https://serenesforest.net/engage/somniel/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "new game plus",
+      "name": "No New Game+",
+      "detail": "No NG+. After clearing: roam, skirmishes, unfinished Paralogues, rechallenge final battle (EXP not kept, per one guide); Clear Rewards, Relay Trial difficulties 41+ and Vicious Volcano Relay map unlock.",
+      "trackable": "Cleared save file gets an icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "web search: dotesports / gameranx / siliconera",
+        "https://www.siliconera.com/what-do-you-get-after-the-fire-emblem-engage-ending/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Save slots",
+      "detail": "10 manual slots plus 1 autosave, per search summaries of guides; battle saves share slots. No primary source verified.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "web search summaries"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online",
+      "name": "Tower of Trials",
+      "detail": "Unlocks Ch6: Tempest, Relay and Outrealm Trials. Relay/Outrealm are online (require Nintendo Switch Online - recollection, low). Achievements demand up to 200 plays / 100 wins each.",
+      "trackable": "Achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/engage/somniel/",
+        "https://fireemblemwiki.org/wiki/Achievements"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Per-battle records: turn count, clear time, MVP, class, Emblem (main, paralogue and DLC maps)",
+      "where": "In-game battle records stored in the save; exact menu path not confirmed",
+      "confidence": "medium",
+      "sources": [
+        "EDIT",
+        "https://forums.serenesforest.net/topic/106704-share-your-fire-emblem-engage-battle-records-here/"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Difficulty of the file",
+      "where": "File-select/load screen (current setting; lowering it presumably changes the label)",
+      "confidence": "low",
+      "sources": [
+        "https://gbatemp.net/threads/fire-emblem-engage-save-editor.624990/"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Classic/Casual, chapter and play time on the save slot",
+      "where": "Save/load screen (recollection; not confirmed)",
+      "confidence": "low",
+      "sources": [
+        "own recollection; save editor shows play time is stored"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Game cleared",
+      "where": "Clear mark on the Clear Data file",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/fe-engage/page/246325195231470605.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "In-game Achievements (claimable list)",
+      "where": "Somniel / achievements menu; whether story chapters and paralogues each have entries is for the systems beat to verify",
+      "confidence": "medium",
+      "sources": [
+        "EDIT"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Emblem Bond Levels (paralogue raises cap from 10 to 20; indirect evidence of paralogue completion)",
+      "where": "Emblem/ring status screens",
+      "confidence": "medium",
+      "sources": [
+        "WPAR",
+        "EDIT"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Achievements earned/claimed (Ally, Battle, Somniel, Shop, System)",
+      "where": "Bulletin Board, Café Terrace",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Donation level 1-5 per country",
+      "where": "Bulletin Board",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Sommie Bond gauge 0-100",
+      "where": "Circular gauge, bottom-right during Sommie interaction",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Support conversations viewable and Ally Notebook pages",
+      "where": "References menu",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Total play time (also on Profile Card)",
+      "where": "Profile Card (Records Hall / Reference menu)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Achievement list (counts of combats, breaks, chain attacks, smashes, skirmishes, donations, refinements, etc.)",
+      "where": "Bulletin Board, Cafe Terrace. Numeric progress display unverified.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Bond Level per unit per Emblem",
+      "where": "In game (Ring Chamber / unit screens)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Support level and viewed conversations",
+      "where": "Menu > Reference > Support/Bond",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Nation donation level (1-5)",
+      "where": "Bulletin Board donation menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Battle records per chapter (turn count, time, MVP)",
+      "where": "A post-chapter/records screen mentioned only by a search summary of a Serenes Forest forum thread (page not readable)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Ally Notebook (class, birthday, hobbies, height, etc.)",
+      "where": "Reference menu. No battle/kill tallies seen in it.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Profile Card",
+      "where": "Records Hall (unlocks Ch6); shown to others online. Field contents unknown.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Single platform (Switch). On Switch 2 it runs as an unpatched port with faster loading; no content differences found.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Expansion Pass (four waves, Jan-Apr 2023) adds DLC Emblem Bracelets, 6 Divine Paralogues and the Fell Xenologue. A base-game trophy list should not require them.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive; no other platform versions to compare.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Free updates matter: v1.2.0 adds Stable/Orchard/Pool support 'Refresh' activities; v1.3.0 adds the Ancient Well and Arena skill inheritance; v2.0.0 adds free bonus items (incl. Fire Emblem Heroes Order of Heroes set).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "DLC (Expansion Pass, paid) is separate from the base game; Relay and Outrealm Trials need Nintendo Switch Online, and their achievements (64 rows in the SF list) are unobtainable offline.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.0 (2023-01-19): Expansion Pass compatibility (Wave 1), DLC eShop link on title screen, update bonus items from Ch5, online functions enabled.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.2.0 (2023-02-08): Wave 2; Recreation at pool, orchard and stable from Ch8 (Serenes lists Refresh at Ch7); Relay Trials 'No data to take over' fix.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.3.0 (2023-03-07): Wave 3; ancient well item exchange from Ch7 via armory keeper; Inherit Skills usable in Arena.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 2.0.0 (2023-04-04): Wave 4 (Fell Xenologue, 6 chapters); update bonus; free Fire Emblem Heroes collaboration content on eShop. Latest version found. Source for all four: https://en-americas-support.nintendo.com/app/answers/detail/a_id/60860",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Expansion Pass (paid): 5 units (Nel, Rafal, Zelestia, Gregory, Madeline), 7 Emblem Bracelets, 6 Divine Paralogues, Fell Xenologue. Exclude from base-game requirements.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No Switch 2 Edition or later patch found; game runs on Switch 2 via backward compatibility.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "amiibo Gazebo (Ch5) gives rewards for scanning amiibo; hardware dependent.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Could not confirm from an official source what the save/load screen displays (difficulty, mode, chapter, play time, clear mark).",
+      "scout": "a"
+    },
+    {
+      "gap": "Unknown whether anything records the STARTING or lowest difficulty. Since difficulty can be lowered, a Maddening/Hard clear may only be verifiable by the label at the time of the clear.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact menu path and name of the battle records screen not confirmed; no confirmed total counter for chapters or paralogues cleared (e.g. 'x/15').",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the in-game Achievements include specific story, paralogue, difficulty or no-death entries was not checked (the wiki achievement page URL returned 404). Systems scout should resolve it.",
+      "scout": "a"
+    },
+    {
+      "gap": "No bestiary, boss list or Emblem-ring collection counter was found; absence not proven.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact ending presentation (character epilogue cards, post-credits scene) not confirmed; only the paired Pact Ring entry and story ending.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the Pact Ring can be given or changed from a Clear Data file is only weakly sourced.",
+      "scout": "a"
+    },
+    {
+      "gap": "Missable items (destructible villages, chests, thieves escaping) per chapter were not researched.",
+      "scout": "a"
+    },
+    {
+      "gap": "Ch22 ring-recovery mechanic on the map not described by any source retrieved.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether any base paralogue can become permanently unavailable: none reported, but not explicitly confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact current achievement total, with and without DLC: SF tally 747 omits some DLC rows that FEW lists; do not quote a number.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the achievement screen shows numeric progress toward each tier (e.g. 37/100) or a completion count.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether there is any fish log, animal catalog, recipe list, outfit/item collection or Bond Ring collection screen showing x/y. None confirmed for fish or animals.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether Wyvern Ride or Strength Training display persistent high scores; exact difficulty names and reward thresholds.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the Arena, activity counters or 'activities done' count are shown anywhere other than achievements; what counts as an 'activity'.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether any achievements exist for fishing, animals, wyvern or training under wording not matched; SF rows seen showed none.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether missed paralogue recruits (Jean, Anna) can ever be lost by not playing the paralogue, and exact behaviour if they fall; also Casual vs Classic effects on recruitment.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact list of who can receive the Pact Ring (assumed any non-Emblem ally at A with Alear, including DLC allies: unverified).",
+      "scout": "b"
+    },
+    {
+      "gap": "Total number of support conversations and whether a support library completion indicator exists.",
+      "scout": "b"
+    },
+    {
+      "gap": "DLC Bond Rings, outfit totals at the Boutique, and music track totals.",
+      "scout": "b"
+    },
+    {
+      "gap": "'Free amiibo': no free amiibo content or distribution was found; only the gazebo behaviour above.",
+      "scout": "b"
+    },
+    {
+      "gap": "Fortune-teller effects and counter not researched beyond unlock.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the in-game Achievements list shows numeric progress (e.g. 137/300), shows unearned entries with targets, or shows an overall completion count/percentage. Game8 and GamerGuides returned 403.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact total number of achievements. Automated tallies of wiki (about 756 tiers) and feengage.com (about 403) disagree; do not use either.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact tier values between the listed min and max for each achievement line (check the Fire Emblem Wiki table before quoting a specific threshold).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether a standalone statistics/records screen exists (battles, kills, deaths, turns), and what the Profile Card displays. Per-chapter battle records claim is low confidence.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether any support-conversation completion counter or library exists; total number of support conversations in Engage not found (serenesforest supports page returned another game's data).",
+      "scout": "c"
+    },
+    {
+      "gap": "Bond Ring total count, per-rank odds, pity, and whether a ring collection screen shows owned/total.",
+      "scout": "c"
+    },
+    {
+      "gap": "Definitive list of permanently missable recruits and of missable items/chests; Game8 missable page blocked.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Jean/Anna Paralogues and all others remain playable after the final chapter (only one search summary says unfinished Paralogues remain).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the autosave/10-manual-slot count is correct; no official source.",
+      "scout": "c"
+    },
+    {
+      "gap": "Which Bond Level each inheritable skill requires and SP costs.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Emblem Bond Level 20 is reachable for all units with every Emblem after the story (Emblem Alear's ring specifically).",
+      "scout": "c"
+    },
+    {
+      "gap": "Online trial features: subscription requirement and current server status not verified.",
+      "scout": "c"
+    }
+  ]
+}
