@@ -1886,7 +1886,7 @@
 | Cloudpunk | true | false | false | média | false | - |
 | Clouds & Sheep 2 | true | false | false | baixa | ? | 54,99 |
 | CloverPit | false | true | false | média | false | 32,99 |
-| Clubhouse Games: 51 Worldwide Classics | true | false | false | alta | true | 219,90 |
+| Clubhouse Games: 51 Worldwide Classics | true | false | true | alta | true | 219,90 |
 | Clue: The Classic Mystery Game | true | false | false | alta | ? | 83,50 |
 | Clumsy Rush | true | false | false | baixa | ? | - |
 | ClusterPuck99 | true | false | false | baixa | ? | - |
