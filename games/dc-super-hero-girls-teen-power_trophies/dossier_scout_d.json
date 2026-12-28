@@ -1,0 +1,262 @@
+{
+  "beat": "gap-closing (on-screen evidence)",
+  "game": "DC Super Hero Girls: Teen Power",
+  "platform": "Nintendo Switch",
+  "spoilerWarning": "Contains chapter titles, boss, unlock and ending details.",
+  "method": "Screenshots were opened and read directly (Famitsu preview, bgeek, witchsreviewcorner, ryokutya2089, comicbookvideogames, Nintendo US store). Video pages returned titles only. GameFAQs, Fandom and dcsuperherogirls.nintendo.com refused fetches (402/403). Siliconera was not fetched. Famitsu screenshots are pre-release press assets.",
+  "imageSources": {
+    "resultJP1": "https://www.famitsu.com/images/000/221/437/y_60aa4077cc019.jpg",
+    "resultJP2": "https://ryokutya2089.com/wp-content/uploads/2021/06/dccl-12.jpg (path as fetched; see note: image order among the saved ryokutya files is dccl-4, -18, -15, -16, dcll19, -11, -9, -13)",
+    "rematch": "https://www.famitsu.com/images/000/221/437/y_60aa4077a481b.jpg",
+    "missionList": "https://www.famitsu.com/images/000/221/437/y_60aa40774f8d8.jpg",
+    "powerUp": "one of https://www.famitsu.com/images/000/221/437/y_60aa4077a13a7.jpg (fetched batch with 778ea1b, 948aa, 584e0)",
+    "snsJP": "Famitsu article images y_60aa4077584e0.jpg / y_60aa4077948aa.jpg",
+    "snsEN": "https://bgeek.eu/wp-content/uploads/2021/06/2021061316133600_s.jpg",
+    "fashionStore": "https://comicbookvideogames.com/wp-content/uploads/2021/08/teen-power-dressup.jpg",
+    "changingRoom": "https://www.vooks.net/img/2021/07/DCGirls-3.jpg",
+    "album": "https://witchsreviewcorner.com/dc-super-hero-girls-teen-power-review-switch (screenshot 2022031508565900)",
+    "credits": "ryokutya2089.com article screenshot (dccl-18.jpg)"
+  },
+  "findings": [
+    {
+      "category": "mission results screen",
+      "name": "RESULT screen: exact Japanese labels",
+      "detail": "RESULT; top right: ハムスター (golden hamster icon when obtained, '-' when not), ゲット coins, ゲット stars; タイム; マックスチェイン N チェイン; ジャストかいひ N 回; three optional goals each with a star and value/target, 'NEW!' on newly met ones. Goal labels seen: クリアタイム 03:21/05:00, ジャストかいひ 2/3, 最大チェイン 32/30, プレイヤーHP 71%/80%. Y button: 切り替え (toggle view).",
+      "trackable": "Shown after each mission.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.famitsu.com/images/000/221/437/y_60aa4077cc019.jpg", "ryokutya2089.com article screenshot", "https://www.famitsu.com/news/202106/03221437.html"]
+    },
+    {
+      "category": "mission rating",
+      "name": "Four reward tiers per mission: 1 star, 2 stars, 3 stars, platinum (crystal/snowflake star icon)",
+      "detail": "Each tier gives a one-time reward (Power Stars or coins; amounts vary by mission, e.g. 50 / 200 / 500 / 1,000). Claimed tiers are stamped GET!. The number of stars follows how many of the three goals are met. How exactly the platinum tier is earned is not shown (press accounts: harder time and no damage).",
+      "trackable": "Results screen and Rematch list.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["Famitsu result and rematch screenshots", "ryokutya2089.com result screenshot"]
+    },
+    {
+      "category": "mission replay",
+      "name": "Rematch list SAVES best results (tabs メインリマッチ / サブリマッチ under menu title ミッション)",
+      "detail": "Each entry is tagged MAIN (or sub), shows a three-star icon with the earned stars and a CLEAR! stamp. Side panel: 参加条件 (who may enter), 人数制限, クリア時間, 最大チェイン数, ジャストかいひ (stored values), the three goals with per-goal star/mark, and the four reward tiers with GET! stamps. Famitsu presents this screenshot as the VR mode replay at the toy shop, so Rematch and VR mode appear to be the same list. L/R switches tabs.",
+      "trackable": "Yes: per-mission stars, CLEAR stamp, best values and claimed reward tiers are visible in this list. No total star count seen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.famitsu.com/images/000/221/437/y_60aa4077a481b.jpg"]
+    },
+    {
+      "category": "menu",
+      "name": "Mission list (ミッション)",
+      "detail": "Entries tagged SUB or MAIN, with objective text. Panel: 目的地 (destination), 依頼人 (requester), 参加条件 (e.g. ヒーローのみ). Y filters (しぼりこみ), + closes. No done/total counter visible.",
+      "trackable": "List only; no counter or percentage on the screen seen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.famitsu.com/images/000/221/437/y_60aa40774f8d8.jpg"]
+    },
+    {
+      "category": "menu",
+      "name": "Briefing screen (ブリーフィング)",
+      "detail": "PLAYER plus SUPPORT 1 and SUPPORT 2; 参加条件, 人数制限 (1-3), 制限時間; Y パワー開放 (power unlock), X リワード (rewards), ミッション開始.",
+      "trackable": "Rewards can be viewed before starting a mission.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["Famitsu article screenshot y_60aa4077adabf.jpg group"]
+    },
+    {
+      "category": "menu",
+      "name": "Exploration HUD",
+      "detail": "Top right: total Power Stars and coins, compass, minimap. Prompts: right stick press 全体マップ (full map), Y カメラモード, X スパスタ. NEXT box shows the current objective. No collectible counter on the HUD. No screenshot of the full map screen was found.",
+      "trackable": "Stars and coins only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["Famitsu and ryokutya2089.com screenshots"]
+    },
+    {
+      "category": "social network",
+      "name": "Supersta screen: FOLLOWERS and ALL LIKES per character (JP フォロワー / 総いいね)",
+      "detail": "Tabs HOME and MY POSTS (L/R). Account header e.g. @BARBARA_GORDON with FOLLOWERS 343, ALL LIKES 4,684. HOME feed lists per-post like milestones (50, 100, 200, 300, 400, 500 likes) and comments. A pop-up reads '合計800人にフォローされました' (now followed by 800 in total). Posts carry a HOT! or COOL! badge; Y deletes a post, X locks it.",
+      "trackable": "Yes: followers and total likes on each account page. Posts can be deleted by the player, effect on totals unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://bgeek.eu/wp-content/uploads/2021/06/2021061316133600_s.jpg", "Famitsu article screenshots", "ryokutya2089.com screenshot"]
+    },
+    {
+      "category": "album",
+      "name": "Newspaper article can be saved to an album",
+      "detail": "After a battle a newspaper page appears (e.g. 'Star Sapphire Saves The Day') with the prompt 'X Save to the album'. The album screen itself, its capacity and any counter were not seen.",
+      "trackable": "Unknown.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": ["witchsreviewcorner.com screenshot 2022031508565900"]
+    },
+    {
+      "category": "upgrades",
+      "name": "Power-up screen (パワーアップ): HP, SMASH, SKILL, SP, ACTION per character",
+      "detail": "Segmented bars: HP 4 boxes, SMASH 4, SKILL 4, SP 4, ACTION 2 (18 boxes on the Wonder Woman page). Each next tier shows its Power Star price (seen: HP 1,000, SMASH 1,500, SKILL 2,000, SP 1,500, ACTION 1,500); later tiers carry a padlock. L/R changes character; X shows details. The star total at top right (1,383) matches the exploration HUD total, so the pool is shared across characters. Whether the first box counts as a purchased tier, and what releases padlocks, is unknown.",
+      "trackable": "Yes: filled boxes per category per character.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["Famitsu article screenshot (power-up screen)"]
+    },
+    {
+      "category": "upgrades",
+      "name": "Appearance of a maxed character",
+      "detail": "No screenshot found. Presumably all boxes filled; no MAX badge confirmed.",
+      "confidence": "low",
+      "sources": ["inference from the power-up screen"]
+    },
+    {
+      "category": "skills",
+      "name": "Wonder Woman: SKILL Lasso of Truth, SP Bracelet Blast, ACTION Flying Shield",
+      "detail": "JP: 真実の投げ縄 / ブレスレットブラスト / フライングシールド. The in-game panel shows 'Rスキルアタック：真実の投げ縄'.",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DC-Super-Hero-Girls-Teen-Power-1923770.html", "https://www.famitsu.com/news/202106/03221437.html"]
+    },
+    {
+      "category": "skills",
+      "name": "Supergirl: SKILL Super-Breath, SP Heat Vision, ACTION Power Lift",
+      "detail": "Slot order from Famitsu (スーパーブレス / ヒートビジョン / パワーリフト); English names from Nintendo UK.",
+      "confidence": "high",
+      "sources": ["Nintendo en-GB product page", "Famitsu preview"]
+    },
+    {
+      "category": "skills",
+      "name": "Batgirl: SKILL Batarang, SP Bat-Rocket, ACTION Bat-Hook",
+      "detail": "JP: バットラング / バットロケット / バットフック.",
+      "confidence": "high",
+      "sources": ["Nintendo en-GB product page", "Famitsu preview"]
+    },
+    {
+      "category": "skills",
+      "name": "Harley Quinn: Pop Roulette, No Time Bomb, Spree Spring",
+      "detail": "Likely SKILL / SP / ACTION in that order; Famitsu's JP names differ (ポップガン / ハリーボム / スプリングジャンプ).",
+      "confidence": "high",
+      "sources": ["Nintendo en-GB product page", "Famitsu preview"]
+    },
+    {
+      "category": "skills",
+      "name": "Catwoman: Merry Tail, Cat Dance, Cat Pounce",
+      "detail": "Which is SKILL/SP/ACTION is not confirmed. A 'CAT DANCE' cut-in appears in a battle screenshot. The Famitsu text extraction gave Catwoman the Star Sapphire move names, which conflicts with Nintendo; disregard it.",
+      "confidence": "high",
+      "sources": ["Nintendo en-GB product page", "Famitsu battle screenshot"]
+    },
+    {
+      "category": "skills",
+      "name": "Star Sapphire: Cage of Love, Flail of Ambivalence, Ring Lift",
+      "detail": "Likely SKILL / SP / ACTION in that order.",
+      "confidence": "high",
+      "sources": ["Nintendo en-GB product page", "Famitsu preview (names, attribution garbled in extraction)"]
+    },
+    {
+      "category": "outfit",
+      "name": "Changing Room (costumes per character) and Fashion Store (ファッションストア)",
+      "detail": "Changing Room lists one character's costumes as icons with an E (equipped) mark, name and description (e.g. Batgirl 'Bird of Night'). Fashion Store lists items by category such as ヘッドドレス, with price (e.g. 1,500 coins), locked slots marked ロック, and set items. Neither screen showed a percentage or owned/total number.",
+      "trackable": "Items visible per character; no percentage on these two screens.",
+      "missable": null,
+      "confidence": "high",
+      "sources": ["https://www.vooks.net/img/2021/07/DCGirls-3.jpg", "comicbookvideogames.com dressup screenshot"]
+    },
+    {
+      "category": "completion display",
+      "name": "Per-character completion percentage",
+      "detail": "Still rests only on the Geeks Under Grace text ('percent completion counters for each character include the percent of clothes available'). No screenshot of it was found in any set opened.",
+      "trackable": "Screen and contents unknown.",
+      "confidence": "medium",
+      "sources": ["https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/"]
+    },
+    {
+      "category": "collectible",
+      "name": "Golden hamster: single ハムスター slot on each results screen",
+      "detail": "Supports at most one golden hamster per battle mission. It is a glowing H mascot placed in the level. Whether the Rematch list shows it was not visible (the panel in the screenshot has no hamster line). No total anywhere on screen.",
+      "trackable": "Results screen per mission; no global counter seen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["Famitsu result screenshot", "Famitsu golden hamster screenshot", "ryokutya2089.com result screenshot"]
+    },
+    {
+      "category": "boss",
+      "name": "Giganta (SPOILER)",
+      "detail": "Main mission 'ヒーロータイム!' (Hero Time): defeat robbers and Giganta in Old City; Batgirl only, one player. It is the first entry in the main rematch list, so probably Chapter 1 (inference).",
+      "trackable": "Rematch list.",
+      "confidence": "high",
+      "sources": ["Famitsu rematch screenshot"]
+    },
+    {
+      "category": "boss",
+      "name": "Giant bear (SPOILER)",
+      "detail": "Main mission 'あばれる巨大クマをたおせ!' (Defeat the rampaging giant bear); 1-3 characters, Harley Quinn selectable, no time limit. English title and chapter unknown.",
+      "confidence": "high",
+      "sources": ["Famitsu briefing screenshot"]
+    },
+    {
+      "category": "boss",
+      "name": "Large blue-and-gold robot with gatling-gun arms and chest cannon (SPOILER)",
+      "detail": "Appears in a story cutscene. No on-screen name. Probably a late boss, but which fight it is was not confirmed.",
+      "confidence": "medium",
+      "sources": ["bgeek.eu screenshot"]
+    },
+    {
+      "category": "mission names",
+      "name": "Japanese mission titles seen on screen",
+      "detail": "Main: ヒーロータイム!, スクープを求めて (dolls in a back alley), あの街はいま… (Demobots in Hob's Bay), あばれる巨大クマをたおせ!. Side: ナゾのカメラ④, スウィート・ジャスティスを守れ!, ガードトイをつくろう 兵隊. Numbered titles indicate side mission chains.",
+      "confidence": "high",
+      "sources": ["Famitsu screenshots"]
+    },
+    {
+      "category": "chapter",
+      "name": "Seven chapter titles in order (SPOILER)",
+      "detail": "1 Project Commenced; 2 Who'll Get More Likes?; 3 The Giant and the Brave; 4 A Legendary Comic!; 5 Underground Secrets; 6 Fugue of Love and Hate; 7 Best Frenemies!; then Ending. Timestamps from a full walkthrough description (seen only via search summary), matching the earlier wiki list. Chapter 7 title also in a video title. Chapter numbers are by order, not printed in the timestamp list.",
+      "confidence": "medium",
+      "sources": ["https://www.youtube.com/watch?v=Jm6vqhNAC98 (search summary of description)", "https://www.youtube.com/watch?v=ONr4weQBqI4 (title)"]
+    },
+    {
+      "category": "ending",
+      "name": "Staff credits roll exists (SPOILER)",
+      "detail": "Credits with staff names over in-game photo panels. A walkthrough lists an 'Ending' segment after Chapter 7. A video summary says the team chases down Toyman before the ending (low).",
+      "confidence": "high",
+      "sources": ["ryokutya2089.com credits screenshot"]
+    },
+    {
+      "category": "town building",
+      "name": "Hob's Bay buildings seen: ICE CREAM shop, TOY STORE",
+      "detail": "Unveiling ceremony, with Lex Luthor announcing new buildings chosen by the students. Story dialogue has Barbara and Harley each choosing a building. Donations are made on cleared lots (white LexCorp robot nearby in story scenes); the set of buildable buildings grows from mission rewards. A fashion store is reported by a forum user only. No building list, count or completion indicator found.",
+      "trackable": "Buildings are physically visible in Hob's Bay; no counter seen.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": ["Famitsu screenshot and preview text", "ryokutya2089.com screenshot"]
+    },
+    {
+      "category": "new game plus",
+      "name": "New Game+: kept and deleted",
+      "detail": "Kept (single GameFAQs answer, seen only as search summary): money, unlocked abilities, clothing, hamsters, graffiti. bgeek: lets you keep powering up including villains, earn more money and buy all outfits. Deleted: Geeks Under Grace says it erases the prior save. Nothing found on whether Rematch stars, side missions, followers, likes, album or Hob's Bay buildings reset.",
+      "confidence": "low",
+      "sources": ["https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/", "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/", "GameFAQs Q&A 599372 (search summary)"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Best stars, CLEAR stamp, goals, best time/chain/Just Dodge, claimed reward tiers, per mission", "where": "ミッション menu, Main Rematch / Sub Rematch tabs (toy shop VR mode)", "confidence": "high" },
+    { "stat": "Power-up tiers per character (HP, SMASH, SKILL, SP, ACTION)", "where": "Power-up screen", "confidence": "high" },
+    { "stat": "Followers and total likes per character", "where": "Supersta HOME", "confidence": "high" },
+    { "stat": "Total Power Stars and coins held", "where": "Exploration HUD", "confidence": "high" },
+    { "stat": "Golden hamster obtained in this run", "where": "Mission results screen", "confidence": "high" },
+    { "stat": "Per-character completion percentage", "where": "Screen not located", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Famitsu screenshots are pre-launch press assets; layout could differ slightly from the patched release.", "confidence": "low" }
+  ],
+  "gaps": [
+    "No screenshot of any completion percentage; its screen and categories are unknown.",
+    "No screenshot of the full map or of a character/profile page; no hamster, graffiti, outfit or side-mission counter seen anywhere.",
+    "Boss-to-chapter mapping unconfirmed for all bosses (Giganta in Chapter 1 is inference). Livewire mission, the giant robot's name and the final boss name not found.",
+    "Whether villains (Catwoman, Harley Quinn, Poison Ivy, Star Sapphire) are fought as bosses is unconfirmed.",
+    "English titles of the missions seen in Japanese.",
+    "Hob's Bay: full building list, lot count, costs, permanence of choices, completion indicator.",
+    "Maxed-character display, total star cost, what releases padlocked tiers.",
+    "Catwoman's move-to-slot mapping.",
+    "Whether Rematch shows golden hamster ownership; total golden hamsters.",
+    "Album screen: contents, capacity, counter.",
+    "New Game+ effect on Rematch stars, side missions, followers, likes, album, buildings.",
+    "Video descriptions, chapters and transcripts could not be read directly (pages returned titles only). GameFAQs, Fandom and the Nintendo character site refused fetches."
+  ]
+}
