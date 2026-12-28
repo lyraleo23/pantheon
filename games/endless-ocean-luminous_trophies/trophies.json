@@ -11,10 +11,10 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 3,
     "estimatedHours": "50-80h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, which has no system achievements. The game has its own list of 89 achievements in the Profile menu. This list uses them as proof, not as a source to copy one by one. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Every trophy can be earned in Story Mode and Solo Dive. Left out because they need Nintendo Switch Online or may need it: dive buddies, tags, cooperation points, medals of Shared Dives and Event Dives. Also left out: the complete Creature Log and Salvage Log, because the sources do not agree on whether every item is needed, and it was not confirmed that every entry can be found alone (Rules 10 and 20). The whole Mystery Board is asked for, because the story needs it. That makes the rare UML of square 98 part of the story too, and it depends partly on luck, but you can try again in any Solo Dive (Rule 21). The Long Dive block is not DLC: the game has none, and the block only keeps long optional goals apart. Update the game to version 1.0.1, which fixes square 55 of the board. To check in game: how many scans each chapter asks for, and whether the achievements show their progress. Nothing is known to be missable.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, which has no system achievements. The game has its own list of 89 achievements in the Profile menu. This list uses them as proof, not as a source to copy one by one. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Every trophy can be earned in Story Mode and Solo Dive. Left out because they need Nintendo Switch Online or may need it: dive buddies, tags, cooperation points, medals of Shared Dives and Event Dives. Also left out: the complete Creature Log and Salvage Log, because the sources do not agree on whether every item is needed, and it was not confirmed that every entry can be found alone (Rules 10 and 20). The whole Mystery Board is asked for, because the story needs it. The board needs one rare UML variation for square 98 and several different ones for square 99 (3 according to one player). They appear at random in place of the normal UML, and players report several tries for each one. They stay in the list because the story itself cannot end without them, any Solo Dive gives new chances, and nothing is lost by trying again (Rule 21). Diver Rank 99, 300 species in creature dives and the other very long goals of the game are not asked for either. There is no DLC. Update the game to version 1.0.1, which fixes square 55 of the board. To check in game: how many rare variations square 99 needs, how many scans each chapter asks for, and whether the achievements show their progress. Audit round 2: approved, medium confidence. Only one note changed after it. Nothing is known to be missable.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -129,7 +129,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You get the ID at the end of a dive with 80% of the map explored. Write it down, because the game does not keep it."
+      "notes": "You get the ID at the end of a dive with 80% of the map explored. The game does not keep it, so take a screenshot of the ID and of the map to compare them later. The ID replaces your current Solo Dive map."
     },
     {
       "id": "EOL-011",
@@ -145,19 +145,8 @@
     },
     {
       "id": "EOL-012",
-      "name": "Dressed for the Deep",
-      "description": "Buy a sticker or a color pattern and use it on your gear.",
-      "tier": "bronze",
-      "type": "mechanic",
-      "verification": "Your diver wears it in the Customize menu.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "EOL-013",
       "name": "Bigger Than Usual",
-      "description": "Earn a gold medal for the size of a very large creature.",
+      "description": "Earn a gold size medal by scanning an unusually large specimen of any creature.",
       "tier": "bronze",
       "type": "collection",
       "verification": "The A Very Big Deal achievement shows as unlocked in Profile > Achievements.",
@@ -167,7 +156,7 @@
       "notes": "Size varies each time you scan a species."
     },
     {
-      "id": "EOL-014",
+      "id": "EOL-013",
       "name": "Song from the Deep",
       "description": "Clear Chapter 4-2 of Story Mode.",
       "tier": "silver",
@@ -178,7 +167,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-015",
+      "id": "EOL-014",
       "name": "In Perfect Rhythm",
       "description": "Do 10 perfect dolphin kicks in a row.",
       "tier": "silver",
@@ -189,7 +178,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-016",
+      "id": "EOL-015",
       "name": "Nothing Swims Unseen",
       "description": "Scan 90% or more of the creatures of a dive.",
       "tier": "silver",
@@ -200,7 +189,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-017",
+      "id": "EOL-016",
       "name": "Ten Living Legends",
       "description": "Scan the ten UMLs of the Mystery Board.",
       "tier": "silver",
@@ -212,7 +201,7 @@
       "notes": "Which UML appears depends on the area and on luck. Guides share Dive-Site IDs that help."
     },
     {
-      "id": "EOL-018",
+      "id": "EOL-017",
       "name": "Another Shade of Legend",
       "description": "Scan a rare variation of a UML.",
       "tier": "silver",
@@ -221,10 +210,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The rare variation can appear in place of the normal UML. The story needs it too."
+      "notes": "The rare variation can appear in place of the normal UML. This is only the first one: square 99 needs several different variations."
     },
     {
-      "id": "EOL-019",
+      "id": "EOL-018",
       "name": "Treasure Fleet",
       "description": "Salvage 200 different treasures.",
       "tier": "silver",
@@ -235,7 +224,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-020",
+      "id": "EOL-019",
       "name": "A Hundred Companions",
       "description": "Swim with 100 different species over your dives.",
       "tier": "silver",
@@ -246,7 +235,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-021",
+      "id": "EOL-020",
       "name": "Old Hand of the Veiled Sea",
       "description": "Reach Diver Rank 50.",
       "tier": "silver",
@@ -257,7 +246,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-022",
+      "id": "EOL-021",
       "name": "Living Encyclopedia",
       "description": "Register 300 creatures in the Creature Log.",
       "tier": "gold",
@@ -268,7 +257,7 @@
       "origin": "original"
     },
     {
-      "id": "EOL-023",
+      "id": "EOL-022",
       "name": "Ninety-Nine Mysteries",
       "description": "Solve every square of the Mystery Board.",
       "tier": "gold",
@@ -276,10 +265,11 @@
       "verification": "The Stone-Tablet Master achievement shows as unlocked in Profile > Achievements.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Square 99 needs several different rare UML variations, which appear at random. Scan every UML you can from the start."
     },
     {
-      "id": "EOL-024",
+      "id": "EOL-023",
       "name": "The Sea Remembers",
       "description": "Finish the last chapter of Story Mode.",
       "tier": "gold",
@@ -287,10 +277,11 @@
       "verification": "The Dear Sea Friend achievement shows as unlocked in Profile > Achievements.",
       "missable": false,
       "secret": true,
-      "origin": "original"
+      "origin": "original",
+      "notes": "The story asks for the whole Mystery Board before its last chapters."
     },
     {
-      "id": "EOL-025",
+      "id": "EOL-024",
       "name": "One with the Ocean",
       "description": "Earn every other trophy.",
       "tier": "platinum",
@@ -299,57 +290,6 @@
       "missable": false,
       "secret": false,
       "origin": "original"
-    }
-  ],
-  "dlc": [
-    {
-      "name": "The Long Dive",
-      "trophies": [
-        {
-          "id": "EOL-026",
-          "name": "Long-Distance Swimmer",
-          "description": "Travel 100 km in total.",
-          "tier": "silver",
-          "type": "exploration",
-          "verification": "The Travel Maniac achievement shows as unlocked in Profile > Achievements.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        },
-        {
-          "id": "EOL-027",
-          "name": "Ear to the Ocean",
-          "description": "Scan 100 creatures with strange biometric signs.",
-          "tier": "silver",
-          "type": "exploration",
-          "verification": "The Sonar Savant achievement shows as unlocked in Profile > Achievements.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        },
-        {
-          "id": "EOL-028",
-          "name": "Friend of Every Fin",
-          "description": "Swim with 300 different species over your dives.",
-          "tier": "gold",
-          "type": "mechanic",
-          "verification": "The Fishy Extrovert achievement shows as unlocked in Profile > Achievements.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        },
-        {
-          "id": "EOL-029",
-          "name": "Legend of the Veiled Sea",
-          "description": "Reach Diver Rank 99.",
-          "tier": "gold",
-          "type": "postgame",
-          "verification": "The Master Diver achievement shows as unlocked in Profile > Achievements.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        }
-      ]
     }
   ]
 }

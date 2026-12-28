@@ -2444,7 +2444,7 @@
 | Ender Magnolia: Bloom in the Mist | true | false | false | média | false | 149,00 |
 | Ending the Happy Route | true | true | false | baixa | ? | ? |
 | Endless Dungeon | true | false | false | média | false | ? |
-| Endless Ocean Luminous | true | false | false | alta | true | 279,90 |
+| Endless Ocean Luminous | true | false | true | alta | true | 279,90 |
 | Endling: Extinction is Forever | true | false | false | média | false | 149,99 |
 | Enter the Dominatrix | true | false | false | média | false | ? |
 | Enter the Gungeon | true | false | false | alta | false | 46,99 |
