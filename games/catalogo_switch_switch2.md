@@ -1723,7 +1723,7 @@
 | Captain Blood | true | false | false | média | false | 115,00 |
 | Captain Sabertooth and the Magic Diamond | true | false | false | média | ? | - |
 | Captain StarOne | true | false | false | baixa | ? | - |
-| Captain Toad: Treasure Tracker | true | false | false | alta | true | 219,90 |
+| Captain Toad: Treasure Tracker | true | false | true | alta | true | 219,90 |
 | Captain Tsubasa: Rise of New Champions | true | false | false | média | false | 199,50 |
 | Caravan SandWitch | true | false | false | média | false | 43,99 |
 | Caravan Stories | true | false | false | baixa | ? | ? |
