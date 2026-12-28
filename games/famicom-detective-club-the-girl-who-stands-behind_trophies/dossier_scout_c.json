@@ -1,0 +1,195 @@
+{
+  "beat": "systems",
+  "game": "Famicom Detective Club: The Girl Who Stands Behind",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "command",
+      "name": "English command menu: Call/Engage, Travel, Think, Look/Examine, Take, Show, Open, Speculate, Talk, Quit Investigation",
+      "detail": "Verbs as written in two English Switch walkthroughs (RPGSite, VNPaths). Commands appear only when usable. 'Think' and 'Speculate' are two separate verbs (Japanese kangaeru and suiri suru). The phone is not a command: it is an object (Take, then Phone). The guides say 'Quit Investigation', not 'Quit Investigating'. No source showed a 'Remember' command. Wikipedia calls the talking verb 'Ask' for the series, so the exact on-screen English label for kiku (Talk vs Ask vs Ask/Listen) needs an in-game check.",
+      "trackable": "No command counter known.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.rpgsite.net/feature/11125-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-1", "https://vnpaths.com/famicom-detective-club-the-girl-who-stands-behind-walkthrough-and-guide/", "https://www.nintendo.com/jp/switch/aw3ca/", "https://en.wikipedia.org/wiki/Famicom_Detective_Club"]
+    },
+    {
+      "category": "command",
+      "name": "SPOILER: special commands Persuade and Tackle (Chapter 6)",
+      "detail": "Contextual verbs for a single story sequence. VNPaths lists Persuade and Tackle; a Japanese Switch walkthrough calls them settoku suru and tobikakaru and places them in Chapter 6.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://vnpaths.com/famicom-detective-club-the-girl-who-stands-behind-walkthrough-and-guide/", "https://raw.githubusercontent.com/bee-san/VN-Guide/main/famicom-tantei-club-2/index.html"]
+    },
+    {
+      "category": "structure",
+      "name": "Chapters",
+      "detail": "Tutorial/prologue plus 11 chapters. English titles: 1 One Girl's Death; 2 The Puzzling Words; 3 The Kaneda Case; 4 The Girl Who Stands Behind; 5 The Bizarre Alibi; 6 The Protector; 7 No Blood Ties; 8 Yoko and Shinobu; 9 The Initials; 10 A Childhood Friend; 11 Madness. An epilogue and end-of-game assessment follow.",
+      "trackable": "Chapter progression is shown by title cards. Whether the save slot shows the chapter is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.rpgsite.net/feature/11125-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-1", "https://www.rpgsite.net/feature/11126-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-2", "https://appmedia.jp/fc_dc/6399583"]
+    },
+    {
+      "category": "notebook",
+      "name": "Investigation notebook / memo (chousa memo)",
+      "detail": "Reviews information on people and scenes investigated. Opened with + according to RPGSite; becomes available after an event with Ayumi at the Utsugi Detective Agency in Chapter 1. Entries are added as you learn things.",
+      "trackable": "Entries are viewable in the memo. No source shows an entry count, percentage or total, so do not assume the game displays completion.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/jp/switch/aw3ca/", "https://www.rpgsite.net/feature/11125-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-1", "https://unlimitedream.com/2021/06/08/switch-famicon-detective/"]
+    },
+    {
+      "category": "deduction",
+      "name": "SPOILER: fill-in deduction questions",
+      "detail": "At set points the game asks the player to fill blanks. Reported: Ch3, four blanks for Maruyama (Goro Kaneda, Genjiro Kaneda, Shinobu Asakawa, Shinobu Asakawa); Ch4, phone call with Utsugi (Toshio Tazaki); Ch9, Utsugi Agency, whose initials (Tadashi Urabe, then Teruhiko Uchida); Ch11 (Tadashi Urabe). Ch3 rests on one fan guide; Ch4, Ch9 and Ch11 are corroborated by AppMedia. Input method on Switch is unconfirmed: Wikipedia describes scrolling through letters to spell answers (series-level), while walkthrough wording is compatible with picking from choices.",
+      "trackable": "No score or count of correct answers found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://appmedia.jp/fc_dc/6399583", "https://raw.githubusercontent.com/bee-san/VN-Guide/main/famicom-tantei-club-2/index.html", "https://en.wikipedia.org/wiki/Famicom_Detective_Club"]
+    },
+    {
+      "category": "puzzle",
+      "name": "SPOILER: Chapter 10 phone number 007-1234",
+      "detail": "Dial from Ryoko's house; the number is on a matchbook.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://appmedia.jp/fc_dc/6409654", "https://raw.githubusercontent.com/bee-san/VN-Guide/main/famicom-tantei-club-2/index.html"]
+    },
+    {
+      "category": "exploration",
+      "name": "No first-person maze section in this game (as far as sources show)",
+      "detail": "The Famicom Disk System original had a pseudo-3D map search late in the game; the Super Famicom remake, which the Switch version is based on, replaced it with text. The 3D maze with on-screen map that reviews mention for the Switch release belongs to The Missing Heir, not this game. Exploration here is command menu plus a cursor on still/animated scenes.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://ja.wikipedia.org/wiki/ファミコン探偵倶楽部PartII_うしろに立つ少女", "https://www.hardcoregaming101.net/famicom-detective-club-switch-remakes/"]
+    },
+    {
+      "category": "wrong-answers",
+      "name": "Wrong choices do not appear to cause game over",
+      "detail": "No source describes a game-over or death state; one review says there is no way to die, the game ends or stalls. Progress is gated by repeating commands until the right trigger. Some choices affect the Ayumi heart score and the personality reading. Whether a wrong fill-in answer lowers the score is unknown. The Japanese-era 'fired from your job' bad end tied to repeatedly examining a female character was replaced in the English Switch release with a scolding about a bee (TheGamer; which of the two games it occurs in is not stated clearly).",
+      "trackable": "No mistake counter found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["WebSearch summary of GameFAQs review (page not fetched)", "https://www.thegamer.com/famicom-detective-club-english-dub-sexual-harassment-scene-bee/"]
+    },
+    {
+      "category": "optional-event",
+      "name": "SPOILER: optional repeated-examine events (Ch3 policewoman, Ch8 Ayumi)",
+      "detail": "Examining the policewoman several times in Ch3, and repeatedly examining Ayumi before leaving in Ch8, trigger special events. Only one fan guide; save beforehand is its advice.",
+      "trackable": "Not tracked anywhere known.",
+      "missable": true,
+      "confidence": "low",
+      "sources": ["https://raw.githubusercontent.com/bee-san/VN-Guide/main/famicom-tantei-club-2/index.html"]
+    },
+    {
+      "category": "evaluation",
+      "name": "Ayumi compatibility score, out of 20 hearts",
+      "detail": "Shown after the credits/epilogue. Computed from hidden flags: how kindly you treat Ayumi and behaviour toward other women, plus certain visit orders and dialogue picks. The score decides which female character comments at the end; 20 hearts gets Ayumi's own final scene. The Super Famicom version had bugs preventing a legitimate 20 (reportedly capped at 18); fixed on Switch. A score below zero shows hearts in black on Switch (WebSearch summary only, low).",
+      "trackable": "Displayed only on the post-game result screen as a heart count out of 20. No running meter during play. Whether it can be re-viewed without replaying is unconfirmed.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["https://sourcegaming.info/2021/06/08/guide-to-max-affinity-with-ayumi-tachibana-fdc/", "https://moegamer.net/2024/02/03/famicom-detective-club-the-girl-who-stands-behind-a-truly-compelling-mystery/", "https://unlimitedream.com/2021/06/08/switch-famicon-detective/"]
+    },
+    {
+      "category": "evaluation-conditions",
+      "name": "SPOILER: fan-reported actions for 20 hearts",
+      "detail": "Ch1: ask Ayumi about her alibi last. Ch2: never show Yoko's ID to Ayumi. Ch3: after Speculate, use Think to unlock Yoko's house and go. Ch4: make Yoko's house the first destination. Ch5: use Think with the student at the school front to learn Ayumi skipped class. Ch7: ask Hitomi about Yoko only once in front of Ayumi. Ch8: choose art room over agency; look at the drawing before Komada leaves. Ch9: go to the art room first; after asking Ayumi about Yoko once and Shinobu once, Look at her and ask how she is until dialogue repeats; do not agree to walk the girl at the school front home; ask Komada about Urabe next after the faculty room. Single fan guide whose author says some steps may be unnecessary.",
+      "trackable": "Only via final heart count.",
+      "missable": true,
+      "confidence": "low",
+      "sources": ["https://sourcegaming.info/2021/06/08/guide-to-max-affinity-with-ayumi-tachibana-fdc/"]
+    },
+    {
+      "category": "evaluation",
+      "name": "Personality assessment (seikaku shindan)",
+      "detail": "Shown after the ending, carried over from the Super Famicom version. Text profile based on your actions and habits during the investigation (e.g. examining things you need not). Sample lines are trait descriptions such as composed but kind. Exact formula, number of result types and their texts were not found.",
+      "trackable": "Displayed once on the post-game screen. No collection of seen results found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://sourcegaming.info/2021/06/08/guide-to-max-affinity-with-ayumi-tachibana-fdc/", "https://www.higopage.com/wp/2021/05/famicom-detective-club-review-side-b/", "https://blog.yagasuri.com/archives/6891.html"]
+    },
+    {
+      "category": "save",
+      "name": "Save slots: 3 manual plus 1 autosave",
+      "detail": "Manual save is opened via Quit Investigation when that command is in the menu (from the riverbank in Chapter 1). SPOILER: in the Ch6 cliff scene the same command advances the story instead of saving. Loading a save plays a recap narrated by Ayumi.",
+      "trackable": "Save slot screen. Its contents (chapter, play time, date) are unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "https://www.simplelove.co/entry/20210609/1623169260", "https://www.rpgsite.net/feature/11125-famicom-detective-club-the-girl-who-stands-behind-spoiler-free-walkthrough-part-1"]
+    },
+    {
+      "category": "replay",
+      "name": "No chapter select",
+      "detail": "Replay means manual saves or starting over.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.simplelove.co/entry/20210609/1623169260"]
+    },
+    {
+      "category": "music",
+      "name": "BGM switch: Switch remake / Famicom (Disk System) / Super Famicom",
+      "detail": "Changeable in the options during play. The Super Famicom set exists only for this game, not The Missing Heir. Reviewers also mention switching voices to retro and changing fonts (single source for that).",
+      "trackable": "Options setting.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "http://www.nintendoworldreport.com/review/57196/famicom-detective-club-the-girl-who-stands-behind-switch-review", "https://bloggingfrom.tv/wp/2021/05/23/17460", "https://www.simplelove.co/entry/20210609/1623169260"]
+    },
+    {
+      "category": "unlock",
+      "name": "Sound player unlocked on clearing the game",
+      "detail": "Music listening mode; one review says it includes only the Switch arrangement tracks. No gallery, achievements or other unlocks confirmed.",
+      "trackable": "Track list in the sound player. Track count unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.higopage.com/wp/2021/05/famicom-detective-club-review-side-b/", "https://unlimitedream.com/2021/06/08/switch-famicon-detective/"]
+    },
+    {
+      "category": "convenience",
+      "name": "Text log, auto advance, skip",
+      "detail": "Backlog of past messages (X button per one fan guide and iMore; B hides the text box). Auto play. Skip of read messages and forced skip.",
+      "trackable": "No read-percentage display found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.imore.com/famicom-detective-club-nintendo-switch-review", "https://raw.githubusercontent.com/bee-san/VN-Guide/main/famicom-tantei-club-2/index.html", "https://ja.wikipedia.org/wiki/ファミコン探偵倶楽部PartII_うしろに立つ少女"]
+    },
+    {
+      "category": "name-entry",
+      "name": "Player names the protagonist; name can be imported from The Missing Heir save data",
+      "detail": "Kanji names allowed in Japanese (WebSearch summary). Only the name carries over.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://vnpaths.com/famicom-detective-club-the-girl-who-stands-behind-walkthrough-and-guide/", "https://laurietom.blogspot.com/2021/09/vn-talk-famicom-detective-club-girl-who.html"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Ayumi compatibility, hearts out of 20", "where": "Post-game result screen only", "confidence": "high" },
+    { "stat": "Personality assessment text (not a number)", "where": "Post-game result screen only", "confidence": "high" },
+    { "stat": "Investigation memo entries (no confirmed count or total)", "where": "Investigation memo", "confidence": "medium" },
+    { "stat": "Sound player track list (total unknown)", "where": "Sound player, after clearing", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch remake (Nintendo/MAGES., 14 May 2021) is based on the Super Famicom version: Japanese voice acting with English subtitles, no English dub, new art, BGM switching, investigation memo, text log.", "confidence": "high" },
+    { "note": "Sold as a standalone download and in The Two-Case Collection; Japan also had a physical Collector's Edition. Nintendo's store lists it as playable on Switch 2 with behaviour consistent with Switch.", "confidence": "high" },
+    { "note": "No game update or patch history was found. This is not proof that none exists.", "confidence": "low" },
+    { "note": "Super Famicom heart-scoring bugs that blocked 20/20 are fixed on Switch.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Exact English on-screen label for the kiku verb (Talk / Ask / Ask/Listen), and the full official English command list. No official English manual found; GameFAQs walkthrough returned 403.",
+    "Input method for fill-in answers on Switch (letter/keyboard entry vs picking from a list), and whether wrong answers can be retried freely or affect the score.",
+    "Full list of fill-in questions: only Ch3, 4, 9, 11 found (plus a reply choice in Ch1 and either-answer question in Ch5 from one fan guide).",
+    "Personality assessment formula, number of result types and result texts.",
+    "Official or datamined heart scoring values; the 20-heart steps come from one fan guide.",
+    "Whether results can be re-viewed after clearing, and whether a clear flag or star appears on the title screen or save.",
+    "Whether play time, completion percentage or any records screen exists. None was mentioned by any source; assume none until checked in game.",
+    "What the save slot displays.",
+    "Sound player: track count, exact menu name and exact unlock condition.",
+    "Any CG/image gallery or other post-clear extra (none found).",
+    "Whether the memo shows a total number of entries or can be left permanently incomplete.",
+    "Version/update history."
+  ]
+}
