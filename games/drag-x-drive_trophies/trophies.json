@@ -11,7 +11,7 @@
     "releaseYear": 2025,
     "estimatedDifficulty": 6,
     "estimatedHours": "6-12h",
-    "notes": "Genesis Mode: released only on Nintendo Switch 2, which has no system achievements. The game has 25 trophies of its own (9 bot levels, 13 time trials, 2 shooting contests, 1 Rebound Scramble). They are a progress system inside the game, so this list uses them as proof instead of copying them one by one. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Left out: Survival Tag and Park Rings, which need other players, and Circuit Sprint, because it was not confirmed that it can be played alone. There is no DLC. Not quoted because they were not confirmed in game: the names and target scores of the shooting contests, and the names and target times of the time trials, which come from one guide. To check in game: whether the game has a screen that lists its trophies or only the total, how the difficulty of a time trial is shown, and the exact place where the hidden bot match starts. Nothing is known to be missable. Since version 1.2.0 the records can be deleted, but the trophies of the game stay.",
+    "notes": "Genesis Mode: released only on Nintendo Switch 2, which has no system achievements. The game has 25 trophies of its own (9 bot levels, 13 time trials, 2 shooting contests, 1 Rebound Scramble). They are a progress system inside the game, so this list uses them as proof instead of copying them one by one. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Left out: Survival Tag and Park Rings, which need other players, and Circuit Sprint, because it was not confirmed that it can be played alone. There is no DLC. Not quoted because they were not confirmed in game: the names and target scores of the shooting contests, and the names and target times of the time trials, which come from one guide. To check in game: whether the screen before a time trial shows the target next to your record, whether the game has a screen that lists its trophies or only the total, how the difficulty of a time trial is shown, and the exact place where the hidden bot match starts. Audit: not approved after two revision rounds, so this list is a draft. The findings of the last audit (location note of Tight Corners, and two minor ones) were corrected afterwards, but nobody audited that version. Nothing is known to be missable. Since version 1.2.0 the records can be deleted, but the trophies of the game stay.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -65,10 +65,10 @@
     {
       "id": "DXD-005",
       "name": "Hop and Shoot",
-      "description": "Score with a shot taken during a bunny hop.",
+      "description": "Score in a bot game with a shot taken during a bunny hop.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The scoreboard adds a decimal bonus to the points of the basket.",
+      "verification": "Right after the shot, the scoreboard of the match adds a decimal bonus to the points of the basket.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -77,10 +77,10 @@
     {
       "id": "DXD-006",
       "name": "Above the Rim",
-      "description": "Score with a dunk.",
+      "description": "Score with a dunk in a bot game.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The scoreboard adds a decimal bonus to the points of the basket.",
+      "verification": "Right after the dunk, the scoreboard of the match adds a decimal bonus to the points of the basket.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -133,10 +133,10 @@
     {
       "id": "DXD-011",
       "name": "Park Style",
-      "description": "Unlock a helmet with trophies and wear it.",
+      "description": "Unlock a helmet by earning the game's own trophies.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The helmet has no lock in the Player Style customization menu, and your player wears it.",
+      "verification": "You can choose the helmet in Player Style, in the X Menu.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -144,27 +144,27 @@
     },
     {
       "id": "DXD-012",
-      "name": "Positionless",
-      "description": "Win a bot game as a Guard, one as a Forward and one as a Center.",
-      "tier": "silver",
+      "name": "Heavy Metal",
+      "description": "Win a bot game as a Center.",
+      "tier": "bronze",
       "type": "mechanic",
-      "verification": "The result screen shows your team as the winner after a game with each vehicle type.",
+      "verification": "The result screen shows your team as the winner, after a game that you played as a Center.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Choose the type in Player Style, in the X Menu. Any level counts."
+      "notes": "Choose the vehicle type in Player Style, in the X Menu. The Center is the strongest and the least agile."
     },
     {
       "id": "DXD-013",
       "name": "Upside Down",
-      "description": "Score with a shot taken during a backflip.",
+      "description": "Score in a bot game with a shot taken during a backflip.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The scoreboard adds a decimal bonus to the points of the basket.",
+      "verification": "Right after the shot, the scoreboard of the match adds a decimal bonus to the points of the basket.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Tilt or hop at the lip of a halfpipe. You can practice it freely in the park."
+      "notes": "Tilt or hop at the lip of a halfpipe. You can practice in the park, but the shot that counts is in a match."
     },
     {
       "id": "DXD-014",
@@ -183,7 +183,7 @@
       "description": "Beat the target time of 7 different time trials.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "Your records on the screen before the start of 7 time trials are better than their target times.",
+      "verification": "The screen before the start of each time trial shows your record. Count the ones where it beats the target.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -198,7 +198,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Time trials have three difficulty levels."
+      "notes": "Guides give three difficulty levels and put these three in the highest: Cone Zone 3, Cone Zone (Random) and Tilt & Run. The names are from a guide and can differ in the game. The same guide does not agree with itself on where the Cone Zone ones are, so look on both sides of the park. Tilt & Run is by the dirt tracks beyond the red court."
     },
     {
       "id": "DXD-017",
@@ -206,7 +206,7 @@
       "description": "Reach the target score in both Shooting Contests.",
       "tier": "silver",
       "type": "minigame",
-      "verification": "Your records on the screens before both contests reach their target scores.",
+      "verification": "The game gives you a trophy for each contest, and both keep your record on the screen before the start.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -230,7 +230,7 @@
       "description": "Beat the target time of all 13 time trials.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "Your records on the screen before the start of the 13 time trials are better than their target times.",
+      "verification": "The screen before the start of each time trial shows your record, and all 13 records beat the target.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -250,11 +250,11 @@
     },
     {
       "id": "DXD-021",
-      "name": "One Against Three",
+      "name": "No Teammates Needed",
       "description": "Win the hidden bot game that opens after the credits.",
       "tier": "gold",
       "type": "postgame",
-      "verification": "New helmets unlock in the Player Style customization menu.",
+      "verification": "At least one new helmet unlocks in the Player Style customization menu.",
       "missable": false,
       "secret": true,
       "origin": "original",
