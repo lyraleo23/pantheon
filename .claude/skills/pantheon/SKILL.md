@@ -127,6 +127,21 @@ pantheon(<slug>): add trophy list — <N> trophies, <mode> mode
 
 Note that `render.mjs` never overwrites an existing `progress.md`. That file is the player's own record.
 
+### Step 9 — Pull request
+
+Inside `/pantheon-next`, skip this step: that command opens one PR for the whole batch.
+
+Otherwise, once the list is approved, open a PR with **only this game**, without asking. Running the pipeline is the user's go-ahead for the commit, the push and the PR, but never for a merge. A list that was not approved gets no PR.
+
+1. **Branch** — do this right before the commit of Step 8, and before editing the catalogue. Run `git fetch origin`, then `git switch --no-track -c pantheon/<slug> origin/main` (add `-2`, `-3` if the name exists). If already on this game's own branch and its PR is not merged, stay there. If git refuses to switch, or tracked files outside this game's folder have changes, or another game's folder has an `em_andamento.md`, another session may be using the folder: stop and tell the user. Never stash or discard.
+2. **Check** — `git diff --stat origin/main...HEAD` after the commit must show only this game's folder and its catalogue row.
+3. **Push** — `git push -u origin HEAD`. Never push `main`, never force.
+4. **Open** — `gh pr create --base main`, title `pantheon: <game title>`. If the branch already has an open PR, the push updated it: refresh its body with `gh pr edit` instead. If `gh` has more than one account, use the one with write access to the repo.
+
+The body is in Portuguese: a table with game, number of trophies (DLC blocks apart), mode, and audit round and confidence; the validator warnings left; and what still has to be confirmed in the game.
+
+Give the user the PR link in the final message. If the push or the PR fails, say so with the error; the commit is safe locally.
+
 ## Directory layout
 
 ```
@@ -141,6 +156,6 @@ games/<slug>/
 
 **Auditing an existing list** — skip to Step 6. Run the validator first anyway; it is nearly free.
 
-**Revising a list** — edit `trophies.json`, bump `game.listVersion`, validate, audit, render. Never renumber existing IDs; retired trophy IDs are not reused.
+**Revising a list** — edit `trophies.json`, bump `game.listVersion`, validate, audit, render, then commit and open the PR (Step 9). Never renumber existing IDs; retired trophy IDs are not reused.
 
-**Adding DLC (Rule 14)** — a separate list under `dlc`. It never affects the base Platinum.
+**Adding DLC (Rule 14)** — a separate list under `dlc`. It never affects the base Platinum. Commit and open the PR (Step 9).
