@@ -11,10 +11,10 @@
     "releaseYear": 2025,
     "estimatedDifficulty": 4,
     "estimatedHours": "35-50h",
-    "notes": "Genesis Mode: released only on Nintendo Switch 2, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The Platinum goes as far as the second star of the save file. Full completion (every gem, fossil, skill and disc) is a separate block outside the Platinum, because it is long and repetitive (Rule 20), and so is the paid DLC. Emerald Rush events and their statues are left out because they depend on the calendar. Nothing asks for an amiibo or a second player. Assist Mode is allowed. Not quoted because sources conflict: the totals of Challenge Ruins, outfits and DLC discs, the cost and line-up of the Boss Rush, and the exact requirements of the third star. Smashin' Stats is used only up to its first milestone, because filling every bar is a grind and some materials need an amiibo or co-op. To check in game: whether a Challenge Course shows as finished on the map as described, whether the Rambi Rumble can be raced again later, and the name of the Boss Rush. No collectible is known to be missable, and the bosses are part of the story.",
+    "notes": "Genesis Mode: released only on Nintendo Switch 2, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The Platinum goes as far as the second star of the save file. Full completion (every gem, fossil, skill and disc) is a separate block outside the Platinum, because it is long and repetitive (Rule 20), and so is the paid DLC. Emerald Rush events and their statues are left out because they depend on the calendar. Nothing asks for an amiibo or a second player. Assist Mode is allowed. Not quoted because sources conflict: the totals of Challenge Ruins, outfits and DLC discs, the cost and line-up of the Boss Rush, and the exact requirements of the third star. Smashin' Stats is used only up to its first milestone, because filling every bar is a grind and some materials need an amiibo or co-op. To check in game: whether a Challenge Course shows as finished on the map as described, whether the Collection screen counts the fossils you already spent, and the name of the Boss Rush. No collectible is known to be missable, and the bosses are part of the story. Audit round 1: approved, medium confidence.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -72,7 +72,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The story lets you pass without racing, so look for the race before you move on."
+      "notes": "If you skip the race during the story, come back later and talk to Diddy at the Rumble Reception. Either version of the race counts."
     },
     {
       "id": "DKBZ-006",
@@ -253,11 +253,11 @@
       "description": "Collect every Banandium Gem of the Challenge Courses in the Radiance Layer.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "On the map of the Radiance Layer, all five Challenge Courses are marked as having no gems left.",
+      "verification": "With the Found Bananas filter on, the map of the Radiance Layer shows the five courses as finished.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "If a course does not show on the map, turn on the filter for the gems you have found."
+      "notes": "The courses: Snake Bananza: Charged Climb; Dim Lights in the Darkness; Arcade Country; Surfing in Shadow; Strong, Shady Clouds. Each one has three gems. A finished course leaves the default map and only shows with the filter."
     },
     {
       "id": "DKBZ-022",
@@ -305,7 +305,7 @@
       "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "After the story, clear the five Bananza Rehearsals and then the final one. The last of the five needs 600 bananas."
+      "notes": "After the story, clear the five Bananza Rehearsals and then the final one. The last of the five needs 600 bananas. After that, go to the Banandium Root and choose to return to the surface."
     },
     {
       "id": "DKBZ-026",
@@ -390,22 +390,22 @@
         {
           "id": "DKBZ-032",
           "name": "Island Decorator",
-          "description": "Place your first statue on DK Island.",
+          "description": "Buy your first statue from Squawks.",
           "tier": "bronze",
           "type": "collection",
           "verification": "The statue stands on DK Island.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Squawks sells them for Banandium Chips."
+          "notes": "The statues cost Banandium Chips. Squawks puts each one in place, and you can move it later."
         },
         {
           "id": "DKBZ-033",
           "name": "Island Overtime",
-          "description": "Earn rank A in an Emerald Rush run on DK Island.",
+          "description": "Earn rank A in an Emerald Rush run on DK Island, on difficulty 4 or higher.",
           "tier": "silver",
           "type": "challenge",
-          "verification": "The results screen shows rank A or V.",
+          "verification": "The results screen of a run on DK Island, on difficulty 4 or higher, shows rank A or V.",
           "missable": false,
           "secret": false,
           "origin": "original"

@@ -2271,7 +2271,7 @@
 | Doki Doki Literature Club Plus! | true | false | false | alta | false | 52,99 |
 | Dokuro | true | false | false | média | false | ? |
 | Dollhouse | true | false | false | baixa | ? | 59,99 |
-| Donkey Kong Bananza | false | true | false | alta | true | 389,90 |
+| Donkey Kong Bananza | false | true | true | alta | true | 389,90 |
 | Donkey Kong Country Returns HD | true | false | true | alta | true | 329,90 |
 | Donkey Kong Country: Tropical Freeze | true | false | false | alta | true | 329,90 |
 | Do Not Feed the Monkeys | true | false | false | média | false | - |
