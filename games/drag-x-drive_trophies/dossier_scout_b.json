@@ -1,0 +1,246 @@
+{
+  "beat": "side content",
+  "game": "Drag x Drive",
+  "platform": "Nintendo Switch 2",
+  "sourceKey": {
+    "NJP": "https://www.nintendo.com/jp/games/switch2/aaaqa/index.html (official)",
+    "NUK": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Drag-x-Drive-2785803.html (official)",
+    "NSUP": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68646/~/how-to-update-drag-x-drive (official)",
+    "NMULTI": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68620/~/how-to-start-a-multiplayer-game-(drag-x-drive) (official)",
+    "GR-H": "https://gamerant.com/drag-x-drive-how-get-all-helmets/",
+    "GR-T": "https://gamerant.com/drag-x-drive-how-complete-timed-trials-challenges/",
+    "SOY": "https://soysoy55.com/dragxdrive-2 (Japanese guide blog)",
+    "TG": "https://www.thegamer.com/drag-x-drive-beginner-tips-tricks-fundamentals-explained-guide/",
+    "MNN": "https://mynintendonews.com/2025/08/14/review-drag-x-drive/",
+    "NL": "https://www.nintendolife.com/guides/drag-x-drive-all-cosmetics-and-how-to-unlock (page returned 403; seen only as search-result excerpts)",
+    "PS": "https://press-start.com.au/reviews/nintendo-switch-2-reviews/2025/08/13/drag-x-drive-review-a-fun-but-simple-experiment/"
+  },
+  "findings": [
+    {
+      "category": "trophy system",
+      "name": "In-game Trophies (25 total)",
+      "detail": "Breakdown: 9 bot matches (Lv.1-9, first win of each), 13 time trials, 2 Shooting Contests, 1 Rebound Scramble. All obtainable offline. Lv.10 gives helmets, not a trophy. Trophies unlock helmets and the Lv.9 bot.",
+      "trackable": "A trophy icon with 25 is shown on the right side of the screen (TG). Exact format (earned/total) and whether there is a per-trophy list were not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["SOY", "MNN", "TG"]
+    },
+    {
+      "category": "offline modes",
+      "name": "Solo/offline content",
+      "detail": "Official: offline you can play against CPUs and play Time Attack, Shooting Contest, etc. alone. Guides say all 25 trophies are obtainable offline, so the Rebound Scramble trophy is solo-obtainable. Whether Circuit Sprint can be started solo offline is not firmly established.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["NJP", "SOY", "TG", "MNN"]
+    },
+    {
+      "category": "bot games",
+      "name": "Bot Games Lv.1 to Lv.9 (3-on-3 vs CPU)",
+      "detail": "Each level's first win gives 1 trophy. Winning a higher level directly also grants the lower-level trophies (MNN). Lv.9 unlocks at 24 trophies, i.e. it is the last trophy.",
+      "trackable": "Counts toward the trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["SOY", "MNN", "GR-H"]
+    },
+    {
+      "category": "bot games",
+      "name": "Hidden Lv.10 bot game (1-vs-3)",
+      "detail": "Unlocked after beating Lv.9 and seeing the staff roll. Entry point is a hidden/unmarked spot near the tutorial area behind the blue court, reached with bunny hops. Opponents about Lv.9 strength. Gives helmets, no trophy. 'Lv.10' is the guide's label; the in-game label was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SOY", "GR-H", "NL"]
+    },
+    {
+      "category": "time trials",
+      "name": "Time Trials (13 total)",
+      "detail": "12 around the outer ring and 1 central (between the two courts). Each has a target time; meeting it gives 1 trophy. Three difficulty tiers (1-3).",
+      "trackable": "Trophy counter; a record screen is shown before starting a time trial or Shooting Contest (NSUP/patch 1.2.0 notes mention deleting records there). Park records are shared per park online.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["SOY", "GR-T", "NSUP"]
+    },
+    {
+      "category": "time trial list",
+      "name": "Easy: Sprint Challenge (8.00 s); Pool Vert 1 (18.00 s); Cone Zone 1 (15.00 s); Spinboost Sprint (15.00 s); Pipe Vert (18.00 s)",
+      "detail": "Names and target times from a single guide. Locations: Sprint between the courts; Pool Vert 1 behind blue court; Cone Zone 1 beyond red court; Spinboost beyond blue court; Pipe Vert behind blue court by purple ramp.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GR-T"]
+    },
+    {
+      "category": "time trial list",
+      "name": "Medium: Jump Rope (15 s); Slalom (20.00 s); Pool Vert 2 (20.00 s); Cone Zone 2 (20.00 s); Parkour Sprint (20.00 s)",
+      "detail": "Single guide. Objective counts: Jump Rope 11, Slalom 11 checkpoints, Pool Vert 2 8 goals, Cone Zone 2 11 (no cones hit).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GR-T"]
+    },
+    {
+      "category": "time trial list",
+      "name": "Hard: Cone Zone 3 (18.00 s); Cone Zone (Random) (11.00 s); Tilt & Run (8.50 s)",
+      "detail": "Single guide, but the Japanese guide independently mentions Gymkhana 3 (= Cone Zone 3), a random gymkhana and 'Tilting', which corroborates the set. Hitting a cone voids the run. Exact in-game English strings not verified on screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GR-T", "SOY"]
+    },
+    {
+      "category": "minigame",
+      "name": "Shooting Contest (2 versions)",
+      "detail": "Pick up balls placed around one hoop and score as many points as possible in the time limit. Reaching the point target in each version gives 1 trophy (2 total). SOY: baskets from under the rim are 2 points and white balls count double.",
+      "trackable": "Score/record screen before starting; trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["NJP", "NUK", "SOY", "TG"]
+    },
+    {
+      "category": "minigame",
+      "name": "Rebound Scramble",
+      "detail": "A ball drops from the ceiling; be first to grab it. Up to 12 players. Worth 1 trophy; TG says offline it is awarded no matter how long it takes (SOY says there is a time limit).",
+      "trackable": "Trophy counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["NJP", "NUK", "SOY", "TG"]
+    },
+    {
+      "category": "minigame",
+      "name": "Circuit Sprint",
+      "detail": "Checkpoint race around the park, up to 12 players. Not among the 25 trophies per the SOY breakdown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["NUK", "NJP", "SOY"]
+    },
+    {
+      "category": "minigame",
+      "name": "Survival Tag",
+      "detail": "Chase game added in Ver. 1.2.0. Only in friend, local wireless and LAN parks; started by the park creator from the Players tab of the X Menu. Not solo. A player with no multiplayer partners cannot access it.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["NSUP"]
+    },
+    {
+      "category": "park activity",
+      "name": "Jump rope with counter",
+      "detail": "Free activity behind the blue court (separate from the Jump Rope time trial). 100 consecutive jumps unlocks a helmet.",
+      "trackable": "On-screen/park counter beside the rope. Ver. 1.2.0 added 'Rope Jumps' to the Other Stats tab (unknown whether total or best streak).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["SOY", "GR-H", "MNN", "NSUP"]
+    },
+    {
+      "category": "park activity",
+      "name": "Sumo ring, bowling pins, open practice courts, spectating",
+      "detail": "Informal play with no known trophy, unlock or reward. The ball cannot be taken off the court to the pins (review excerpt).",
+      "trackable": "No counter found for sumo or pins.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/jp/interview/aaaqa/03.html", "NJP", "https://www.gamespot.com/reviews/drag-x-drive-review/1900-6418394/ (search excerpt)", "NSUP"]
+    },
+    {
+      "category": "reward",
+      "name": "Park Rings (called 'Reward' rings in Japanese)",
+      "detail": "Online/multiplayer parks only: earned by winning matches or minigames, or holding the top park record. Three held at the same time unlocks a helmet (goat horns per NL); the same helmet can also be obtained from Lv.10. Rings are held within a park, not a lifetime count. Whether local wireless parks qualify is unconfirmed.",
+      "trackable": "Rings are visibly worn/shown on the player. No lifetime ring counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["NJP", "NUK", "GR-H", "SOY", "NL"]
+    },
+    {
+      "category": "helmets",
+      "name": "Helmet count: 12 (5 available from start, 7 locked)",
+      "detail": "Conflict: NL excerpt says only 2 are available from the start; GR-H and SOY's 7-locked figure agree on 5. Helmets have no confirmed official names.",
+      "trackable": "Helmet selection in pause menu > Player Style > Customization. Whether locked slots and conditions are displayed there is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GR-H", "SOY", "NL", "TG"]
+    },
+    {
+      "category": "helmet unlock",
+      "name": "3, 5 and 10 trophies (one helmet each)",
+      "detail": "NL calls the 5-trophy one a robot helmet and the 10-trophy one punk-rocker style (descriptions, not official names).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["GR-H", "SOY", "NL"]
+    },
+    {
+      "category": "helmet unlock",
+      "name": "100 consecutive rope jumps (one helmet)",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["GR-H", "SOY", "MNN"]
+    },
+    {
+      "category": "helmet unlock",
+      "name": "Beat Lv.9 bot game (headphone helmet)",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["GR-H", "SOY"]
+    },
+    {
+      "category": "helmet unlock",
+      "name": "Beat hidden Lv.10 bot game (two helmets)",
+      "detail": "One of the two is the goat-horns helmet also obtainable with 3 Park Rings. GR-H lists the rings helmet and a 'secret challenge' helmet separately, consistent with this. So all 12 helmets appear obtainable fully offline.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["SOY", "GR-H", "NL"]
+    },
+    {
+      "category": "customization",
+      "name": "Vehicle colors and textures, player number, helmet; 3 driver types (Guard, Center, Forward)",
+      "detail": "Colors/textures apply to vehicle and gear (helmet, armor, frame, tires). No unlock requirement found for colors, textures or numbers; only helmets are described as unlockable.",
+      "trackable": "No collection counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["NUK", "NJP", "PS"]
+    },
+    {
+      "category": "secrets",
+      "name": "Park secrets",
+      "detail": "The only secret found is the unmarked Lv.10 challenge. No hidden collectibles were reported by any source.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["GR-H", "SOY"]
+    },
+    {
+      "category": "DLC",
+      "name": "No DLC",
+      "detail": "No DLC listed on the official page and none found in searches.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["NUK"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Trophies (of 25)", "where": "Trophy icon on the right side of the screen; exact screen and format unconfirmed", "confidence": "medium" },
+    { "stat": "Player level (XP), added 1.1.0", "where": "Upper right of the X Menu", "confidence": "high" },
+    { "stat": "Play history, added 1.1.0", "where": "X Menu > Help tab > Stats", "confidence": "high" },
+    { "stat": "Game Stats, including Iso Wins", "where": "Stats > Game Stats tab", "confidence": "high" },
+    { "stat": "Rope Jumps, added 1.2.0", "where": "Stats > Other Stats tab", "confidence": "high" },
+    { "stat": "Total distance travelled", "where": "Displayed somewhere in the stats (patch notes mention its display cap); exact screen unconfirmed", "confidence": "medium" },
+    { "stat": "Time Trial and Shooting Contest personal records", "where": "Record screen before starting each challenge", "confidence": "high" },
+    { "stat": "Park records (best in current park)", "where": "In the park / on park screens; session-bound", "confidence": "medium" },
+    { "stat": "Jump rope consecutive counter", "where": "Counter next to the rope behind the blue court", "confidence": "high" }
+  ],
+  "versionNotes": [
+    { "note": "Switch 2 exclusive; no other platform versions.", "confidence": "high" },
+    { "note": "Ver. 1.1.0 (2025-09-25): local wireless parks (up to 8), play history, player levels, Blue/Red team color option.", "confidence": "high" },
+    { "note": "Ver. 1.2.0 (2025-12-01): Survival Tag, Rope Jumps stat, Iso Wins fix, record deletion (hold ZL + left + right on Joy-Con 2 (L) for 10 s; earned trophies remain), slightly weaker Easy/Standard park bots, bunny hop speed exploit fixed.", "confidence": "high" },
+    { "note": "Ver. 1.2.1 (2026-02-03): defense/halfpipe shot fix and minor fixes. Latest version found.", "confidence": "high" },
+    { "note": "Guides dating from August 2025 predate the bunny hop speed fix in 1.2.0, so speed-dependent time trial tips may be outdated. No change to target times or trophy count was found in patch notes.", "confidence": "medium" },
+    { "note": "Free demo (formerly Global Jam) includes tutorial, some bot games and park exploration; it is not the full game.", "confidence": "high" }
+  ],
+  "gaps": [
+    "Official in-game names and point targets of the two Shooting Contests were not found.",
+    "Time trial English names and target times rest on one guide (GameRant); not verified against in-game text.",
+    "Whether the game shows a per-trophy list with conditions and earned status, or only the total counter.",
+    "Exact format of the trophy counter (single source for its existence).",
+    "Whether the helmet menu shows locked helmets and their unlock conditions; official helmet names not found.",
+    "Number of helmets available from the start: 5 (GameRant, implied by Japanese guide) vs 2 (Nintendo Life excerpt).",
+    "Hidden Lv.10: exact location, in-game label, and whether it needs all 25 trophies (GameRant) or only Lv.9 win plus credits (Japanese guide). In practice Lv.9 requires 24 and grants the 25th.",
+    "Whether Park Rings can be earned in local wireless or LAN parks, and whether the rings helmet stays unlocked permanently (presumably, not confirmed).",
+    "Whether Circuit Sprint is startable solo offline and whether it records a personal best.",
+    "Whether 'Rope Jumps' is a lifetime total or a best streak.",
+    "Full contents of the Game Stats and Other Stats tabs (e.g. whether bot wins, matches won, dunks, tricks or Survival Tag results are counted). This is important for any counter-based trophy.",
+    "No source mentions collectibles; no ball chase mode other than Rebound Scramble and Survival Tag was found.",
+    "Nintendo Life cosmetics guide and Japanese support patch page returned 403 and were not read directly."
+  ]
+}
