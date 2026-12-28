@@ -2599,7 +2599,7 @@
 | Final Fantasy X/X-2 HD Remaster | true | true | false | alta | false | 284,90 |
 | Final Vendetta | true | false | false | baixa | ? | 47,49 |
 | Final Zone | true | false | false | média | false | 36,99 |
-| Fire Emblem Engage | true | false | false | alta | true | 329,90 |
+| Fire Emblem Engage | true | false | true | alta | true | 329,90 |
 | Fire Emblem: Fortune's Weave | false | true | false | alta | true | 389,90 |
 | Fire Emblem: Shadow Dragon and the Blade of Light | true | false | false | alta | true | - |
 | Fire Emblem: Three Houses | true | false | false | alta | true | 329,90 |
