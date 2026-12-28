@@ -1,0 +1,930 @@
+{
+  "game": "Birdie Wing: Golf Girls' Story",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (identity and structure)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Launch roster: Eve and Aoi only (preview) vs Eve, Aoi, Helene and CC (launch review) vs six (user review).",
+    "Sudden Death: launch mode (April 2023 press) vs added by the free update (December 2023 press).",
+    "Free Mode: choose start hole and hole count vs one hole per session.",
+    "Putting courses: five courses vs one course with five holes.",
+    "Story stages: 6 at launch plus 5 added; 11 is only arithmetic."
+  ],
+  "findings": [
+    {
+      "category": "identity",
+      "name": "Official title: BIRDIE WING -Golf Girls' Story-",
+      "detail": "Japanese reading バーディーウイング. Some early English press used 'Girls' Golf Story' (Gematsu headline); that is not the store title.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/BIRDIE-WING-Golf-Girls-Story-2368144.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "identity",
+      "name": "Publisher: WOWWOW Technology",
+      "detail": "HTC's VIVERSE brand co-announced and promoted the game; copyright lines include BNP/BIRDIE WING Golf Club, VIVEPORT DIGITAL and WOWWOW TECHNOLOGY.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US and UK store pages",
+        "https://www.4gamer.net/games/697/G069719/",
+        "https://www.famitsu.com/news/202304/07298834.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "identity",
+      "name": "Developer: WOWWOW Technology, with HTC/VIVERSE involvement",
+      "detail": "4Gamer lists WOWWOW Technology as developer; Wikipedia credits 'Viverse and WOWWOW Technology'; VIVERSE/HTC materials describe joint development. The store pages name no developer.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/",
+        "https://en.wikipedia.org/wiki/Birdie_Wing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "identity",
+      "name": "Release: June 15, 2023, digital only, worldwide eShop (not Japan-only)",
+      "detail": "Listed on US, UK/Europe, Australian and Japanese channels. Price 2,600 yen / US$19.99. One Japanese outlet (gamebiz) printed June 12; treat that as an error.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US store page",
+        "Nintendo UK page",
+        "https://www.famitsu.com/news/202304/07298834.html",
+        "https://gamebiz.jp/news/367200"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "identity",
+      "name": "Languages: Japanese, English, Traditional Chinese (text only)",
+      "detail": "No voice acting per several player reviews, despite the anime cast being mentioned in press. English translation reported as patchy.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US store page",
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "identity",
+      "name": "Platforms: Nintendo Switch only (console exclusive)",
+      "detail": "No Steam/PC, PlayStation or Xbox version found. It runs on Switch 2 via backward compatibility. The mobile game 'BIRDIE WING -Golf Girls' Story- Golf Venus' is a separate title (distribution plan suspended, announced Sept 2024), and the 2026 pachislot 'スマスロ BIRDIE WING' is also unrelated. Neither is a port.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Birdie_Wing",
+        "https://bnpictures.hatenablog.com/entry/2023/06/07/120000",
+        "https://www.inside-games.jp/article/2024/09/02/159025.html (seen via search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "identity",
+      "name": "Players and rating",
+      "detail": "1-4 players on one console, offline. PEGI 3 / IARC 3+. TV, tabletop and handheld. Gyro/Joy-Con swing supported.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US and UK store pages",
+        "https://dengekionline.com/articles/181280/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Story Mode (ストーリーモード)",
+      "detail": "Controls Eve and retells the anime. Presented as short visual-novel style scenes using anime stills, each followed by a golf match. No free-roaming adventure or exploration reported. Starts with a tutorial.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dengekionline.com/articles/181280/",
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "Okazu review",
+        "https://www.metacritic.com/game/birdie-wing-golf-girls-story-/user-reviews/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Launch story: 6 stages covering anime episodes 1-3",
+      "detail": "Single reviewer. Official stage names not found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Free update story: 5 new levels (Nafrece arc)",
+      "detail": "Added December 2023. 'Levels' is the publisher wording (５つのレベル). If they equal stages, the total would be 11, but no source states a total. Pre-launch press said the update would take the story up to episode 8.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html",
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://www.4gamer.net/games/697/G069719/20230331012/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "No branching routes or multiple endings reported",
+      "detail": "At launch, clearing the last stage drops the player back to the main menu with no resolution. No source mentions routes, choices or alternate endings. This is absence of evidence plus one review's description.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "Okazu review",
+        "Metacritic user reviews"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Stages can have multiple holes with no mid-stage save",
+      "detail": "Failing restarts the stage from the beginning. A final 6-hole stage is mentioned (launch version, before the update).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "Okazu review"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Free Mode (フリーモード)",
+      "detail": "Choose course and hole count, play against friends or CPU, up to 4. Pre-release press lists three rule types: Stroke Play (ストロークプレー), Mini Golf (ミニゴルフ, based on Anri's putting course) and Sudden Death (サドンデス). Official update notes say Sudden Death was ADDED by the Dec 2023 free update, so it was apparently not in the launch build.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.famitsu.com/news/202304/07298834.html",
+        "https://dengekionline.com/articles/181280/",
+        "https://www.birdie-wing.net/news/detail.php?id=21136"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Putting mini game / Anri's putting course ('putting shop')",
+      "detail": "Gimmick putting based on Anri's crooked putter golf. One reviewer counts 5 putting courses, some with trajectory-bending gimmicks, some plain. No unlock condition found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://bnpictures.hatenablog.com/entry/2023/06/07/120000",
+        "Okazu review"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "course",
+      "name": "Nafrece U15 World Championship course",
+      "detail": "The only full course in Free Mode at launch (two reviewers agree; one reviewer mentions 18 holes). Spelled ナフレス; official English spelling in game not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "Okazu review",
+        "Metacritic user reviews"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "course",
+      "name": "カトリーヌゴルフコース (Catherine Golf Course)",
+      "detail": "Added by the free update for Sudden Death, random holes. English in-game name not verified (may be spelled Catalina/Katrine).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "course",
+      "name": "VR golf course (Stroke Play)",
+      "detail": "Added by the free update together with VR costumes for Eve and Aoi.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Eve (イヴ)",
+      "detail": "Story Mode protagonist; playable in Free Mode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "famitsu",
+        "4Gamer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Aoi Amawashi (天鷲葵)",
+      "detail": "Playable in Free Mode at launch; 4Gamer PR also says she is controlled in Story Mode. Romanization: in-game English spelling not verified.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/20230331012/",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Hélène (エレーヌ) and CC in Free Mode",
+      "detail": "CONFLICT: a launch-day review says both are playable; the pre-launch 4Gamer PR says only Eve and Aoi, with Hélène, Vipère and Rose to come by update. A Dec 2023 user review counts six characters. How or whether they unlock is unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://www.4gamer.net/games/697/G069719/20230331012/",
+        "Metacritic user reviews"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Lily (リリィ), Eve's caddie",
+      "detail": "Playable golfer in Free Mode, added by the free update (Dec 2023).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "Rose (ローズ) and Vipère (ヴィペール), paid",
+      "detail": "'DLC 1 Rose Character Pack', 'DLC 2 Vipère Character Pack', bundle 'Underground Golf Character Set'. Free Mode only. JP release Dec 21/22, 2023; US store dates them 12/25/23. Announced before launch as free updates, shipped as paid.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/",
+        "https://www.birdie-wing.net/news/detail.php?id=21136"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC set 2 Koran Girls' High School Pack, paid",
+      "detail": "Kaoruko Iijima (飯島薫子, 'DLC Character Pack 3') and Kuyo Iseshiba (伊勢芝九葉, 'DLC 4: Kuyo Character Pack'). Free Mode. Dated 4/25/24.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US DLC list",
+        "https://www.dekudeals.com/items/birdie-wing-golf-girls-story-dlc-set-2-koran-girls-high-school-pack"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC set 3 Nadanan Sports Academy Pack, paid",
+      "detail": "Mizuho Himekawa (姫川みずほ, DLC 5) and Kaede Oikawa (及川楓, DLC 6). Free Mode. Dated 4/25/24.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "system",
+      "name": "Mental gauge (メンタルシステム)",
+      "detail": "Good shots raise it and boost stats, bad shots lower it; at max, a cut-in with special shot lines. Three-press shot gauge; no selectable skills or backspin per reviewer.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://bnpictures.hatenablog.com/entry/2023/06/07/120000",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Story Mode",
+      "detail": "Retells the anime from Eve's point of view using anime stills. At launch: 1 world, 6 stages, covering up to about anime episode 3 (reviewers say 2-3), ending abruptly. No voice acting.",
+      "trackable": "No stage-clear display, rank or percentage confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://ameblo.jp/shungol-kyouwakoku/entry-12808673529.html",
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "update-content",
+      "name": "Story Mode: 5 new levels (Nafrece arc)",
+      "detail": "Added by the free December 2023 update. 6 launch stages plus 5 would give 11, but no source states a total of 11.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Free Mode (フリーモード): Stroke Play",
+      "detail": "Up to 4 players (humans or CPU), Joy-Con swing or gyro controls, selectable hole count. Launch course: Nafrece U15 World Championship course (ナフレス・U15世界選手権コース), 18 holes, the only stroke-play course at launch.",
+      "trackable": "No best-score or record screen confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dengekionline.com/articles/181280/",
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://ameblo.jp/shungol-kyouwakoku/entry-12808673529.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Mini Golf (ミニゴルフ) - Anri's putting courses",
+      "detail": "Gimmick putting courses based on Anri's putting shop. This appears to be what store pages call 'mini-games'. One Japanese review counts 5 putting courses.",
+      "trackable": "No per-course record or clear mark confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dengekionline.com/articles/181280/",
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "update-content",
+      "name": "Sudden Death mode (サドンデスモード) with Catherine golf course (カトリーヌゴルフコース)",
+      "detail": "Free Mode variant added by the December 2023 update, with random holes. The course spelling is rendered in English as 'Katherine' or 'Catherine' by different summaries; the official English spelling was not confirmed.",
+      "trackable": "No win count or streak counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character",
+      "name": "Launch roster: Eve, Aoi (天鷲 葵), Helene (エレーヌ), CC",
+      "detail": "4 characters at launch in Free Mode. Some sources count 6 selectable entries because Eve and Aoi each have a costume variant. 'CC' and the masked 'Chris Christina' appear to be the same slot (inference).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://www.flatpeer.com/contents/series/game-no-yokomichi/20230628.html",
+        "https://ameblo.jp/shungol-kyouwakoku/entry-12808673529.html",
+        "https://www.metacritic.com/game/birdie-wing-golf-girls-story-/user-reviews/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character",
+      "name": "Lily (リリィ)",
+      "detail": "Eve's caddie, added free as a playable Free Mode golfer in the December 2023 update.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "costume",
+      "name": "VR costumes for Eve and Aoi, plus a VR golf venue (Stroke Play)",
+      "detail": "Added free by the December 2023 update. No costume unlock condition or costume collection screen found.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.birdie-wing.net/news/detail.php?id=21136",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC 1 Rose Character Pack / DLC 2 Vipère Character Pack / Underground Golf Character Set",
+      "detail": "Paid Free Mode characters. US $5.50 each, $9.50 bundle (JP 700 yen each, 1,200 yen bundle). US release 2023-12-25; Japan about 12-21/22.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC 4: Kuyo Character Pack / DLC 5: Mizuho Character Pack / DLC 6: Kaede Character Pack",
+      "detail": "Paid Free Mode characters (Kuyo Iseshiba, Mizuho Himekawa, Kaede Oikawa), 2024-04-25, US $5.50 each. Kaede's store text: 'Added character \"Kaede\" that can be used in free mode.'",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/",
+        "https://www.nintendo.com/us/store/products/dlc-6-kaede-character-pack-70050000047033-switch/",
+        "https://sunrise-world.net/news/news_ttl.php?title_id=539"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC Character Pack 3",
+      "detail": "2024-04-25, US $5.50. Presumably Kaoruko Iijima (飯島薫子): she is one of the four April 2024 characters and the only one not named in DLC 4-6. The store list does not name her on this item.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "DLC set 2 Koran Girls' High School Pack / DLC set 3 Nadanan Sports Academy Pack",
+      "detail": "Bundles, US $9.50 each, 2024-04-25. Set 2 is Kaoruko + Kuyo and set 3 is Mizuho + Kaede. With these, the US DLC list has 9 items (6 character packs, 3 bundles).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/",
+        "https://blog.viverse.com/post/golden-week-special-get-30-off-birdie-wing-nintendo-switch-game-new-dlc-characters-released (search snippet only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "gallery",
+      "name": "No gallery (CG, voice or music) found",
+      "detail": "No store page, press release, announcement or review consulted mentions a gallery, CG viewer, music player, voice collection, collectibles, cards, clubs or unlockables. This is absence of evidence, not confirmation that none exists. Do not confuse with the VIVERSE 'metaverse gallery' (a separate web product) or the screenshot gallery on the store page. The game has no voice acting, so a voice gallery is very unlikely (inference).",
+      "trackable": "No in-game counter of any kind confirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://dengekionline.com/articles/181280/",
+        "https://www.famitsu.com/news/202306/28305232.html",
+        "https://www.metacritic.com/game/birdie-wing-golf-girls-story-/user-reviews/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "audio",
+      "name": "No voice acting; the anime's music is absent",
+      "detail": "Reviewers report no voices anywhere and none of the show's recognizable music.",
+      "confidence": "high",
+      "sources": [
+        "https://ameblo.jp/so29ra/entry-12808067385.html",
+        "https://ameblo.jp/shungol-kyouwakoku/entry-12808673529.html",
+        "https://www.metacritic.com/game/birdie-wing-golf-girls-story-/user-reviews/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "save-behavior",
+      "name": "No mid-stage save in Story Mode",
+      "detail": "One reviewer: you cannot save between holes, so failing a stage restarts it from the beginning (launch version).",
+      "confidence": "medium",
+      "sources": [
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "availability",
+      "name": "Digital only; US eShop page still offers purchase",
+      "detail": "Released 2023-06-15, US $19.99 / JP 2,600 yen, publisher WOWWOW Technology (with HTC VIVERSE). No physical or special edition found, and no launch bonus. The US store page showed a purchase option on the research date and lists Switch 2 compatibility; no delisting notice found. Size 961 MB reported at launch, 2.2 GB now.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/",
+        "https://ameblo.jp/so29ra/entry-12808067385.html",
+        "https://gonintendo.com/contents/21751-join-the-club-with-birdie-wing-golf-girls-story-on-switch-today"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "shot system",
+      "name": "Button-timing shot gauge",
+      "detail": "Choose a club, check the predicted trajectory, then time button presses for power and accuracy. One review describes a classic three-press gauge. The game suggests a recommended club and power.",
+      "trackable": "No statistic associated.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/20230331012/",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "controls",
+      "name": "Joy-Con swing (motion) controls",
+      "detail": "Optional. Official preview says swing speed sets power and angling the Joy-Con gives spin shots. Sources tie it to Free mode. One reviewer found it very hard to calibrate. Buttons can be used instead.",
+      "trackable": "The game is not known to record which control scheme was used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/20230331012/",
+        "https://dengekionline.com/articles/181280/",
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mental system",
+      "name": "Mental gauge (メンタルゲージ)",
+      "detail": "Starts about half full. Rises with good shots / keeping the fairway, falls with mistakes, rough and bunkers. Affects character-specific stats. When full, the character's skill activates automatically with a cut-in. It is not a player-selected special shot.",
+      "trackable": "Shown only as an in-match gauge. No record of activations found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.flatpeer.com/contents/series/game-no-yokomichi/20230628.html",
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://www.4gamer.net/games/697/G069719/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "character skill",
+      "name": "Eve's skill (guaranteed just impact)",
+      "detail": "Per one review, when Eve's gauge is full the shot is guaranteed to be a just impact; distance and trajectory do not change, only a cut-in is added. Skills of other characters were not found.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.flatpeer.com/contents/series/game-no-yokomichi/20230628.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "special shot",
+      "name": "Rainbow Bullet / coloured Bullets",
+      "detail": "Do NOT treat these as selectable game mechanics. One review says there are no optional special shots, only mental-gauge cut-ins. Another says the Red Bullet approach looks like a normal shot with only face cut-ins; a third mentions the Blue Bullet line (直撃のブルーバレット) without voice. The colour-to-situation list (Blue drive, Red approach, Green putt, Yellow bunker, Purple hook/slice, Indigo water skip) appears in one review and may describe the anime, not the game.",
+      "trackable": "No bullet usage counter or unlock list found. A user review wishes Bullet unlocks existed, implying they do not (at launch).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/",
+        "https://ameblo.jp/so29ra/entry-12808067385.html",
+        "https://www.metacritic.com/game/switch/birdie-wing--golf-girls-story-"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "stats and growth",
+      "name": "No levelling or stat growth found",
+      "detail": "No source mentions XP, levels, equipment or upgrades. Characters have fixed club specs (e.g. Aoi 1W listed at 48 inches); reviewers felt little difference between characters.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://ameblo.jp/so29ra/entry-12808067385.html",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "No difficulty selection found",
+      "detail": "No source mentions a difficulty option. One review says story CPU strength is modest; another believes opponents scale to the player's skill (opinion, unverified).",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.flatpeer.com/contents/series/game-no-yokomichi/20230628.html",
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Story mode (ストーリーモード), launch content",
+      "detail": "Played from Eve's viewpoint, visual-novel scenes plus golf matches and tutorial. Launch: 6 golf stages covering anime episodes 1-3, about an hour; one stage is a single mini-golf shot. Ends abruptly and returns to the menu. No choices, affinity, branching or multiple endings mentioned by any source.",
+      "trackable": "No stage-clear screen or completion marker confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/",
+        "https://dengekionline.com/articles/181280/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Story mode, 5 new levels (Nafrece arc / ナフレス編)",
+      "detail": "Added by the free update of 2023-12-21 (Japan). Total of 11 stages (6 + 5) is inferred arithmetic, not stated anywhere. A preview had announced content up to episode 8; delivery up to episode 8 is not confirmed.",
+      "trackable": "No completion marker confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html",
+        "https://www.bn-pictures.co.jp/news/news_detail.html?id=21136&page=top"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Free mode: Stroke play (ストロークプレー)",
+      "detail": "Pick map, starting hole and number of holes; up to 4 players including CPU opponents. Launch course: Nafrece U15 World Championship course (18 holes). The December 2023 update added a VR golf course plus VR costumes for Eve and Aoi.",
+      "trackable": "No best-score or round history screen confirmed. One review says the player has to keep score manually across separate holes.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/20230331012/",
+        "https://dengekionline.com/articles/181280/",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html",
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Putting mini-game (Anri's gimmick putting course / mini golf)",
+      "detail": "Gimmicky putting course(s) made by Anri. A review names 'Special Putting Course Under the Viaduct' with five holes, one shot per hole, no automatic advance. Another source says 'five courses'.",
+      "trackable": "No record or medal display confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/20230331012/",
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Sudden Death mode (サドンデスモード)",
+      "detail": "Free mode addition from the free update of 2023-12-21, played on the Catherine Golf Course (カトリーヌゴルフコース, romanisation unconfirmed) with random holes. Exact rules are not published in the press releases.",
+      "trackable": "No win counter or streak record found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html",
+        "https://www.bn-pictures.co.jp/news/news_detail.html?id=21136&page=top"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "characters",
+      "name": "Free mode roster: base and free update",
+      "detail": "Reviews at launch list Eve, Aoi, Elaine and CC as selectable (one counts six entries because outfit variants are listed separately). Lily (リリィ, Eve's caddie) was added by the free update. The pre-release preview said only Eve and Aoi initially, with Elaine arriving by update.",
+      "trackable": "Character select screen; no usage statistics found. No unlock requirements found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://ameblo.jp/so29ra/entry-12808067385.html",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html",
+        "https://www.4gamer.net/games/697/G069719/20230331012/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "paid DLC",
+      "name": "Six character packs: Rose, Vipère, Kaoruko Iijima, Kuyo Iseshiba, Mizuho, Kaede",
+      "detail": "Rose and Vipère released 2023-12 (US 12/25/23; Japan 12/21); DLC 3 (Kaoruko), 4 (Kuyo), 5 (Mizuho), 6 (Kaede) on 2024-04-25. $5.50 each. Bundles: Underground Golf Character Set (Rose + Vipère), Set 2 Koran Girls' High School Pack (Kaoruko + Kuyo per one search summary), Set 3 Nadanan Sports Academy Pack (presumably Mizuho + Kaede, not confirmed). Free mode characters.",
+      "trackable": "Paid content; base trophies should not depend on it.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/dlc/",
+        "https://gamefaqs.gamespot.com/switch/402257-birdie-wing-golf-girls-story-/data",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save system",
+      "name": "No mid-stage save between holes",
+      "detail": "Failing or quitting a multi-hole story stage sends the player back to the first hole (single review, launch version).",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save system",
+      "name": "Save Data Cloud supported",
+      "detail": "Via Nintendo Switch Online. Number of save slots not stated anywhere.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/BIRDIE-WING-Golf-Girls-Story-2368144.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skip",
+      "name": "CPU shots cannot be skipped",
+      "detail": "Single review, launch version. Whether story dialogue can be skipped or replayed is unknown.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "randomness",
+      "name": "Wind and putting; random holes in Sudden Death",
+      "detail": "Wind has a strong effect; reviewers call wind and putting behaviour erratic and feel success is partly luck (opinion, no documented RNG). Catherine Golf Course uses random holes. No loot, gacha or random drops found.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/",
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "multiplayer",
+      "name": "Local multiplayer only, 1-4 players",
+      "detail": "Single system, Free mode. A review says up to 4 can share one Joy-Con (pass-and-play); the Nintendo UK page says one compatible controller per player (conflict). No online play mentioned by any source.",
+      "trackable": "No multiplayer records found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/",
+        "https://www.simplelove.co/entry/20230615/1686819921",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/BIRDIE-WING-Golf-Girls-Story-2368144.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable content",
+      "name": "No missable content or branching found",
+      "detail": "Absence of evidence: story is linear and no choices, affinity or collectibles are reported.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "reviews listed above"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "native achievements",
+      "name": "No native achievement or trophy list on any platform",
+      "detail": "The game was found only on Nintendo Switch; no Steam, PlayStation or Xbox release turned up, so there is no official list to borrow. No in-game achievement system is mentioned by any source.",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/402257-birdie-wing-golf-girls-story-/data",
+        "https://www.nintendo.com/us/store/products/birdie-wing-golf-girls-story-switch/",
+        "https://www.rpgsite.net/news/14016-birdie-wing-golf-girls-story-game-adaptation-announced-for-switch"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "NONE CONFIRMED. No completion percentage, best score, course record, stage-clear list, gallery, bestiary or play statistics screen was found in any source",
+      "where": "Unknown",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "In-round score / strokes (standard golf display, assumed, not verified in any source)",
+      "where": "During a round",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Mental gauge level",
+      "where": "In-match HUD",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Single platform (Switch), so there are no cross-platform differences. The differences are between the launch build and the patched build: the Dec 2023 free update added 5 story levels, Sudden Death + Catherine course, VR course and costumes, and Lily.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Launch-era reviews (June-Dec 2023) describe the pre-update game and must not be used for totals.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "An unofficial download site lists version 1.2.15. Not verified; do not use.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Paid DLC adds six characters (Rose, Vipère, Kaoruko, Kuyo, Mizuho, Kaede), usable in Free Mode. Base-game trophies should not require them.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "The game is a Switch product. VIVERSE's mobile game (collectible clubs and outfits, caddies, signature skills; 'Golf Venus' was halted in September 2024 per Sunrise World, identity with the VIVERSE mobile game assumed), the VR game, the metaverse gallery and the 2026 pachislot are separate products. Their features must not be attributed to the Switch game.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Free update of December 2023 (dated 12/21 by PR Times, 12/22 in other coverage): Sudden Death mode, Catherine course, Lily, VR venue and VR costumes, 5 story levels. An offline or unpatched copy lacks these.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "No later free update was found. The April 2024 release was paid DLC characters plus a 30% sale through May 12. This does not rule out later patches.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Subtitles/UI languages: Japanese, English, Traditional Chinese. A reviewer reports many English spelling and grammar errors, so in-game English names may differ from anime romanizations.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Switch only (download-only), released 2023-06-15, developer/publisher WOWWOW Technology. Subtitles Japanese, English, Traditional Chinese; no character voices. Listed as supported on Switch 2.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Free update 2023-12-21: Sudden Death mode, Catherine Golf Course, Lily, VR golf course and VR costumes for Eve and Aoi in stroke play, 5 new story levels. Most reviews predate it and describe launch content only; some claim the update never arrived, which is outdated.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Third-party ROM sites list latest version 1.2.15; no official patch notes found.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "A NamuWiki entry claims Android and iOS versions; not corroborated. VIVERSE also hosts other BIRDIE WING web/metaverse games, and there is a pachislot machine; neither is this game.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] No in-game counter of any kind confirmed: no completion percentage, stage-clear list, character/gallery collection, win record, best score, achievements screen or statistics menu. No source mentions any. Whether the stage select marks cleared stages or Free Mode keeps best scores is unknown; needs gameplay video or in-hand check.",
+    "[a] Exact stage names, opponents per stage and hole counts for story mode were not found, both for launch and for the 5 added levels.",
+    "[a] Total story stage count after the update is not stated (6 from one review + 5 'levels' from the publisher is an inference). Which episodes the update covers (planned up to episode 8) is not confirmed for the shipped content.",
+    "[a] Unlock conditions: none found for characters, courses, costumes or mini golf courses. It is unknown whether anything is unlocked by play at all, or whether story progress gates Free Mode content.",
+    "[a] Exact base-game Free Mode roster after the update is unresolved (Eve, Aoi, Lily confirmed; Hélène and CC from one review; possible others). CC's in-game name not independently verified.",
+    "[a] Number of putting/mini golf courses (5) rests on one review; hole count per course unknown.",
+    "[a] Selectable hole counts, CPU difficulty options and Sudden Death win conditions unknown.",
+    "[a] Difficulty settings in story mode: none reported, not confirmed. One reviewer suspects adaptive CPU opponents.",
+    "[a] Official English in-game spellings of stage, course and character names not verified (Nafrece/Nafures, Catherine course, Hélène, Aoi's surname).",
+    "[a] Save structure (number of slots, whether progress can be overwritten) unknown; no missable content reported, but not positively confirmed.",
+    "[a] GameFAQs, VIVERSE news and gamer.ne.jp pages returned HTTP 403 to direct fetch and could not be read directly.",
+    "[b] Whether any gallery, CG viewer, music player or other collection screen exists. No source mentions one; no menu screenshot or walkthrough was inspected. Needs a gameplay video or a copy of the game.",
+    "[b] Whether the game records anything visible: story stage clear marks, ratings, best scores, win/loss totals, eagles or hole-in-ones, mini golf records. None confirmed.",
+    "[b] Whether clearing Story Mode unlocks anything (characters, costumes, courses) or whether there is any post-game content, rewards or challenges. Nothing found.",
+    "[b] Names and exact number of the mini golf courses (5 comes from one review, pre-update).",
+    "[b] Number of holes on the Catherine course, and the Sudden Death rules.",
+    "[b] Total story levels after the update (11 is arithmetic only) and their names.",
+    "[b] Whether the VR costumes are selectable outfits, separate character entries, or tied to the VR venue.",
+    "[b] Whether a clubs or cards system exists. Nothing found for the Switch game.",
+    "[b] Current game version number and any patch after December 2023.",
+    "[b] Current Japanese eShop status (403 on store-jp.nintendo.com). GameFAQs, gamer.ne.jp and VIVERSE news pages also refused fetches.",
+    "[b] The Birdie Wing Fandom 'Switch Game' page could not be fetched (HTTP 402).",
+    "[c] Whether the game has ANY persistent record: story stage clear marks, best scores, putting records, sudden death wins, gallery or CG viewer (the 4gamer preview mentions event CGs for famous scenes, but no gallery screen was found).",
+    "[c] Total story stage count after the update (11 is inferred) and the names of the stages, and which anime episodes the 5 new levels cover.",
+    "[c] Sudden Death rules: opponent, win condition, whether progress is saved.",
+    "[c] Whether free mode plays multiple holes continuously. Conflict: official preview lets you choose start hole and hole count, and reviewers mention 18 holes; Tilting at Pixels says each session is one hole and then returns to the title screen.",
+    "[c] Putting mini-game size. Conflict: 'five courses' (simplelove) versus one course with five holes (Tilting at Pixels).",
+    "[c] Sudden Death timing. Launch-window Japanese articles (Dengeki, Anime Hack) list it as a mode, but the December 2023 official press releases say the free update added it.",
+    "[c] Elaine and CC availability. Conflict: preview says Elaine arrives by update; launch reviews list Elaine and CC as selectable.",
+    "[c] Difficulty options, save slot count, autosave behaviour, dialogue skip, stage replay/select.",
+    "[c] Skills of characters other than Eve, and whether the coloured Bullets have any gameplay effect (especially in the post-update story stages).",
+    "[c] Whether any character or course requires in-game unlocking.",
+    "[c] Online leaderboards: none mentioned, not explicitly ruled out.",
+    "[c] No walkthrough, wiki (the Fandom 'Switch Game' page returned HTTP 402) or menu screenshots were accessible; checking gameplay video would settle the records question."
+  ]
+}
