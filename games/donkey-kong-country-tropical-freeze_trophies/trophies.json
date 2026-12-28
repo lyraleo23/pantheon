@@ -11,7 +11,7 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 7,
     "estimatedHours": "30-45h",
-    "notes": "Genesis Mode: released only on Wii U (2014) and Nintendo Switch (2018), with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Original Mode and Funky Mode are both allowed for every trophy. The mode is chosen when the file is created and cannot be changed, and files do not share progress, so earn the whole list in one file. A level skipped in Funky Mode does not count as cleared until you finish it. The Platinum asks for Secret Seclusion, which already needs the KONG letters of the six main islands, and for every puzzle piece. It does not ask for 200%: every level in Hard Mode, every gold medal and the random figurines are in a separate block (Rules 10 and 20). The proof is the island map and its Progress tab, which mark letters, pieces, medals and Hard Mode for each level. Not every boss has a trophy (Rule 6). Not quoted because it was not confirmed on Switch: the screen that shows the completion percentage. To check in game: whether the figurine gallery shows empty places, which characters Hard Mode offers in a Funky Mode file, and whether boss levels have Time Attack medals like the others. Nothing is known to be missable, because every level can be replayed.",
+    "notes": "Genesis Mode: released only on Wii U (2014) and Nintendo Switch (2018), with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Original Mode and Funky Mode are both allowed for every trophy. The mode is chosen when the file is created and cannot be changed, and files do not share progress, so earn the whole list in one file. A level skipped in Funky Mode does not count as cleared until you finish it. The Platinum asks for Secret Seclusion, which already needs the KONG letters of the six main islands, and for every puzzle piece. It does not ask for 200%: every level in Hard Mode, every gold medal and the random figurines are in a separate block (Rules 10 and 20). The proof is the island map and its Progress tab, which mark letters, pieces, medals and Hard Mode for each level. The Road to 200% block is not DLC: the game has none, and the block only keeps the long optional goals of the base game apart. Not quoted because it was not confirmed on Switch: the screen that shows the completion percentage. To check in game: whether the figurine gallery shows empty places, and which characters Hard Mode offers in a Funky Mode file. Nothing is known to be missable, because every level can be replayed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -30,6 +30,17 @@
     },
     {
       "id": "DKTF-002",
+      "name": "Night Owl",
+      "description": "Defeat Skowl in Mountaintop Tussle.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The level shows as cleared on the island map.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKTF-003",
       "name": "Three Against One",
       "description": "Defeat Ba-Boom in Triple Trouble.",
       "tier": "bronze",
@@ -40,7 +51,18 @@
       "origin": "original"
     },
     {
-      "id": "DKTF-003",
+      "id": "DKTF-004",
+      "name": "Deflated",
+      "description": "Defeat Fugu in Fugu Face-Off.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The level shows as cleared on the island map.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKTF-005",
       "name": "Too Many Cooks",
       "description": "Defeat Bashmaster in Punch Bowl.",
       "tier": "bronze",
@@ -51,7 +73,7 @@
       "origin": "original"
     },
     {
-      "id": "DKTF-004",
+      "id": "DKTF-006",
       "name": "Spell It Out",
       "description": "Collect all the KONG letters of a level.",
       "tier": "bronze",
@@ -63,7 +85,7 @@
       "notes": "In Original Mode you need all four in one attempt. In Funky Mode the ones you have stay with you."
     },
     {
-      "id": "DKTF-005",
+      "id": "DKTF-007",
       "name": "No Piece Left Behind",
       "description": "Collect every puzzle piece of a level.",
       "tier": "bronze",
@@ -75,7 +97,7 @@
       "notes": "Squawks, sold at Fly 'n' Buy, warns you when a piece is close."
     },
     {
-      "id": "DKTF-006",
+      "id": "DKTF-008",
       "name": "Off the Beaten Path",
       "description": "Open a secret path with a hidden exit.",
       "tier": "bronze",
@@ -87,7 +109,7 @@
       "notes": "The first one is in Shipwreck Shore."
     },
     {
-      "id": "DKTF-007",
+      "id": "DKTF-009",
       "name": "Three-Kong Punch",
       "description": "Use the Kong POW of Diddy, Dixie and Cranky.",
       "tier": "bronze",
@@ -99,7 +121,7 @@
       "notes": "Fill the meter with 100 bananas while you have a partner. In Funky Mode, play as Donkey Kong, because Funky Kong has no partner."
     },
     {
-      "id": "DKTF-008",
+      "id": "DKTF-010",
       "name": "Rodents in the Rockets",
       "description": "Clear Rodent Ruckus, the rocket barrel level hidden in Autumn Heights.",
       "tier": "bronze",
@@ -111,7 +133,7 @@
       "notes": "It opens when you clear 2-A."
     },
     {
-      "id": "DKTF-009",
+      "id": "DKTF-011",
       "name": "Horn First",
       "description": "Reach the end of a level after riding Rambi in it.",
       "tier": "bronze",
@@ -123,7 +145,7 @@
       "notes": "He appears in Mountain Mania, Frantic Fields and Meltdown Mayhem."
     },
     {
-      "id": "DKTF-010",
+      "id": "DKTF-012",
       "name": "Valued Customer",
       "description": "Use an item from Funky's Fly 'n' Buy in a level.",
       "tier": "bronze",
@@ -135,7 +157,7 @@
       "notes": "You choose the items before you enter the level."
     },
     {
-      "id": "DKTF-011",
+      "id": "DKTF-013",
       "name": "Capsule Collector",
       "description": "Get a figurine from the Capsule Toy Machine.",
       "tier": "bronze",
@@ -146,19 +168,7 @@
       "origin": "original"
     },
     {
-      "id": "DKTF-012",
-      "name": "Against the Clock",
-      "description": "Earn a gold medal in Time Attack.",
-      "tier": "bronze",
-      "type": "challenge",
-      "verification": "The Progress tab of the island map menu shows a gold or shiny gold medal on a level.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Time Attack opens for a level after you clear it."
-    },
-    {
-      "id": "DKTF-013",
+      "id": "DKTF-014",
       "name": "Winter Is Over",
       "description": "Defeat Lord Fredrik and finish the story.",
       "tier": "silver",
@@ -169,7 +179,7 @@
       "origin": "original"
     },
     {
-      "id": "DKTF-014",
+      "id": "DKTF-015",
       "name": "Every Road Less Traveled",
       "description": "Clear the twelve A and B levels.",
       "tier": "silver",
@@ -181,7 +191,7 @@
       "notes": "Ten of them open with secret exits. Rodent Ruckus and Icicle Arsenal open when you clear the A level of the same island."
     },
     {
-      "id": "DKTF-015",
+      "id": "DKTF-016",
       "name": "Temple Trial",
       "description": "Clear a K temple level.",
       "tier": "silver",
@@ -193,7 +203,7 @@
       "notes": "The K level of an island opens when you have the KONG letters of all its levels, A and B included."
     },
     {
-      "id": "DKTF-016",
+      "id": "DKTF-017",
       "name": "Picture of the Jungle",
       "description": "Collect every puzzle piece in the Juicy Jungle.",
       "tier": "silver",
@@ -205,7 +215,7 @@
       "notes": "The A, B and K levels count."
     },
     {
-      "id": "DKTF-017",
+      "id": "DKTF-018",
       "name": "Better than Gold",
       "description": "Earn a shiny gold medal in Time Attack.",
       "tier": "silver",
@@ -214,10 +224,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The game does not show the time you need. It is faster than the one for gold."
+      "notes": "Time Attack opens for a level after you clear it. The game does not show the time you need, which is faster than the one for gold."
     },
     {
-      "id": "DKTF-018",
+      "id": "DKTF-019",
       "name": "Not a Scratch",
       "description": "Earn a Time Attack medal in any level without taking damage.",
       "tier": "silver",
@@ -228,7 +238,7 @@
       "origin": "original"
     },
     {
-      "id": "DKTF-019",
+      "id": "DKTF-020",
       "name": "Fifteen Fast Finishes",
       "description": "Earn gold medals in 15 different levels.",
       "tier": "silver",
@@ -239,7 +249,7 @@
       "origin": "original"
     },
     {
-      "id": "DKTF-020",
+      "id": "DKTF-021",
       "name": "Above the Clouds",
       "description": "Clear every level of Secret Seclusion.",
       "tier": "gold",
@@ -251,18 +261,18 @@
       "notes": "The island opens after you clear the six K levels and finish the story."
     },
     {
-      "id": "DKTF-021",
+      "id": "DKTF-022",
       "name": "The Full Picture",
       "description": "Collect every puzzle piece in the game.",
       "tier": "gold",
       "type": "collection",
-      "verification": "The puzzle piece icon is lit on every level of the seven islands in the Progress tab of the island map menu, except the boss levels.",
+      "verification": "The puzzle piece icon is lit on every level of every island in the Progress tab of the island map menu, except the boss levels.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
-      "id": "DKTF-022",
+      "id": "DKTF-023",
       "name": "One Heart Is Enough",
       "description": "Clear 5 levels in Hard Mode, one of them a boss.",
       "tier": "gold",
@@ -271,10 +281,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Hard Mode opens after you clear every level, Secret Seclusion included. You have one heart, no items, no partner and no checkpoints. You choose the levels."
+      "notes": "Hard Mode opens after you clear every level of the game. You have one heart, no items, no partner and no checkpoints. You choose the levels."
     },
     {
-      "id": "DKTF-023",
+      "id": "DKTF-024",
       "name": "Island King",
       "description": "Earn every other trophy.",
       "tier": "platinum",
@@ -290,7 +300,7 @@
       "name": "Road to 200%",
       "trophies": [
         {
-          "id": "DKTF-024",
+          "id": "DKTF-025",
           "name": "Cold-Blooded",
           "description": "Clear every level of the Lost Mangroves in Hard Mode.",
           "tier": "silver",
@@ -301,19 +311,19 @@
           "origin": "original"
         },
         {
-          "id": "DKTF-025",
+          "id": "DKTF-026",
           "name": "Shelf Space",
           "description": "Collect every figurine from the Capsule Toy Machine.",
           "tier": "silver",
           "type": "collection",
-          "verification": "The machine has no new figurines to sell and the five sets of the gallery are full.",
+          "verification": "After you have cleared every level of the game, Funky says that he has no more figurines to sell.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The figurines are random. New ones join the machine after each boss and after Secret Seclusion. The Tawks figurine only appears in Funky Mode, so it is not needed in an Original Mode file."
+          "notes": "The figurines are random. New ones join the machine as you advance, so it can run out for a while before that. The Tawks figurine only appears in Funky Mode, so it is not needed in an Original Mode file."
         },
         {
-          "id": "DKTF-026",
+          "id": "DKTF-027",
           "name": "Golden Wall",
           "description": "Earn a gold medal in every level of the six main islands.",
           "tier": "gold",
@@ -324,12 +334,12 @@
           "origin": "original"
         },
         {
-          "id": "DKTF-027",
+          "id": "DKTF-028",
           "name": "Two Hundred Percent Kong",
           "description": "Clear every level of the game in Hard Mode.",
           "tier": "gold",
           "type": "challenge",
-          "verification": "Every level of the seven islands is green on its map and the game says that you reached 200%.",
+          "verification": "Every level of every island is green on its map and the game says that you reached 200%.",
           "missable": false,
           "secret": false,
           "origin": "original"
