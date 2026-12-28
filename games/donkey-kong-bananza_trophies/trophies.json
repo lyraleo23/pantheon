@@ -1,0 +1,438 @@
+{
+  "game": {
+    "title": "Donkey Kong Bananza",
+    "slug": "donkey-kong-bananza",
+    "code": "DKBZ",
+    "targetPlatform": "Nintendo Switch 2",
+    "mode": "genesis",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "genre": "3D Platformer",
+    "releaseYear": 2025,
+    "estimatedDifficulty": 4,
+    "estimatedHours": "35-50h",
+    "notes": "Genesis Mode: released only on Nintendo Switch 2, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The Platinum goes as far as the second star of the save file. Full completion (every gem, fossil, skill and disc) is a separate block outside the Platinum, because it is long and repetitive (Rule 20), and so is the paid DLC. Emerald Rush events and their statues are left out because they depend on the calendar. Nothing asks for an amiibo or a second player. Assist Mode is allowed. Not quoted because sources conflict: the totals of Challenge Ruins, outfits and DLC discs, the cost and line-up of the Boss Rush, and the exact requirements of the third star. Smashin' Stats is used only up to its first milestone, because filling every bar is a grind and some materials need an amiibo or co-op. To check in game: whether a Challenge Course shows as finished on the map as described, whether the Rambi Rumble can be raced again later, and the name of the Boss Rush. No collectible is known to be missable, and the bosses are part of the story.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "draft"
+  },
+  "trophies": [
+    {
+      "id": "DKBZ-001",
+      "name": "The First Verse",
+      "description": "Unlock Kong Bananza.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "Donkey Kong can turn into Kong Bananza when the Bananergy meter is full.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You get it from the Kong Elder in the Lagoon Layer."
+    },
+    {
+      "id": "DKBZ-002",
+      "name": "Stomp the Stomper",
+      "description": "Defeat Stompenclomper in the Canyon Layer.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The boss breaks apart and the way ahead opens.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-003",
+      "name": "Nothing Up Its Sleeve",
+      "description": "Defeat Abracajabya in the Forest Layer.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The boss is beaten and the way ahead opens.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-004",
+      "name": "Grounded in the Tempest",
+      "description": "Defeat Sinister Blusterwing in the Tempest Layer.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The boss is beaten in the last stage of the fight and does not fly away again.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-005",
+      "name": "Rambi Rumble Champion",
+      "description": "Win the Rambi Rumble in the Racing Layer.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "You cross the finish line ahead of Diddy and Dixie Kong.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The story lets you pass without racing, so look for the race before you move on."
+    },
+    {
+      "id": "DKBZ-006",
+      "name": "Course Cleared",
+      "description": "Collect every Banandium Gem of a Challenge Course.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The three gems of the course are marked as collected.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-007",
+      "name": "Clock Beaten",
+      "description": "Win a Battle Challenge.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The gem of the challenge appears and you collect it.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-008",
+      "name": "A Place to Snooze",
+      "description": "Have a Getaway built and rest in it.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "Donkey Kong sleeps in the Getaway you paid for.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Architectone builds them for gold."
+    },
+    {
+      "id": "DKBZ-009",
+      "name": "Dressed to Smash",
+      "description": "Buy a piece of clothing at a Style Shop and wear it.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "Donkey Kong or Pauline wears the piece you bought.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Style Shops take the fossils of their own layer."
+    },
+    {
+      "id": "DKBZ-010",
+      "name": "Golden Seconds",
+      "description": "Play a Bonus Stage.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The stage ends and shows the gold you grabbed.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The entrances are hidden under golden pedestals sealed by VoidCo."
+    },
+    {
+      "id": "DKBZ-011",
+      "name": "X Marks the Dirt",
+      "description": "Dig up the treasure shown by a map.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "You collect the gem or fossil at the spot that the map marked.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Maps come from treasure chests and Stuff Shops."
+    },
+    {
+      "id": "DKBZ-012",
+      "name": "Ten Thousand Cubic Meters",
+      "description": "Destroy 10,000 cubic meters of one terrain type in one layer.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Smashin' Stats, in the Collection screen, shows 10,000 or more for that terrain type.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Each layer has its own totals. Smashing the same material and resetting the terrain from the map both help."
+    },
+    {
+      "id": "DKBZ-013",
+      "name": "Chips for Gems",
+      "description": "Trade Banandium Chips for a gem at a Chip Exchange.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "You receive the gem you paid for.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-014",
+      "name": "Now Playing",
+      "description": "Play a music disc you found.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The disc plays on the Music Player of a Getaway.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-015",
+      "name": "Five-Part Harmony",
+      "description": "Unlock all five Bananza transformations.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The five forms can be chosen for a Bananza.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The Elders teach them during the story."
+    },
+    {
+      "id": "DKBZ-016",
+      "name": "Out of the Void",
+      "description": "Defeat Void Kong in the Forbidden Layer.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Void Kong is beaten for good and the way ahead opens.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-017",
+      "name": "Roots of the World",
+      "description": "Finish the story.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The save file shows its first star.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-018",
+      "name": "Forest Paleontologist",
+      "description": "Collect every fossil in the Forest Layer.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The Collection screen shows no fossils left in the Forest Layer.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "There are common, rare and extra-rare ones. A star on the screen marks each kind you complete in the layer."
+    },
+    {
+      "id": "DKBZ-019",
+      "name": "Form Perfected",
+      "description": "Learn every skill of one Bananza form.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "In the Skills Menu, every skill of that form is at its highest level.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "An Elder can refund your Skill Points, so you can move them to one form."
+    },
+    {
+      "id": "DKBZ-020",
+      "name": "Heart of a Kong",
+      "description": "Raise the Health skill to its highest level.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "In the Skills Menu, Health is at its highest level.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "DKBZ-021",
+      "name": "Radiant Routine",
+      "description": "Collect every Banandium Gem of the Challenge Courses in the Radiance Layer.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "On the map of the Radiance Layer, all five Challenge Courses are marked as having no gems left.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "If a course does not show on the map, turn on the filter for the gems you have found."
+    },
+    {
+      "id": "DKBZ-022",
+      "name": "Pop Star",
+      "description": "Pop the five balloons of a Bananza Rehearsal.",
+      "tier": "silver",
+      "type": "postgame",
+      "verification": "You receive the music disc of that rehearsal.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "The first rehearsal opens with 300 bananas, after the story."
+    },
+    {
+      "id": "DKBZ-023",
+      "name": "From the Lagoon to the Canyon",
+      "description": "Collect every Banandium Gem in the Lagoon, Hilltop and Canyon layers.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The Collection screen shows no gems left in the three layers.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Some of them only appear after the story, and some of those need at least 300 bananas."
+    },
+    {
+      "id": "DKBZ-024",
+      "name": "Bruisers, Back to Back",
+      "description": "Clear the Boss Rush.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "You receive the bananas for winning the Boss Rush.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "After the story, pay Grumpy Kong in the Ingot Isle Cave-In."
+    },
+    {
+      "id": "DKBZ-025",
+      "name": "Encore at the Core",
+      "description": "Earn the second star of your save file.",
+      "tier": "gold",
+      "type": "postgame",
+      "verification": "The save file shows two stars.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "After the story, clear the five Bananza Rehearsals and then the final one. The last of the five needs 600 bananas."
+    },
+    {
+      "id": "DKBZ-026",
+      "name": "King of the Underground",
+      "description": "Earn every other trophy.",
+      "tier": "platinum",
+      "type": "postgame",
+      "verification": "Every other trophy on this list is marked complete in progress.md.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Full Completion",
+      "trophies": [
+        {
+          "id": "DKBZ-027",
+          "name": "Museum Benefactor",
+          "description": "Collect every fossil in the game.",
+          "tier": "silver",
+          "type": "collection",
+          "verification": "The Collection screen shows no fossils left in any layer.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "There are 696. The ones you spent still count."
+        },
+        {
+          "id": "DKBZ-028",
+          "name": "Not a Point to Spare",
+          "description": "Learn every skill at its highest level.",
+          "tier": "silver",
+          "type": "mechanic",
+          "verification": "In the Skills Menu, every skill is at its highest level.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "This takes 200 Skill Points, one for every five bananas, so you also need the extra ones from the Chip Exchanges."
+        },
+        {
+          "id": "DKBZ-029",
+          "name": "777",
+          "description": "Collect every Banandium Gem in the game.",
+          "tier": "gold",
+          "type": "collection",
+          "verification": "The Collection screen shows no gems left in any layer.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "The 777 gems are not the same as the banana count, because some gems are bunches."
+        },
+        {
+          "id": "DKBZ-030",
+          "name": "Three-Star Kong",
+          "description": "Earn the third star of your save file.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The save file shows three stars.",
+          "missable": false,
+          "secret": true,
+          "origin": "original",
+          "notes": "Sources disagree on part of what it needs. All of them ask for every gem, and most for every music disc of the base game. After the story, a Chip Exchange sells the discs you are missing."
+        }
+      ]
+    },
+    {
+      "name": "DK Island & Emerald Rush",
+      "trophies": [
+        {
+          "id": "DKBZ-031",
+          "name": "Clocking In at VoidCo",
+          "description": "Finish a run of Emerald Rush.",
+          "tier": "bronze",
+          "type": "minigame",
+          "verification": "The results screen of the run appears.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "DKBZ-032",
+          "name": "Island Decorator",
+          "description": "Place your first statue on DK Island.",
+          "tier": "bronze",
+          "type": "collection",
+          "verification": "The statue stands on DK Island.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Squawks sells them for Banandium Chips."
+        },
+        {
+          "id": "DKBZ-033",
+          "name": "Island Overtime",
+          "description": "Earn rank A in an Emerald Rush run on DK Island.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "The results screen shows rank A or V.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "DKBZ-034",
+          "name": "V for Victory",
+          "description": "Earn rank V in an Emerald Rush run.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "The results screen shows rank V.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "DKBZ-035",
+          "name": "Employee of the Month",
+          "description": "Earn rank A in an Emerald Rush run on the highest difficulty.",
+          "tier": "gold",
+          "type": "challenge",
+          "verification": "The results screen of a run on difficulty 7 shows rank A or V.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}
