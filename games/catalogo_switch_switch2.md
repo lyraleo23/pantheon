@@ -2123,7 +2123,7 @@
 | DayZ | false | true | false | alta | false | ? |
 | DayZ: Cool Edition | false | true | false | alta | false | 349,99 |
 | DC League of Super-Pets: The Adventures of Krypto and Ace | true | false | false | baixa | ? | - |
-| DC Super Hero Girls: Teen Power | true | false | false | alta | true | 329,90 |
+| DC Super Hero Girls: Teen Power | true | false | true | alta | true | 329,90 |
 | DC Universe Online | true | false | false | alta | false | - |
 | Dead Age 2 | false | true | false | baixa | ? | 54,99 |
 | Deadbolt | true | false | false | média | false | - |
