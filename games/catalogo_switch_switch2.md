@@ -1085,7 +1085,7 @@
 | Astlibra Gaiden: The Cave of Phantom Mist | true | false | false | baixa | ? |
 | Astlibra Revision | true | false | false | média | false |
 | Astral Ascent | true | true | false | baixa | ? |
-| Astral Chain | true | false | false | alta | true |
+| Astral Chain | true | false | true | alta | true |
 | Astrea: Six-Sided Oracles | true | false | false | média | false |
 | A Street Cat's Tale | true | false | false | baixa | ? |
 | Astria Ascending | true | false | false | média | false |

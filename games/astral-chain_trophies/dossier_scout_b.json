@@ -1,0 +1,104 @@
+{
+  "beat": "side content",
+  "game": "Astral Chain",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "dreager1": "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/",
+    "zero": "https://zerowiiu.kan-be.com/astralchain/ (Japanese guide; index.html plus subpages)",
+    "enjoi8": "http://enjoi8.sakura.ne.jp/astralchain/ (Japanese guide; text arrived mis-encoded, so counts and digits are usable but wording is not)",
+    "syoyou": "https://syoyougame.jp/astralchain/0440109572",
+    "underbuffed": "https://underbuffed.com/astral-chain/ac-file/ (per-File pages 01-11)",
+    "lappy": "https://nightlygamingbinge.com/astral-chain-collectibles-lappy-items/",
+    "toilets": "https://nightlygamingbinge.com/astral-chain-collectibles-nature-calls/",
+    "thegamer": "https://www.thegamer.com/astral-chain-secrets-guide/"
+  },
+
+  "findings": [
+    { "category": "orders", "name": "ORDERS total", "detail": "185 in-game Orders. Rewards are claimed manually from the Orders menu under Status in the Legatus menu. The final Order, Astral Perfection (JP title reads as 'proof of mastery'), requires completing all Orders.", "trackable": "In-game counter 'Orders Complete X/185' (observed 44/185).", "missable": false, "confidence": "high", "sources": ["dreager1", "StrategyWiki/GameFAQs as seen in search snippets"] },
+
+    { "category": "orders-structure", "name": "Four categories: Base, Battle, Collect, Unique", "detail": "Per-category row counts seen: Base 49 (enjoi8 oda4), Collect 77 (enjoi8 oda3), Battle 24 numbered plus an unnumbered group (enjoi8 oda2; syoyou shows 30), Unique 15 numbered plus about 7 unnumbered (enjoi8 oda; syoyou shows 23). 49+77+30+23 = 179, which is 6 short of 185. NOT RECONCILED. Do not quote per-category counts in a trophy.", "missable": false, "confidence": "low", "sources": ["enjoi8", "syoyou"] },
+
+    { "category": "orders-base", "name": "Clear each File (11 Orders) and clear each File with S+ (11 Orders)", "detail": "Base rows 1-11 and 12-22. English names follow File titles, e.g. 'Startup' (complete File 01, reward Medicine (Mini) x1) and 'Link: S+'.", "trackable": "Orders menu.", "missable": false, "confidence": "high", "sources": ["enjoi8 oda4", "StrategyWiki Orders (search snippet)"] },
+    { "category": "orders-base", "name": "Case result rank Orders (5)", "detail": "Base rows 23-27: B or higher, A or higher, S or higher, S+, and a second S+ variant. The source text was garbled, so the mode or difficulty qualifier is unreadable.", "confidence": "low", "sources": ["enjoi8 oda4"] },
+    { "category": "orders-base", "name": "Red Case count Orders (4) and Blue Case count Orders (4)", "detail": "First Red Case, 25, 50, all Red Cases. First Blue Case, 25, 50, all Blue Cases.", "trackable": "Orders menu. A running numeric counter is not confirmed.", "confidence": "medium", "sources": ["enjoi8 oda4"] },
+    { "category": "orders-base", "name": "Legion training/skill and player growth Orders", "detail": "Base rows 36-45: learn one skill and learn all skills for each of the five Legions. Row 46 unreadable. Row 47: reach player rank MASTER. Rows 48-49: max out upgrades (English name 'Legatus Master' = fully upgrade the Legatus).", "confidence": "low", "sources": ["enjoi8 oda4", "StrategyWiki (search snippet)"] },
+
+    { "category": "orders-battle", "name": "Enemy kill and item use Orders", "detail": "Defeat 100 / 800 / 3,000 enemies. Use 30 / 300 items.", "trackable": "Orders menu. No confirmed kill counter.", "confidence": "medium", "sources": ["enjoi8 oda2", "syoyou (100 kills)"] },
+    { "category": "orders-battle", "name": "Skill-use 'Master' Orders (18 skill rows plus finisher and stealth rows)", "detail": "Enjoi8 rows 6-23: use one specific Legion skill 30 times, battle only. Row 24 and following: finisher x30 (core extraction), stealth restraint, X-Baton, Blaster, Gladius, stylish kill, and use of environment/equipment. JP names include ラウンドソードマスター, ハウリングマスター, チェインマスター, コア抜きマスター, ステルス拘束マスター, エクスバトンマスター, ブラスターマスター, グラディエトマスター, スタイリッシュキル, 文明の利器. English names not obtained.", "confidence": "low", "sources": ["enjoi8 oda2", "syoyou"] },
+
+    { "category": "orders-collect", "name": "Supply crate Orders", "detail": "Open the first crate, open 120, open 327 (all).", "trackable": "Orders menu.", "confidence": "high", "sources": ["enjoi8 oda3", "per-File crate sum from underbuffed = 327"] },
+    { "category": "orders-collect", "name": "Dropped item and buried item Orders", "detail": "落とし物コレクター (first dropped item) and 落とし物マニア (all 152). ここ掘れワンワン (first dig) and 穴掘り名犬 (all 23 buried). Rewards: Material Code Rare x3 / Premium.", "confidence": "medium", "sources": ["zero item/droppeditem.html", "zero item/burieditem.html"] },
+    { "category": "orders-collect", "name": "Red Matter Orders (one per File, 11)", "detail": "Reach 80% or more Red Matter cleanup in each of File 01 to File 11. The requirement is 80%, not 100%. An additional all-Files row appears to follow (row 20, unreadable).", "trackable": "Red Matter percentage shown per File.", "missable": false, "confidence": "high", "sources": ["enjoi8 oda3", "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/AstralChain (search snippet)"] },
+    { "category": "orders-collect", "name": "Rare Chimera Slime Orders ('Slime Splatter')", "detail": "10 rare slimes, one in each of File 02 to File 11 (none in File 01). Area examples: 02 Grand Avenue lower level; 04 Ark Mall 1F spiral stairs; 05 Harmony Square Station; 07 Reily Plaza underground parking; 10 Water Management Bureau; 11 lowest slum level.", "trackable": "Orders menu.", "missable": false, "confidence": "high", "sources": ["zero order/slime.html", "enjoi8 oda3"] },
+    { "category": "orders-collect", "name": "Enemy, person, location and archive photo database Orders", "detail": "Enemy logs: first photo, 30, 80, all 167 (reward for all: IRIS System Voice E). Persons: 人間観察 = 20 registered (unlocks name change at the locker; English 'People Watcher'), 歩く人物図鑑 = all persons. Archives: 風景写真家 = all 28. A separate location-information Order probably exists.", "trackable": "Database counters /167, /43, /28, /22.", "confidence": "high", "sources": ["zero database pages", "dreager1", "thegamer"] },
+    { "category": "orders-collect", "name": "Costume/equipment collector Order", "detail": "衣装コレクター style Order: collect 39 non-consumable equipment pieces (47 listed, 8 are starting gear).", "confidence": "low", "sources": ["zero locker/equipment.html", "enjoi8 oda3"] },
+
+    { "category": "orders-unique", "name": "Photo filter Orders (11 photo targets, 【フォトフィルター1-11】)", "detail": "(1) photograph an intruder before the protagonist knows it exists (English 'I See You!', File 01, done after the camera is obtained in File 03); (2) the foster parent (Max Howard, 'Daddy Dearest'); (3) SA-R036 rampaging from a strange signal; (4) Avery wrapped by wriggling things; (5) one of the twins sleeping (Akira on a medical bed, 'Get Well Soon'); (6) a popular piping-hot item; (7) Alain under Chain Bind; (8) Lappy holding balloons; (9) Olive and Brenda together at the police station ('Best Friends'); (10) Olive holding the X-Baton in Blaster mode ('Packing Heat'); (11) officer Carlos in plain clothes. Each is tied to a specific File, replayable through File Select.", "trackable": "Orders menu.", "missable": false, "confidence": "medium", "sources": ["syoyou", "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/photo-orders (search snippet)"] },
+    { "category": "orders-unique", "name": "Other Unique Orders", "detail": "Earn S+ in Lappy Balloon Bash (pixel filter); 'Sweet Release' / さらば、トイレの妖精; finish the Last Nurse's mega special without dropping any; do all training programs other than free battle ('Serious Student'); use Lappy's shortcut; take your first photo; fill the photo album ('Precious Memories'); resolve one remaining-enemy case in File 12; resolve all of them; resolve all of them with S+; find all Hermit hideouts (ハーミットストーカー); photograph or complete Carlos's case chain (お暇を頂いて参ったでござる); complete all Orders.", "missable": false, "confidence": "medium", "sources": ["syoyou", "zero order/hermit.html", "zero database/person.html", "StrategyWiki (search snippet)"] },
+
+    { "category": "case-count", "name": "Red Cases and Blue Cases, Files 01-11", "detail": "Red/Blue per File: 01 3/1; 02 6/6; 03 14/15; 04 12/7; 05 9/7; 06 17/17; 07 12/11; 08 17/8; 09 10/4; 10 15/8; 11 16/3. Totals 131 Red, 87 Blue, 218 together. Second source's per-File totals match for Files 01, 02, 03, 05, 08, 11, roughly for 06, and differ for 04 (22 vs 19), 07 (22 vs 23), 09 (15 vs 14), 10 (22 vs 23). Do not print 131 or 87 in a trophy.", "trackable": "Per-File case tally in game. Exact layout unconfirmed.", "confidence": "low", "sources": ["zero case/red.html", "zero case/blue.html", "underbuffed"] },
+
+    { "category": "collectible", "name": "Supply crates: 327 total", "detail": "Per File 01-11: 3, 23, 36, 39, 40, 49, 38, 42, 12, 26, 19 (sum 327, matching the Order threshold). A second guide differs for Files 05, 06, 08, 10 and gives about 328.", "trackable": "Per-File found/total item count on the chapter details or in-mission tally; no confirmed game-wide counter.", "confidence": "high", "sources": ["underbuffed", "enjoi8 oda3", "zero item/supplycrates.html"] },
+    { "category": "collectible", "name": "Dropped items: 152 total", "detail": "Per File 01-11: 1, 9, 12, 21, 14, 22, 16, 14, 18, 12, 13. Two sources match on every File. Some require a specific Legion (Arrow in File 01).", "trackable": "Per-File item count; game-wide counter not confirmed.", "confidence": "high", "sources": ["underbuffed", "zero item/droppeditem.html"] },
+    { "category": "collectible", "name": "Buried items: 23 total", "detail": "Per File 01-11: 1, 1, 2, 2, 3, 3, 2, 1, 1, 4, 3. Dug up with the Beast Legion. Two sources match.", "confidence": "high", "sources": ["underbuffed", "zero item/burieditem.html"] },
+
+    { "category": "cats", "name": "15 cats", "detail": "One in each of File 01-11 plus 4 in File 12. JP names: キンタ, くるみ, モナ, Bran (ブラン), Smee, Danny, Nero, Chano, Miiko, Yuki, Vanilla, then Kuro, Bibi, Teo, Kohaku. English localised names differ: underbuffed gives Kinder (01), Walnut (02), Milky (03). Some flee and need an empty can thrown. File 10 cat comes from the Red Case 'Missing Cat'. File 12 cats are inside specific post-game cases.", "trackable": "Orders menu (one per File including 12, plus an all-cats Order). Dedicated cat counter not confirmed.", "missable": false, "confidence": "high", "sources": ["zero order/cat.html", "enjoi8 neko.html (11 story cats)", "https://www.gamepur.com (search snippet)"] },
+    { "category": "cats", "name": "Cat Orders and rewards", "detail": "'Feline Friend' per File (Common Material Code x3); File 12 four-cat Order gives Cat-Eared Headband; all cats ('Phenomenal Feline Friend') gives Rare Material Code x3 and Lazy Cat Cap after talking to Marie.", "confidence": "high", "sources": ["zero order/cat.html", "thegamer"] },
+    { "category": "safe-house", "name": "Max's safe house", "detail": "Rescued cats live here. Feed them cat food to receive items. Reached from File 04 onward via Lappy's Shortcut; one English source says it is discovered at the end of File 03.", "confidence": "medium", "sources": ["zero order/cat.html"] },
+
+    { "category": "toilets", "name": "Portable toilets and Bel the Toilet Fairy", "detail": "Bel is in the Neuron HQ B2 restroom. 12 toilet items: HQ tissue paper plus one in each of File 01-11 (01 antiseptic wipes, 02 tarp/blue sheet, 03 dead leaves, 04 old flyer, 05 subway timetable, 06 Hermit pamphlet, 07 emergency blanket, 08 dirty rag, 09 wet tissue, 10 sandpaper, 11 optical camo paper). Talk to Bel first. Delivering all completes 'Sweet Release' and gives the ARI Lab patient gown. File 12 has none.", "trackable": "Orders menu ('Nature Calls'). Collect list rows 65-76 are probably the 12 per-toilet Orders (inference).", "missable": false, "confidence": "high", "sources": ["zero order/toilet.html", "toilets", "thegamer"] },
+
+    { "category": "vending-machine", "name": "Vendor No. 3 talking vending machines and 14 drinks", "detail": "Machines in several locations, each with its own personality and stock. Drinks: Data Soup, Hot Cobra, Chimera Liquid, Gasoline Jelly, Mont Blanc Milk, Oshiruko Peach, Alkali Cocoa, Cream Puff Soda, Aojiru Coffee, Bone Potage, Fish Water, Gold Tea, Furinkazan, Wrappy Special (literal translations of JP names except Alkali Cocoa and Vendor, which English sources also use). In File 12 the HQ lounge machine sells all of them.", "trackable": "No drink counter or 'taste every drink' Order found.", "confidence": "medium", "sources": ["zero item/recovery.html"] },
+
+    { "category": "minigame", "name": "Lappy Balloon Bash", "detail": "Marie's minigame, first offered in File 08 (16-bit style). Unique Order for S+.", "confidence": "high", "sources": ["lappy", "syoyou", "thegamer"] },
+    { "category": "minigame", "name": "Lappy's Ultra Quiz", "detail": "Blue case in File 08; at least 40 points (8 correct) to clear.", "missable": false, "confidence": "medium", "sources": ["https://underbuffed.com/astral-chain/lappys-ultra-quiz/", "lappy"] },
+    { "category": "minigame", "name": "Legion cleaning, box-carrying and block puzzles, traffic control", "detail": "Legions collect red gunk that is cleaned at base by a petting-style minigame. Cases also include gyro cardboard carrying, Arm Legion block pushing and traffic control. No counters found.", "confidence": "low", "sources": ["https://www.thegamer.com/astral-chain-things-didnt-know-do/", "Japanese search snippets"] },
+
+    { "category": "costume", "name": "Outfits: Neuron uniform (default), Lappy suit, Raven uniform, plain civilian clothes, ARI Lab patient gown", "detail": "Lappy: six parts plus File 12 case. Raven: clear File 12 'BOSS Beginner 1'. Civilian: from Hal at start of File 10 (story). Patient gown: all toilets. Changed at the B2 locker.", "trackable": "Locker. No outfit completion counter found.", "missable": false, "confidence": "high", "sources": ["zero locker/costume.html", "https://gamerant.com/astral-chain-every-costume-how-to-unlock/ (search snippet)"] },
+    { "category": "costume", "name": "Lappy suit parts: Badge, Arms, Wisdom, Legs, Body, Head", "detail": "Badge: six blue cases in File 03 (another source says visit all Neuron facilities with Lappy). Arms: File 05 'Lappy's Lament', beat Jin and raise mood to 100. Wisdom: File 07 'Lappy's Regard'. Legs: play Balloon Bash once in File 08. Body: File 08 Ultra Quiz. Head: buy from Brenda in File 12 for 100,000 G. Then clear Olive's desk-work case in File 12.", "missable": false, "confidence": "medium", "sources": ["lappy", "thegamer", "zero case/file12case.html"] },
+    { "category": "accessory", "name": "Accessories", "detail": "27 listed by one guide (9 head, 12 eye, 3 mouth, 3 ear). Sources: crates, dropped items, rank-ups, Hermit shops, Order rewards. Plus equipment color sets and Legion color sets.", "trackable": "No counter confirmed.", "confidence": "low", "sources": ["zero locker/equipment.html"] },
+
+    { "category": "hideout", "name": "Hermit hidden hideouts", "detail": "Accessible in Files 03, 04, 05, 06, 08, 10 behind holographic walls or shutters; 04 and 06 share a location, so 5 unique. Order: Hermit Stalker (IRIS System Voice J).", "confidence": "medium", "sources": ["zero order/hermit.html", "thegamer"] },
+
+    { "category": "rank", "name": "Player ranks", "detail": "CADET, OFFICER, OFFICER+, SPECIALIST, SPECIALIST+, EXPERT, EXPERT+, ELITE, ELITE+, MASTER. Points from cases, helping citizens, cleaning pollution, picking up cans; vandalism and red-light crossing lose points. Source lists 300,000 points for both ELITE+ and MASTER, which looks like a typo.", "trackable": "Rank shown on the records screen.", "confidence": "medium", "sources": ["zero powerup/rank.html", "dreager1"] },
+
+    { "category": "post-game", "name": "File 12 (epilogue)", "detail": "Unlocks by reloading the completed save after the credits. Olive gives remaining-enemy combat cases: 71 by two sources (62 regular plus 9 boss entries in one). Contains 4 cats, Lappy head, Raven uniform.", "trackable": "Case list; three Unique Orders cover one, all, and all S+.", "confidence": "high", "sources": ["zero case/file12case.html", "GameFAQs Post Game (search snippet)"] },
+    { "category": "post-game", "name": "Secret bosses: Jena and Homunculus Alpha; Aether", "detail": "Jena/Homunculus Alpha: case R1B3 after the R1 cases. Aether: Combat Mission 70 / the '????' case after the others (WAVE Advanced).", "confidence": "medium", "sources": ["https://gameranx.com/features/id/180505/article/astral-chain-how-to-fight-both-secret-bosses-aether-homunculus-alpha/", "zero case/file12case.html"] },
+
+    { "category": "dlc", "name": "No DLC", "detail": "Director said in June 2019 that no extra content was planned. No DLC or add-on was found in any source, including the update history page.", "confidence": "medium", "sources": ["https://nintendowire.com/news/2019/06/26/astral-chain-to-be-first-part-of-trilogy-no-dlc-planned/", "https://www.perfectly-nintendo.com/astral-chain-switch-software-updates/"] }
+  ],
+
+  "trackableStats": [
+    { "stat": "Orders completed X/185", "where": "Records/status screen and Orders menu", "confidence": "high" },
+    { "stat": "Subject Logs (enemies) X/167", "where": "Database (command room PC) and records screen", "confidence": "high" },
+    { "stat": "Persons of Interest X/43", "where": "Database and records screen", "confidence": "high" },
+    { "stat": "Archives X/28", "where": "Database and records screen", "confidence": "high" },
+    { "stat": "Location Information X/22", "where": "Records screen (a player's early save already showed 22/22, so it likely fills through story)", "confidence": "medium" },
+    { "stat": "Player rank, X-Baton level, Legatus level, Legion ranks, play time", "where": "Records screen", "confidence": "medium" },
+    { "stat": "Per-File Red Matter percentage (best score)", "where": "File Select and in-mission File tally", "confidence": "medium" },
+    { "stat": "Per-File cases and items found/total", "where": "In-mission tally (upper left) / chapter details", "confidence": "low" },
+    { "stat": "Case result rank S+ to D", "where": "Case result screen; per-File rank", "confidence": "medium" }
+  ],
+
+  "versionNotes": [
+    { "note": "Switch exclusive; no other platform versions.", "confidence": "high" },
+    { "note": "Only update found is 1.0.1, available at launch (item sort, bulk selling, balance changes, fixes for a training-exit freeze and autosave corruption). No later content update found.", "confidence": "medium" },
+    { "note": "Completed Files can be replayed from File Select, so side content appears non-missable. Selecting an old File while mid-story discards current progress in the File being played.", "confidence": "medium" },
+    { "note": "A player report says Red Matter cleanup does not accumulate across replays (the best single-run percentage counts), while collected items keep a checkmark.", "confidence": "low" }
+  ],
+
+  "gaps": [
+    "No verbatim English list of the 185 Orders. StrategyWiki, GameFAQs, twinfinite and gamerevolution returned 403; fandom returned 402. Most Order data here comes from Japanese guides, so English Order names are mostly unverified.",
+    "Per-category Order counts do not add to 185 (49 Base + 77 Collect + about 30 Battle + about 23 Unique = 179).",
+    "Whether the Orders menu shows numeric progress (for example 14/30 skill uses, 250/327 crates) was not confirmed. This decides whether counts inside Orders are trackable by the player.",
+    "No game-wide on-screen counter confirmed for supply crates, dropped items, buried items, cats, toilets, hideouts, outfits, accessories or cases.",
+    "Red and Blue Case totals (131/87) come from one guide and disagree with a second on Files 04, 07, 09, 10.",
+    "Photo album capacity for 'Precious Memories' not found.",
+    "Whether any database entry (persons, archives, location info) can be permanently missed was not confirmed. Carlos requires a chain of cases; File replay should recover it but this is unverified.",
+    "Whether replaying a File allows completing only the skipped Blue Cases, and whether that progress persists, was not verified in detail.",
+    "Exact condition for the Unique Orders tied to the Last Nurse's mega special (food) and Lappy shortcut in English not confirmed.",
+    "No drinking-related Order found; absence is not proven.",
+    "Lappy Badge condition conflicts: six File 03 blue cases vs visiting all Neuron facilities with Lappy (possibly the same activity).",
+    "English localised names of cats beyond Files 01-03 not obtained."
+  ]
+}
