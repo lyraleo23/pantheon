@@ -11,7 +11,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 5,
     "estimatedHours": "10-15h, over about 18 days",
-    "notes": "Genesis Mode: released only on Nintendo Switch (Japan in December 2019, Europe and Australia in January 2020), with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The game opens its exercises with real days of training, so the Platinum takes about 18 different days, and nothing asks for more than that or for days in a row. Left out: the World Championship, the friend rankings and the emails, which need a paid Nintendo Switch Online membership; the two-player games; every song, every article and every Sudoku, which take months or have totals that sources do not agree on (Rules 10 and 20). The line-up is the one of the European version, which has Word Scramble in place of the kanji exercise of the Japanese one. The number of stamps for each exercise is only confirmed for the Japanese version, so it is not quoted. To check in game: the exact names of the speeds in English, the time needed for each speed, whether the five exercises of Well-Rounded Brain all keep a result, and the second way to open the Working Memory Challenge. If that second way does not work, Extra Memory needs the same Brain Age of 20 as Twenty Forever. Rocket speed is not asked for, because players report times that take months of practice. Three activities need the IR camera of a right Joy-Con, and one trophy asks for one of them. A Nintendo Switch Lite needs a separate Joy-Con for it. Nothing is known to be missable.",
+    "notes": "Genesis Mode: released only on Nintendo Switch (Japan in December 2019, Europe and Australia in January 2020), with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The game opens its exercises with real days of training, so the Platinum takes about 18 different days (Well-Rounded Brain needs the last one to open), and nothing asks for more than that or for days in a row. Left out: the World Championship, the friend rankings and the emails, which need a paid Nintendo Switch Online membership; the two-player games; every song, every article and every Sudoku, which take months or have totals that sources do not agree on (Rules 10 and 20). The line-up is the one of the European version, which has Word Scramble in place of the kanji exercise of the Japanese one. The number of stamps for each exercise is only confirmed for the Japanese version, so it is not quoted. To check in game: the exact names of the speeds in English, the time needed for each speed, whether the five exercises of Well-Rounded Brain all keep a result, and the second way to open the Working Memory Challenge. If that second way does not work, Extra Memory needs the same Brain Age of 20 as Twenty Forever. Rocket speed is not asked for, because the time it needs is not published and seems very demanding. Three activities need the IR camera of a right Joy-Con, and one trophy asks for one of them. A Nintendo Switch Lite needs a separate Joy-Con for it. Nothing is known to be missable.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -61,7 +61,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Repeating the same exercise does not count. According to fans, the day changes at 4 a.m."
+      "notes": "Count the exercises yourself if you also did a Brain Age Check that day, because the check may raise the number and is not an exercise. Repeating the same exercise does not count. According to fans, the day changes at 4 a.m."
     },
     {
       "id": "DKBT-005",
@@ -129,7 +129,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The speeds go from walking, bicycle and car to train, plane and rocket."
+      "notes": "The speeds go from walking, bicycle and car to train, flying (the plane) and rocket."
     },
     {
       "id": "DKBT-011",
@@ -146,14 +146,14 @@
     {
       "id": "DKBT-012",
       "name": "Cleared for Takeoff",
-      "description": "Reach plane speed or faster in Calculations x25.",
+      "description": "Reach flying speed or faster in Calculations x25.",
       "tier": "silver",
       "type": "challenge",
       "verification": "The result screen of Calculations x25 shows the plane or the rocket.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You can repeat the exercise as many times as you like. The speeds go from walking, bicycle and car to train, plane and rocket."
+      "notes": "You can repeat the exercise as many times as you like. The speeds go from walking, bicycle and car to train, flying (the plane) and rocket."
     },
     {
       "id": "DKBT-013",
@@ -169,18 +169,6 @@
     },
     {
       "id": "DKBT-014",
-      "name": "A Hundred Sums Later",
-      "description": "Reach train speed or faster in Calculations x100.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "The result screen of Calculations x100 shows the train, the plane or the rocket.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "This exercise opens after some days of training."
-    },
-    {
-      "id": "DKBT-015",
       "name": "Pencil Sharpened",
       "description": "Solve a Sudoku of the second difficulty level.",
       "tier": "silver",
@@ -191,7 +179,7 @@
       "origin": "original"
     },
     {
-      "id": "DKBT-016",
+      "id": "DKBT-015",
       "name": "Thirty Again",
       "description": "Get a Brain Age of 30 or younger.",
       "tier": "silver",
@@ -203,7 +191,7 @@
       "notes": "You can repeat the check on the same day. Only the first result of each day goes to the graph."
     },
     {
-      "id": "DKBT-017",
+      "id": "DKBT-016",
       "name": "Extra Memory",
       "description": "Finish a Working Memory Challenge.",
       "tier": "silver",
@@ -215,19 +203,19 @@
       "notes": "It came with a free update. The official way to open it is to get a Brain Age of 20 after installing the update. The game hints at another way: according to two Japanese blogs, you touch a small picture of the professor hidden in the menus."
     },
     {
-      "id": "DKBT-018",
-      "name": "Full Curriculum",
-      "description": "Unlock the 13 standard exercises of Daily Training.",
+      "id": "DKBT-017",
+      "name": "A Hundred Sums Later",
+      "description": "Reach flying speed or faster in Calculations x100.",
       "tier": "gold",
-      "type": "collection",
-      "verification": "You can start each of the 13 exercises named in the notes from the Daily Training menu.",
+      "type": "challenge",
+      "verification": "The result screen of Calculations x100 shows the plane or the rocket.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The exercises: Calculations x25, Calculations x100, Reading Aloud, Sudoku, Germ Buster, Dual Task, Masterpiece Recital, Finger Calculations, Finger Drills, Photographic Memory, Word Scramble, Head Count and Low to High. New ones open with the days you have a stamp, for about 18 days in all. The Working Memory Challenge is an extra and does not count."
+      "notes": "This exercise opens after some days of training. You can repeat it as many times as you like. The speeds go from walking, bicycle and car to train, flying (the plane) and rocket."
     },
     {
-      "id": "DKBT-019",
+      "id": "DKBT-018",
       "name": "Twenty Forever",
       "description": "Get a Brain Age of 20.",
       "tier": "gold",
@@ -239,7 +227,7 @@
       "notes": "The three tests are drawn at random, but you can repeat the check."
     },
     {
-      "id": "DKBT-020",
+      "id": "DKBT-019",
       "name": "The Professor's Best Student",
       "description": "Earn every other trophy.",
       "tier": "platinum",
