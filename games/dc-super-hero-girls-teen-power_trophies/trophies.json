@@ -11,7 +11,7 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 4,
     "estimatedHours": "20-30h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The proof for most trophies is the Missions menu, whose rematch lists keep the stars, the CLEAR! stamp and the best results of each mission, and the power-up screen, which shows the upgrade boxes of each character. Both were seen in Japanese screenshots from before release, so labels in English may differ. Not quoted because sources conflict or are thin: the number of side missions, hamsters, logos and outfits, the full list of buildings in Hob's Bay, and a completion percentage per character that one review mentions. There is no trophy for collecting all of them for that reason. To check in game: chapter titles come from one walkthrough, and the chapter of each boss is unknown. There is a single save file, and one review says a New Game+ erases the finished one, so earn the other trophies first. Nothing else is known to be missable, because missions can be replayed.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The proof for most trophies is the Missions menu, whose rematch lists keep the stars, the CLEAR! stamp and the best results of each mission, and the power-up screen, which shows the upgrade boxes of each character. Both were seen in Japanese screenshots from before release, so labels in English may differ. Not quoted because sources conflict or are thin: the number of side missions, hamsters, logos and outfits, the full list of buildings in Hob's Bay, and a completion percentage per character that one review mentions. There is no trophy for collecting all of them for that reason. To check in game: chapter titles come from one walkthrough, the chapter of each boss is unknown, and the total of side missions with a battle was not found, so only 5 are asked for. Giganta has no trophy because her fight seems to be the opening mission. Maxing all six characters is not asked for, because it would only repeat the same grind (Rule 20). There is a single save file, and one review says a New Game+ erases the finished one, so earn the other trophies first. Nothing else is known to be missable, because missions can be replayed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -55,42 +55,30 @@
     },
     {
       "id": "DCTP-004",
-      "name": "Cut Down to Size",
-      "description": "Defeat Giganta.",
-      "tier": "bronze",
-      "type": "boss",
-      "verification": "The results screen appears at the end of the battle.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "She is fought in a main mission."
-    },
-    {
-      "id": "DCTP-005",
       "name": "Not a Teddy Bear",
       "description": "Defeat the giant bear.",
       "tier": "bronze",
       "type": "boss",
       "verification": "The results screen appears at the end of the battle.",
       "missable": false,
-      "secret": false,
+      "secret": true,
       "origin": "original",
       "notes": "It is fought in a main mission."
     },
     {
-      "id": "DCTP-006",
+      "id": "DCTP-005",
       "name": "Platinum Standard",
       "description": "Earn the platinum reward of any mission.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "challenge",
-      "verification": "The platinum icon of the mission is marked as earned in the Missions menu.",
+      "verification": "The fourth reward (crystal icon) on the mission's entry in the rematch list is stamped as received.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each mission has goals such as clear time, Just Dodges, chain or health left. Platinum asks for the hardest ones. You can replay missions."
+      "notes": "Each mission has goals such as clear time, Just Dodges, chain or health left. Platinum asks for the hardest ones. You can replay missions. A crystal mark next to a single goal is not the reward."
     },
     {
-      "id": "DCTP-007",
+      "id": "DCTP-006",
       "name": "Full Power Set",
       "description": "Unlock the SKILL, SP and ACTION of one character.",
       "tier": "bronze",
@@ -102,7 +90,7 @@
       "notes": "Skills are bought with Power Stars."
     },
     {
-      "id": "DCTP-008",
+      "id": "DCTP-007",
       "name": "Under New Management",
       "description": "Build your first building in Hob's Bay.",
       "tier": "bronze",
@@ -114,7 +102,7 @@
       "notes": "Donate coins at a cleared lot."
     },
     {
-      "id": "DCTP-009",
+      "id": "DCTP-008",
       "name": "Fourteen-Karat Hammy",
       "description": "Find a golden hamster in a mission.",
       "tier": "bronze",
@@ -124,6 +112,18 @@
       "secret": false,
       "origin": "original",
       "notes": "They are hidden on battle maps."
+    },
+    {
+      "id": "DCTP-009",
+      "name": "Lost and Fluffy",
+      "description": "Complete a request to find hamster mascots.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The request is marked as complete and you receive its reward.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "These are the regular hamsters, found while you explore the city."
     },
     {
       "id": "DCTP-010",
@@ -187,12 +187,13 @@
       "id": "DCTP-015",
       "name": "Maximum Potential",
       "description": "Fill every upgrade box of one character.",
-      "tier": "silver",
+      "tier": "gold",
       "type": "mechanic",
       "verification": "On the power-up screen, every box of HP, SMASH, SKILL, SP and ACTION is filled for that character.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Replaying missions for goals you have not met yet is a good source of Power Stars."
     },
     {
       "id": "DCTP-016",
@@ -208,10 +209,10 @@
     {
       "id": "DCTP-017",
       "name": "On Call in Metropolis",
-      "description": "Clear 15 side missions that have a battle.",
-      "tier": "silver",
+      "description": "Clear 5 side missions that have a battle.",
+      "tier": "bronze",
       "type": "sidequest",
-      "verification": "The side tab of the rematch list shows the CLEAR! stamp on 15 missions or more.",
+      "verification": "The side tab of the rematch list shows the CLEAR! stamp on 5 missions or more.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -222,7 +223,7 @@
       "description": "Earn the platinum reward of 10 different missions.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The rematch list shows the platinum icon as earned on 10 missions or more.",
+      "verification": "The fourth reward (crystal icon) is stamped as received on 10 missions or more in the rematch list.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -242,18 +243,6 @@
     },
     {
       "id": "DCTP-020",
-      "name": "Dream Team",
-      "description": "Fill every upgrade box of three different characters.",
-      "tier": "gold",
-      "type": "mechanic",
-      "verification": "On the power-up screen, every box of HP, SMASH, SKILL, SP and ACTION is filled for the three characters.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Replaying missions for goals you have not met yet is a good source of Power Stars."
-    },
-    {
-      "id": "DCTP-021",
       "name": "Super Hero High Honors",
       "description": "Earn every other trophy.",
       "tier": "platinum",
