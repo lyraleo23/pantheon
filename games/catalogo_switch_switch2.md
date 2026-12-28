@@ -1566,7 +1566,7 @@
 | Bowling | true | false | false | baixa | ? | - |
 | Bow to Blood: Last Captain Standing | true | false | false | baixa | ? | - |
 | Box Align | true | false | false | baixa | ? | 19,99 |
-| BoxBoy! + BoxGirl! | true | false | false | alta | true | 54,90 |
+| BoxBoy! + BoxGirl! | true | false | true | alta | true | 54,90 |
 | Boxing Champs | true | false | false | baixa | ? | - |
 | Boyfriend Dungeon | true | false | false | média | false | 37,99 |
 | BPM: Bullets Per Minute | true | false | false | média | false | 94,98 |
