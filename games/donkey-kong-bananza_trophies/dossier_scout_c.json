@@ -1,0 +1,333 @@
+{
+  "beat": "systems",
+  "game": "Donkey Kong Bananza",
+  "platform": "Nintendo Switch 2",
+  "researchDate": "2026-12-28",
+  "spoilerWarning": "Contains late-game and post-game spoilers: Bananza forms, final boss name, post-game gating, save file stars, Groove Layer content.",
+  "findings": [
+    {
+      "category": "skill-tree",
+      "name": "Skill Points",
+      "detail": "1 Skill Point per 5 bananas eaten. Eaten counter maxes at 1000, so max 200 points, which buys all 36 skills (72 levels) exactly: 110 points general, 90 points Bananza (18 per form x 5). Points can be refunded by asking an Elder, so 'bought skill X' is reversible.",
+      "trackable": "Skills Menu (D-pad Up) shows the skill list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point", "https://www.mariowiki.com/Banandium_Gem", "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips"]
+    },
+    {
+      "category": "skill-tree",
+      "name": "General skills (13)",
+      "detail": "Name (levels / total cost): Health (7/24), Apple Juice (4/17), Melon Juice (4/12), Bananergy (4/10), Drumbeat (3/6), Punch Power (4/14), Better Collecting (3/6), Better Sonar (3/9), Charge Slap (1/2), Spin Jump (1/2), Jump Shot (1/1), Better Turf Surfing (1/3), Surf Surf (1/4). Sum 110. Bananergy and Drumbeat appear once any Bananza is unlocked.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "skill-tree",
+      "name": "Kong Bananza skills",
+      "detail": "Charge Punch (2 levels), Fast Charge (3), Kong Armor (1), Golden Punch (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "skill-tree",
+      "name": "Zebra Bananza skills",
+      "detail": "Brake Blast (2), Charge Dash (2), Spin Slam (1), Spin Shot (1), Golden Dash (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "skill-tree",
+      "name": "Ostrich Bananza skills",
+      "detail": "Glide (2), Better Flutter (1), Egg Bomb (3), Golden Egg Bomb (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "skill-tree",
+      "name": "Elephant Bananza skills",
+      "detail": "Trunk Room (1), Better Inhaling (2), Stronger Lungs (2), Quick Storage (1), Golden Vacuum (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "skill-tree",
+      "name": "Snake Bananza skills",
+      "detail": "Jump Burst (1), Better Glare (3), Better Charge Jump (1), Meteor Punch (1), Golden Jump (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "health",
+      "name": "Health hearts",
+      "detail": "Health skill (7 levels, 24 points) raises max hearts to 10. Getaways add up to 5 temporary bonus hearts, so 15 peak. Starting heart count not firmly confirmed (arithmetic suggests 3; one search summary said 4).",
+      "trackable": "Hearts on HUD",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Donkey-Kong-Bananza (via search summary)", "https://www.mariowiki.com/Getaway", "https://www.mariowiki.com/Skill_Point"]
+    },
+    {
+      "category": "getaway",
+      "name": "Getaways",
+      "detail": "77 buildable Getaways. Per layer: Ingot Isle Cave-In 1, Lagoon 6, Hilltop 1, Canyon 12, The Divide 1, Freezer 10, Forest 9, The Junction 1, Resort 3, Tempest 8, Landfill 1, Racing 1, Radiance 9, Groove 1, Feast 8, Forbidden 1, Planet Core 4. Cost gold: 100 for first in a layer, +100 each further one. Note the listed numbers sum to 77.",
+      "trackable": "No confirmed global Getaway counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Getaway"]
+    },
+    {
+      "category": "movement-combat",
+      "name": "Core controls and techniques",
+      "detail": "A jump; A while holding a chunk in mid-air = Chunk Jump; B punch down, or Dive Punch in air; X punch up; Y punch forward (speeds up during Turf Surf); ZL Roll, or Turf Surf when holding a chunk; ZR grab/tear chunk and throw; R Hand Slap (works in air, picks up collectibles); L whistle with Pauline; L+R drum chest (Bananza). Also climbing and Roll Jump. Holding a chunk guards against attacks; strong attacks knock it away.",
+      "trackable": "Pause menu has a Controls/Actions list. No counters for technique usage found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendosoup.com/?p=273468", "https://www.mariowiki.com/Donkey_Kong_Bananza", "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips"]
+    },
+    {
+      "category": "terrain",
+      "name": "Terrain and chunks",
+      "detail": "Many materials; some indestructible (e.g. Neptunite). Iron, ice and mud walls cannot be climbed. Banandium Melons regenerate indefinitely. Opening the Map and pressing Plus resets a layer's terrain.",
+      "trackable": "Destroyed volume per material per layer is tracked in Smashin' Stats.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips", "https://www.mariowiki.com/Smashin%27_Stats"]
+    },
+    {
+      "category": "statistics",
+      "name": "Smashin' Stats",
+      "detail": "Volume (m3) destroyed per terrain type in each of 17 layers, each with a progress bar. Each type caps at 100,000 m3; theoretical maximum 23,300,000 m3 (grind, some types very hard or only countable via co-op/amiibo). Gold rewards at 10,000 / 50,000 / 100,000 m3 per type (100 / 200 / 300 gold). Smashintone in each layer awards one Banandium Gem for a layer-specific target (e.g. 20,000 Stone in Hilltop, 70,000 Crystal in Radiance, 70,000 Gold in Planet Core). Destruction in Challenge Courses, Battle Challenges and Bananza Rehearsals does not count; DK Island has no stats. No non-terrain stats (enemies defeated, distance, deaths) found.",
+      "trackable": "Collection screen (Smashin' Stats tab, beside Gems and Fossils), or by talking to Smashintone.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Smashin%27_Stats", "https://www.mariowiki.com/Donkey_Kong_Bananza"]
+    },
+    {
+      "category": "resource",
+      "name": "Bananergy",
+      "detail": "Meter that powers Bananza transformations, filled mainly by collecting gold. Melon Juice (consumable) activates a Bananza without a full meter. Bananergy skill extends duration (4 levels).",
+      "trackable": "HUD meter. No lifetime transformation counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Donkey_Kong_Bananza", "https://www.mariowiki.com/Melon_Juice (via search summary)"]
+    },
+    {
+      "category": "resource",
+      "name": "Gold",
+      "detail": "Common currency; also fuels Bananergy. Spent on Getaways, Stuff Shop items, shortcuts, Grumpy Kong services. Lost on defeat: 10% in Normal, 100 gold in Assist.",
+      "trackable": "Current gold shown on HUD. No lifetime gold-collected counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Donkey_Kong_Bananza", "https://game8.co (death penalty, via search summary)"]
+    },
+    {
+      "category": "resource",
+      "name": "Banandium Chips and Chip Exchange",
+      "detail": "Up to 85 Banandium Gems can be bought: 1 required at each of 14 Chip Exchanges (part of the 777) plus 71 optional extras (towards the 1000 eaten counter). Price starts at 10 chips, +10 per purchase up to 100; full stock 8,050 chips. Post-game, discs cost 100 chips each. Carry cap 99,999 since Ver. 2.0.0 (was 9,999).",
+      "trackable": "Current chips on HUD.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Banandium_Chip"]
+    },
+    {
+      "category": "collectible",
+      "name": "Banandium Gems",
+      "detail": "777 gem objectives are the 100% requirement. The banana-eaten counter is a different number: bunches count as 3 or 5, so the 777 objectives yield 929 bananas, plus 71 bought = 1000. Do not conflate 777 (gems) with 929/1000 (bananas eaten).",
+      "trackable": "Collection screen: open Map (Minus), press Y. Listed per layer.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Banandium_Gem", "https://game8.co/games/Donkey-Kong-Bananza/archives/532510", "https://www.gamereactor.eu/donkey-kong-bananza-a-guide-to-collecting-all-the-777-bananas-1573623/"]
+    },
+    {
+      "category": "collectible",
+      "name": "Fossils",
+      "detail": "696 total, common / rare / extra-rare. Layer-locked currency for outfits of that layer. Collecting all 696 earns one gem from Collectone at the Fossil Museum (Groove Layer, post-story).",
+      "trackable": "Collection screen and Map filters. A star icon on the HUD marks a rarity completed in the current layer.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.gamereactor.eu/donkey-kong-bananza-a-guide-to-collecting-all-the-696-fossils-1575093/", "https://gamechecklist.co.il/en/donkey-kong-bananza/", "https://game8.co/games/Donkey-Kong-Bananza/archives/539492"]
+    },
+    {
+      "category": "collectible",
+      "name": "Music discs",
+      "detail": "110 in the base game; the DLC adds 7 (117 total). Only the 110 base discs count for 100%. Remaining ones can be bought from Chiptones for chips.",
+      "trackable": "Music Player at Getaways. Whether it shows an X/110 total is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Donkey_Kong_Bananza", "https://game8.co/games/Donkey-Kong-Bananza/archives/536272"]
+    },
+    {
+      "category": "collectible",
+      "name": "DK outfits",
+      "detail": "One source gives 62 unlockable DK outfit pieces excluding 5 defaults, bought with fossils; DLC items come from VoidCo Rating. Not required for 100%. Pauline totals not found.",
+      "trackable": "No confirmed counter.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://deltiasgaming.com/donkey-kong-bananza-all-dk-outfits-and-how-to-get-them/ (search summary)"]
+    },
+    {
+      "category": "completion-marker",
+      "name": "Save file stars (1 of 3)",
+      "detail": "SPOILER. Awarded for finishing the main story (defeating the final boss, King K. Rool).",
+      "trackable": "Shown on the save file (select screen).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Donkey-Kong-Bananza/archives/538138"]
+    },
+    {
+      "category": "completion-marker",
+      "name": "Save file stars (2 of 3)",
+      "detail": "SPOILER. Post-game rehearsals: the five Elders' Rehearsal Halls, then the Great Harmoneel's final rehearsal. Sources word it differently ('Final Rehearsal' vs 'all Bananza Rehearsals').",
+      "trackable": "Shown on the save file.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Donkey-Kong-Bananza/archives/538138", "https://game8.co/games/Donkey-Kong-Bananza/archives/539492"]
+    },
+    {
+      "category": "completion-marker",
+      "name": "Save file stars (3 of 3)",
+      "detail": "SPOILER. All 777 Banandium Gems and 110 base-game music discs (fossils are implied, since the 696-fossil reward is one of the gems; inference). Does not require all skills or 1000 bananas.",
+      "trackable": "Shown on the save file.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Donkey-Kong-Bananza/archives/538138", "https://game8.co/games/Donkey-Kong-Bananza/archives/539492", "https://www.resetera.com/threads/donkey-kong-bananza-spoiler-thread.1242498/page-26"]
+    },
+    {
+      "category": "side-activity-counts",
+      "name": "100% list per Game8",
+      "detail": "777 gems, 696 fossils, 108 Challenge Courses/ruins, 110 discs, Bananza Rehearsals, Battle Rush and Boss Rush (from Grumpy Kong, 5,000 and 10,000 gold), Fractone puzzles. 108 is from search summaries only; side-content scout should verify.",
+      "trackable": "Gems per layer in Collection screen. No confirmed dedicated counter for courses or rushes.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://game8.co/games/Donkey-Kong-Bananza/archives/539492 (search summary; direct fetch returned 403)"]
+    },
+    {
+      "category": "gold-sink",
+      "name": "Massive Speaker repair (Groove Layer)",
+      "detail": "SPOILER. Pay Grumpy Kong 20,000 gold. Sources disagree on whether this is post-game only or a quest.",
+      "trackable": "No counter.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://mariowiki.com/Groovetones (search summary)", "https://game8.co/games/Donkey-Kong-Bananza/archives/537309 (search summary)"]
+    },
+    {
+      "category": "layer-revisiting",
+      "name": "Warp Gongs",
+      "detail": "Return to previously visited layers; fast travel to checkpoints and Warp Gongs from the Map. Ingot Isle Cave-In gets its Warp Gong only after the final boss (SPOILER). Terrain can be reset from the Map.",
+      "trackable": "Map",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Warp_Gong (search summary)", "https://game8.co (Map fast travel, search summary)"]
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable collectibles reported",
+      "detail": "Two guides say everything can be cleaned up after the credits. Some gems/fossils (including intro-area ones) are post-game only. Not confirmed for one-off things such as dialogue, events or story choices.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamerblurb.com/articles/donkey-kong-bananza-secrets-and-collectibles-guide", "https://ntgame.com/en/donkey-kong-bananza/", "https://gamefaqs.gamespot.com/boards/524839-donkey-kong-bananza/81014275"]
+    },
+    {
+      "category": "assist",
+      "name": "Assist Mode",
+      "detail": "Aim assist, automatic route guidance, reduced damage (halved per Gamereactor), health regenerates while standing still, smaller gold loss on defeat. Switchable at any time via Options. No source mentions any penalty for 100% or stars.",
+      "trackable": "No marker found that records whether Assist was used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/", "https://www.gamereactor.eu/co-op-gameshare-assist-mode-and-amiibos-confirmed-for-donkey-kong-bananza-1562153/", "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips"]
+    },
+    {
+      "category": "co-op",
+      "name": "Co-op (Pauline as player 2)",
+      "detail": "Second player controls Pauline on DK's back, aiming vocal blasts. Local, GameShare (Local) and GameChat; GameShare guest can use an original Switch. Entirely optional.",
+      "trackable": "No co-op stat found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips", "https://kotaku.com/donkey-kong-bananza-co-op-support-gameshare-pauline-1851787349", "https://www.mariowiki.com/Donkey_Kong_Bananza_update_history"]
+    },
+    {
+      "category": "save",
+      "name": "Save slots",
+      "detail": "3 save slots per user. Autosave at milestones plus manual save from the pause menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://deltiasgaming.com/donkey-kong-bananza-how-to-save-load-and-erase-game/", "https://gamerant.com/donkey-kong-bananza-dk-how-to-save-files-erase-load-saves/"]
+    },
+    {
+      "category": "amiibo-modes",
+      "name": "amiibo, DK Artist, Photo Mode",
+      "detail": "amiibo give terrain spheres / KONG tiles; Donkey Kong & Pauline amiibo unlocks Pauline's Diva Dress (hardware-gated, avoid in trophies). DK Artist and Photo Mode are side modes with no counters found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendolife.com/guides/donkey-kong-bananza-all-amiibo-unlocks", "https://www.gematsu.com/2025/06/donkey-kong-bananza-direct-details-story-abilities-transformations-co-op-play-collectibles-and-more"]
+    },
+    {
+      "category": "dlc",
+      "name": "DK Island & Emerald Rush (paid DLC)",
+      "detail": "Out of base game. Emerald Rush is a roguelike run mode, requires cleared story; 7 difficulty levels; run graded E, D, C, B, A, V by emeralds (V = 10x the A threshold). Statues bought with chips on DK Island (100 rising to 500) or earned in time-limited events.",
+      "trackable": "Rank on post-run results screens. No persistent leaderboard or personal-best screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Emerald_Rush", "https://www.mariowiki.com/Banandium_Chip", "https://www.gematsu.com/2025/09/donkey-kong-bananza-dlc-dk-island-emerald-rush-announced-now-available"]
+    },
+    {
+      "category": "platform",
+      "name": "Platforms and achievements",
+      "detail": "Official release only on Nintendo Switch 2 (17 July 2025). No native in-game achievement or medal list found. The Nintendo Switch Online 'DK Challenge' (39 challenges, 24 of them Bananza, ended 1 September, presumably 2026) was an external limited-time app event, not an in-game list. Search hits advertising a PC 'recompiled' build are piracy pages, not a release.",
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/", "https://www.mariowiki.com/DK_Challenge"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Banandium Gems collected, by layer", "where": "Collection screen (Map: Minus, then Y)", "confidence": "high" },
+    { "stat": "Fossils collected, by layer", "where": "Collection screen; Map filters; HUD star per completed rarity in current layer", "confidence": "high" },
+    { "stat": "Terrain destroyed (m3) per material per layer, with progress bar, cap 100,000", "where": "Smashin' Stats in Collection screen, or via Smashintone", "confidence": "medium" },
+    { "stat": "Completion stars (0-3)", "where": "Save file", "confidence": "medium" },
+    { "stat": "Skills bought", "where": "Skills Menu (D-pad Up)", "confidence": "medium" },
+    { "stat": "Hearts, gold, Banandium Chips, Bananergy", "where": "HUD", "confidence": "medium" },
+    { "stat": "Banana-eaten counter (toward next Skill Point, max 1000)", "where": "Exact screen unconfirmed", "confidence": "low" },
+    { "stat": "Emerald Rush rank and emerald total", "where": "End-of-run results (DLC only)", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Ver. 1.0.1 (2025-07-17): day-one patch, added GameShare co-op options and comfort adjustments.", "confidence": "medium" },
+    { "note": "Ver. 2.0.0 (2025-09-12): DLC support; chip cap 9,999 to 99,999. Ver. 2.0.1 (09-23) fixed an unobtainable disc for collecting all balloons in a Bananza Rehearsal. Ver. 2.0.2 (10-22): fixes.", "confidence": "medium" },
+    { "note": "Ver. 3.0.0 (2025-12-22): Thai text, camera auto-tracking option. Ver. 3.1.0 (2026-01-21): Polish text. Ver. 3.2.0 (2026-02-24): unspecified fixes; latest found as of 2026-12-28.", "confidence": "medium" },
+    { "note": "Emerald Rush events (DLC) rerun on a 12-month loop from 2026-10-01 to September 2027 with the same rewards; December slot is 'Dig to the Beat'. Event-exclusive statues are time-gated.", "confidence": "medium" },
+    { "note": "No non-Nintendo release. No separate Switch 1 version (original Switch only as GameShare guest).", "confidence": "high" }
+  ],
+  "conflicts": [
+    "Music discs 110 vs 117: resolved, 110 base + 7 DLC.",
+    "777 vs 929 vs 1000: 777 gem objectives; 929 bananas eaten from them; 71 bought extras reach 1000.",
+    "Purchasable gems 71 vs 85: 85 buyable, 14 of which are required (inside the 777).",
+    "Second save star wording: Great Harmoneel's Final Rehearsal (after five Elders' halls) vs completing all Bananza Rehearsals.",
+    "Max hearts: one search summary claimed the Health skill caps at 6; the skill table and Game8 indicate 10. Treat 10 as likely, verify in game.",
+    "Per-layer gem and fossil counts differ between Game8, Gamerant and other trackers; not reported here.",
+    "Massive Speaker repair: post-game vs quest timing unclear."
+  ],
+  "gaps": [
+    "No confirmed in-game overall completion percentage, records or statistics screen beyond Collection (Gems, Fossils, Smashin' Stats). Nothing found showing enemies defeated, deaths, playtime, distance, gold earned lifetime, transformations used.",
+    "No bestiary or enemy encyclopedia found; absence not proven.",
+    "Could not confirm whether the Collection screen shows X/777 and X/696 grand totals, or only per-layer lists.",
+    "Could not confirm where the banana-eaten counter is displayed.",
+    "Could not confirm a counter for music discs, Challenge Courses, Getaways (77), outfits, or Fractone puzzles.",
+    "Could not confirm whether Battle Rush, Boss Rush or any course records best times.",
+    "Exact save-star requirements not verified against an official source (Game8 returned 403 on direct fetch; relied on search summaries).",
+    "Whether all 108 Challenge Courses count is from summaries only.",
+    "Missables: no source on one-off dialogue, events or cutscenes; Japanese Game8 missables page (https://game8.jp/donkeykong-bananza/706912) returned 403.",
+    "Whether Skill Point refunds have a cost or limit was not checked.",
+    "Whether amiibo-spawned or co-op-only terrain is required to max Smashin' Stats: some types are listed as co-op/amiibo only, so a full 23,300,000 m3 trophy would be hardware/co-op dependent. Last ~10k characters of the Smashin' Stats wiki page were not read.",
+    "Smashintone gem thresholds for all 17 layers not fully collected.",
+    "Online requirement for Emerald Rush events not confirmed."
+  ]
+}

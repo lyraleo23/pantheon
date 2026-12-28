@@ -1,0 +1,1498 @@
+{
+  "game": "Donkey Kong Bananza",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Third save star: sources disagree on fossils, discs, skill tree, 777 gems or 1000 bananas.",
+    "Banana counts: 777 named gems, 929 bananas from them, 1000 with Chip Exchange extras.",
+    "Challenge Ruins total: 108, 109 or 111.",
+    "Void Kong fights: number and order unclear.",
+    "Outfit totals: 84, 62, 100 or 138.",
+    "Second star: Great Harmoneel's final rehearsal vs all Bananza rehearsals.",
+    "DLC discs: 7 vs 8.",
+    "Boss Rush: lineup and unlock cost unreliable."
+  ],
+  "findings": [
+    {
+      "category": "layerOrder",
+      "name": "Layers and sublayers in depth order",
+      "detail": "Ingot Isle Cave-In (SL10); Lagoon Layer (SL100-102); Hilltop Layer (SL200); Canyon Layer (SL300-302); The Divide (SL400); Freezer Layer (SL500-503); Forest Layer (SL600-602); The Junction (SL700); Resort Layer (SL800); Tempest Layer (SL900-903); Landfill Layer (SL1000-1001); Racing Layer (SL1100); Radiance Layer (SL1200-1204); Groove Layer (SL1300); Feast Layer (SL1400-1401); Forbidden Layer (SL1500); Planet Core (SL1600-1609). That is 17 named layers including the opening Cave-In. New Donk City follows as the finale. DK Island is a DLC layer. A pre-collapse Ingot Isle is also revisitable.",
+      "trackable": "No confirmed per-layer completion indicator.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://bloxodes.com/wiki/donkey-kong-bananza/layers"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "sublayerNames",
+      "name": "Radiance Layer sublayer names",
+      "detail": "1200 Shedlight Cave; 1201 Glowboa Grotto; 1202 Sculptor's Studio; 1203 Serpent Sands; 1204 Crystal-Cobra Den. For most other layers the wiki gives only SL numbers plus checkpoint or area names, not a title per sublayer.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Radiance_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "sublayerNames",
+      "name": "Planet Core checkpoint names 1600-1609",
+      "detail": "Kremling Kourtyard, Fractone Fort, Necky Skyway, Klaptrap Krossing, Kritter Krevasse, Kremling Kamp, Fractone Cradle, Kremling Kuagmire, Kremling Koliseum, Climactic Cliff (entry to the Heart of Gold).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Planet_Core"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "storyOrder",
+      "name": "Story route",
+      "detail": "Ingot Isle opening, Cave-In, Lagoon, Hilltop, Canyon, The Divide, then Freezer and Forest in either order (both required), The Junction (Void Kong flees back up to Hilltop and Lagoon and is chased there), Resort, Tempest, Landfill, Racing, Radiance, Groove, Feast, Forbidden, Planet Core, New Donk City.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/The_Divide",
+        "https://www.mariowiki.com/The_Junction",
+        "https://www.couchcoopdesk.com/games/donkey-kong-bananza/walkthrough"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Peekabruiser",
+      "detail": "Lagoon Layer, SL102. First boss.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Lagoon_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Grumpy Kong (first fight, VoidCo)",
+      "detail": "Canyon Layer, SL300.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Canyon_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Mad Mixer",
+      "detail": "Canyon Layer, SL301.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Canyon_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Stompenclomper",
+      "detail": "Canyon Layer, SL302.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Canyon_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Poppy Kong (first fight, VoidCo)",
+      "detail": "Freezer Layer. Sublayer conflicts: SL500 (Game Rant, and wiki narrative placing it atop the Cooling Tower) vs SL501 (wiki boss table). Use the layer name only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Freezer_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Inflammonite",
+      "detail": "Freezer Layer. SL503 per Game Rant and wiki boss table; another wiki summary placed it at SL502 (Hot-Hoof Heater).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Freezer_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Abracajabya",
+      "detail": "Forest Layer, SL602.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/",
+        "https://www.mariowiki.com/Forest_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Void Kong (Junction chase: Hilltop, Lagoon, The Junction)",
+      "detail": "Fights during the Junction arc: Hilltop (SL200), Lagoon (SL101), The Junction (SL700). Sources disagree on the sequence and on the number of bouts (one wiki page shows two Junction battles; another page reads as if a Void Kong encounter precedes Peekabruiser). Do not build on an exact count.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/The_Junction",
+        "https://www.mariowiki.com/Void_Kong",
+        "https://www.mariowiki.com/Hilltop_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Sinister Blusterwing",
+      "detail": "Tempest Layer. Multi-stage fight across SL900, SL901 and SL903.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Tempest_Layer",
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Re-Peekabruiser",
+      "detail": "Landfill Layer, SL1001. Armored repeat of Peekabruiser.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Landfill_Layer",
+        "https://gamerant.com/donkey-kong-bananza-beat-all-bosses-tips-complete-boss-list-dk/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Poppy Kong (second fight)",
+      "detail": "Radiance Layer, SL1202.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Radiance_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Grumpy Kong (second fight)",
+      "detail": "Radiance Layer. SL1204 per the Radiance page; a different summary said SL1203.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Radiance_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Mad Mixer Remix",
+      "detail": "Feast Layer, SL1400.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Feast_Layer",
+        "https://bloxodes.com/wiki/donkey-kong-bananza/bosses"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Muckety-Muck",
+      "detail": "Feast Layer, SL1401.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Feast_Layer",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Void Kong (final fight)",
+      "detail": "Forbidden Layer, SL1500. Afterwards Pauline inadvertently frees King K. Rool from the Banandium Root. One source says Bananza transformations are unavailable in this fight (unverified).",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Forbidden_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "K. Stompenclomper",
+      "detail": "Planet Core, SL1605.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Planet_Core",
+        "https://bloxodes.com/wiki/donkey-kong-bananza/bosses"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "King K. Rool (Planet Core)",
+      "detail": "SL1609, Heart of Gold. Some lists call it 'Core King K. Rool'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Planet_Core"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "finalBoss",
+      "name": "K. Rool, King of Rot",
+      "detail": "Final boss, in New Donk City (renamed 'New K. Rool City' during the climax).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/New_Donk_City",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "elderTransformation",
+      "name": "Kong Elder / Kong Bananza",
+      "detail": "Lagoon Layer, SL101. Triggered by Pauline's singing.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Lagoon_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "elderTransformation",
+      "name": "Zebra Elder / Zebra Bananza",
+      "detail": "Freezer Layer, SL501.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Freezer_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "elderTransformation",
+      "name": "Ostrich Elder / Ostrich Bananza",
+      "detail": "Forest Layer, SL600 (Eggshell Hotel).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Forest_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "elderTransformation",
+      "name": "Elephant Elder / Elephant Bananza",
+      "detail": "Tempest Layer, SL900 (Forecaster Refuge).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Tempest_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "elderTransformation",
+      "name": "Snake Elder / Snake Bananza",
+      "detail": "Radiance Layer, SL1201. Fifth and last. Because Zebra and Ostrich depend on the Freezer/Forest branch, their acquisition order is player-chosen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "elderTransformation",
+      "name": "Skipping Bananzas",
+      "detail": "Wikipedia says the game can be completed without unlocking any transformations, and the wiki says any not obtained are granted after the story. Both clash with the story-beat unlocks above. Do not assume every Bananza is mandatory or optional without verifying.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Donkey_Kong_Bananza",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Rambi Rumble (Racing Layer)",
+      "detail": "Race against Diddy and Dixie Kong. Appears skippable: the sinkhole can also be reached by gliding with Ostrich Bananza.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Racing_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Great Harmoneel swallows Pauline / Groove Layer jail",
+      "detail": "After the Radiance Grumpy Kong fight. Donkey Kong is jailed by the Iron Jailer, frees Poppy Kong, restores the music and rescues Pauline. No boss fight listed for the Groove Layer.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Groove_Layer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending 1 (story clear)",
+      "detail": "K. Rool defeated in New Donk City, DK and Pauline part, credits show Pauline busking. Post-credits text 'The adventure continues...'. Awards save file star 1.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Completion",
+        "https://gamerant.com/donkey-kong-bananza-completionist-endings-explained/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Elder Bananza Rehearsals",
+      "detail": "Kong Elder's Rehearsal Hall (300 Banandium Gems), Zebra (350), Ostrich (400), Elephant (500), Snake (600). Each hides 5 balloons; popping all 5 awards a music disc.",
+      "trackable": "Balloon pops within the rehearsal; gem total.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Bananza_Rehearsal"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Great Harmoneel's Windpipe (Final Rehearsal)",
+      "detail": "Unlocks after clearing all five Elder rehearsals. Held at the Heart of Gold, Planet Core. Final story-type content.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Bananza_Rehearsal",
+        "https://www.mariowiki.com/Planet_Core"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending 2 (Rehearsals clear)",
+      "detail": "Finish the five rehearsals and the Windpipe, then wish on the Banandium Root at Planet Core to 'return to the surface'. Post-credits shows Pauline in the Diva Dress performing at City Hall. Awards star 2.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/New_Donk_City",
+        "https://www.mariowiki.com/Completion",
+        "https://gamerant.com/donkey-kong-bananza-completionist-endings-explained/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending 3 (full completion variant)",
+      "detail": "Same City Hall concert with added audience (animals and a Fractone). Requirements CONFLICT: wiki says 777 unique Banandium Gems + 110 discs; Game Rant says 777 gems + 696 Fossils + rehearsals; Exion Vault adds 777 gems, 696 fossils, 110 discs, maxed skill tree and the Final Rehearsal; game8.jp search summary says 1000 gems (all skills) plus records. Do not state a requirement in a trophy description; refer to the third save file star.",
+      "trackable": "Third save file star.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mariowiki.com/Completion",
+        "https://gamerant.com/donkey-kong-bananza-completionist-endings-explained/",
+        "https://exionvault.com/donkey-kong-bananza-100-completion/",
+        "https://game8.jp/donkeykong-bananza/707431"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Boss Rush (Ingot Isle Cave-In)",
+      "detail": "Post-game, unlocked by paying Grumpy Kong. Cost conflicts (reported 10,000 gold; 5,000 may be Battle Rush). Reported lineup: Inflammonite, Abracajabya, Sinister Blusterwing, Muckety-Muck, Stompenclomper (Planet Core version). One source claims every boss except Void, Grumpy and Poppy is replayable, which would include others not in that lineup.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mariowiki.com/Ingot_Isle_Cave-In",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538988"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Void Kong, Grumpy Kong and Poppy Kong fights",
+      "detail": "Game8 (search summary) says these cannot be refought after the story. A DLC hard Void Kong fight exists on DK Island (10,000 VoidCo points in Emerald Rush). Relevant for no-damage or time-based challenges, not for simply defeating them since the story requires it.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538129"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Story cutscenes not replayable",
+      "detail": "Reported that no cutscene viewer exists for story scenes.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538129"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Final boss rematch at Banandium Root",
+      "detail": "One search summary says interacting with the Banandium Root offers a dialogue option to refight the final boss. Another search could not confirm it.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538129"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible-total",
+      "name": "Banandium Gems (named pickups)",
+      "detail": "777 named gems, sum of the per-layer table below. SPOILER: the list includes Planet Core and post-game gems.",
+      "trackable": "Collection screen (open Map with the - button, then press Y): remaining per layer and game total.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://gamerant.com/donkey-kong-dk-bananza-walkthrough-all-layers-collectibles/",
+        "https://www.gamereactor.eu/donkey-kong-bananza-a-guide-to-collecting-all-the-777-bananas-1573623/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-per-layer",
+      "name": "Banandium Gems by layer (SPOILER: layer names)",
+      "detail": "Ingot Isle Cave-In 36; Lagoon 56; Hilltop 38; Canyon 80; The Divide 10; Freezer 87; Forest 83; The Junction 15; Resort 42; Tempest 70; Landfill 27; Racing 10; Radiance 76; Groove 30; Feast 69; Forbidden 25; Planet Core 23. Total 777. 17 base layers; DK Island (DLC) is the 18th.",
+      "trackable": "Per layer on the Collection screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://gamerant.com/donkey-kong-dk-bananza-walkthrough-all-layers-collectibles/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-rule",
+      "name": "Banana counter differs from the 777 gem count",
+      "detail": "Some gems are bunches of 3 or 5. The 777 gems are worth 929 bananas; 71 more come from Chip Exchanges, for a counter maximum of 1000. Every 5 bananas eaten gives a Skill Point. Any 'collect N' wording must say whether N is named gems or the banana counter.",
+      "trackable": "Banana counter on the HUD.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Banandium_Gem",
+        "https://gamewith.jp/donkeykong-bananza/506732",
+        "https://exionvault.com/donkey-kong-bananza-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-postgame",
+      "name": "Post-game gems (SPOILER)",
+      "detail": "Some gems unlock only after the final boss, and some also need at least 300 gems (example: Lagoon #41-50). Ingot Isle: only 3 of 36 are available on the first visit; the other 33 are post-game. No overall pre-game/post-game split was found.",
+      "trackable": "Included in the 777.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Ingot_Isle_Cave-In",
+        "https://www.mariowiki.com/List_of_Banandium_Gems_in_the_Lagoon_Layer"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "fossil",
+      "name": "Fossils",
+      "detail": "696 total. Rarities: common (blue), rare (red), extra-rare (large). Spent at Style Shops on clothing; each type is specific to its layer.",
+      "trackable": "Collection screen. HUD shows a star next to a rarity icon once that rarity is complete in the current layer. Fossil Museum (Groove Layer, SL1300) displays each type after it is first spent.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Fossil",
+        "https://www.gamereactor.eu/donkey-kong-bananza-a-guide-to-collecting-all-the-696-fossils-1575093/",
+        "https://gamewith.jp/donkeykong-bananza/506732"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "fossil-per-layer",
+      "name": "Fossils by layer and type (SPOILER)",
+      "detail": "72 each (61 common, 10 rare, 1 extra-rare): Lagoon (Ammonite/Anomalocaris/Whale), Canyon (Leaf/Trilobite/Triceratops), Freezer (Sea Lily/Preserved Bug/T. Rex), Forest (Beaver/Pig/Spider), Tempest (Frog/Anglerfish/Swordfish), Radiance (Banana Bird/Armadillo/Sea Urchin), Feast (Old Tire/Cathode-Ray Tube/Robot). Planet Core 42 (31/10/1: 8-Bit Barrel/8-Bit Items/8-Bit DK). 30 recolored commons each: Hilltop, Resort, Landfill, Groove, Forbidden. None: Ingot Isle Cave-In, The Divide, The Junction, Racing, DK Island (only during Emerald Rush). Sum 696.",
+      "trackable": "Per layer via Collection screen and HUD stars.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Fossil",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "challenge",
+      "name": "Challenge Courses",
+      "detail": "50: Lagoon 3, Hilltop 4, Canyon 5, Divide 1, Freezer 5, Forest 5, Junction 1, Resort 3, Tempest 5, Landfill 3, Racing 1, Radiance 5, Groove 1, Feast 5, Forbidden 3. Each holds 3 Banandium Gems. None in Ingot Isle, Planet Core or DK Island.",
+      "trackable": "Entered courses appear on the Map; once all gems are taken they show only with the 'Found Bananas' filter. No numeric course counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Challenge_Course"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "challenge",
+      "name": "Battle Challenges",
+      "detail": "59: Lagoon 5, Hilltop 3, Canyon 6, Divide 1, Freezer 6, Forest 6, Junction 1, Resort 3, Tempest 6, Landfill 3, Racing 2, Radiance 6, Groove 2, Feast 6, Forbidden 3. Reward: gold equal to seconds left, plus a gem. CONFLICT: courses + battles = 109 here; Game8 EN lists '108 Challenge Ruins'; Game8 JP (via search snippet) says 111. Do not use any total.",
+      "trackable": "Same Map behaviour as courses. No numeric counter confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mariowiki.com/Battle_Challenge",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/535936",
+        "https://game8.jp/donkeykong-bananza"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "postgame-challenge",
+      "name": "Battle Rush and Boss Rush (SPOILER)",
+      "detail": "Ingot Isle Cave-In, post-game, paid to Grumpy Kong: Battle Rush ('Bunch of Battles x13', 5,000 gold, one guide says 2,500) worth 20 gem-bananas; Boss Rush ('Bunch of Boss Battles x5', 10,000 gold) worth 30. After both, the 120,000 gold Baboomtown restoration adds a golden DK statue and unlocks 2 gems; Poppy Kong then gives the Invisibility Tie.",
+      "trackable": "Gems appear in the Collection screen. No rank or time record found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Ingot_Isle_Cave-In",
+        "https://www.nintendolife.com/guides/donkey-kong-bananza-ingot-isle-banandium-gems",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538087"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "postgame-challenge",
+      "name": "Bananza Rehearsals (SPOILER)",
+      "detail": "Banana thresholds: Kong Elder 300, Zebra Elder 350, Ostrich Elder 400, Elephant Elder 500, Snake Elder 600. Then the Great Harmoneel's Windpipe (final rehearsal, Planet Core) after clearing all five. Each has 5 hidden balloons; popping all gives an instrumental disc.",
+      "trackable": "Gems and discs only. No dedicated rehearsal completion screen confirmed. Balloon disc for Rehearsal was bugged before Ver. 2.0.1.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Bananza_Rehearsal",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza_update_history"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus-stage",
+      "name": "Bonus Stages (Smashing / Quaking / Blasting / Bombing / Bouncing / Surfing for Gold)",
+      "detail": "18 total: 12 in base layers (Lagoon, Hilltop, Canyon, Freezer, Forest, Resort, Tempest, Landfill, Radiance, Groove, Feast, Forbidden) and 6 on DK Island. 20 seconds to grab gold; hidden under VoidCo-sealed golden pedestals; re-enterable only after leaving the layer.",
+      "trackable": "No counter found. Treat as untrackable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Stage",
+        "https://exionvault.com/donkey-kong-bananza-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "disc",
+      "name": "Music Discs",
+      "detail": "110 base-game discs, plus DLC discs (8 per Mario Wiki, 7 per Exion Vault; Game8 titles 117). Mostly random enemy drops, so not tied to layers; also Trustytone tips, post-game Chip Exchange (100 chips each), rehearsal balloons, first Getaway. Diva Dress doubles drop chance. Randomly obtainable discs stop dropping once all are collected.",
+      "trackable": "Music list at any Getaway Music Player or the Massive Speaker (Groove Layer). Whether an X/110 counter is printed was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Disc",
+        "https://exionvault.com/donkey-kong-bananza-100-completion/",
+        "https://gamewith.jp/donkeykong-bananza/506732"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "disc-event",
+      "name": "Emerald Rush (Super Mario Version) disc",
+      "detail": "DLC disc sold by Squawks only during the limited Super Mario Bros. 40th Anniversary event. Possibly unobtainable outside it; exclude from any trophy.",
+      "trackable": "Music list.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://www.mariowiki.com/Disc"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "getaway",
+      "name": "Getaways",
+      "detail": "77 by our tally of the wiki list (Exion Vault also says 77). Built by Architectone for gold (100, +100 per extra one in the same layer). 7 are post-game (Ingot Isle 1, Lagoon 6). Per layer: Ingot 1, Lagoon 6, Hilltop 1, Canyon 12, Divide 1, Freezer 10, Forest 9, Junction 1, Resort 3, Tempest 8, Landfill 1, Racing 1, Radiance 9, Groove 1, Feast 8, Forbidden 1, Planet Core 4. First rest in a new one gives a temporary yellow heart.",
+      "trackable": "Visible on the Map. No X/77 counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Getaway",
+        "https://exionvault.com/donkey-kong-bananza-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "shop",
+      "name": "Style Shops, Stuff Shops, Chip Exchanges",
+      "detail": "Style Shops take fossils. Stuff Shops take gold (maps, consumables, balloons). 14 Chip Exchanges, each with one required gem; up to 85 gems buyable in total (first 10 chips, +10 per purchase up to 100; 8,050 chips for all). Trustytones at Getaways can act as any of the three.",
+      "trackable": "Shop stock shows what remains.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Banandium_Chip",
+        "https://www.mariowiki.com/Style_Shop",
+        "https://www.mariowiki.com/Getaway"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit",
+      "name": "Style Shop catalogue",
+      "detail": "84 items by the wiki list: 16 britches (8 with 3 levels), 8 ties (all 3 levels), 36 fur colors, 24 Pauline outfits (8 layers x 3 colors; one upgradeable chain per layer). Buying and upgrading everything costs exactly the 696 fossils. CONFLICT on other totals: Nintendo Life 62 DK unlockables excluding 5 defaults; Exion Vault 100 outfits; Nintendo Insider 138 entries.",
+      "trackable": "Style Shop and wardrobe lists; no outfit completion counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Style_Shop",
+        "https://www.nintendolife.com/guides/donkey-kong-bananza-complete-outfit-list-whats-the-best-outfit",
+        "https://www.nintendo-insider.com/donkey-kong-bananza-outfits-list/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit",
+      "name": "Ties (shop)",
+      "detail": "Treasure Tie (Lagoon), Bananergy Tie (Canyon), Dig-It Neckerchief (Freezer), Battle Bow Tie (Forest), Apple-a-Day Tie (Tempest), Banandium Chip Bolo (Radiance), Yum-Yum Tie (Feast), Soggy Cravat (Planet Core, SPOILER). Plus non-shop Invisibility Tie (post-game) and DLC VoidCo neckwear.",
+      "trackable": "Wardrobe.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Style_Shop",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538087"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit",
+      "name": "Pauline special clothes: Diva Dress; Lady's Dress, Arcade Dress, Family Dress (SPOILER)",
+      "detail": "Diva Dress: after the post-game rehearsals, or immediately by scanning the Donkey Kong & Pauline amiibo at a Collectone. The three Planet Core dresses are post-game shop items.",
+      "trackable": "Wardrobe.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Collectone",
+        "https://www.mariowiki.com/Style_Shop",
+        "https://www.nintendolife.com/guides/donkey-kong-bananza-complete-outfit-list-whats-the-best-outfit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "treasure-map",
+      "name": "Banandium Gem Maps and Fossil Maps",
+      "detail": "From treasure chests or Stuff Shops; each reveals a location (activates on pickup/purchase). Treasure Tie raises chest spawn rate.",
+      "trackable": "Markers on the Map. No count of maps used found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://nintendoeverything.com/a-helpful-tip-for-donkey-kong-bananza-completionists/",
+        "https://gamefaqs.gamespot.com/boards/524839-donkey-kong-bananza/81014866"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "stats",
+      "name": "Smashin' Stats",
+      "detail": "Volume destroyed per terrain type, per layer (every layer except DK Island); sub-areas do not count. Gold at 10,000 m3 (100), 50,000 m3 (200), 100,000 m3 (300, cap). Smashintone gives some gems for specific amounts. Wiki maximum across all types: 23,300,000 m3.",
+      "trackable": "Collection screen > Smashin' Stats, or by talking to Smashintone.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Smashin%27_Stats",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "ride",
+      "name": "Rambi and Rambi Rumble",
+      "detail": "Rambi (with Cranky Kong) appears in several layers and can be ridden; Rambi Rumble is a race in the Racing Layer against Diddy and Dixie. On DK Island, interacting with a Rambi brings out Diddy, Dixie and Cranky for photos. No rideable Enguarde found (only an event statue).",
+      "trackable": "No counter or record found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Rambi",
+        "https://www.mariowiki.com/DK_Island_(layer)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "DK Artist",
+      "detail": "Free sculpting with Joy-Con 2 mouse. Sculpt bases: DK head, triple Banandium Gem and Apple from the start; Fractone (Canyon), Void Kong head (The Junction), Diddy Kong (Racing Layer), King K. Rool bust (Planet Core). SPOILER.",
+      "trackable": "No counter, score or save-count found. Untrackable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/DK_Artist"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo",
+      "detail": "Scan via Pause Menu or Collectone. Donkey Kong & Pauline: early Diva Dress (through Collectone) and KONG tiles; other DK-series: explosive KONG tiles; other amiibo: large terrain sphere. Requires hardware: no trophy should depend on it.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Collectone",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/531128"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion-reward",
+      "name": "100% completion: three stars on save file (SPOILER)",
+      "detail": "Requirements reported: 777 gems, 696 fossils, 110 discs, final Great Harmoneel rehearsal. A secret ending image is tied to this. Sources differ on exact requirements (some add Challenge Ruins, rushes, Fractone puzzles, max Skill Tree). Outfits, getaways, bonus stages, Smashin' Stats and DLC are reported as not required.",
+      "trackable": "Three stars on the save file.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://exionvault.com/donkey-kong-bananza-100-completion/",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/539492",
+        "https://gamerant.com/donkey-kong-bananza-completionist-endings-explained/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "DK Island & Emerald Rush",
+      "detail": "Paid DLC (US$19.99), released 2025-09-12, needs Ver. 2.0.0+. Contents: DK Island layer (Gangplank Galleon, photo mode, DJ booths, surfboards, 6 bonus stages), Emerald Rush roguelite mode, statues, costumes, discs. Access after story clear (Warp Gong); DK Island also reachable earlier via Squawks in the Racing Layer. Raises chip cap from 9,999 to 99,999.",
+      "trackable": "See entries below.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.gematsu.com/2025/09/donkey-kong-bananza-dlc-dk-island-emerald-rush-announced-now-available",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza_update_history"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc-mode",
+      "name": "Emerald Rush",
+      "detail": "11 layers: Lagoon, Hilltop, Canyon, Freezer, Forest, Resort, Tempest, Landfill, Radiance, Feast, DK Island. 7 difficulties (6/10/10/10/15/15/15 rounds; 99 s per round). Difficulty 1 total quota 3,300; difficulty 7 502,600. Rank A = the total quota; rank V = 10x rank A.",
+      "trackable": "Results screen after each run: emeralds per round with rank E to V, chips earned, skills and Perks unlocked, emeralds and Emerald Chips, highest multiplier, excavations, enemies defeated, Void Goals. A persistent per-layer/difficulty record screen was NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Emerald_Rush"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc-reward",
+      "name": "Emerald Rush Rating Points",
+      "detail": "Cumulative points unlock layers, Emerald Perks, discs and VoidCo outfits. Reported: Employee ID Neckwear 90, Britches 330, discs Emerald Rush #1/#2 700, Regalia 1,100, Bow Tie 2,000 (Void restarts the Pay-Dirt Piledriver), Perks up to 3,400; Void Kong becomes a battle on DK Island at 10,000 (SPOILER).",
+      "trackable": "Rating Points total on the profile; exact screen not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendolife.com/guides/donkey-kong-bananza-all-emerald-rush-unlocks-and-rewards (search snippet only)",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza:_DK_Island_%26_Emerald_Rush"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc-collectible",
+      "name": "DK Island statues (Squawks)",
+      "detail": "Bought with Banandium Chips at Squawks's Hut after a first Emerald Rush run; random order, no duplicates. Wiki: 85 statues, then a golden Donkey Kong & Pauline statue for having all 85 (86 entries). Game8: 86 statues, about 19,050 chips total. Prices 100 rising to 500.",
+      "trackable": "Statues are physically placed on DK Island. No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Statue_(Donkey_Kong_Bananza)",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/551078"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc-event",
+      "name": "Emerald Rush events and event statues",
+      "detail": "12 events, 2 statues each (24), earned by hitting emerald thresholds in a single run (80,000 and 1,000,000 reported). Original runs Oct 2025 - Sep 2026; reruns monthly from 2026-10-01 through Sep 2027, one event per calendar month (wiki: chosen by system clock month). Availability beyond that is unstated. Time-gated: avoid in trophies.",
+      "trackable": "Golden-base statues on DK Island.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Emerald_Rush_events",
+        "https://gonintendo.com/contents/65586-donkey-kong-bananza-emerald-rush-events-returning-monthly-beginning-oct-1st-2026"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "skill-tree",
+      "name": "Skill Points",
+      "detail": "1 Skill Point per 5 bananas eaten. Eaten counter maxes at 1000, so max 200 points, which buys all 36 skills (72 levels) exactly: 110 points general, 90 points Bananza (18 per form x 5). Points can be refunded by asking an Elder, so 'bought skill X' is reversible.",
+      "trackable": "Skills Menu (D-pad Up) shows the skill list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point",
+        "https://www.mariowiki.com/Banandium_Gem",
+        "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill-tree",
+      "name": "General skills (13)",
+      "detail": "Name (levels / total cost): Health (7/24), Apple Juice (4/17), Melon Juice (4/12), Bananergy (4/10), Drumbeat (3/6), Punch Power (4/14), Better Collecting (3/6), Better Sonar (3/9), Charge Slap (1/2), Spin Jump (1/2), Jump Shot (1/1), Better Turf Surfing (1/3), Surf Surf (1/4). Sum 110. Bananergy and Drumbeat appear once any Bananza is unlocked.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill-tree",
+      "name": "Kong Bananza skills",
+      "detail": "Charge Punch (2 levels), Fast Charge (3), Kong Armor (1), Golden Punch (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill-tree",
+      "name": "Zebra Bananza skills",
+      "detail": "Brake Blast (2), Charge Dash (2), Spin Slam (1), Spin Shot (1), Golden Dash (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill-tree",
+      "name": "Ostrich Bananza skills",
+      "detail": "Glide (2), Better Flutter (1), Egg Bomb (3), Golden Egg Bomb (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill-tree",
+      "name": "Elephant Bananza skills",
+      "detail": "Trunk Room (1), Better Inhaling (2), Stronger Lungs (2), Quick Storage (1), Golden Vacuum (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill-tree",
+      "name": "Snake Bananza skills",
+      "detail": "Jump Burst (1), Better Glare (3), Better Charge Jump (1), Meteor Punch (1), Golden Jump (1, cost 5). Total 18.",
+      "trackable": "Skills Menu",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "health",
+      "name": "Health hearts",
+      "detail": "Health skill (7 levels, 24 points) raises max hearts to 10. Getaways add up to 5 temporary bonus hearts, so 15 peak. Starting heart count not firmly confirmed (arithmetic suggests 3; one search summary said 4).",
+      "trackable": "Hearts on HUD",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza (via search summary)",
+        "https://www.mariowiki.com/Getaway",
+        "https://www.mariowiki.com/Skill_Point"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "getaway",
+      "name": "Getaways",
+      "detail": "77 buildable Getaways. Per layer: Ingot Isle Cave-In 1, Lagoon 6, Hilltop 1, Canyon 12, The Divide 1, Freezer 10, Forest 9, The Junction 1, Resort 3, Tempest 8, Landfill 1, Racing 1, Radiance 9, Groove 1, Feast 8, Forbidden 1, Planet Core 4. Cost gold: 100 for first in a layer, +100 each further one. Note the listed numbers sum to 77.",
+      "trackable": "No confirmed global Getaway counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Getaway"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "movement-combat",
+      "name": "Core controls and techniques",
+      "detail": "A jump; A while holding a chunk in mid-air = Chunk Jump; B punch down, or Dive Punch in air; X punch up; Y punch forward (speeds up during Turf Surf); ZL Roll, or Turf Surf when holding a chunk; ZR grab/tear chunk and throw; R Hand Slap (works in air, picks up collectibles); L whistle with Pauline; L+R drum chest (Bananza). Also climbing and Roll Jump. Holding a chunk guards against attacks; strong attacks knock it away.",
+      "trackable": "Pause menu has a Controls/Actions list. No counters for technique usage found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://nintendosoup.com/?p=273468",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "terrain",
+      "name": "Terrain and chunks",
+      "detail": "Many materials; some indestructible (e.g. Neptunite). Iron, ice and mud walls cannot be climbed. Banandium Melons regenerate indefinitely. Opening the Map and pressing Plus resets a layer's terrain.",
+      "trackable": "Destroyed volume per material per layer is tracked in Smashin' Stats.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips",
+        "https://www.mariowiki.com/Smashin%27_Stats"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistics",
+      "name": "Smashin' Stats",
+      "detail": "Volume (m3) destroyed per terrain type in each of 17 layers, each with a progress bar. Each type caps at 100,000 m3; theoretical maximum 23,300,000 m3 (grind, some types very hard or only countable via co-op/amiibo). Gold rewards at 10,000 / 50,000 / 100,000 m3 per type (100 / 200 / 300 gold). Smashintone in each layer awards one Banandium Gem for a layer-specific target (e.g. 20,000 Stone in Hilltop, 70,000 Crystal in Radiance, 70,000 Gold in Planet Core). Destruction in Challenge Courses, Battle Challenges and Bananza Rehearsals does not count; DK Island has no stats. No non-terrain stats (enemies defeated, distance, deaths) found.",
+      "trackable": "Collection screen (Smashin' Stats tab, beside Gems and Fossils), or by talking to Smashintone.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Smashin%27_Stats",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "resource",
+      "name": "Bananergy",
+      "detail": "Meter that powers Bananza transformations, filled mainly by collecting gold. Melon Juice (consumable) activates a Bananza without a full meter. Bananergy skill extends duration (4 levels).",
+      "trackable": "HUD meter. No lifetime transformation counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://www.mariowiki.com/Melon_Juice (via search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "resource",
+      "name": "Gold",
+      "detail": "Common currency; also fuels Bananergy. Spent on Getaways, Stuff Shop items, shortcuts, Grumpy Kong services. Lost on defeat: 10% in Normal, 100 gold in Assist.",
+      "trackable": "Current gold shown on HUD. No lifetime gold-collected counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://game8.co (death penalty, via search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "resource",
+      "name": "Banandium Chips and Chip Exchange",
+      "detail": "Up to 85 Banandium Gems can be bought: 1 required at each of 14 Chip Exchanges (part of the 777) plus 71 optional extras (towards the 1000 eaten counter). Price starts at 10 chips, +10 per purchase up to 100; full stock 8,050 chips. Post-game, discs cost 100 chips each. Carry cap 99,999 since Ver. 2.0.0 (was 9,999).",
+      "trackable": "Current chips on HUD.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Banandium_Chip"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Banandium Gems",
+      "detail": "777 gem objectives are the 100% requirement. The banana-eaten counter is a different number: bunches count as 3 or 5, so the 777 objectives yield 929 bananas, plus 71 bought = 1000. Do not conflate 777 (gems) with 929/1000 (bananas eaten).",
+      "trackable": "Collection screen: open Map (Minus), press Y. Listed per layer.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Banandium_Gem",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/532510",
+        "https://www.gamereactor.eu/donkey-kong-bananza-a-guide-to-collecting-all-the-777-bananas-1573623/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Fossils",
+      "detail": "696 total, common / rare / extra-rare. Layer-locked currency for outfits of that layer. Collecting all 696 earns one gem from Collectone at the Fossil Museum (Groove Layer, post-story).",
+      "trackable": "Collection screen and Map filters. A star icon on the HUD marks a rarity completed in the current layer.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.gamereactor.eu/donkey-kong-bananza-a-guide-to-collecting-all-the-696-fossils-1575093/",
+        "https://gamechecklist.co.il/en/donkey-kong-bananza/",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/539492"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Music discs",
+      "detail": "110 in the base game; the DLC adds 7 (117 total). Only the 110 base discs count for 100%. Remaining ones can be bought from Chiptones for chips.",
+      "trackable": "Music Player at Getaways. Whether it shows an X/110 total is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Donkey_Kong_Bananza",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/536272"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "DK outfits",
+      "detail": "One source gives 62 unlockable DK outfit pieces excluding 5 defaults, bought with fossils; DLC items come from VoidCo Rating. Not required for 100%. Pauline totals not found.",
+      "trackable": "No confirmed counter.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://deltiasgaming.com/donkey-kong-bananza-all-dk-outfits-and-how-to-get-them/ (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion-marker",
+      "name": "Save file stars (1 of 3)",
+      "detail": "SPOILER. Awarded for finishing the main story (defeating the final boss, King K. Rool).",
+      "trackable": "Shown on the save file (select screen).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538138"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion-marker",
+      "name": "Save file stars (2 of 3)",
+      "detail": "SPOILER. Post-game rehearsals: the five Elders' Rehearsal Halls, then the Great Harmoneel's final rehearsal. Sources word it differently ('Final Rehearsal' vs 'all Bananza Rehearsals').",
+      "trackable": "Shown on the save file.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538138",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/539492"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion-marker",
+      "name": "Save file stars (3 of 3)",
+      "detail": "SPOILER. All 777 Banandium Gems and 110 base-game music discs (fossils are implied, since the 696-fossil reward is one of the gems; inference). Does not require all skills or 1000 bananas.",
+      "trackable": "Shown on the save file.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/538138",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/539492",
+        "https://www.resetera.com/threads/donkey-kong-bananza-spoiler-thread.1242498/page-26"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "side-activity-counts",
+      "name": "100% list per Game8",
+      "detail": "777 gems, 696 fossils, 108 Challenge Courses/ruins, 110 discs, Bananza Rehearsals, Battle Rush and Boss Rush (from Grumpy Kong, 5,000 and 10,000 gold), Fractone puzzles. 108 is from search summaries only; side-content scout should verify.",
+      "trackable": "Gems per layer in Collection screen. No confirmed dedicated counter for courses or rushes.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/539492 (search summary; direct fetch returned 403)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "gold-sink",
+      "name": "Massive Speaker repair (Groove Layer)",
+      "detail": "SPOILER. Pay Grumpy Kong 20,000 gold. Sources disagree on whether this is post-game only or a quest.",
+      "trackable": "No counter.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://mariowiki.com/Groovetones (search summary)",
+        "https://game8.co/games/Donkey-Kong-Bananza/archives/537309 (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "layer-revisiting",
+      "name": "Warp Gongs",
+      "detail": "Return to previously visited layers; fast travel to checkpoints and Warp Gongs from the Map. Ingot Isle Cave-In gets its Warp Gong only after the final boss (SPOILER). Terrain can be reset from the Map.",
+      "trackable": "Map",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Warp_Gong (search summary)",
+        "https://game8.co (Map fast travel, search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable collectibles reported",
+      "detail": "Two guides say everything can be cleaned up after the credits. Some gems/fossils (including intro-area ones) are post-game only. Not confirmed for one-off things such as dialogue, events or story choices.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerblurb.com/articles/donkey-kong-bananza-secrets-and-collectibles-guide",
+        "https://ntgame.com/en/donkey-kong-bananza/",
+        "https://gamefaqs.gamespot.com/boards/524839-donkey-kong-bananza/81014275"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Assist Mode",
+      "detail": "Aim assist, automatic route guidance, reduced damage (halved per Gamereactor), health regenerates while standing still, smaller gold loss on defeat. Switchable at any time via Options. No source mentions any penalty for 100% or stars.",
+      "trackable": "No marker found that records whether Assist was used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/",
+        "https://www.gamereactor.eu/co-op-gameshare-assist-mode-and-amiibos-confirmed-for-donkey-kong-bananza-1562153/",
+        "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "co-op",
+      "name": "Co-op (Pauline as player 2)",
+      "detail": "Second player controls Pauline on DK's back, aiming vocal blasts. Local, GameShare (Local) and GameChat; GameShare guest can use an original Switch. Entirely optional.",
+      "trackable": "No co-op stat found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Donkey_Kong_Bananza_loading_screen_tips",
+        "https://kotaku.com/donkey-kong-bananza-co-op-support-gameshare-pauline-1851787349",
+        "https://www.mariowiki.com/Donkey_Kong_Bananza_update_history"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Save slots",
+      "detail": "3 save slots per user. Autosave at milestones plus manual save from the pause menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://deltiasgaming.com/donkey-kong-bananza-how-to-save-load-and-erase-game/",
+        "https://gamerant.com/donkey-kong-bananza-dk-how-to-save-files-erase-load-saves/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "amiibo-modes",
+      "name": "amiibo, DK Artist, Photo Mode",
+      "detail": "amiibo give terrain spheres / KONG tiles; Donkey Kong & Pauline amiibo unlocks Pauline's Diva Dress (hardware-gated, avoid in trophies). DK Artist and Photo Mode are side modes with no counters found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendolife.com/guides/donkey-kong-bananza-all-amiibo-unlocks",
+        "https://www.gematsu.com/2025/06/donkey-kong-bananza-direct-details-story-abilities-transformations-co-op-play-collectibles-and-more"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "dlc",
+      "name": "DK Island & Emerald Rush (paid DLC)",
+      "detail": "Out of base game. Emerald Rush is a roguelike run mode, requires cleared story; 7 difficulty levels; run graded E, D, C, B, A, V by emeralds (V = 10x the A threshold). Statues bought with chips on DK Island (100 rising to 500) or earned in time-limited events.",
+      "trackable": "Rank on post-run results screens. No persistent leaderboard or personal-best screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Emerald_Rush",
+        "https://www.mariowiki.com/Banandium_Chip",
+        "https://www.gematsu.com/2025/09/donkey-kong-bananza-dlc-dk-island-emerald-rush-announced-now-available"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "platform",
+      "name": "Platforms and achievements",
+      "detail": "Official release only on Nintendo Switch 2 (17 July 2025). No native in-game achievement or medal list found. The Nintendo Switch Online 'DK Challenge' (39 challenges, 24 of them Bananza, ended 1 September, presumably 2026) was an external limited-time app event, not an in-game list. Search hits advertising a PC 'recompiled' build are piracy pages, not a release.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/donkey-kong-bananza-switch-2/",
+        "https://www.mariowiki.com/DK_Challenge"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Save file stars (0-3): story clear; rehearsals; full completion",
+      "where": "Save file / title screen",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Banandium Gem total (needed to gate rehearsals at 300/350/400/500/600)",
+      "where": "In-game counter; exact screen not confirmed",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Smashin' Stats: destroyed terrain by type, per layer",
+      "where": "Per-layer stats screen; menu location not confirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-layer map with gem and fossil pins",
+      "where": "Map; whether it shows collected/total counts is not confirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Red balloon design changes to DK's face when all skills are unlocked",
+      "where": "Visual indicator in world",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Banandium Gems, per layer and total",
+      "where": "Collection screen (Map, then Y)",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Fossils collected",
+      "where": "Collection screen; HUD star per rarity complete in current layer; Fossil Museum shows types spent",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Banana counter (max 1000)",
+      "where": "HUD / save file",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Music discs owned",
+      "where": "Music Player (Getaways) or Massive Speaker list; numeric total not confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Terrain destroyed (m3) per type per layer",
+      "where": "Collection > Smashin' Stats",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Cleared Challenge Courses / Battle Challenges",
+      "where": "Map with 'Found Bananas' filter (no number)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "100% completion",
+      "where": "Three stars on the save file",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Emerald Rush run results and rank",
+      "where": "Post-run results screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Banandium Gems collected, by layer",
+      "where": "Collection screen (Map: Minus, then Y)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Fossils collected, by layer",
+      "where": "Collection screen; Map filters; HUD star per completed rarity in current layer",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Terrain destroyed (m3) per material per layer, with progress bar, cap 100,000",
+      "where": "Smashin' Stats in Collection screen, or via Smashintone",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Completion stars (0-3)",
+      "where": "Save file",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Skills bought",
+      "where": "Skills Menu (D-pad Up)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Hearts, gold, Banandium Chips, Bananergy",
+      "where": "HUD",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Banana-eaten counter (toward next Skill Point, max 1000)",
+      "where": "Exact screen unconfirmed",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Emerald Rush rank and emerald total",
+      "where": "End-of-run results (DLC only)",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch 2 exclusive, released July 17, 2025. An original Switch can only join as the second player (Pauline) via GameShare.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Paid DLC 'DK Island & Emerald Rush' (Sept 12, 2025) adds DK Island and Emerald Rush. Full access requires beating the main game and talking to an Elder; a daydream preview of DK Island is reachable from the Racing Layer. DLC content should be excluded from a base-game list.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Latest update found: Ver. 3.2.0 (Feb 24/25, 2026), unspecified fixes. No campaign content changes found in the update history.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Game is a Switch 2 exclusive. Ver. 1.0.1 (co-op via GameShare), 2.0.0 (DLC support, chip cap 99,999), 2.0.1 (rehearsal balloon disc bug fixed), 2.0.2, 3.0.0 (Thai, camera toggle), 3.1.0 (Polish), 3.2.0 (2026-02-24, fixes). No free side content found in any update; nothing after 3.2.0 found.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Emerald Rush, DK Island, statues and VoidCo outfits require the paid DLC.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "DLC discs and DLC content do not count toward base 100%.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.0.1 (2025-07-17): day-one patch, added GameShare co-op options and comfort adjustments.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 2.0.0 (2025-09-12): DLC support; chip cap 9,999 to 99,999. Ver. 2.0.1 (09-23) fixed an unobtainable disc for collecting all balloons in a Bananza Rehearsal. Ver. 2.0.2 (10-22): fixes.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 3.0.0 (2025-12-22): Thai text, camera auto-tracking option. Ver. 3.1.0 (2026-01-21): Polish text. Ver. 3.2.0 (2026-02-24): unspecified fixes; latest found as of 2026-12-28.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Emerald Rush events (DLC) rerun on a 12-month loop from 2026-10-01 to September 2027 with the same rewards; December slot is 'Dig to the Beat'. Event-exclusive statues are time-gated.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "No non-Nintendo release. No separate Switch 1 version (original Switch only as GameShare guest).",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] What the game shows when a single layer is 'complete' (checkmark, fanfare, map marker): nothing found. Do not design around a layer-complete indicator.",
+    "[a] Whether there is a boss list, bestiary, boss-defeat record or cutscene gallery: none found; assume none until verified.",
+    "[a] Exact requirement for the third star/ending (fossils, discs, skill tree, 777 vs 1000 gems).",
+    "[a] Whether star 2 is granted on finishing the Windpipe or only after the 'return to the surface' wish.",
+    "[a] Exact Void Kong encounter count and order across Hilltop, Lagoon and Junction.",
+    "[a] Poppy Kong (Freezer) and Grumpy Kong (Radiance) exact sublayers.",
+    "[a] Boss Rush lineup and cost; whether Peekabruiser, Re-Peekabruiser, Mad Mixer, Canyon Stompenclomper or King K. Rool can be refought.",
+    "[a] Official in-game titles for individual sublayers outside the Radiance Layer (wiki lists mostly checkpoint names).",
+    "[a] Whether all five Bananzas are mandatory in the story.",
+    "[a] Game8 and Nintendo Life pages could not be opened (403), so their claims are second-hand.",
+    "[a] For the collectibles scout: wiki per-layer gem totals disagree between infobox (entries) and body text (gem value, bunches counted as 3 or 5); e.g. Lagoon 56 vs 66. Do not quote per-layer totals without resolving this.",
+    "[b] Challenge Ruins total conflicts: 109 (Mario Wiki 50 + 59), 108 (Game8 EN title), 111 (Game8 JP snippet). Game8 pages returned 403.",
+    "[b] No confirmed numeric in-game counter for Challenge Ruins, Getaways, bonus stages, outfits, statues or Rehearsals.",
+    "[b] Could not confirm whether the music list shows an X/110 total, or exactly what the Collection screen shows besides gems, fossils and Smashin' Stats.",
+    "[b] Whether the Collection screen gives numeric fossil totals per layer is inferred from guides, not seen directly.",
+    "[b] Exact 100%/three-star requirement list is disputed (Challenge Ruins, rushes, Fractone puzzles, skill tree).",
+    "[b] Outfit totals conflict (84 shop items vs 62 DK-only, 100, 138). Non-shop outfits (e.g. Gold Miner outfit mentioned by GameWith) not enumerated.",
+    "[b] No pre-game vs post-game split of the 777 gems.",
+    "[b] Full Emerald Rush Rating Points table, total Perk count, total VoidCo outfit count and any persistent record screen not confirmed (Nintendo Life and Game8 returned 403).",
+    "[b] DLC disc count: 7 or 8.",
+    "[b] Event list details (layers, statue pairs, names such as 'Unyielding Strength' vs 'Unyielding Riches') differ between sources.",
+    "[b] Missables: none confirmed permanent in base game. Unverified claims: a broken VoidCo seal permanently removes the pedestal; story cutscenes and some bosses cannot be replayed (Game8 JP snippet, page 403).",
+    "[b] No DK Artist statistics, no Rambi Rumble time/record, no rideable Enguarde found.",
+    "[b] Fractone puzzles: no total or counter found.",
+    "[c] No confirmed in-game overall completion percentage, records or statistics screen beyond Collection (Gems, Fossils, Smashin' Stats). Nothing found showing enemies defeated, deaths, playtime, distance, gold earned lifetime, transformations used.",
+    "[c] No bestiary or enemy encyclopedia found; absence not proven.",
+    "[c] Could not confirm whether the Collection screen shows X/777 and X/696 grand totals, or only per-layer lists.",
+    "[c] Could not confirm where the banana-eaten counter is displayed.",
+    "[c] Could not confirm a counter for music discs, Challenge Courses, Getaways (77), outfits, or Fractone puzzles.",
+    "[c] Could not confirm whether Battle Rush, Boss Rush or any course records best times.",
+    "[c] Exact save-star requirements not verified against an official source (Game8 returned 403 on direct fetch; relied on search summaries).",
+    "[c] Whether all 108 Challenge Courses count is from summaries only.",
+    "[c] Missables: no source on one-off dialogue, events or cutscenes; Japanese Game8 missables page (https://game8.jp/donkeykong-bananza/706912) returned 403.",
+    "[c] Whether Skill Point refunds have a cost or limit was not checked.",
+    "[c] Whether amiibo-spawned or co-op-only terrain is required to max Smashin' Stats: some types are listed as co-op/amiibo only, so a full 23,300,000 m3 trophy would be hardware/co-op dependent. Last ~10k characters of the Smashin' Stats wiki page were not read.",
+    "[c] Smashintone gem thresholds for all 17 layers not fully collected.",
+    "[c] Online requirement for Emerald Rush events not confirmed."
+  ]
+}
