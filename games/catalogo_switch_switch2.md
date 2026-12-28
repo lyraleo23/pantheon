@@ -1364,7 +1364,7 @@
 | Bibi & Tina at the Horse Farm | true | false | false | baixa | ? |
 | Big Bash Boom | true | false | false | baixa | ? |
 | Big Bobby Car: The Big Race | true | false | false | baixa | ? |
-| Big Brain Academy: Brain vs. Brain | true | false | false | alta | true |
+| Big Brain Academy: Brain vs. Brain | true | false | true | alta | true |
 | Big Buck Hunter Arcade | true | false | false | média | false |
 | Big Crown: Showdown | true | false | false | baixa | ? |
 | Big Dipper | true | false | false | baixa | ? |
