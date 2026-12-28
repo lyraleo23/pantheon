@@ -1,0 +1,1565 @@
+{
+  "game": "Cadence of Hyrule",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Entry gate: the game has its own in-game list of 48 achievements; Switch has no platform list. Treated as Genesis, following the Super Smash Bros. Ultimate precedent.",
+    "Cadence and the castle barrier: must rejoin first vs also unlocked by beating Octavo.",
+    "Six instruments (Necro-Mastery): probably Symphony of the Mask only.",
+    "Shooting gallery Piece of Heart: 10 vs 12 points.",
+    "Unique weapons: 8 (achievement text) vs 7 (speedrun rule).",
+    "Fixed-Beat: free toggle vs cannot be turned back on.",
+    "Death losses: sources disagree on which gear survives.",
+    "Heart pieces: 28 and 6 containers rest on one video title.",
+    "Arena and Puzzle Mode: paid DLC or not is unconfirmed.",
+    "Perfect mode: only on the Nintendo Australia page."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Story Mode main path",
+      "detail": "Choose Link or Zelda after the intro as Cadence; wake the other hero via Kakariko Tomb; collect four instruments from four champion dungeons; clear Hyrule Castle and beat Octavo; go through a time portal to the Future World; beat Ganon.",
+      "trackable": "No confirmed quest log.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/hyrule-castle-octavo-and-ganon/",
+        "https://cadence.link/sequence-breaks/barrier-skip/",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Champion order",
+      "detail": "The four champion dungeons can be done in any order.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/gerudo-village-gerudo-ruins-and-bass-guitarmos-knights/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Frozen Grotto",
+      "detail": "Lake Hylia. Boss Wizzroboe, reward Oboe plus Heart Container. Zora's Flippers are needed to reach the entrance by the normal route.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/dungeons/frozen-grotto/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/lake-hylia-zoras-flippers-and-wizzroboe/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Lost Swamp",
+      "detail": "Reached through the Lost Woods. Boss Gohmaracas, reward Maracas plus Heart Container.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/dungeons/lost-swamp/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/lost-woods-tingle-and-gohmaracas/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Gerudo Ruins",
+      "detail": "Boss Bass Guitarmos Knights, reward Bass Guitar plus Heart Container. Normal route needs three gears from three small desert side dungeons to open the bridge.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/dungeons/gerudo-ruins/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/gerudo-village-gerudo-ruins-and-bass-guitarmos-knights/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Temple of Storms",
+      "detail": "Death Mountain. Boss Gleeokenspiel, reward Glockenspiel plus Heart Container.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/dungeons/temple-of-storms/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/death-mountain-temple-of-storms-and-gleeokenspiel/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Kakariko Tomb (also called Kakariko Crypt)",
+      "detail": "One-floor mini-dungeon under the large gravestone. Boss is the shadow of the hero not chosen (Shadow Link or Shadow Zelda). Reward Hibiscus Potion, which wakes the other hero. Listed as a requirement for the castle barrier in Story Mode; not required in Octavo's Ode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/sequence-breaks/barrier-skip/",
+        "https://cadence.link/characters/octavo/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/unlock-link-zelda-cadence-and-yves/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Hyrule Castle",
+      "detail": "Barrier opens with Oboe, Maracas, Bass Guitar, Glockenspiel (and the Kakariko Tomb). Three floors, each with a miniboss; Boss Key, then Octavo. Defeated castle minibosses stay defeated after a game over.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/dungeons/hyrule-castle",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/hyrule-castle-octavo-and-ganon/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dungeon",
+      "name": "Future World",
+      "detail": "Final dungeon. Four floors in sequence with no checkpoint between them, a miniboss per floor, lobby with potion shop and warp pad to the boss room entrance, no Boss Door or Boss Key. Entered after Octavo via a time portal behind the castle throne area.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/dungeons/future-world/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/hyrule-castle-octavo-and-ganon/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Octavo",
+      "detail": "Hyrule Castle boss, not the final boss. Takes the four instruments during the fight. The save file records him as defeated immediately.",
+      "trackable": "Defeat is stored in the save; no confirmed visible indicator.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/bosses/octavo/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Ganon",
+      "detail": "Final boss of Story Mode, in Future World. The two inactive heroes start frozen in ice; in the last phase Link, Zelda and Cadence each stand on one of three Triforce triangles. Replaced by The NecroDancer when Octavo is played and by Skull Ganon when Skull Kid is played (DLC).",
+      "trackable": "Achievement 'The King of Evil'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/bosses/ganon/",
+        "https://cadence.link/dungeons/future-world/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/hyrule-castle-octavo-and-ganon/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Story Mode ending",
+      "detail": "Ganon is destroyed and Cadence is sent home with the Triforce. No alternate or branching Story Mode ending found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "Search summary of TV Tropes and Zelda wikis (pages blocked)",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/hyrule-castle-octavo-and-ganon/",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "optional",
+      "name": "Champion bosses are skippable by sequence break",
+      "detail": "In-game achievement 'Shortcutter': complete the game without fighting any of the four champions (excludes Symphony of the Mask). Uses a Barrier Skip; the champions are mandatory only on the intended route.",
+      "trackable": "Achievement.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/general/achievements/",
+        "https://cadence.link/sequence-breaks/barrier-skip/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "randomisation",
+      "name": "Overworld",
+      "detail": "Built from pre-made screens arranged anew for each new save file, then fixed for that file. Placement is constrained: e.g. Gerudo Ruins in a corner, Frozen Grotto to the south, Lost Swamp usually on particular rows.",
+      "trackable": "World generation seed shown on the pause menu (from 1.1.0).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://cadence.link/overworld/mapping-dungeons/",
+        "https://benoitren.be/switchpatchnotes/cadenceofhyrule.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "randomisation",
+      "name": "Dungeons",
+      "detail": "Dungeon layouts are randomly generated on each visit.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/lost-woods-tingle-and-gohmaracas/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Link / Zelda",
+      "detail": "One is chosen at the start. The other sleeps in Kakariko and is woken with the Hibiscus Potion from the Kakariko Tomb.",
+      "trackable": "Achievement 'Someone's Awakening'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/unlock-link-zelda-cadence-and-yves/",
+        "https://www.inverse.com/article/56864-cadence-of-hyrule-link-or-zelda-differences-guide-unlock-hibiscus-potion"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Cadence",
+      "detail": "Either visit all four Cadence caves (Lost Woods, Lake Hylia, Gerudo desert, Death Mountain) or beat Octavo in Hyrule Castle. One unlock is required before she can be used in Single-Character Mode.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/characters/cadence/",
+        "https://www.shacknews.com/article/112479/how-to-unlock-cadence-in-cadence-of-hyrule?amphtml=1",
+        "https://rpgsite.net/feature/8646-cadence-of-hyrule-characters-how-to-unlock-every-playable-character"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Yves",
+      "detail": "Deku character. Give Tingle 20 Deku Seeds in the Lost Woods (10 gives a stamina bar upgrade, 10 more unlocks Yves). Seeds drop from overworld Deku enemies. Must be unlocked once before Single-Character Mode. One guide calls the item Deku Nuts.",
+      "trackable": "Seeds are handed to Tingle; counter display not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/characters/yves/",
+        "https://rpgsite.net/feature/8646-cadence-of-hyrule-characters-how-to-unlock-every-playable-character",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/unlock-link-zelda-cadence-and-yves/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Octavo (free update 1.1.0, not paid DLC)",
+      "detail": "Unlocked by clearing Story Mode. Selected on a new save as 'Octavo's Ode', his own campaign: same four instrument areas, no Kakariko Tomb requirement, ends against The NecroDancer (his future self).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/characters/octavo/",
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/octavos-ode-necrodancer/",
+        "https://benoitren.be/switchpatchnotes/cadenceofhyrule.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Paid DLC characters (NOT base game)",
+      "detail": "Character Pack: Impa, Frederick, Aria, Shadow Link, Shadow Zelda. Skull Kid comes from the Symphony of the Mask DLC.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/characters/aria/",
+        "https://cadence.link/characters/frederick/",
+        "https://nintendoeverything.com/cadence-of-hyrule-version-1-2-0-full-patch-notes/",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Modes unlocked by finishing Story Mode",
+      "detail": "Octavo's Ode and, per one guide, Dungeon Mode (21 floors in five sections).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://zeldacollection.de/en/walkthroughs/cadence-of-hyrule/dungeon-mode-and-bonus-characters/",
+        "https://cadence.link/characters/octavo/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Permadeath Mode",
+      "detail": "Chosen when creating a save file. A game over ends the run. Harder, with some item placement changes.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "Search summary of zeldawiki.wiki/wiki/Permadeath_Mode and /wiki/Mode (pages not fetched)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible-total",
+      "name": "Pieces of Heart: 28",
+      "detail": "Only support is the title of a YouTube guide ('All 28 heart pieces & 6 heart container locations'); no written source confirmed it. Arithmetic check: 3 starting hearts + 6 containers + 28/4 = 16, matching the Hale and Hearty cap. The 3-heart start is itself weakly sourced. One community search summary says a seed can generate more pieces than are needed for 16, so the per-file total may not be fixed.",
+      "trackable": "No X/28 counter found. Treasure Charm shows map areas with unfound Pieces of Heart and chests.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.youtube.com/watch?v=0jSw1b67ins"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-total",
+      "name": "Heart Containers: 6 found or bought (16 hearts maximum)",
+      "detail": "4 Pieces of Heart make one. Containers come from bosses, and 2 are bought with Diamonds. The 16 cap is solid (achievement text); the figure 6 rests on a video title.",
+      "trackable": "Heart row on HUD shows current maximum.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.youtube.com/watch?v=0jSw1b67ins",
+        "https://pastebin.com/eGrGkFmx"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "heart-source",
+      "name": "Piece of Heart sources",
+      "detail": "Overworld, chests, shops, dungeon shops, minigames. Two can be bought in the Game Over (Diamond) shop, also available in the Future World lobby; the second appears after re-entering the room. Kakariko Shooting Gallery gives one.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/dungeons/future-world/",
+        "GameFAQs community answers (search snippets)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unique-weapons",
+      "name": "Jeweled Dagger, Fragarach, Impa's Naginata, Hylian Flail, Caladbolg, Royal Rapier, Eli's Greatshovel, Kokiri Sword",
+      "detail": "The 8 unique weapons of the Eight Sharps achievement (all in one playthrough). Conflict: a speedrun.com 100% rule cites 'seven Legendary Weapons'. Location claim (Hyrule Castle and Future World) is weak.",
+      "trackable": "No weapon collection screen found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/items/",
+        "https://www.zeldadungeon.net/wiki/Cadence_of_Hyrule_Weapons (search snippet)",
+        "https://www.speedrun.com/coh/forums/qmlj2 (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "weapon-families",
+      "name": "Short Sword, Dagger, Broadsword, Long Sword, Spear, Flail, Rapier, Greatshovel",
+      "detail": "Base types with Ruby, Emerald, Glass, Obsidian and Titanium versions. Great Fairy Fountains sell two infusions each (2 fountains per overworld). Golden Lute is Octavo's only weapon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/items/",
+        "https://cadence.link/overworld/mapping-pois/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "items-inventory",
+      "name": "Boomerang, Magic Boomerang, Bow, Great Bow, Hookshot, Longshot, Bottle (4 entries in data), Cane of Somaria, Deku Leaf, Rito Feather, Fire Rod, Ice Rod, Fishing Rod, Lute, War Drum, Magic Cape, Megaton Hammer, Pegasus Anklet, Power Glove, Tingle's Dowser, Scrolls of Confusion/Electricity/Enchant Armor/Enchant Weapon/Freezing/Need/Haste",
+      "detail": "Datamined list, may include unused entries. Bombs and Bombchus also exist. Bottle count conflicts: Zelda Wiki says 3 (2 from Beedle, 1 from a Zora merchant), datamine lists 4 entries. Magical arrows: Fire, Lightning, Ice, Poison.",
+      "trackable": "Inventory screen shows owned items; no found/total counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/items/",
+        "https://zelda.fandom.com/wiki/Empty_Bottle (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bottled-items",
+      "name": "Fairy, Bomb Fairy, Bee, Fish, Big Fish, Golden Fish, Health Potion, Stamina Potion",
+      "detail": "Golden Fish is random when swinging an empty bottle at bubbles in water.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://cadence.link/general/items/",
+        "https://cadence.link/characters/skull-kid/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "passive-upgrades",
+      "name": "Down Thrust, Zora's Flippers, Snorkel, Goron Locket, Octavo's Locket",
+      "detail": "Goron Locket is sold at the Goron Shop. Octavo's Locket is Octavo only (4th Cadence Cave).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/items/",
+        "https://cadence.link/overworld/mapping-pois/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "charms",
+      "name": "Telescope, Warp Charm, Treasure Charm, Cave Charm, Skull Charm (5)",
+      "detail": "Map charms. Telescope is in a red chest in Link's house (or from Impa for Zelda).",
+      "trackable": "They add information to the overworld map.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/items/",
+        "https://cadence.link/characters/link/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "equipment",
+      "name": "Shovels (7), Torches (7), Rings (10), Boots (7)",
+      "detail": "Shovels: Auto-shovel, Shovel, Battle, of Courage, Glass, Golden, of Stamina. Torches: Torch, Battle, Glass, Magic, Obsidian, of Reflection, of Wisdom. Rings: Blasting, Charisma, Courage, Glass Ring of Preservation, Piercing, Protection, Health, Risk, Nayru's Ring, Stealth. Boots: Glass Slippers, Greaves, Hover Boots, Iron Boots, of Leaping, of Speed, of Power. Temporary equipment is lost on death. Datamine; some may be DLC-only or unused.",
+      "trackable": "No collection screen found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/items/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character-abilities",
+      "name": "Link: Small/Tower/Mirror Shield, Spin Attack, Shield Technique. Zelda: Nayru's Love, Din's Fire, Shield Technique",
+      "detail": "Spin Attack and Din's Fire at 2nd Cadence Cave, Shield Technique at 3rd. Abilities use a stamina meter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/characters/link/",
+        "https://cadence.link/characters/zelda/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "instrument",
+      "name": "Champion instruments: bass guitar (Bass Guitarmos Knights), glockenspiel (Gleeokenspiel), maracas (Gohmaracas), oboe (Wizzroboe)",
+      "detail": "An achievement mentions 'all 6 instruments'; the other two were not identified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://zelda.fandom.com/wiki/Four_Champions (search snippet)",
+        "https://cadence.link/general/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "song-puzzle",
+      "name": "Song of Storms (windmill workers), Gerudo Valley (Barriara), Saria's Song (Tingle), Zelda's Lullaby (King of Hyrule)",
+      "detail": "Play the flashing notes to wake characters. Barriara reportedly gives the Power Glove. List may be incomplete.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.zeldadungeon.net/wiki/Music_Puzzle (search snippet)",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/CadenceOfHyrule (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "fast-travel",
+      "name": "Sheikah Stones",
+      "detail": "Respawn points; the Lute teleports between activated stones. Total count unknown.",
+      "trackable": "Activated stones are usable as warp targets; no X/Y counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://cadence.link/characters/skull-kid/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Deku Seeds for Tingle",
+      "detail": "Wake Tingle in the Lost Woods (he gives Tingle's Dowser). 10 seeds upgrade stamina (GameRant calls it magic); 20 seeds total unlock Yves.",
+      "trackable": "Unknown whether a seed counter is shown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/characters/yves/",
+        "https://rpgsite.net/feature/8646-cadence-of-hyrule-characters-how-to-unlock-every-playable-character",
+        "https://gamerant.com/cadence-of-hyrule-deku-seeds/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Second hero (Link or Zelda)",
+      "detail": "Speak to the Kakariko grave keeper, push the largest gravestone, defeat Shadow Link for the Hibiscus Potion, wake the sleeper. Octavo's story differs.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://rpgsite.net/feature/8646-cadence-of-hyrule-characters-how-to-unlock-every-playable-character"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character-unlock",
+      "name": "Cadence",
+      "detail": "Visit all four of her caves, or beat Octavo in Hyrule Castle.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://cadence.link/characters/cadence/",
+        "https://rpgsite.net/feature/8646-cadence-of-hyrule-characters-how-to-unlock-every-playable-character"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "character-unlock",
+      "name": "Octavo",
+      "detail": "Free update 1.1.0: clear Story Mode once. Story: Octavo's Ode.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://nintendoeverything.com/cadence-of-hyrule-full-patch-notes-for-version-1-1-0/",
+        "https://cadence.link/characters/octavo/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Kakariko Shooting Gallery",
+      "detail": "50 beats, 20 Rupees per try. Piece of Heart at 10 points (Shacknews) or 12 points (Zelda Wiki, Level Codex): CONFLICT. Quiver (also called Big Quiver) at 20 points. Repeats pay 20 Rupees.",
+      "trackable": "Unknown whether a high score is saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.shacknews.com/article/112525/how-to-get-the-quiver-in-cadence-of-hyrule",
+        "https://zelda.fandom.com/wiki/Kakariko_Shooting_Gallery (search snippet)",
+        "https://www.levelcodex.com/cadence-of-hyrule/guides/2-kakariko-shooting-gallery/ (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Deku Shooting Gallery",
+      "detail": "Symphony of the Mask only (Future World). 30 Rupees; Piece of Heart at 10+ points.",
+      "confidence": "low",
+      "missable": false,
+      "sources": [
+        "https://www.zeldadungeon.net/wiki/Deku_Shooting_Gallery (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "optional-dungeon",
+      "name": "Gerudo Arena (boss King Dobongo), Temple of Brainstorms (boss Synthrova)",
+      "detail": "Appear to be tied to Symphony of the Mask / 1.4.0 ('two new dungeons'); achievement Friendly Fire and Lightning Strikes Twice involve these bosses. Which save types include them is unconfirmed.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://cadence.link/dungeons/gerudo-arena/",
+        "https://cadence.link/dungeons/temple-of-brainstorms/",
+        "https://braceyourselfgames.com/2020/09/24/symphony-of-the-mask/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret",
+      "name": "Cadence caves, Beedle shops, Great Fairy Fountains (2), Hoverboots Hill (Hover Boots), Wisdom Fountain (Wisdom Torch), Error's House, Gauntlets",
+      "detail": "Overworld layout is randomized per save file; some points only spawn in certain biomes.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://cadence.link/overworld/mapping-pois/",
+        "https://cadence.link/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "shrine",
+      "name": "Shrines of Glass, Peace, Conga, Death, Blues, Coral, Mystery, War",
+      "detail": "Optional dungeon modifiers added in free update 1.1.0.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://cadence.link/general/shrines/",
+        "https://nintendoeverything.com/cadence-of-hyrule-full-patch-notes-for-version-1-1-0/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-system",
+      "name": "In-game Achievements: 48 total",
+      "detail": "32 added in free 1.0.2 (6 Aug 2019), 4 in free 1.1.0, 12 more in the DLC era. Viewed from the main or pause menu; account-wide across save files. Reportedly a grid where entries are hidden until a neighbour is earned (weak).",
+      "trackable": "Achievements menu shows locked/unlocked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/general/achievements/",
+        "https://pastebin.com/eGrGkFmx",
+        "https://nintendosoup.com/cadence-of-hyrule-receives-version-1-0-2-update-includes-a-band-of-achievements-bug-fixes-more/",
+        "https://zeldawiki.wiki/wiki/Achievement (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-1.0.2",
+      "name": "Base 32 (free update)",
+      "detail": "Warm-Up Act (beat a champion); Someone's Awakening (wake a companion); Sharpshooter (4 enemies, 1 arrow); Shocking Developments (5 at once with electricity); Hale and Hearty (16 heart containers); Expansive Repertoire (all A/B/X/Y items and permanent upgrades); Eight Sharps (8 unique weapons, one playthrough); Downbeat (Down Thrust 3 consecutive enemies); Master Angler (golden fish); Hot Feet (swim in lava); Fortissimo! (6 damage in one hit); THIEF (defeat shopkeeper); Bee Bop (bee finishes a boss); Flawless Performance (boss without hit or missed beat); The Eye of Gohma (Gohmaracas, bow only); Hot Beats (Wizzroboe, Fire Rod only); Cool Riffs (Guitarmos, Ice Rod only); 'Splodenspiel (Gleeokenspiel, bombs/bombchus only); The King of Evil (defeat Ganon); Virtuoso (Permadeath clear); Allegro (Permadeath under 1h, no Fixed-Beat); No Steps Wasted (under 5,000 steps); Unarmed and Dangerous (Permadeath with only Yves); Minimalism (no permanent items except base dagger/short sword); Sight Reading (complete a daily); Turn It Down (music volume 0, no Fixed-Beat); 7/4 Time (7 enemies in 4 beats); Major Key (9 keys at once); Lonely Digging (dig every tile on a dungeon floor); Falling Down (push a miniboss into a hole); Freeform Jazz (Fixed-Beat under 30 min); Prestissimo (Double-Time clear). Current in-game text for some also excludes Dungeon Mode.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://pastebin.com/eGrGkFmx",
+        "https://cadence.link/general/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements-later",
+      "name": "16 later achievements",
+      "detail": "Character Pack: Spearmaster (Impa, no regular weapon attacks), Capital Gains (Frederick, 500 rupees), The Lowest of the Low% (Aria, Permadeath Dungeon, no A/B/X/Y items), 16-Bit Party People (All-Characters Mode). Symphony of the Mask: Masquerade (Skull Kid, all 6 mask abilities on enemies within 50 beats), Gladiator (Arena floor 25). Attribution between free 1.1.0 and DLC not sourced per entry: Hasters Gonna Haste (Octavo, 10 enemies in one Haste), Classic Mode (clear Dungeon Mode), Come Reign or Shrine (Permadeath Dungeon with 5+ shrines), What Doesn't Kill You Makes You Conga (boss with Shrine of Conga), Flam (damage two Dobongos same beat), Friendly Fire (King Dobongo without dropping own bombs), Lightning Strikes Twice (Synthrova, lightning arrows only), Brainiac (Puzzle Mode under 4,000 steps), Shortcutter (clear without fighting any champion, not SotM), Necro-Mastery (Permadeath Story under 90 min, all 6 instruments, no Fixed-Beat).",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://cadence.link/general/achievements/",
+        "https://zelda.fandom.com/wiki/Achievement (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Story Mode toggles: Permadeath, Fixed-Beat, Double-Time, co-op (2 players), custom seed",
+      "detail": "Base game. Double-Time is supported by the Prestissimo achievement.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://cadence.link/general/achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Daily Challenge",
+      "detail": "One attempt per day, same challenge for everyone, permadeath-style; toggles not allowed. Characters limited (reported: Link, Zelda, Cadence, Yves, Octavo).",
+      "trackable": "Daily leaderboard.",
+      "confidence": "medium",
+      "missable": false,
+      "sources": [
+        "https://zelda.fandom.com/wiki/Mode (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Dungeon Mode and Octavo's Ode",
+      "detail": "Free update 1.1.0 (18 Dec 2019). Octavo's Ode is a story campaign; Dungeon Mode is dungeons without overworld. 1.2.0 added zone portals and two extra weapons to Dungeon Mode.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://nintendoeverything.com/cadence-of-hyrule-full-patch-notes-for-version-1-1-0/",
+        "https://braceyourselfgames.com/updates/cadence-of-hyrule/patch-1-2-0/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Character Pack (paid, 20 Jul 2020)",
+      "detail": "Impa, Frederick, Aria, Shadow Link, Shadow Zelda (one alternate outfit each); All Characters Mode; Mystery Mode modifier. Both modes are listed with the 1.2.0 patch; Nintendo presents them as part of the pack.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://braceyourselfgames.com/updates/cadence-of-hyrule/patch-1-2-0/",
+        "https://play.nintendo.com/news-tips/game-releases/cadence-hyrule-season-pass-features/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Melody Pack (paid, 31 Aug 2020)",
+      "detail": "39 remixed tracks by Chipzel, FamilyJules and A_Rival; selectable in-game. Cosmetic/audio only.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://play.nintendo.com/news-tips/game-releases/cadence-hyrule-season-pass-features/",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Symphony of the Mask (paid, Sep 2020)",
+      "detail": "Skull Kid and his story (Future World overworld, reported 8x6 vs 10x10 main), new dungeons, Puzzle Mode, Arena Mode (endless), 5 new tracks, new items/enemies. Masks (6): Deku (start), Skull (Kakariko Crypt), Darknut (Gerudo Ruins), Goron (Frozen Grotto), Zora (River of Ice fisherman), Mask of Truth (trade a Golden Fish). Skull Kid unlocks for regular Story by beating Deku Hollow and talking to him. Final boss Skull Ganon.",
+      "trackable": "No mask collection counter confirmed.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://braceyourselfgames.com/2020/09/24/symphony-of-the-mask/",
+        "https://cadence.link/characters/skull-kid/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Season Pass",
+      "detail": "All three packs plus bonus color variations for Link and Zelda.",
+      "confidence": "high",
+      "missable": false,
+      "sources": [
+        "https://play.nintendo.com/news-tips/game-releases/cadence-hyrule-season-pass-features/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "multiplier",
+      "name": "Coin Multiplier (beat/groove multiplier)",
+      "detail": "x1 to x3. One kill raises x1 to x2; four more raise it to x3. The game has no coins despite the name.",
+      "trackable": "Shown by the Triforce piece under the beat bar. No record of best or longest streak was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/coin-multiplier/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "multiplier",
+      "name": "What drops the multiplier",
+      "detail": "Taking damage (including self damage), skipping a beat, two actions in one beat, moving while sliding on ice, loading the game, activating the Shrine of Conga. Failing to use an item does not drop it.",
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/coin-multiplier/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "multiplier",
+      "name": "Multiplier effects",
+      "detail": "Affects stamina regained per kill (5/10/15 percent), loot quality, diamonds from clearing a screen (1, or 2 at x3), Obsidian weapon damage. Beating a boss without breaking it grants a choice of Blue Chest, Red Chest or 5 Diamonds.",
+      "trackable": "No counter of flawless boss rewards found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/coin-multiplier/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "death",
+      "name": "Lost on death",
+      "detail": "Rupees, dungeon keys and consumable items are lost, and dungeon floor layouts change.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/au/games/nintendo-switch/cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda/",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "death",
+      "name": "Kept on death",
+      "detail": "Diamonds are kept (spent after death on weapons, Heart Containers and other items). Permanent and key items and heart progress are reported as kept.",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://www.nintendo.com/au/games/nintendo-switch/cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda/",
+        "https://www.digitaltrends.com/gaming/cadence-of-hyrule-review-impressions/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "death",
+      "name": "Shovels, torches, rings, breakable and glass gear",
+      "detail": "Reported as temporary and lost. Sources disagree on exactly which equipment survives; do not build on any specific item.",
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendolife.com/forums/nintendo-switch/cadence_of_hurtle?start=60",
+        "https://twinfinite.net/guides/cadence-of-hyrule-beginner-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "currency",
+      "name": "Rupees and Diamonds",
+      "detail": "Rupees: run currency lost on death. Diamonds: persistent, earned by clearing all enemies on a screen (also boss rewards).",
+      "trackable": "Current amounts are on the HUD (from recollection). No lifetime-earned or lifetime-spent counter found.",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://cadence.link/general/coin-multiplier/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "settings",
+      "name": "Fixed-Beat Mode",
+      "detail": "Removes the need to move to the music. Set at New Game (custom game), and also toggleable mid-save from the pause menu: System/Inventory > Options > Gameplay > Fixed-Beat Mode.",
+      "trackable": "Runs using it go to a separate leaderboard (one source). Effect on achievements if toggled mid-run is unknown.",
+      "confidence": "medium",
+      "sources": [
+        "https://gameranx.com/features/id/175625/article/cadence-of-hyrule-how-to-disable-the-beat-play-like-a-traditional-rogue-like/",
+        "https://zeldawiki.wiki/wiki/Mode",
+        "https://blog.hyperx.com/article/7843/how-to-turn-off-rhythm-in-cadence-of-hyrule",
+        "https://cadence.link/general/issues/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "settings",
+      "name": "Permadeath Mode",
+      "detail": "Chosen when creating a file (Custom Game). Game over ends the run and the save is deleted. A wiki says enemies are also stronger.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://zeldawiki.wiki/wiki/Permadeath_Mode",
+        "https://boards.cadence.link/ext",
+        "https://blog.hyperx.com/article/7843/how-to-turn-off-rhythm-in-cadence-of-hyrule",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "settings",
+      "name": "Double-Time Mode",
+      "detail": "Doubles beat speed. Chosen at New Game. Reported to have very little effect with Fixed-Beat on. Whether it can be toggled mid-save is unconfirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://zeldawiki.wiki/wiki/Mode",
+        "https://boards.cadence.link/ext",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/CadenceOfHyrule"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "settings",
+      "name": "Mystery Mode",
+      "detail": "Game modifier added in 1.2.0, on the New Game screen. Its exact effect was not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://nintendoeverything.com/cadence-of-hyrule-version-1-2-0-full-patch-notes/",
+        "https://boards.cadence.link/ext"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "settings",
+      "name": "Accessibility and feel options",
+      "detail": "Beat Rumble and a colour-blind HUD option (added 1.0.2). The beat bar can be hidden in Options.",
+      "confidence": "medium",
+      "sources": [
+        "https://nintendoeverything.com/cadence-of-hyrule-version-1-0-2-full-patch-notes/",
+        "https://cadence.link/misc/hidden-ui/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "settings",
+      "name": "'Perfect mode' (UNVERIFIED, possible conflict)",
+      "detail": "The Nintendo AU store page mentions a 'Perfect mode' where taking damage or missing a beat is game over. No other source found mentions it. Do not use until checked.",
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendo.com/au/games/nintendo-switch/cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Game modes",
+      "detail": "Story, Custom Game, Daily Challenge (permadeath, random character, new world daily, one attempt per day), Dungeon Mode (added 1.1.0), All-Characters Mode (Character Pack; save removed on completion), Puzzle Mode and Arena Mode (Symphony of the Mask, 1.4.0), Skull Kid story (DLC).",
+      "confidence": "medium",
+      "sources": [
+        "https://zeldawiki.wiki/wiki/Mode",
+        "https://nintendosoup.com/cadence-of-hyrule-version-1-1-0-full-patch-notes-released/amp",
+        "https://gonintendo.com/stories/369494-the-story-continues-today-in-cadence-of-hyrule-s-third-dlc-pack?page=1"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "seeds",
+      "name": "World randomisation and seeds",
+      "detail": "Overworld regions are placed procedurally per new save, then stay fixed. Dungeons are randomised. A custom seed can be entered at New Game. Since 1.2.0 dungeons no longer regenerate after death in seeded mode.",
+      "trackable": "Current world seed shown in the pause menu (since 1.1.0) and on the post-game screen and briefly after quick restart (since 1.2.0).",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://nintendosoup.com/cadence-of-hyrule-version-1-1-0-full-patch-notes-released/amp",
+        "https://nintendoeverything.com/cadence-of-hyrule-version-1-2-0-full-patch-notes/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "saves",
+      "name": "Save slots",
+      "detail": "Six slots on 1.5.0 (two pages of three); three at launch. Saving is via Save and Quit from the pause menu (mostly anywhere). Save Data Cloud is supported with Nintendo Switch Online.",
+      "confidence": "high",
+      "sources": [
+        "https://braceyourselfgames.com/updates/cadence-of-hyrule/patch-1-5-0",
+        "https://www.nintendolife.com/news/2021/01/cadence_of_hyrule_has_just_got_its_very_first_update_of_the_year_-_adds_a_new_page_of_save_files_and_more",
+        "https://www.nintendo.com/au/games/nintendo-switch/cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "coop",
+      "name": "Local two-player co-op",
+      "detail": "Same console, one controller (single Joy-Con is enough) per player. No online co-op. No co-op-only content or achievement found; no achievement in the 48 requires a second player. Sources disagree on whether player 2 can join an existing solo file (wiki: connect a controller during play; Twinfinite: needs a new 2P file).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/au/games/nintendo-switch/cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the-legend-of-zelda/",
+        "https://en.wikipedia.org/wiki/Cadence_of_Hyrule",
+        "https://twinfinite.net/guides/cadence-of-hyrule-co-op-multiplayer-friends-how-play/",
+        "https://zelda.fandom.com/wiki/Multiplayer"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online",
+      "name": "Online leaderboards",
+      "detail": "Time, steps and deaths uploaded on completion. Separate categories for co-op (any co-op use flags the run), Fixed-Beat, permadeath/character etc. Leaderboards were wiped in 1.5.0. Current functioning in 2026 NOT confirmed. Whether Nintendo Switch Online is required is unconfirmed.",
+      "trackable": "Viewed on the completion screen (with your rank after a short delay) and in the pause menu; only the current file's category, and reportedly no personal-best view.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendolife.com/reviews/switch-eshop/cadence_of_hyrule_crypt_of_the_necrodancer_featuring_the_legend_of_zelda",
+        "https://www.resetera.com/threads/cadence-of-hyrule-%E2%80%93-crypt-of-the-necrodancer-featuring-the-legend-of-zelda-ot-the-hylian-dance.122893/page-28",
+        "https://nintendoeverything.com/cadence-of-hyrule-version-1-0-2-full-patch-notes/",
+        "https://braceyourselfgames.com/updates/cadence-of-hyrule/patch-1-5-0"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Deku Seeds (turned in to Tingle)",
+      "detail": "20 needed for all rewards: 10 upgrades the stamina meter, 20 unlocks Yves. More than 20 may exist in a world (player reports of 21 or 22; count may vary by seed).",
+      "trackable": "Whether a running turned-in count is displayed is unconfirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.heypoorplayer.com/2019/06/24/yves-cadence-of-hyrule-guide/",
+        "https://cadence.link/characters/yves/",
+        "https://gamefaqs.gamespot.com/boards/260142-cadence-of-hyrule-crypt-of-the-necrodancer-featuring-the/77806511"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Heart Pieces / Heart Containers",
+      "detail": "Achievement 'Hale and Hearty' requires 16 heart containers. A video title claims 28 heart pieces and 6 containers; not verified. Other beats should own the count.",
+      "trackable": "Heart containers visible on HUD.",
+      "confidence": "low",
+      "sources": [
+        "https://cadence.link/general/achievements/",
+        "https://www.youtube.com/watch?v=0jSw1b67ins"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Run-constrained achievements",
+      "detail": "Many achievements depend on mode or restrictions for the whole run (Permadeath, under 5000 steps, no permanent items, no champions, music volume 0, time limits). Once broken, a new run is needed. Earned achievements are reported to be account-wide, so nothing seems permanently lost.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cadence.link/general/achievements/",
+        "https://zeldawiki.wiki/wiki/Achievement"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nativeAchievements",
+      "name": "In-game achievement list EXISTS (48)",
+      "detail": "32 added in 1.0.2; more added by later updates, 48 total. Grid layout: all hidden at first; earning one reveals the conditions of adjacent ones. Reported account-wide across save files. One launch-era article says progress already met on existing saves was not granted retroactively.",
+      "trackable": "Achievements submenu in the title-screen Menu (gear icon) and in the pause menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://cadence.link/general/achievements/",
+        "https://zeldawiki.wiki/wiki/Achievement",
+        "https://nintendoeverything.com/cadence-of-hyrule-version-1-0-2-full-patch-notes/",
+        "https://www.vooks.net/new-cadence-of-hyrule-update-adds-achievements-and-colour-blind-assist-mode/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Warm-Up Act",
+      "detail": "Defeat one of Octavo's champions",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Someone's Awakening",
+      "detail": "Awaken a sleeping companion",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Sharpshooter",
+      "detail": "Defeat 4 enemies with a single arrow",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Shocking Developments",
+      "detail": "Defeat 5 enemies at once with electricity",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Hale and Hearty",
+      "detail": "Have 16 heart containers",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Expansive Repertoire",
+      "detail": "Collect all A/B/X/Y items and permanent upgrades",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Eight Sharps",
+      "detail": "Find all 8 unique weapons in a single playthrough",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Downbeat",
+      "detail": "Use Down Thrust on 3 consecutive enemies",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Master Angler",
+      "detail": "Catch a golden fish",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Hot Feet",
+      "detail": "Swim in lava",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Fortissimo!",
+      "detail": "Deal 6 damage to an enemy with a single hit",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "THIEF",
+      "detail": "Defeat the shopkeeper",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Bee Bop",
+      "detail": "Defeat any boss with a bee getting the final hit",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Flawless Performance",
+      "detail": "Defeat any boss without getting hit or missing a beat",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "The Eye of Gohma",
+      "detail": "Defeat Gohmaracas using only a bow and arrows",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Hot Beats",
+      "detail": "Defeat Wizzroboe using only the Fire Rod",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Cool Riffs",
+      "detail": "Defeat Bass Guitarmos Knights using only the Ice Rod",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "'Splodenspiel",
+      "detail": "Defeat Gleeokenspiel using only bombs and bombchus",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "The King of Evil",
+      "detail": "Defeat Ganon",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Virtuoso",
+      "detail": "Complete the game in Permadeath Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Allegro",
+      "detail": "Complete the game in Permadeath Mode in under 1 hour without using Fixed-Beat Mode or Dungeon Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "No Steps Wasted",
+      "detail": "Complete the game in less than 5,000 steps without using Dungeon Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Unarmed and Dangerous",
+      "detail": "Complete the game in Permadeath Mode using only Yves",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Minimalism",
+      "detail": "Complete the game without picking up any permanent items except a base dagger or short sword",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Sight Reading",
+      "detail": "Complete a daily challenge",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Turn It Down",
+      "detail": "Complete the game with the music volume set to 0 without using Fixed-Beat Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "7/4 Time",
+      "detail": "Defeat 7 enemies within 4 beats",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Major Key",
+      "detail": "Have 9 keys at once",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Lonely Digging",
+      "detail": "Dig out every diggable tile on a dungeon floor",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Falling Down",
+      "detail": "Defeat a miniboss by pushing it into a hole",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Freeform Jazz",
+      "detail": "Complete the game in Fixed-Beat Mode in under 30 minutes without using Dungeon Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Prestissimo",
+      "detail": "Complete the game in Double-Time Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Hasters Gonna Haste",
+      "detail": "As Octavo, defeat 10 enemies during a single cast of Haste",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "What Doesn't Kill You Makes You Conga",
+      "detail": "Defeat any boss while the Shrine of Conga is active",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Classic Mode",
+      "detail": "Complete the game in Dungeon Mode",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Come Reign or Shrine",
+      "detail": "Complete the game in Permadeath Dungeon Mode, activating at least 5 shrines along the way",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Spearmaster",
+      "detail": "As Impa, complete the game without performing any regular weapon attacks (Character Pack DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Capital Gains",
+      "detail": "As Frederick, collect 500 rupees (Character Pack DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "The Lowest of the Low%",
+      "detail": "As Aria, complete the game in Permadeath Dungeon Mode without using any A/B/X/Y items (Character Pack DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "16-Bit Party People",
+      "detail": "Complete All-Characters Mode (Character Pack DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Flam",
+      "detail": "Deal damage to two Dobongo enemies on the same beat",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Friendly Fire",
+      "detail": "Defeat King Dobongo without dropping any of your own bombs or bombchus.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Lightning Strikes Twice",
+      "detail": "Defeat Synthrova using only lightning arrows",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Shortcutter",
+      "detail": "Complete the game without fighting any of the four champions. (Not including Symphony of the Mask.)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Masquerade",
+      "detail": "As Skull Kid, defeat an enemy using each of the 6 mask abilities within 50 beats (DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Gladiator",
+      "detail": "Reach floor 25 in Arena Mode (DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Brainiac",
+      "detail": "Complete the game in Puzzle Mode in under 4000 steps (DLC)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "name": "Necro-Mastery",
+      "detail": "Complete the game in Permadeath Story Mode in under 90 minutes, while collecting all 6 instruments, without using Fixed-Beat Mode (presumably Symphony of the Mask)",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "In-game achievements (added in 1.0.2, more added by later updates). Campaign-related names: Warm-Up Act, Someone's Awakening, The King of Evil, Virtuoso, Allegro, No Steps Wasted, Minimalism, Shortcutter, The Eye of Gohma, Hot Beats, Cool Riffs, 'Splodenspiel, Classic Mode",
+      "where": "In-game achievement list; exact menu location not confirmed. Names and descriptions from cadence.link, which lists 48 including DLC ones.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Time, steps and deaths on completion",
+      "where": "Recorded to online leaderboards when the game is completed",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Random seed",
+      "where": "Pause menu (1.1.0+) and post-game screen (1.2.0+)",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Uncollected chests and Heart Pieces",
+      "where": "Map screen icons; Treasure Charm reveals remaining ones",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Dungeon icon differs before and after its boss is killed",
+      "where": "World map (only a search snippet of a map icon guide; page could not be fetched)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Credits viewable again",
+      "where": "Main menu (from 1.0.2)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Achievements locked/unlocked (48)",
+      "where": "Achievements menu (main and pause menu), account-wide",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Unfound chests and Pieces of Heart by map area",
+      "where": "Overworld map, only with Treasure Charm; no numeric total",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Time and step count",
+      "where": "Leaderboards (fastest time, fewest steps; separate co-op categories)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Random seed",
+      "where": "Post-game screen and pause menu",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Completion percentage",
+      "where": "NOT CONFIRMED to exist anywhere",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Achievements earned (48, hidden grid)",
+      "where": "Achievements submenu in title-screen Menu and pause menu",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Run time",
+      "where": "Completion screen / leaderboard upon finishing. Visibility during a run unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Steps",
+      "where": "Completion screen / leaderboard upon finishing. Visibility during a run unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Deaths",
+      "where": "Recorded to leaderboard upon finishing. Visibility during a run unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Leaderboard rank",
+      "where": "Completion screen and pause menu (online)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "World seed",
+      "where": "Pause menu; post-game screen; briefly after quick restart",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Map completion percentage",
+      "where": "NOT CONFIRMED to exist. A search summary claiming a post-final-quest 100% tracker (+0.04% per discovery) is Tears of the Kingdom data wrongly applied; discard it. A speedrun.com post says there is no map-coverage tracker or percentage",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch exclusive. Content depends on update version and DLC.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "1.0.2 (Aug 2019): achievements, credits on main menu, co-op leaderboards, fixes blocking some dungeon skips.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "1.1.0 (18 Dec 2019, free): Octavo and Octavo's Ode, Dungeon Mode, shrines, seed on pause menu, 4 achievements.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "1.2.0 (Jul 2020): Character Pack characters, All-Characters Mode, Mystery Mode, Dungeon Mode portals, seed on post-game screen. Symphony of the Mask (Skull Kid) is separate DLC with its own bosses (King Dobongo, Synthrova, Skull Ganon).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "1.5.0 (28 Jan 2021): six save slots (previously three), leaderboards wiped.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "The physical edition (Oct 2020) includes all DLC.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive; no other platform versions to compare.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Free: 1.0.2 (achievements, co-op leaderboards, beat rumble); 1.1.0 (Octavo, Octavo's Ode, Dungeon Mode, shrines, 4 achievements); 1.2.0 (engine support and dungeon changes alongside Character Pack); 1.4.0 (alongside Symphony of the Mask); 1.5.0 (28 Jan 2021: sixth save page, random song option, leaderboards wiped, fixes).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Which 1.4.0 additions (Puzzle Mode, Arena Mode, new dungeons) are usable without buying Symphony of the Mask is not stated by the patch notes.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Physical edition with all DLC released 23 Oct 2020.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Symphony of the Mask date: 23 Sep (Wikipedia) vs 24 Sep (developer post).",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "1.0.1 (2019): small bug fix.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "1.0.2 (late July/Aug 2019): achievements, co-op leaderboards, Beat Rumble, colour-blind HUD option, credits from main menu.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.1.0 (Dec 2019, free Octavo's Ode): Octavo playable with own story (unlocked by beating the game once), Dungeon Mode, shrines, 4 achievements, seed in pause menu.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.0 (July 2020): Character Pack (Impa, Aria, Frederick, Shadow Link, Shadow Zelda), All-Characters Mode, Mystery Mode, seed on post-game screen.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Melody Pack (Aug 2020): 39 songs, cosmetic. No 1.3.0 notes found.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "1.4.0 (24 Sep 2020): Symphony of the Mask (Skull Kid story), Puzzle Mode, Arena Mode.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.5.0 (28 Jan 2021): six save slots, leaderboards wiped, balance and crash fixes. Latest version found; no later one surfaced.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Physical edition (23 Oct 2020) includes all DLC. A free demo was released in Aug 2019.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Nintendo Switch only. No official PC, PlayStation or Xbox release and no platform achievement system found, so the in-game list is the only native one. Playable on Switch 2 via backward compatibility; no Switch 2 Edition. An unofficial PC recompilation exists and is irrelevant.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Exact contents and layout of the post-credits results screen (time, deaths, steps, percentage, seed). Only known: leaderboard records time/steps/deaths and a post-game screen shows the seed.",
+    "[a] No completion percentage was found anywhere. Do not assume one exists.",
+    "[a] How the file select marks a cleared save (icon, star, time): not found.",
+    "[a] How the map or inventory marks a cleared dungeon: unconfirmed.",
+    "[a] Whether a cleared file can be resumed after Ganon, and where you respawn: not found. An unverified fan claim says a portal allows revisiting the Future World.",
+    "[a] Where the achievement list appears in the menus and whether it shows locked entries or progress counters.",
+    "[a] Whether a Deku Seed counter is displayed.",
+    "[a] Names of the Hyrule Castle and Future World minibosses; whether they are fixed or random.",
+    "[a] Permanent missables in the campaign: none found, but no source affirms there are none. Permadeath files end on death.",
+    "[a] Whether Dungeon Mode unlock really requires finishing Story Mode (single source).",
+    "[a] Exact difference in starting sequence between Link and Zelda beyond start location.",
+    "[a] zeldawiki.wiki, zeldadungeon.net, tvtropes.org, speedrun.com, GameFAQs and Nintendo Life returned 403 to direct fetches; they were used only through search summaries.",
+    "[a] The official Nintendo manual/site was not consulted.",
+    "[b] 28 Pieces of Heart and 6 Heart Containers rest on a single video title; no written source, no per-character or DLC-world totals.",
+    "[b] No evidence of any in-game completion percentage, collection screen, bestiary, quest log, or X/Y counter for heart pieces, chests, weapons, items or stones. Needs verification from gameplay footage of the map, pause and save-select screens.",
+    "[b] Sheikah Stone total unknown.",
+    "[b] Total number of chests, Diamonds costs for the Game Over shop, and its full stock unknown.",
+    "[b] The '6 instruments' in Necro-Mastery: only 4 identified.",
+    "[b] Full list of side quests, NPC trades and sleeping companions not confirmed; only Tingle seeds, grave keeper potion, Golden Fish for Mask of Truth and song puzzles found. Fishing minigame details not found.",
+    "[b] Heart piece threshold at the shooting gallery: 10 vs 12 points.",
+    "[b] Achievement grid layout and whether later-added achievements unlock retroactively or need a new file are unconfirmed; which of the 16 later achievements are free vs DLC is only partly sourced.",
+    "[b] Arena Mode, Puzzle Mode: ownership requirement, whether best floor or best score is displayed (leaderboard or menu) unknown.",
+    "[b] Exact set counted by Expansive Repertoire unknown.",
+    "[b] Zelda Wiki and GameFAQs pages returned 403/402; claims cited as 'search snippet' were not read directly.",
+    "[c] No confirmation of any overall completion percentage, map completion marker, bestiary or collection screen. Treat as non-existent until someone checks in game.",
+    "[c] Exact contents of the pause menu: whether current-run steps, deaths and time are shown before completion.",
+    "[c] Exact fields on the file-select screen (hearts, time, character, mode icons, completion mark).",
+    "[c] Exact layout of the end-of-run results screen beyond time/steps/deaths, seed and rank.",
+    "[c] Whether enemies defeated, bosses flawlessly beaten, rupees or diamonds earned are counted anywhere. Nothing found.",
+    "[c] Whether the achievement grid shows progress counters (e.g. 'Capital Gains' 500 rupees, 'Gladiator' floor).",
+    "[c] Whether there is any post-game: can the file be continued after the final boss, and do uncollected items become unreachable. Not found.",
+    "[c] Whether toggling Fixed-Beat mid-run disqualifies Allegro, Turn It Down, Necro-Mastery, or qualifies Freeform Jazz.",
+    "[c] Whether Double-Time and Permadeath can be changed after file creation (sources imply creation only).",
+    "[c] Whether online leaderboards and Daily Challenge still work as of December 2026, and whether Nintendo Switch Online is needed. 'Sight Reading' depends on the Daily Challenge; whether it works offline is unknown.",
+    "[c] Whether achievements require DLC to view, and how DLC achievements appear without the DLC.",
+    "[c] Verified totals for heart pieces, heart containers, chests, Sheikah Stones."
+  ]
+}
