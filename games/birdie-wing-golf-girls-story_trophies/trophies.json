@@ -11,10 +11,10 @@
     "releaseYear": 2023,
     "estimatedDifficulty": 4,
     "estimatedHours": "4-8h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Written for the current version with the free update of December 2023 installed, which added story stages, Sudden Death, Lily and the VR course; the player agreed to include them in the Platinum. The list is fully solo and offline. Paid characters are left out (Rule 14), and so is local multiplayer. The main menu shows no records, statistics or gallery, so no trophy depends on a saved total; each is confirmed on screen when it happens, and taking a screenshot is a good idea. The number and names of the stages added by the update are not quoted, because no source gives them. Low-confidence points to check in game: the win screens of Stroke Play and Sudden Death were not seen, and sources disagree on whether a Free Mode session plays several holes in a row, so no Free Mode trophy asks for a number of holes. Nothing is known to be missable. The coloured Bullets of the anime are not used, because they are not confirmed as a mechanic in the game. Most of the evidence comes from screenshots and reviews of the launch version.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Written for the current version with the free update of December 2023 installed, which added story stages, Sudden Death, Lily and the VR course; the player agreed to include them in the Platinum. The list is fully solo and offline. Paid characters are left out (Rule 14), and so is local multiplayer. The main menu shows no records, statistics or gallery, so no trophy depends on a saved total; each is confirmed on screen when it happens, and taking a screenshot is a good idea. The names of the stages added by the update are not quoted, because none could be confirmed. Low-confidence points to check in game: the win screens of Stroke Play and Sudden Death were not seen, and sources disagree on whether a Free Mode session plays several holes in a row, so no Free Mode trophy asks for a number of holes. Nothing is known to be missable. The coloured Bullets of the anime are not used, because they are not confirmed as a mechanic in the game. Most of the evidence comes from screenshots and reviews of the launch version. Audit round 1: approved, medium confidence.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -91,11 +91,11 @@
       "description": "Win a Stroke Play match against at least one CPU opponent.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "After the last hole, your score on screen is lower than the score of every opponent.",
+      "verification": "The victory animation plays at the end of the match, and your score on screen is lower than the score of every opponent.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You choose the starting hole and the number of holes in Free Mode."
+      "notes": "You choose the starting hole and the number of holes in Free Mode. A match of a single hole counts."
     },
     {
       "id": "BWGG-008",
@@ -138,7 +138,7 @@
       "description": "Clear Stage 6 of Story Mode.",
       "tier": "silver",
       "type": "story",
-      "verification": "The match ends with the stage goal met, and the story moves on.",
+      "verification": "The padlock on Stage 7 is gone in the stage select.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -173,10 +173,11 @@
       "description": "Win a Stroke Play match against a CPU opponent on the hardest difficulty offered.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The CPU difficulty is shown on the character select screen. After the last hole, your score on screen is lower than the score of the CPU.",
+      "verification": "The CPU difficulty is shown on the character select screen. The victory animation plays at the end of the match, and your score on screen is lower than the score of the CPU.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Choose the highest CPU difficulty in the rules of Free Mode. Only Normal was seen in the sources, so check which levels your version offers."
     },
     {
       "id": "BWGG-015",
@@ -188,7 +189,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Earlier stages stay open in the stage select, so you should be able to replay the stage."
+      "notes": "Check your score on the last green, because no result screen is confirmed. Earlier stages stay open in the stage select, but replaying them is unconfirmed: if you can, aim for this on your first clear."
     },
     {
       "id": "BWGG-016",

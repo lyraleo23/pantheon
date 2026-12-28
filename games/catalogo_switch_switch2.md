@@ -1390,7 +1390,7 @@
 | Bioshock: The Collection | true | false | false | média | false |
 | Biped | true | false | false | baixa | ? |
 | Bird Game + | true | false | false | baixa | ? |
-| Birdie Wing: Golf Girls' Story | true | false | false | alta | true |
+| Birdie Wing: Golf Girls' Story | true | false | true | alta | true |
 | Birds and Blocks | true | false | false | baixa | ? |
 | Birthday of Midnight | true | false | false | baixa | ? |
 | Birthdays the Beginning | true | false | false | média | false |
