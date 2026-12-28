@@ -1,0 +1,1778 @@
+{
+  "game": "1-2-Switch",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign (game structure))",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)",
+    "dossier_scout_d.json (gap closing (treasure tiers, result values, screen displays, English names))"
+  ],
+  "conflicts": [
+    "Minigames open at first boot: 5, 6, 7 or 8 depending on source; trigger to unlock the rest: 4 to 6 plays. Do not quote a number.",
+    "Saved high scores: App Trigger says some games keep them; New Game Network (search summary only) says none are saved. Unresolved: treat as not saved.",
+    "Shave secret: after three games in a row (Nintendo UK) vs 'three or more, may appear'.",
+    "Sword Fight win rule: first to 5 hits, draining a life bar, or most hits at round end.",
+    "Correction: the claim that Baby can be done with one Joy-Con comes from a GameFAQs forum post (search summary only), not Inside Games. Low confidence."
+  ],
+  "findings": [
+    {
+      "category": "count",
+      "name": "28 minigames",
+      "detail": "Single platform (Nintendo Switch). No DLC found.",
+      "trackable": "No collection percentage confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "ESW",
+        "MIN",
+        "HPP",
+        "PIX",
+        "https://en.wikipedia.org/wiki/1-2-Switch"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Quick Draw",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Raise the Joy-Con and press the button on the call 'Fire!'. Fastest accurate shot wins; firing early hits the ground; bad aim angle is penalised.",
+      "resultsScreen": "Speed (reaction time) and angle shown (PIX only).",
+      "startsUnlocked": true,
+      "confidence": "high",
+      "sources": [
+        "UK",
+        "PIX",
+        "HPP",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Fake Draw",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Quick Draw with decoy words; only fire on 'Fire'. Drawing on a decoy loses. Japanese name: 帰ってきたガンマン.",
+      "resultsScreen": "Not confirmed.",
+      "unlockNote": "HOARD says it unlocks after Quick Draw.",
+      "confidence": "high",
+      "sources": [
+        "HPP",
+        "PIX",
+        "MIN",
+        "HOARD"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Samurai Training",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "One swings a sword down, the other claps to catch it; roles swap after a catch. Winner is the first to land a hit (PIX).",
+      "resultsScreen": "Winner; no further data confirmed.",
+      "startsUnlocked": true,
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "HPP",
+        "ESW",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Sword Fight",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Attack and block, horizontal or vertical. CONFLICT on win rule: first to 5 hits (MIN, search summary of another guide) vs drain the opponent's life bar (HPP) vs most hits at round end (PIX).",
+      "resultsScreen": "Winner; details not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "MIN",
+        "HPP",
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Wizard",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Charge magic with the Joy-Con as a wand and thrust to push/zap the opponent; counters possible. First to hit the other wins.",
+      "resultsScreen": "Winner; details not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "HPP",
+        "MIN",
+        "ESW"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Boxing Gym",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Throw the punch the coach calls (straight, hook, uppercut, rapid) faster than the opponent. Most correct fast hits wins.",
+      "resultsScreen": "A simulated match plays out based on points scored.",
+      "startsUnlocked": true,
+      "confidence": "medium",
+      "sources": [
+        "HPP",
+        "PIX",
+        "CB",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Table Tennis",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Swing by sound; shoulder buttons vary the shot. First to 5 points wins.",
+      "resultsScreen": "Score to 5; screen layout not confirmed.",
+      "startsUnlocked": true,
+      "confidence": "high",
+      "sources": [
+        "UK",
+        "HPP",
+        "MIN",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Baseball",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Pitcher chooses a pitch type; batter times the swing by sound. Most runs wins (4G says one inning; PIX says innings).",
+      "resultsScreen": "Run score (4G).",
+      "confidence": "medium",
+      "sources": [
+        "4G",
+        "HPP",
+        "HOARD",
+        "ESW"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Beach Flag",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Run in place, then raise the Joy-Con to grab the flag first.",
+      "resultsScreen": "Winner; details not confirmed.",
+      "startsUnlocked": true,
+      "confidence": "high",
+      "sources": [
+        "HPP",
+        "PIX",
+        "MIN",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Telephone",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Joy-Cons set down; be first to pick up on the correct ring. Decoy ringtones appear.",
+      "resultsScreen": "Winner; details not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "HPP",
+        "PIX",
+        "MIN",
+        "HOARD"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Ball Count",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Tilt the Joy-Con and count the virtual balls by HD rumble. Correct or closer guess wins. RUNTL says one person can play it alone despite being a two-player game.",
+      "resultsScreen": "Not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "UK",
+        "HPP",
+        "PIX",
+        "RUNTL"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Milk",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Squeeze index then middle finger while pulling down; most milk wins.",
+      "resultsScreen": "Amount of milk shown (number of glasses per ESW). Unit not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "UK",
+        "PIX",
+        "ESW",
+        "MIN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Safe Crack",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Turn the Joy-Con like a dial, stop where the rumble changes; first to find all 3 opens the safe. The treasure inside changes with clear time (MIN).",
+      "resultsScreen": "Treasure revealed; a numeric time display is NOT confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "MIN",
+        "4G",
+        "HPP",
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Treasure Chest",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Rotate the Joy-Con to unwind the chain around a chest; first to open wins. The treasure changes with clear time (MIN).",
+      "resultsScreen": "Treasure revealed; numeric time not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "MIN",
+        "HPP",
+        "PIX",
+        "IBT"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Joy-Con Rotation",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Rotate the Joy-Con level and steady, 3 attempts; tilting or shaking voids the attempt. Highest total angle wins.",
+      "resultsScreen": "Angle in degrees (IBT, ESW describe degrees/angle); exact on-screen format and whether it is per try or total not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "HPP",
+        "IBT",
+        "ESW",
+        "MIN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Sneaky Dice",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Shake dice, feel your roll by rumble, bluff the opponent into rerolling (up to 3 rerolls). Higher roll wins; doubles can beat higher numbers (PIX). Called Liar Dice in pre-release and Japanese material.",
+      "resultsScreen": "Dice revealed; details not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "HPP",
+        "PIX",
+        "MIN",
+        "HOARD"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Signal Flags",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Follow the female voice's flag commands and do the opposite of the male voice's. Fewest mistakes wins.",
+      "resultsScreen": "Not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "HPP",
+        "HOARD"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Soda Shake",
+      "players": "Any number, passing one Joy-Con",
+      "soloOfficial": false,
+      "detail": "Shake and pass the bottle; the player holding it when it pops loses.",
+      "resultsScreen": "Pop animation / 'celebration'; no score confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "UK",
+        "MIN",
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Shave",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Shave a beard using rumble only; first to finish, or most shaved at time-out, wins. After 3+ consecutive plays a head-shaving variant appears (MIN only, low). HOARD and IG treat it as soloable; officially it was not confirmed as a one-player game.",
+      "resultsScreen": "Remaining hair / amount shaved; format not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "MIN",
+        "IG",
+        "HOARD"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Eating Contest",
+      "players": "1 or 2",
+      "soloOfficial": true,
+      "detail": "Right Joy-Con IR Motion Camera to the mouth, chomp as many sandwiches as possible in about 10 seconds. Solo: no opponent, no CPU. Two players take turns.",
+      "resultsScreen": "Sandwich count.",
+      "confidence": "high",
+      "sources": [
+        "UK",
+        "MIN",
+        "IG",
+        "RUNTL",
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Baby",
+      "players": "1",
+      "soloOfficial": true,
+      "detail": "Handheld with Joy-Con attached: rock the console until the crying baby sleeps, then set it down without waking it. IG says it can also be done with one Joy-Con only per a forum claim (low).",
+      "resultsScreen": "Time taken to get the baby to sleep.",
+      "confidence": "high",
+      "sources": [
+        "4G",
+        "PIX",
+        "MIN",
+        "HOARD",
+        "https://apptrigger.com/2017/03/09/all-1-2-switch-games-ranked/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Zen",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Hold the shown yoga pose with the Joy-Con; least movement wins (incense candle burns down with shaking).",
+      "resultsScreen": "Not confirmed.",
+      "startsUnlocked": true,
+      "confidence": "high",
+      "sources": [
+        "HPP",
+        "PIX",
+        "MIN",
+        "IBT",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Plate Spin",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Keep a virtual plate spinning on a stick; whoever lasts longer wins (IBT adds knocking off the rival's plate). IG mentions a roughly 2-minute horizon with shrinking plates (low).",
+      "resultsScreen": "Not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "HPP",
+        "IBT",
+        "IG"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Copy Dance",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Take turns posing and copying; higher accuracy/energy score wins.",
+      "resultsScreen": "Score for rhythm and performance; format not confirmed.",
+      "startsUnlocked": true,
+      "confidence": "high",
+      "sources": [
+        "UK",
+        "PIX",
+        "ESW",
+        "GFQ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Dance Off",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Dance freely to the beat and freeze in a pose when the music stops.",
+      "resultsScreen": "Points; format not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "IBT",
+        "ESW",
+        "MIN",
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Runway",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Model walk with hip sway, then pose-off at the end; scored.",
+      "resultsScreen": "Rating/points; format not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "HPP",
+        "PIX",
+        "MIN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Air Guitar",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Strum to the music and pump fists on cue; rated on strumming and showmanship. HPP says scoring is unclear.",
+      "resultsScreen": "Rating; format not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "IBT",
+        "HPP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Gorilla",
+      "players": "2",
+      "soloOfficial": false,
+      "detail": "Beat your chest to the sample rhythm, then a final appeal to win over a female gorilla.",
+      "resultsScreen": "'Love score' versus the rival (4G); winner gets a reward scene (HPP).",
+      "confidence": "medium",
+      "sources": [
+        "4G",
+        "HPP",
+        "MIN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Single minigame selection",
+      "detail": "Pick any unlocked minigame from the list. The official English menu name of this mode was not found.",
+      "confidence": "high",
+      "sources": [
+        "4G",
+        "CB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "1-2-Switch Shuffle",
+      "detail": "The game picks minigames at random. Also referred to simply as 'Shuffle'. No ending, scoring or streak confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "VOOKS",
+        "HPP",
+        "4G",
+        "CB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Team Battle",
+      "detail": "Japanese: チームマッチ. Two teams (about 2-20 players) on a board; a representative from each plays the minigame chosen by the square/spin. Winner spins a roulette (1-5 spaces or a skull that hands the spin to the opponent). On a draw the trailing team spins, with no skull and a 6 added (MIN only). Near the goal the roulette changes to 1-3 and three skulls (MIN only). First team to the goal wins. Board has 23 tiles between start and finish (HPP only). Surrender/draw selectable with - or + (MIN only). Reviewers cite up to about 30 minutes.",
+      "resultsScreen": "Winning team reaches the goal; final screen content not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "UK",
+        "UK2",
+        "4G",
+        "MIN",
+        "HPP",
+        "CB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Initial set of minigames",
+      "detail": "Most specific report: 7 open at start (Zen, Quick Draw, Samurai Training, Table Tennis, Beach Flag, Boxing Gym, Copy Dance). CONFLICT: other reports say 5 (HPP), 6, or 8 (a Japanese source, 'remaining 20 unlock at once').",
+      "confidence": "medium",
+      "sources": [
+        "GFQ",
+        "CB",
+        "HOARD",
+        "HPP",
+        "https://matcha-milk.com/1-2-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Unlock of the remaining minigames, Shuffle and Team Battle",
+      "detail": "Happens early, after playing a few of the initial games, all at once. CONFLICT on threshold: 4 (GFQ, Press Start via search summary) vs 5 (CB, forum users). One forum user says the tutorial video must also be watched. CB says Team Battle unlocks after all challenges are unlocked.",
+      "trackable": "No progress counter confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GFQ",
+        "CB",
+        "https://gamefaqs.gamespot.com/boards/204206-1-2-switch/75069099",
+        "https://press-start.com.au/guides/2017/03/06/unlock-mini-games-1-2-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "No story, ending or final milestone found",
+      "detail": "No source describes an ending, a completion reward or a credits trigger. A staff credits menu path turned up in a search, but it belongs to a thread about the sequel and was discarded.",
+      "confidence": "low",
+      "sources": [
+        "absence of evidence"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "count",
+      "name": "28 minigames",
+      "detail": "English names: Quick Draw, Fake Draw, Samurai Training, Sword Fight, Table Tennis, Baseball, Boxing Gym, Wizard, Beach Flag, Safe Crack, Treasure Chest, Ball Count, Milk, Shave, Sneaky Dice, Telephone, Signal Flags, Soda Shake, Joy-Con Rotation, Plate Spin, Zen, Copy Dance, Dance Off, Air Guitar, Runway, Gorilla, Eating Contest, Baby. Count is high confidence; exact English spelling is medium (Shave/Shaver and Soda/Soda Shake vary by source).",
+      "trackable": "Game selection menu. Exact layout and any 'played' marker not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1-2-Switch",
+        "https://pixlb.it/blog/16442/the_minigames_of_12switch",
+        "https://asobigokoro.work/1-2-switch-nintendo-switch-released-in-2017/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlockable",
+      "name": "Full minigame catalogue (locked at first boot)",
+      "detail": "Only a few minigames are available at first; playing through some of them unlocks all the rest at once. Once, early, and permanent as far as known. CONFLICT on numbers: initial set reported as 5 (Hey Poor Player), 7 (GameFAQs, SuperCheats: play 4 of 7), 6 events warm-up (CogConnected), or 8 with 20 unlocking (matcha-milk, Japanese). Do not quote any number in a trophy.",
+      "trackable": "Locked games become available in the menu. No counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.heypoorplayer.com/2017/03/06/1-2-switch-review/",
+        "https://gamefaqs.gamespot.com/switch/204206-1-2-switch/cheats",
+        "https://cogconnected.com/review/1-2-switch-review-no-wii-sports/",
+        "https://matcha-milk.com/1-2-switch/",
+        "https://apptrigger.com/2017/03/02/1-2-switch-review/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret variant",
+      "name": "Shave: head-shaving (buzz cut) challenge",
+      "detail": "Appears after playing Shave about 3 times in a row. Nintendo UK says 'three times in a row'; Nintendo Japan coverage says 3 or more consecutive plays and that it may appear (wording suggests it is not guaranteed). One blog says 'more than two games in a row'.",
+      "trackable": "Visible only while it happens. No record or checklist known.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html",
+        "https://dengekionline.com/elem/000/001/500/1500508/",
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://waldenheim.wordpress.com/2017/04/07/stealthily-presenting-hidden-secrets-in-1-2-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret variant",
+      "name": "Telephone: different ringtone after consecutive plays",
+      "detail": "After 2 or more consecutive plays, a ringtone that is not yours starts sounding (a decoy). One blog reads it as your own ringtone changing; the Japanese sources say a bell different from yours also rings.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dengekionline.com/elem/000/001/500/1500508/",
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret technique",
+      "name": "Wizard: charged spell",
+      "detail": "Rotating the wand (Joy-Con) in circles while pointing at the opponent charges a stronger attack; you are open while charging.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html",
+        "https://ninten-switch.com/12switch-kakushi-youso"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rating / threshold",
+      "name": "Safe Crack and Treasure Chest: four treasure tiers by clear time",
+      "detail": "The treasure inside changes with how fast you open it. Four tiers in each game; faster is better. Tier item names and time cut-offs are NOT known.",
+      "trackable": "The treasure is shown on screen at the end of the round. No collection screen or log of treasures found is known.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html",
+        "https://dengekionline.com/elem/000/001/500/1500508/",
+        "https://ninten-switch.com/12switch-kakushi-youso"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secret",
+      "name": "System language changes all text and voices",
+      "detail": "Setting the console language changes displayed text and voices. A system setting, not an in-game unlock; unsuitable as a trophy basis.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://waldenheim.wordpress.com/2017/04/07/stealthily-presenting-hidden-secrets-in-1-2-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "variant",
+      "name": "Zen: pose changes",
+      "detail": "A single blog says shaking the Joy-Con changes the pose before the round.",
+      "trackable": "Not tracked. No pose list or level steps found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Menu modes: Normal Play, Shuffle, Team Battle",
+      "detail": "Normal Play picks a game, Shuffle picks at random, Team Battle is the board mode. Names from one English review.",
+      "trackable": "Main menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cogconnected.com/review/1-2-switch-review-no-wii-sports/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "team battle",
+      "name": "Team Battle board",
+      "detail": "2 to about 20 players in two teams; representatives play a minigame, the winning team spins a roulette to advance on a sugoroku board; first team to the goal wins. Minigames are selected by the board, so players do not know which is next.",
+      "trackable": "Board position is shown during the match. No win history known.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/",
+        "https://www.heypoorplayer.com/2017/03/06/1-2-switch-review/",
+        "https://cogconnected.com/review/1-2-switch-review-no-wii-sports/",
+        "https://www.thesixthaxis.com/2017/03/02/1-2-switch-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "team battle event",
+      "name": "Skull on the roulette",
+      "detail": "Landing on a skull passes the spin to the other team. It is the only board event found.",
+      "trackable": "Shown on the roulette.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/",
+        "https://www.thesixthaxis.com/2017/03/02/1-2-switch-review/",
+        "https://www.nintendo-insider.com/1-2-switch-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "team battle event",
+      "name": "Draw rule and end-of-board roulette",
+      "detail": "On a draw the losing (trailing) team spins, with no skull and an added 6. Near the goal the roulette becomes 1 to 3 with three skulls.",
+      "trackable": "Shown on the roulette.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "team battle",
+      "name": "Board length: 23 tiles between start and finish",
+      "trackable": "Visible on the board.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.heypoorplayer.com/2017/03/06/1-2-switch-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "score rule",
+      "name": "Safe Crack: first to 3 correct positions wins",
+      "trackable": "In-round only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/368/G036847/20170302130/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "score rule",
+      "name": "Table Tennis and Sword Fight: first to 5 points",
+      "detail": "Table Tennis from one search summary of reviews, Sword Fight from one Japanese blog. Another source describes Sword Fight only as 'most hits wins'.",
+      "trackable": "In-round score.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://matcha-milk.com/1-2-switch/",
+        "search summary of 1-2-Switch reviews"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "result screen",
+      "name": "Quick Draw shows reaction time and firing angle",
+      "trackable": "Post-round result screen; per round, not shown to be saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://switchplayer.net/2017/01/21/nintendo-switch-hands-on/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "result screen",
+      "name": "Baby result is a time in seconds",
+      "detail": "Faster soothing and putting down is better; rough handling wakes the baby. One author quotes personal bests of 22 s and 29 s; these are anecdotes, not game thresholds. A separate anecdote mentions 'all S rank' in Baby (excelll.info), which hints at a letter rank but is unconfirmed.",
+      "trackable": "Time shown after the round. Whether the best time is saved is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.inside-games.jp/article/2021/01/02/130517.html",
+        "https://excelll.info/1-2-switch"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rating",
+      "name": "Baby: letter rank (S)",
+      "detail": "Only a passing anecdote. Do not build on it.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://excelll.info/1-2-switch"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "result screen",
+      "name": "Gorilla is decided by a 'love score'",
+      "trackable": "Post-round score.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/368/G036847/20170302130/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "score rule",
+      "name": "Eating Contest: most sandwiches in a time limit, single player",
+      "detail": "One wiki summary says ten seconds (low). Some Japanese text says hot dogs; most say sandwiches.",
+      "trackable": "Count shown in round. Saved best not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://niwanetwork.org/wiki/1-2-Switch (search snippet only; fetch failed)",
+        "https://pixlb.it/blog/16442/the_minigames_of_12switch"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "score rule",
+      "name": "Joy-Con Rotation: rotate as far as possible without tilting; 3 attempts each",
+      "detail": "Excess tilt or shaking ends or penalizes the attempt. Attempt count from a single summary.",
+      "trackable": "Score shown in round. Unit and save not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://pixlb.it/blog/16442/the_minigames_of_12switch",
+        "search summary of a 1-2-Switch review"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "tutorial video",
+      "name": "Live-action instruction video per minigame",
+      "detail": "Each minigame has a tutorial video. No unlockable video gallery or collectible videos found.",
+      "trackable": "No 'videos watched' counter known.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1-2-Switch"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "flavour rating",
+      "name": "Chili pepper (tension) rating per minigame",
+      "detail": "A fixed recommended-energy rating, not an earned grade.",
+      "trackable": "Shown per game; does not record player progress.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc / post-game",
+      "name": "No DLC and no post-game content found",
+      "detail": "No DLC surfaced in any source. There is no campaign or ending, and no unlocks beyond the initial catalogue unlock were found. This is absence of evidence.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1-2-Switch",
+        "https://apptrigger.com/2017/03/02/1-2-switch-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "save data",
+      "name": "One save shared by all user profiles",
+      "detail": "Nintendo support names 1-2-Switch as a title where all users on a console share a single save, which cannot be moved with user data transfer. This does NOT establish what the save contains.",
+      "trackable": "No on-screen display implied.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://nintendo.com/my/support/qa/detail/34107",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/27394"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save data",
+      "name": "No Nintendo Switch Online cloud save backup",
+      "detail": "Stated on the official Japanese product page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aacca/index.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Persistent best scores / records screen",
+      "detail": "NEITHER CONFIRMED NOR DENIED. No source found describes a records menu, best-score screen, play counter, cleared marker or completion percentage. A GameFAQs forum post (seen only as a search summary; page returned 403) says Baby saves a high score. A review (The Game Hoard) says Baby adds nothing 'save a high score for the time it took', where 'save' most likely means 'except', so it is not evidence of persistence. Treat every personal best as NOT trackable until verified on hardware.",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/204206-1-2-switch/75037453",
+        "https://thegamehoard.com/2019/09/18/1-2-switch-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "native achievements",
+      "name": "No achievement list found",
+      "detail": "Switch-only title; the Switch has no system-level achievements, and no search surfaced an in-game achievement, medal or stamp list, nor any PSN, Steam or Xbox list. Absence of evidence, not an official denial.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1-2-Switch",
+        "search: 1-2-Switch achievements exophase (no hit)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlock",
+      "name": "Starting minigames and full unlock",
+      "detail": "Commonly reported: 7 games at start (Zen, Quick Draw, Samurai Training, Table Tennis, Beach Flag, Boxing Gym, Copy Dance); playing at least 4 unlocks the other 21 (28 total). CONFLICT: other reports say 5 of 6 games, or 'only 5 games available at first'. The exact threshold should not be used in a description.",
+      "trackable": "Unlocked games appear in the game selection. No counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/204206-1-2-switch/cheats",
+        "https://press-start.com.au/guides/2017/03/06/unlock-mini-games-1-2-switch/",
+        "https://thegamehoard.com/2019/09/18/1-2-switch-switch/",
+        "https://www.nintendolife.com/forums/nintendo-switch/1-2-switch_only_6_games",
+        "https://www.heypoorplayer.com/2017/03/06/1-2-switch-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hidden variant",
+      "name": "Shave: head-shaving challenge",
+      "detail": "Appears after playing Shave repeatedly in a row. Nintendo UK says three times in a row; a fan blog says more than two.",
+      "trackable": "Visible when offered; no persistent marker confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html",
+        "https://nintendoeverything.com/nintendo-shares-some-1-2-switch-easter-eggs/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hidden variant",
+      "name": "Telephone: different ringtone on consecutive plays",
+      "detail": "After two or more consecutive games your own ringtone changes, and decoy bells must not be answered.",
+      "trackable": "Audio only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://nintendoeverything.com/nintendo-shares-some-1-2-switch-easter-eggs/",
+        "https://waldenheim.wordpress.com/2017/04/07/stealthily-presenting-hidden-secrets-in-1-2-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "reward tiers",
+      "name": "Safe Crack and Treasure Chest: 4 treasure ranks by clear time",
+      "detail": "Faster opening gives a better treasure. Each of the two games has four treasure types. No source gives the time thresholds or treasure names.",
+      "trackable": "Treasure shown at the end of the round. No collection screen found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html",
+        "https://nintendoeverything.com/nintendo-shares-some-1-2-switch-easter-eggs/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Quick Draw",
+      "detail": "Shows win/loss and reaction time in seconds. Firing before the call is a false start and the round is redone. A rushed shot can miss and hit the ground, so aim matters. Whether an ANGLE in degrees is displayed is unconfirmed.",
+      "trackable": "Reaction time on the result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/news/1039063.html",
+        "https://www.nintendo.com/jp/switch/aacca/movie/quickdraw.html",
+        "https://www.nintendolife.com/forums/nintendo-switch/1_2_switch_quickdraw_records"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Milk",
+      "detail": "Score is a number of bottles/glasses filled in a 30-second round. A preview reports scores of 11 to 14.",
+      "trackable": "Count during/after the round.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/1_2_switch/levels",
+        "https://game.watch.impress.co.jp/docs/news/1039063.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Eating Contest",
+      "detail": "Number of sandwiches eaten in a 10-second round. Community charts: top Cyberscore entry 13; Famitsu 2017 preview saw 9 and 11. These are community numbers, not in-game targets.",
+      "trackable": "Count on the result screen; no saved best confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/1_2_switch/levels",
+        "https://cyberscore.me.uk/charts/588995",
+        "https://www.famitsu.com/news/201701/13124806.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Safe Crack",
+      "detail": "Open 3 locks before the opponent. Clear time determines treasure. Community speedrun times (about 6.5 to 10 s) accept screenshots of the end time, which implies a time is shown.",
+      "trackable": "End time (implied) and treasure.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/1_2_switch/categories",
+        "https://www.speedrun.com/api/v1/runs?game=1_2_switch&level=r9g48mj9",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Baby",
+      "detail": "Time taken to put the baby to sleep is shown on screen. One player.",
+      "trackable": "Time on the result screen; saving unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/368/G036847/20170302130/",
+        "https://thegamehoard.com/2019/09/18/1-2-switch-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Joy-Con Rotation",
+      "detail": "Scored in degrees rotated; three turns per player, summed; a turn with too much tilt or movement scores 0.",
+      "trackable": "Degrees total (exact on-screen presentation not confirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.jkong.co.uk/2017/03/19/taking-risks-on-rotations/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Ball Count",
+      "detail": "Each player guesses the number of balls; closer guess wins. Whether the screen shows the true count and error was not confirmed (a reveal is very likely but unsourced).",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.4gamer.net/games/368/G036847/20170113144/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Point/percentage games",
+      "detail": "Copy Dance: match rate, higher wins. Gorilla: final 'love score'. Runway: a score, higher wins. Boxing Gym: number of punches landed shown at the end.",
+      "trackable": "On result screen; numeric format and maximums unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/368/G036847/20170113144/",
+        "https://www.4gamer.net/games/368/G036847/20170302130/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/",
+        "https://tsumige.net/archives/2630"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "results display",
+      "name": "Win-condition-only games",
+      "detail": "Sword Fight: first to land 5 hits. Table Tennis: first to 5 points. Samurai Training: alternate attack/catch until decided. Telephone: first to answer. Sneaky Dice: dice totals. Baseball: most runs, sides switch at 3 outs. No numeric record beyond the match score was found.",
+      "trackable": "Match outcome only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "ending",
+      "name": "Plate Spin has a two-minute timer and a definitive end",
+      "detail": "On-screen timer counts down from 2:00. Surviving it was first documented publicly in June 2025 by a player and partner. Cooperative survival of the pair was described; extremely hard.",
+      "trackable": "On-screen countdown only; no saved clear marker reported.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://nintendoeverything.com/8-years-later-first-person-ever-beats-nintendo-switch-game-1-2-switch/",
+        "https://nintendowire.com/news/2025/06/03/1-2-switch-player-claims-to-be-the-first-to-truly-beat-the-game-by-completing-its-most-difficult-minigame/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "player count",
+      "name": "Solo-playable minigames: Baby and Eating Contest",
+      "detail": "Official page reportedly states two one-player games and one for any number of players (likely Soda, which is an inference). Eating Contest is 1 or 2 players; two needs a second Joy-Con (R). Ball Count can be improvised alone but is not a solo mode. All others need two people; Team Battle needs a group. No CPU opponent reported.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://runtl.com/1-2-switch-review/",
+        "https://thegamehoard.com/2019/09/18/1-2-switch-switch/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/",
+        "https://excelll.info/1-2-switch"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "modes",
+      "name": "Team Battle and Shuffle",
+      "detail": "Team Battle: two teams, up to about 20 players, roulette picks minigames, board/race to the goal, comeback mechanics. Shuffle: random minigames, with an option of five at random. Team Battle has no in-game timer per speedrun rules.",
+      "trackable": "Board position during the match only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aacca/index.html",
+        "https://nintendoeverything.com/1-2-switch-has-shuffle-team-match-modes/",
+        "https://www.speedrun.com/api/v1/games/1_2_switch/levels"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "RNG",
+      "name": "Randomised elements",
+      "detail": "Shuffle picks and Team Battle roulette are random (sourced). Ball Count quantity, Safe Crack vibration feel/positions, Sneaky Dice rolls and the Quick Draw call timing appear to vary per round (mostly inference; only Safe Crack variation is loosely stated by a Japanese source).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://nintendoeverything.com/1-2-switch-has-shuffle-team-match-modes/",
+        "https://gamelovebirds-minatomo.link/1-2-switch-tips/",
+        "scout inference"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No missable content identified",
+      "detail": "No story, limited-time content or one-way choices found. The hidden variants and treasure ranks can be replayed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1-2-Switch",
+        "scout inference"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hardware",
+      "name": "Joy-Con required; IR camera and HD Rumble used",
+      "detail": "Built around two detached Joy-Con (one per player). Eating Contest uses the right Joy-Con's IR Motion Camera. HD Rumble drives Ball Count, Safe Crack and others. Official modes: TV and Tabletop; Nintendo UK notes one game can be played in handheld mode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/1-2-Switch",
+        "https://www.nintendo.com/us/store/products/1-2-switch-switch/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/1-2-Switch-1173186.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hardware",
+      "name": "Switch Lite",
+      "detail": "Not playable on the Lite alone; separate Joy-Con must be connected (and charged with a separate accessory).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/aacca/index.html",
+        "https://www.nintendo.com/sg/hardware/switch/modal/joycon.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "hardware",
+      "name": "Switch 2 / Joy-Con 2",
+      "detail": "Runs on Switch 2, but Joy-Con 2 has no IR camera, so IR modes (Eating Contest) need an original Joy-Con (R) connected wirelessly. Original Joy-Con cannot be charged directly on the Switch 2 console. Original Joy-Con straps do not fit Joy-Con 2 per the accessory compatibility page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/sg/hardware/switch2/compatibility/index.html",
+        "https://www.nintendo.com/jp/switch/aacca/index.html",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68426",
+        "https://asobigokoro.work/1-2-switch-nintendo-switch-released-in-2017/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "treasure tier",
+      "name": "Safe Crack: lowest (slowest) tier is stacks of banknotes",
+      "detail": "The official screenshot shows the open safe filled with bundles of paper money. Japanese coverage captions it as the treasure from the slowest clear; Nintendo UK says its screenshots show the least valuable treasure. 'Stacks of banknotes' is a description of the picture, not an in-game item name. CONFLICT: the Waldenheim blog calls the same image the best treasure; that is outweighed by the two other sources.",
+      "trackable": "Shown when the safe opens.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ninten-switch.com/wp-content/uploads/2017/04/12switch-kakushi-youso4.jpg (image viewed)",
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://dengekionline.com/elem/000/001/500/1500508/",
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "treasure tier",
+      "name": "Treasure Chest: lowest (slowest) tier is a small scatter of coins and trinkets",
+      "detail": "The chest is open and a few coins and small pieces lie on the deck. Visual description only, no in-game name. Same conflict note as Safe Crack.",
+      "trackable": "Shown when the chest opens; a blog reports the on-screen message 'お宝ゲット！！'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ninten-switch.com/wp-content/uploads/2017/04/12switch-kakushi-youso4.jpg (image viewed)",
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://blog.8090rock.com/entry/170504-nintendo-switch-1-2-switch-treasure-box"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "treasure tier",
+      "name": "Tiers 2, 3 and 4 and all time cut-offs: NOT FOUND",
+      "detail": "Four tiers per game is confirmed; the other three treasures, the best one and every time threshold were not found. Community best times (speedrun.com: Safe Crack 5.78 s, Treasure Chest 13.2 s) are leaderboard records, not thresholds.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "searches in English, Japanese, Korean, Chinese",
+        "https://speedrun.com/1-2-switch/level/Safe_Crack (search summary only; fetch refused)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "screen display",
+      "name": "Safe Crack shows a running timer",
+      "detail": "Screenshot shows a large m:ss.cc timer (0:24.90) at the bottom during play, plus three light bulbs per player for the locks found. A pre-launch or press screenshot; final-screen layout not seen.",
+      "trackable": "On screen during the round.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/368/G036847/20170302130/SS/015.jpg (image viewed)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "screen display",
+      "name": "Shave shows a time and a percentage per player",
+      "detail": "Screenshot labelled 'Replay' shows a time (9.41) at the top and a percentage for each player (47% and 42%).",
+      "trackable": "Replay/result screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ninten-switch.com/wp-content/uploads/2017/04/12switch-kakushi-youso2.jpg (image viewed)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "screen display",
+      "name": "Quick Draw shows reaction time in seconds",
+      "detail": "Displayed after each shot. No trustworthy typical value found. Cyberscore lists 0.3 as its top entry; a Nintendo Life forum thread has self-reported values from 0.039 to 0.111 (unverified, seen only as search summaries).",
+      "trackable": "After each round; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/news/1039063.html",
+        "https://www.nintendolife.com/forums/nintendo-switch/1_2_switch_quickdraw_records",
+        "https://cyberscore.me.uk/games/3088"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Eating Contest sandwich count",
+      "detail": "Observed: 9 (journalist) and 11 (instructor demonstrating) at the January 2017 event. Community chart top 13, second 12. So roughly 9 ordinary, 11 good, 13 top known. The tiering is an interpretation of a very small sample. The sandwich shrinks on screen as the player chews; a count is shown per the existing dossier.",
+      "trackable": "On screen for the round; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/201701/13124806.html",
+        "https://cyberscore.me.uk/charts/588995 (search summary only)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Baby time to sleep",
+      "detail": "One player's bests: 22 s and 29 s; he describes being unable to reach the low 20s again after becoming a parent. Community chart top 21 (presumably seconds). No screenshot of the result screen was found. Lower is better.",
+      "trackable": "Time shown after the round (per existing dossier sources).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.inside-games.jp/article/2021/01/02/130517.html",
+        "https://cyberscore.me.uk/games/3088 (search summary only)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Milk bottle count",
+      "detail": "Observed at the January 2017 event: 8, 9 and 12. Community chart top 16. So roughly 8-9 ordinary, 12 good, 16 top known. The amount milked updates on screen during the round.",
+      "trackable": "On screen during and after the round.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/201701/13124806.html",
+        "https://cyberscore.me.uk/games/3088 (search summary only)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Joy-Con Rotation degrees",
+      "detail": "Three turns summed; a voided turn scores 0. Community chart entries 783 degrees (top) and 600 degrees. A YouTube title claims 1159 degrees (unverified). No typical value found. No screenshot of the display seen.",
+      "trackable": "Degrees shown in game; exact screen location not seen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://cyberscore.me.uk/games/3088 (search summary only)",
+        "https://www.youtube.com/watch?v=387uNdAyo5M",
+        "https://www.jkong.co.uk/2017/03/19/taking-risks-on-rotations/"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "screen display",
+      "name": "Ball Count reveals the true number after the guesses",
+      "detail": "Players answer with the stick, then put the controllers down and the answer is shown (journalist guessed 2, answer was 3). January 2017 event build.",
+      "trackable": "Result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/201701/13124806.html"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "screen display",
+      "name": "Copy Dance: numeric or percentage score NOT confirmed",
+      "detail": "No screenshot or text shows one. Cyberscore appears to have score charts for eight games (Milk, Signal Flags, Joy-Con Rotation, Eating Contest, Runway, Air Guitar, Dance Off, Gorilla) and none for Copy Dance, which hints it has no recordable number. The 'match rate' wording in the existing dossier was not corroborated.",
+      "trackable": "Unconfirmed. Do not build on a score.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://cyberscore.me.uk/games/3088 (search summary only)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Runway numeric score",
+      "detail": "Community records 966 (top) and 960. Maximum unknown; do not assume 1000.",
+      "trackable": "A number is recordable from the screen; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cyberscore.me.uk/games/3088 (search summary only)",
+        "https://cyberscore.me.uk/latest-submissions?game_id=3088 (search summary only)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Gorilla numeric score",
+      "detail": "Community record 2,116. Maximum unknown. Official-press screenshots of the play phases show hearts and prompts, not the final number.",
+      "trackable": "A number is recordable from the screen; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://cyberscore.me.uk/games/3088 (search summary only)",
+        "https://www.4gamer.net/games/368/G036847/20170302130/"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "result values",
+      "name": "Other numeric community records",
+      "detail": "Air Guitar 6,134; Dance Off 9,609; Signal Flags 18; times: Safe Crack 0:23.26, Treasure Chest 20.2. These are thin charts with 2-4 submissions each, so they are not skill ceilings.",
+      "trackable": "Recorded by players from the screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://cyberscore.me.uk/games/3088 (search summary only)"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "minigame names (official Nintendo page)",
+      "name": "Quick Draw, Ball Count, Milk, Soda Shake, Table Tennis, Eating Contest, Copy Dance, Shave, Wizard, Safe Crack, Treasure Chest",
+      "detail": "Also the official mode name 'Team Battle'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/1-2-Switch-1173186.html",
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "minigame names (press, consistent)",
+      "name": "Fake Draw, Samurai Training, Sword Fight, Baseball, Boxing Gym, Beach Flag, Sneaky Dice, Telephone, Signal Flags, Joy-Con Rotation, Plate Spin, Zen, Dance Off, Air Guitar, Runway, Gorilla, Baby",
+      "detail": "Game Informer lists all 28 with these spellings; IB Times agrees apart from 'Sneaky Die', 'Signal Flag' and 'Treasure'; some sites write 'Beach Flags' and 'Safe Cracker'. Pre-release names ('Liar Dice', 'Shaver', 'Ping Pong') should not be used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gameinformer.com/b/features/archive/2017/03/24/funny-to-a-point-ranking-every-stinking-1-2-switch-game.aspx",
+        "https://www.ibtimes.co.uk/every-1-2-switch-mini-game-ranked-best-worst-1609387"
+      ],
+      "scout": "d"
+    },
+    {
+      "category": "mode names",
+      "name": "Shuffle; Team Battle",
+      "detail": "'Shuffle' is used by press and Nintendo World Report; 'Team Battle' is Nintendo's English wording ('Team Match' is a translation of the Japanese). The literal main-menu labels were not seen on screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "http://www.nintendoworldreport.com/review/44276/1-2-switch-switch-review",
+        "https://nintendoeverything.com/1-2-switch-has-shuffle-team-match-modes/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/1-2-Switch-1173186.html"
+      ],
+      "scout": "d"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Saved high scores / personal records",
+      "where": "Reported NOT to exist: no saved high scores even for games that show a score after each round; no player profiles.",
+      "confidence": "medium",
+      "sources": [
+        "NGN"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Per-round result: Baby time to sleep",
+      "where": "On screen after the round",
+      "confidence": "medium",
+      "sources": [
+        "4G"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Per-round result: Eating Contest sandwich count",
+      "where": "On screen after the round",
+      "confidence": "high",
+      "sources": [
+        "MIN",
+        "IG"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Per-round result: Quick Draw speed and angle",
+      "where": "On screen after the round",
+      "confidence": "medium",
+      "sources": [
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Per-round result: Joy-Con Rotation angle",
+      "where": "During/after the round",
+      "confidence": "medium",
+      "sources": [
+        "IBT",
+        "ESW"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Per-round result: Milk amount",
+      "where": "On screen after the round",
+      "confidence": "medium",
+      "sources": [
+        "PIX",
+        "ESW"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Team Battle board position",
+      "where": "Game board, during the match only",
+      "confidence": "high",
+      "sources": [
+        "UK2",
+        "4G",
+        "MIN"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Minigames played / completion percentage / win count",
+      "where": "No evidence that any of these exist",
+      "confidence": "low",
+      "sources": [
+        "absence of evidence"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Persistent completion percentage, collection screen, or achievement-style checklist",
+      "where": "None found. Reviewers report no unlockables, profiles or avatars beyond the initial unlock.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "High scores in some minigames",
+      "where": "CONFLICT: App Trigger says there is high-score keeping in some games (unnamed). A search summary of New Game Network says high scores are not saved after rounds (page returned 403, not read directly).",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Quick Draw reaction time and angle",
+      "where": "Post-round result screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Baby time in seconds",
+      "where": "Post-round result screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Treasure tier (Safe Crack, Treasure Chest)",
+      "where": "Shown when the safe or chest opens",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Team Battle board position and winner",
+      "where": "Board screen during the match",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Persistent best scores / records",
+      "where": "NOT FOUND. No records screen confirmed",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Play counts",
+      "where": "NOT FOUND in the game. (The console's own playtime is outside the game.)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Cleared markers / completion percentage",
+      "where": "NOT FOUND",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Quick Draw reaction time (seconds)",
+      "where": "Round result screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Eating Contest sandwich count (10 s round)",
+      "where": "Round result",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Milk bottle count (30 s round)",
+      "where": "Round result",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Baby time to sleep",
+      "where": "Round result",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Safe Crack / Treasure Chest time and treasure rank (4 tiers)",
+      "where": "Round result",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Joy-Con Rotation degrees (3 turns summed)",
+      "where": "Game/result screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Boxing Gym punches, Copy Dance match rate, Gorilla love score, Runway score",
+      "where": "Round result",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Plate Spin countdown from 2:00",
+      "where": "During play",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Shave percentage and time",
+      "where": "Replay screen",
+      "confidence": "high",
+      "scout": "d"
+    },
+    {
+      "stat": "Safe Crack timer (m:ss.cc) and locks found",
+      "where": "During the round",
+      "confidence": "high",
+      "scout": "d"
+    },
+    {
+      "stat": "Ball Count true number",
+      "where": "Answer reveal after guesses",
+      "confidence": "medium",
+      "scout": "d"
+    },
+    {
+      "stat": "Runway, Gorilla, Air Guitar, Dance Off numeric score",
+      "where": "End of round (inferred from player-recorded charts)",
+      "confidence": "medium",
+      "scout": "d"
+    },
+    {
+      "stat": "Saved records",
+      "where": "None: Cyberscore chart pages warn the record is not saved and ask players to photograph it",
+      "confidence": "medium",
+      "scout": "d"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Single release on Nintendo Switch (3 March 2017). Everybody 1-2-Switch! (2023) is a different game and nothing from it is included here.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Needs Joy-Con: a Switch Lite needs separate Joy-Con. On Switch 2, some modes need original Switch Joy-Con (Eating Contest uses the IR Motion Camera, which Joy-Con 2 lacks).",
+      "confidence": "high",
+      "sources": [
+        "JP",
+        "https://asobigokoro.work/1-2-switch-nintendo-switch-released-in-2017/"
+      ],
+      "scout": "a"
+    },
+    {
+      "note": "Official JP player information, as relayed by third parties, is 2 one-player games and 1 game for any number of players. Baby and Eating Contest are the two solo games; Soda Shake is the any-number one (this last mapping is an inference).",
+      "confidence": "medium",
+      "sources": [
+        "NINTEN",
+        "RUNTL",
+        "MIN"
+      ],
+      "scout": "a"
+    },
+    {
+      "note": "Unofficial solo use: Japanese feature lists 6 games a lone player can enjoy (Zen, Plate Spin, Eating Contest, Shave, Milk, Baby) by operating one or both sides themselves. Only Baby and Eating Contest are designed for one player.",
+      "confidence": "medium",
+      "sources": [
+        "IG",
+        "PIX"
+      ],
+      "scout": "a"
+    },
+    {
+      "note": "Save data cannot be backed up with Nintendo Switch Online cloud saves.",
+      "confidence": "medium",
+      "sources": [
+        "JP"
+      ],
+      "scout": "a"
+    },
+    {
+      "note": "Only platform is Nintendo Switch. The only update found is Ver. 1.1 (about 5-6 November 2017; a Nintendo of America history reportedly lists 31 October 2017), which adds video capture and requires system 4.0.0 or later. It adds no game content.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Everybody 1-2-Switch! (2023) is a separate game; its content was excluded.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Switch exclusive; a single edition released 3 March 2017. No ports found.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.0 (early November 2017) added 30-second video capture (system firmware 4.0.0+). No new content reported.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No demo found. Nothing found either way beyond that.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Switch 2 plays it, but IR modes need an original Joy-Con (R). No Switch 2 Edition or content update found.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Regional names differ: e.g. Sneaky Dice is 'Liar Dice' in Japanese sources; Quick Draw is 'Gunman'. Console language changes on-screen text and sounds.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "'Everybody 1-2-Switch!' (2023) is a separate game and was not used as a source of facts.",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Official English names: only Quick Draw, Ball Count, Milk, Soda Shake, Table Tennis, Eating Contest and Copy Dance are confirmed on an official Nintendo page. The other 21 rest on consistent third-party sources. Minor spelling variants: Safe Crack/Safe Cracker, Sneaky Dice/Die, Beach Flag/Flags.",
+    "[a] Results screens: for most of the 28, what the screen shows (score, time, rating, winner only) is unconfirmed. No official manual or full transcript was reached. Video footage would settle it.",
+    "[a] Whether any record or best result persists between sessions. Only one review (seen as a search summary) says nothing is saved.",
+    "[a] Whether there is any in-game counter of minigames played, wins, unlocks or completion.",
+    "[a] Exact unlock threshold (4 vs 5) and initial set size (5, 6, 7 or 8).",
+    "[a] Whether Signal Flags, Shave, Milk etc. can be started with a single Joy-Con connected, or require two.",
+    "[a] CPU opponent: none found anywhere; this is absence of evidence rather than an official statement.",
+    "[a] Official English names and menu labels for the single-game selection mode and Shuffle.",
+    "[a] Staff credits: whether the original game has a credits screen, where it is, and whether anything triggers it.",
+    "[a] Team Battle: whether team size or board length is selectable, and what the victory screen shows. Board details rest on one source each.",
+    "[a] Sword Fight win rule is in conflict across three sources.",
+    "[a] Sites that refused fetches: StrategyWiki, Fandom, GameFAQs, speedrun.com guide, Nintendo Life review, Destructoid.",
+    "[b] Exact initial minigame set and unlock condition: sources give 5, 6, 7 or 8 initial games and 4 to 6 plays.",
+    "[b] Whether ANY best score or record persists between sessions, and in which minigames. This is the single most important open question; needs a real console or a gameplay video of the menu.",
+    "[b] Level, stage or difficulty selection: none found for Baby, Safe Crack, Ball Count, Joy-Con Rotation, Eating Contest, Treasure Chest, Zen, Table Tennis, Beach Flag or any other game. Whether Ball Count or others have internal variations in ball count or rounds is unconfirmed.",
+    "[b] Names of the four treasure tiers in Safe Crack and Treasure Chest, and the time cut-off for each.",
+    "[b] Numeric thresholds or on-screen ratings for any minigame (Baby S rank is one unverified anecdote).",
+    "[b] Whether the Shave buzz cut is guaranteed or random on the third consecutive play, and whether consecutive-play streaks survive leaving to the menu.",
+    "[b] Whether other hidden variants exist beyond Nintendo's published list (Shave, Wizard, Telephone, Safe Crack/Treasure Chest). Nintendo presented these as a selection ('some of the hidden elements'), so the list may be incomplete.",
+    "[b] Whether there is an unlockable music player, video gallery or credits. A claim about locked soundtrack songs surfaced from one fetch of a Press Start page but could not be reproduced and looks unrelated to this game; treat as unfounded.",
+    "[b] Full list of Team Battle board tile types, selectable options (board length, team names), and whether all 28 games can appear (single-player Baby and Eating Contest inclusion unconfirmed).",
+    "[b] GameFAQs, speedrun.com guide, Nintendo Life review, New Game Network and NintendoWiki pages were blocked (403/402) and were not read directly.",
+    "[c] MOST IMPORTANT: whether the game saves and displays any best score, record, play count or cleared marker anywhere (main menu, per-game instruction screen, result screen). Not confirmed or denied. Needs a hardware check or menu video.",
+    "[c] Whether Quick Draw results show the shot angle in degrees in addition to reaction time.",
+    "[c] Whether Ball Count results reveal the true ball count and each guess's error.",
+    "[c] Numeric format and maximums for Runway, Copy Dance, Dance Off, Air Guitar, Gorilla, Samurai Training, Sword Fight, Wizard, Zen, Beach Flag, Soda, Shave; whether Zen or Beach Flag show a time.",
+    "[c] Treasure Chest / Safe Crack treasure names and the time threshold for each of the 4 ranks.",
+    "[c] Exact unlock threshold (4 of 7 versus 5 of 6 reports) and whether Shuffle and Team Battle have their own unlock condition.",
+    "[c] Whether head-shaving or changed ringtone leaves any persistent unlock, or only triggers within a consecutive-play streak.",
+    "[c] Whether Joy-Con straps are required or enforced by the game (no source found).",
+    "[c] Which game is playable in handheld mode (likely Baby; not confirmed), and which game is the 'any number of players' one (likely Soda).",
+    "[c] Whether a demo ever existed.",
+    "[c] Pro Controller usability was not researched with a source.",
+    "[c] Could not fetch: GameFAQs pages, speedrun.com guide, Press Start unlock guide, Nintendo Fandom, GamerDad, Destructoid.",
+    "[d] Names of treasure tiers 2-4 in Safe Crack and Treasure Chest, including the best one, and every time cut-off. No in-game item names found for any tier.",
+    "[d] No trustworthy typical Quick Draw reaction time or Joy-Con Rotation degree total.",
+    "[d] Screenshots of the result screens for Quick Draw, Eating Contest, Baby, Milk, Joy-Con Rotation, Runway and Gorilla were not seen.",
+    "[d] Whether Copy Dance shows any numeric or percentage score.",
+    "[d] Maximum score for Runway and Gorilla.",
+    "[d] Literal main-menu labels for the single-game mode and Shuffle.",
+    "[d] No video transcripts were retrievable. speedrun.com guide, GameFAQs, namu.wiki and TV Tropes refused fetches. Cyberscore pages returned unrelated filler text to the fetcher, so its values come from search-result summaries only and should be treated as approximate."
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "beat": "side content",
+  "game": "Advance Wars 1+2: Re-Boot Camp",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "WWN-unlock": "https://www.warsworldnews.com/wp/aw12r/game-aw12r/unlockables-and-secrets-rbc/",
+    "WWN-wroverview": "https://www.warsworldnews.com/wp/aw12r/warroom-aw12r/w0-00-war-room-overview/",
+    "WWN-wrlist": "https://www.warsworldnews.com/wp/aw12r/warroom-aw12r/w0-01-war-room-speed-limits/",
+    "GameRant": "https://gamerant.com/advance-wars-1-plus-2-re-boot-camp-unlockable-cos-sonja-mission-rivals-how-to/",
+    "AotF": "https://attackofthefanboy.com/guides/how-to-get-all-unlockables-in-advance-wars-12-re-boot-camp/ (search snippet only, fetch 403)",
+    "AWREV": "https://www.awrev.com/rbcunlockables.php",
+    "GoNintendo": "https://gonintendo.com/contents/19865-review-advance-wars-1-2-re-boot-camp-fires-on-all-cylinders",
+    "GameFAQs-medals": "https://gamefaqs.gamespot.com/switch/323666-advance-wars-1-plus-2-re-boot-camp/answers/628922-all-medal-requirements (search snippet only)",
+    "Gameranx-shop": "https://gameranx.com/features/id/463931/article/advance-wars-12-re-boot-camp-how-to-unlock-hachis-shop/ (search snippet only)",
+    "Gameranx-warroom": "https://gameranx.com/features/id/463915/article/advance-wars-12-re-boot-camp-how-to-unlock-the-war-room/ (search snippet only)",
+    "Nintendo": "https://www.nintendo.com/us/store/products/advance-wars-1-2-re-boot-camp-114408/ (search snippet only)",
+    "Destructoid-map": "https://www.destructoid.com/what-is-the-biggest-map-size-you-can-make-in-advance-wars-12-re-boot-camp/ (search snippet only, fetch 403)",
+    "Wikipedia": "https://en.wikipedia.org/wiki/Advance_Wars_1%2B2:_Re-Boot_Camp"
+  },
+  "findings": [
+    {
+      "category": "medals",
+      "name": "ID Tag medals (in-game achievement list): 6 categories x Bronze/Silver/Gold = 18 medals",
+      "detail": "Categories: Advance Wars Campaign, Advance Wars 2 Campaign, War Room, Design Maps, Hachi's Shop, Online. No in-game medal names were found; these are category + tier labels. ID Tag unlocks after Field Training.",
+      "trackable": "Medals appear on the player's ID Tag, which can be decorated with them. Unknown whether the game shows progress counts toward an unearned medal.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlock", "GoNintendo", "GameFAQs-medals"]
+    },
+    {
+      "category": "medals",
+      "name": "Campaign medals (one set per campaign)",
+      "detail": "Bronze: clear the campaign on Casual or Classic. Silver: complete every mission (other source: clear 100%). Gold: beat the Challenge Campaign. Same for Advance Wars 2.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlock", "GameFAQs-medals"]
+    },
+    {
+      "category": "medals",
+      "name": "War Room medals",
+      "detail": "Bronze: A rank or better on 1 map. Silver: A rank or better on 7 maps. Gold: S rank on 15 maps.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["WWN-unlock", "GameFAQs-medals", "chaptercheats search snippet"]
+    },
+    {
+      "category": "medals",
+      "name": "Design Maps medals",
+      "detail": "Bronze: create a map. Silver: share a map. Gold: share 5 times (or 5 maps; exact wording not confirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlock", "GameFAQs-medals"]
+    },
+    {
+      "category": "medals",
+      "name": "Hachi's Shop medals",
+      "detail": "Bronze: buy one item (GameFAQs snippet says 'buy a CO Ticket'). Silver: buy 3 of each item type (CO, Map, Music, Art). Gold: buy everything.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlock", "GameFAQs-medals"]
+    },
+    {
+      "category": "medals",
+      "name": "Online medals",
+      "detail": "Bronze: 1 online match. Silver: CONFLICT, 3 matches (WWN) vs 5 (GameFAQs snippet). Gold: 10 matches.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["WWN-unlock", "GameFAQs-medals"]
+    },
+    {
+      "category": "war room",
+      "name": "War Room: 30 maps (20 from Advance Wars, 10 from Advance Wars 2)",
+      "detail": "AW1: Spann Island, Moji Island, Duo Falls, Sole Harbor, Pivot Isle, Land's End, Kita Straight, Point Stormy, Ridge Island, Mial's Hope, Bounty River, Toil Ferry, Twin Isle, Dire Range, Egg Islands, Terra Maw, Stamp Islands, Rivers Four, Ring Islands, Last Mission. AW2: Pay Dirt, Long Road, Nest Egg, The Trident, Banker Hills, Missile Plains, Lost Basin, Risky Vale, The Ring, Strong Land. The 20/10 split is read from the list order.",
+      "trackable": "High scores and rank icons are kept per map; Style 1 and Style 2 each keep separate records.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-wrlist", "WWN-wroverview"]
+    },
+    {
+      "category": "war room",
+      "name": "War Room ranks S, A, B, C, D",
+      "detail": "Score out of 300 (Speed, Power, Technique, 100 each). S 280-300, A 240-279, B 200-239, C 150-199, D 0-149.",
+      "trackable": "Rank per map.",
+      "confidence": "medium",
+      "sources": ["WWN-wroverview"]
+    },
+    {
+      "category": "war room",
+      "name": "War Room unlock",
+      "detail": "After the first campaign mission following the optional tutorial, either difficulty. Any unlocked CO can be picked. Winning pays shop currency.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["Gameranx-warroom", "Nintendo", "GoNintendo"]
+    },
+    {
+      "category": "hachi's shop",
+      "name": "Hachi's Shop: access and currency",
+      "detail": "Opens with the Gallery after the first two campaign missions (Casual or Classic). Currency is called coins by most guides and Points by Wars World News; the in-game term is not confirmed. Earned from campaign and War Room. One review says Classic pays more than Casual. No earning rates or total cost of the shop found.",
+      "trackable": "Unknown whether the shop shows an owned/total counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["Gameranx-shop", "GoNintendo", "Nintendo", "Wikipedia"]
+    },
+    {
+      "category": "hachi's shop",
+      "name": "Shop stock: COs, maps, music, artwork, extra modes and cosmetics",
+      "detail": "One source lists: 16 COs; 28 maps sold individually at 100 each plus map packs (Classic Case, Bonus Case; AWREV says packs cost 1200); 67 songs at 150; 20 CO artworks at 200; Challenge Campaign (1), Challenge Campaign 2 (2), Dossier (300), Alt. Colors (300, after AW1 mission 'Enigma'), Extra Parts in Design Maps (300). Item counts came from automated extraction of a single page (map table had duplicate entries) and must not be used as targets.",
+      "trackable": "Unknown.",
+      "confidence": "low",
+      "sources": ["WWN-unlock", "AWREV"]
+    },
+    {
+      "category": "co",
+      "name": "Playable CO roster: 20",
+      "detail": "Andy, Max, Sami, Nell, Hachi, Olaf, Grit, Colin, Kanbei, Sonja, Sensei, Eagle, Drake, Jess, Flak, Lash, Adder, Hawke, Sturm, Clone Andy. 16 are bought in the shop; by elimination Andy, Max, Sami and Olaf are not (that they are free from the start is inferred, not stated).",
+      "confidence": "medium",
+      "sources": ["https://www.warsworldnews.com/wp/category/aw12r/", "WWN-unlock"]
+    },
+    {
+      "category": "co unlock",
+      "name": "AW1 COs made purchasable by campaign progress",
+      "detail": "Grit: Mission 10 'History Lesson'. Kanbei: Mission 14 'Kanbei's Error'. Sonja: Mission 17 'Sonja's Goal'. Eagle: Mission 20 'Wings of Victory'. Drake: Mission 21 'Battle Mystery'. Clone Andy: Mission 24 'The Final Battle'. Then bought in Hachi's Shop (900 each per WWN). Unlockable on Casual.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GameRant", "AotF", "WWN-unlock"]
+    },
+    {
+      "category": "co unlock",
+      "name": "AW2 COs made purchasable by campaign progress",
+      "detail": "Flak: Mission 8 'Liberation'. Colin: Mission 14 'Two-Week Test'. Lash: Mission 16 'Factory Blues'. Sensei: Mission 23 'Foul Play'. Adder: Mission 24 'The Hunt's End'. Jess: Mission 31 'Rain of Fire'. Hawke: Mission 32 'Great Sea Battle'. Sturm: Mission 34 'Final Front'. WWN prices: Sturm 1000, the rest 900.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GameRant", "AotF", "WWN-unlock"]
+    },
+    {
+      "category": "co unlock",
+      "name": "Nell and Hachi",
+      "detail": "Nell: 100% completion of the AW1 campaign. Hachi: 100% completion of the AW2 campaign. 1000 each. Some sources say only finishing the campaign is needed (Video Games Blogger for Nell; GameFAQs cheats page for Hachi). The definition of 100% was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["GameRant", "AotF", "WWN-unlock"]
+    },
+    {
+      "category": "gallery",
+      "name": "Gallery: music and artwork viewer",
+      "detail": "Contains music (R3 switches between standard, shop/menu and combat arrangements) and artwork. Besides 20 shop artworks, WWN lists Bonus Artwork 1-2 (clear each campaign on Casual/Classic) and Reward Artwork 1-4 (clear each campaign on Casual/Classic and on Challenge). The full list of in-game Gallery section names was not found.",
+      "trackable": "Unknown whether the Gallery shows a completion counter.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["WWN-unlock"]
+    },
+    {
+      "category": "challenge campaign",
+      "name": "Challenge Campaign and Challenge Campaign 2",
+      "detail": "Harder campaign variants, one per game. Each becomes purchasable after clearing the corresponding campaign on Casual or Classic (1 and 2 currency respectively). Mission content and records are the campaign scout's area.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["WWN-unlock"]
+    },
+    {
+      "category": "versus",
+      "name": "Versus mode",
+      "detail": "Up to 4 players on one console (pass-and-play) or multiple consoles via local wireless (each with its own copy, per GoNintendo). Can be played against the CPU. Style 1 or Style 2 selectable (Style 2 unlocks on starting the AW2 campaign). Official wording is only 'dozens of maps'; no exact map count found.",
+      "confidence": "medium",
+      "sources": ["Nintendo", "GoNintendo", "https://www.nintendolife.com/features/hands-on-advance-wars-1plus2-re-boot-camp-slicker-shinier-sassier-strategy (search snippet, CPU play)"]
+    },
+    {
+      "category": "online",
+      "name": "Online: 1v1, friends list only",
+      "detail": "No random matchmaking. Larger maps are not eligible for online play (a GameFAQs snippet suggests a 300-square cap; low). Requires Nintendo Switch Online as with any Switch online play (not separately confirmed).",
+      "confidence": "high",
+      "sources": ["Wikipedia", "GoNintendo", "Nintendo"]
+    },
+    {
+      "category": "design room",
+      "name": "Design Room (map editor): 50 save slots",
+      "detail": "Up to 50 maps per console. Sharing is online with friends or via local wireless.",
+      "trackable": "Unknown whether the game counts maps created or shared other than through the medals.",
+      "confidence": "medium",
+      "sources": ["Destructoid-map", "Nintendo", "https://videochums.com/article/advance-wars-1-2-re-boot-camp-modes-and-skills"]
+    },
+    {
+      "category": "design room",
+      "name": "Map size and placement limits",
+      "detail": "Max 30x20, min 10x10 (Destructoid). A second guide states: at least 2 HQs, 10-60 properties, 50 units per army; this guide is weak and may mix in GBA rules.",
+      "confidence": "low",
+      "sources": ["Destructoid-map", "https://www.ludo.guide/guide/advance-wars/design-map-restrictions"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Medals earned (18, Bronze/Silver/Gold in 6 categories)", "where": "ID Tag", "confidence": "medium" },
+    { "stat": "War Room rank and high score per map (30 maps, separate per Style)", "where": "War Room", "confidence": "medium" },
+    { "stat": "Items bought in Hachi's Shop", "where": "Only confirmed through the Hachi's Shop medals; no on-screen counter confirmed", "confidence": "low" },
+    { "stat": "Online matches completed", "where": "Only confirmed through the Online medals; no on-screen counter confirmed", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Nintendo Switch exclusive remake. Only Ver. 1.0.0 is listed by Perfectly Nintendo (page dated 2023); no later patch notes found.", "confidence": "medium" },
+    { "note": "No DLC, paid or free, was found in any search. Absence of evidence, not an official statement.", "confidence": "medium" },
+    { "note": "GBA-original War Room data found online (20 AW1-only maps, scores out of 999, coin total 92, Stats/Records screen with gold entries) describes the original game, not this remake. Do not use it.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Total Versus map count and its categories (2P/3P/4P etc.) not found.",
+    "Exact counts of shop items per category; the single-source tally (16 COs, 28 single maps + packs, 67 songs, 20 artworks) is unverified, and the contents and prices of Classic Case / Bonus Case are unclear.",
+    "Total currency needed to buy everything, and earning rates per mission or War Room map. In-game currency name (coins vs Points).",
+    "Whether Hachi's Shop or the Gallery shows an owned/total counter, and Gallery section names.",
+    "Whether the ID Tag shows progress toward unearned medals; official medal names.",
+    "Whether any overall completion percentage or records/statistics screen exists in the remake (none confirmed).",
+    "Online Silver medal: 3 vs 5 matches.",
+    "How many War Room maps start unlocked and how many are bought in the shop; whether War Room medals count Style 1 and Style 2 on the same map separately.",
+    "Exact meaning of '100% completion' for Nell and Hachi (all missions only, or also alternate/secret missions or ranks).",
+    "Design Room limits beyond save slots and map size.",
+    "Current status of online service as of December 2026 was not specifically confirmed; no shutdown notice found.",
+    "No missable side content was found, but no source states that nothing is missable. Note: any save-slot or data deletion behaviour was not researched.",
+    "Unreachable sources (403/402/timeout): GameFAQs, Wars Wiki, Advance Wars Fandom, Attack of the Fanboy, Destructoid, StrategyWiki. Facts from them come from search snippets only."
+  ]
+}

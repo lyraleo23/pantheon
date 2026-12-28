@@ -1,0 +1,259 @@
+{
+  "beat": "systems",
+  "game": "1-2-Switch",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "save data",
+      "name": "One save shared by all user profiles",
+      "detail": "Nintendo support names 1-2-Switch as a title where all users on a console share a single save, which cannot be moved with user data transfer. This does NOT establish what the save contains.",
+      "trackable": "No on-screen display implied.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://nintendo.com/my/support/qa/detail/34107", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/27394"]
+    },
+    {
+      "category": "save data",
+      "name": "No Nintendo Switch Online cloud save backup",
+      "detail": "Stated on the official Japanese product page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/aacca/index.html"]
+    },
+    {
+      "category": "records",
+      "name": "Persistent best scores / records screen",
+      "detail": "NEITHER CONFIRMED NOR DENIED. No source found describes a records menu, best-score screen, play counter, cleared marker or completion percentage. A GameFAQs forum post (seen only as a search summary; page returned 403) says Baby saves a high score. A review (The Game Hoard) says Baby adds nothing 'save a high score for the time it took', where 'save' most likely means 'except', so it is not evidence of persistence. Treat every personal best as NOT trackable until verified on hardware.",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://gamefaqs.gamespot.com/boards/204206-1-2-switch/75037453", "https://thegamehoard.com/2019/09/18/1-2-switch-switch/"]
+    },
+    {
+      "category": "native achievements",
+      "name": "No achievement list found",
+      "detail": "Switch-only title; the Switch has no system-level achievements, and no search surfaced an in-game achievement, medal or stamp list, nor any PSN, Steam or Xbox list. Absence of evidence, not an official denial.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/1-2-Switch", "search: 1-2-Switch achievements exophase (no hit)"]
+    },
+    {
+      "category": "unlock",
+      "name": "Starting minigames and full unlock",
+      "detail": "Commonly reported: 7 games at start (Zen, Quick Draw, Samurai Training, Table Tennis, Beach Flag, Boxing Gym, Copy Dance); playing at least 4 unlocks the other 21 (28 total). CONFLICT: other reports say 5 of 6 games, or 'only 5 games available at first'. The exact threshold should not be used in a description.",
+      "trackable": "Unlocked games appear in the game selection. No counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamefaqs.gamespot.com/switch/204206-1-2-switch/cheats", "https://press-start.com.au/guides/2017/03/06/unlock-mini-games-1-2-switch/", "https://thegamehoard.com/2019/09/18/1-2-switch-switch/", "https://www.nintendolife.com/forums/nintendo-switch/1-2-switch_only_6_games", "https://www.heypoorplayer.com/2017/03/06/1-2-switch-review/"]
+    },
+    {
+      "category": "hidden variant",
+      "name": "Shave: head-shaving challenge",
+      "detail": "Appears after playing Shave repeatedly in a row. Nintendo UK says three times in a row; a fan blog says more than two.",
+      "trackable": "Visible when offered; no persistent marker confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html", "https://nintendoeverything.com/nintendo-shares-some-1-2-switch-easter-eggs/"]
+    },
+    {
+      "category": "hidden variant",
+      "name": "Telephone: different ringtone on consecutive plays",
+      "detail": "After two or more consecutive games your own ringtone changes, and decoy bells must not be answered.",
+      "trackable": "Audio only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendoeverything.com/nintendo-shares-some-1-2-switch-easter-eggs/", "https://waldenheim.wordpress.com/2017/04/07/stealthily-presenting-hidden-secrets-in-1-2-switch/"]
+    },
+    {
+      "category": "reward tiers",
+      "name": "Safe Crack and Treasure Chest: 4 treasure ranks by clear time",
+      "detail": "Faster opening gives a better treasure. Each of the two games has four treasure types. No source gives the time thresholds or treasure names.",
+      "trackable": "Treasure shown at the end of the round. No collection screen found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html", "https://nintendoeverything.com/nintendo-shares-some-1-2-switch-easter-eggs/"]
+    },
+    {
+      "category": "results display",
+      "name": "Quick Draw",
+      "detail": "Shows win/loss and reaction time in seconds. Firing before the call is a false start and the round is redone. A rushed shot can miss and hit the ground, so aim matters. Whether an ANGLE in degrees is displayed is unconfirmed.",
+      "trackable": "Reaction time on the result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://game.watch.impress.co.jp/docs/news/1039063.html", "https://www.nintendo.com/jp/switch/aacca/movie/quickdraw.html", "https://www.nintendolife.com/forums/nintendo-switch/1_2_switch_quickdraw_records"]
+    },
+    {
+      "category": "results display",
+      "name": "Milk",
+      "detail": "Score is a number of bottles/glasses filled in a 30-second round. A preview reports scores of 11 to 14.",
+      "trackable": "Count during/after the round.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.speedrun.com/api/v1/games/1_2_switch/levels", "https://game.watch.impress.co.jp/docs/news/1039063.html"]
+    },
+    {
+      "category": "results display",
+      "name": "Eating Contest",
+      "detail": "Number of sandwiches eaten in a 10-second round. Community charts: top Cyberscore entry 13; Famitsu 2017 preview saw 9 and 11. These are community numbers, not in-game targets.",
+      "trackable": "Count on the result screen; no saved best confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.speedrun.com/api/v1/games/1_2_switch/levels", "https://cyberscore.me.uk/charts/588995", "https://www.famitsu.com/news/201701/13124806.html"]
+    },
+    {
+      "category": "results display",
+      "name": "Safe Crack",
+      "detail": "Open 3 locks before the opponent. Clear time determines treasure. Community speedrun times (about 6.5 to 10 s) accept screenshots of the end time, which implies a time is shown.",
+      "trackable": "End time (implied) and treasure.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.speedrun.com/api/v1/games/1_2_switch/categories", "https://www.speedrun.com/api/v1/runs?game=1_2_switch&level=r9g48mj9", "https://gamelovebirds-minatomo.link/1-2-switch-tips/"]
+    },
+    {
+      "category": "results display",
+      "name": "Baby",
+      "detail": "Time taken to put the baby to sleep is shown on screen. One player.",
+      "trackable": "Time on the result screen; saving unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.4gamer.net/games/368/G036847/20170302130/", "https://thegamehoard.com/2019/09/18/1-2-switch-switch/"]
+    },
+    {
+      "category": "results display",
+      "name": "Joy-Con Rotation",
+      "detail": "Scored in degrees rotated; three turns per player, summed; a turn with too much tilt or movement scores 0.",
+      "trackable": "Degrees total (exact on-screen presentation not confirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.jkong.co.uk/2017/03/19/taking-risks-on-rotations/", "https://gamelovebirds-minatomo.link/1-2-switch-tips/"]
+    },
+    {
+      "category": "results display",
+      "name": "Ball Count",
+      "detail": "Each player guesses the number of balls; closer guess wins. Whether the screen shows the true count and error was not confirmed (a reveal is very likely but unsourced).",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.4gamer.net/games/368/G036847/20170113144/", "https://gamelovebirds-minatomo.link/1-2-switch-tips/"]
+    },
+    {
+      "category": "results display",
+      "name": "Point/percentage games",
+      "detail": "Copy Dance: match rate, higher wins. Gorilla: final 'love score'. Runway: a score, higher wins. Boxing Gym: number of punches landed shown at the end.",
+      "trackable": "On result screen; numeric format and maximums unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.4gamer.net/games/368/G036847/20170113144/", "https://www.4gamer.net/games/368/G036847/20170302130/", "https://gamelovebirds-minatomo.link/1-2-switch-tips/", "https://tsumige.net/archives/2630"]
+    },
+    {
+      "category": "results display",
+      "name": "Win-condition-only games",
+      "detail": "Sword Fight: first to land 5 hits. Table Tennis: first to 5 points. Samurai Training: alternate attack/catch until decided. Telephone: first to answer. Sneaky Dice: dice totals. Baseball: most runs, sides switch at 3 outs. No numeric record beyond the match score was found.",
+      "trackable": "Match outcome only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamelovebirds-minatomo.link/1-2-switch-tips/"]
+    },
+    {
+      "category": "ending",
+      "name": "Plate Spin has a two-minute timer and a definitive end",
+      "detail": "On-screen timer counts down from 2:00. Surviving it was first documented publicly in June 2025 by a player and partner. Cooperative survival of the pair was described; extremely hard.",
+      "trackable": "On-screen countdown only; no saved clear marker reported.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendoeverything.com/8-years-later-first-person-ever-beats-nintendo-switch-game-1-2-switch/", "https://nintendowire.com/news/2025/06/03/1-2-switch-player-claims-to-be-the-first-to-truly-beat-the-game-by-completing-its-most-difficult-minigame/"]
+    },
+    {
+      "category": "player count",
+      "name": "Solo-playable minigames: Baby and Eating Contest",
+      "detail": "Official page reportedly states two one-player games and one for any number of players (likely Soda, which is an inference). Eating Contest is 1 or 2 players; two needs a second Joy-Con (R). Ball Count can be improvised alone but is not a solo mode. All others need two people; Team Battle needs a group. No CPU opponent reported.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://runtl.com/1-2-switch-review/", "https://thegamehoard.com/2019/09/18/1-2-switch-switch/", "https://gamelovebirds-minatomo.link/1-2-switch-tips/", "https://excelll.info/1-2-switch"]
+    },
+    {
+      "category": "modes",
+      "name": "Team Battle and Shuffle",
+      "detail": "Team Battle: two teams, up to about 20 players, roulette picks minigames, board/race to the goal, comeback mechanics. Shuffle: random minigames, with an option of five at random. Team Battle has no in-game timer per speedrun rules.",
+      "trackable": "Board position during the match only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/jp/switch/aacca/index.html", "https://nintendoeverything.com/1-2-switch-has-shuffle-team-match-modes/", "https://www.speedrun.com/api/v1/games/1_2_switch/levels"]
+    },
+    {
+      "category": "RNG",
+      "name": "Randomised elements",
+      "detail": "Shuffle picks and Team Battle roulette are random (sourced). Ball Count quantity, Safe Crack vibration feel/positions, Sneaky Dice rolls and the Quick Draw call timing appear to vary per round (mostly inference; only Safe Crack variation is loosely stated by a Japanese source).",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://nintendoeverything.com/1-2-switch-has-shuffle-team-match-modes/", "https://gamelovebirds-minatomo.link/1-2-switch-tips/", "scout inference"]
+    },
+    {
+      "category": "missable",
+      "name": "No missable content identified",
+      "detail": "No story, limited-time content or one-way choices found. The hidden variants and treasure ranks can be replayed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/1-2-Switch", "scout inference"]
+    },
+    {
+      "category": "hardware",
+      "name": "Joy-Con required; IR camera and HD Rumble used",
+      "detail": "Built around two detached Joy-Con (one per player). Eating Contest uses the right Joy-Con's IR Motion Camera. HD Rumble drives Ball Count, Safe Crack and others. Official modes: TV and Tabletop; Nintendo UK notes one game can be played in handheld mode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/1-2-Switch", "https://www.nintendo.com/us/store/products/1-2-switch-switch/", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/1-2-Switch-1173186.html"]
+    },
+    {
+      "category": "hardware",
+      "name": "Switch Lite",
+      "detail": "Not playable on the Lite alone; separate Joy-Con must be connected (and charged with a separate accessory).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/aacca/index.html", "https://www.nintendo.com/sg/hardware/switch/modal/joycon.html"]
+    },
+    {
+      "category": "hardware",
+      "name": "Switch 2 / Joy-Con 2",
+      "detail": "Runs on Switch 2, but Joy-Con 2 has no IR camera, so IR modes (Eating Contest) need an original Joy-Con (R) connected wirelessly. Original Joy-Con cannot be charged directly on the Switch 2 console. Original Joy-Con straps do not fit Joy-Con 2 per the accessory compatibility page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/sg/hardware/switch2/compatibility/index.html", "https://www.nintendo.com/jp/switch/aacca/index.html", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68426", "https://asobigokoro.work/1-2-switch-nintendo-switch-released-in-2017/"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Persistent best scores / records", "where": "NOT FOUND. No records screen confirmed", "confidence": "low" },
+    { "stat": "Play counts", "where": "NOT FOUND in the game. (The console's own playtime is outside the game.)", "confidence": "low" },
+    { "stat": "Cleared markers / completion percentage", "where": "NOT FOUND", "confidence": "low" },
+    { "stat": "Quick Draw reaction time (seconds)", "where": "Round result screen", "confidence": "medium" },
+    { "stat": "Eating Contest sandwich count (10 s round)", "where": "Round result", "confidence": "medium" },
+    { "stat": "Milk bottle count (30 s round)", "where": "Round result", "confidence": "medium" },
+    { "stat": "Baby time to sleep", "where": "Round result", "confidence": "medium" },
+    { "stat": "Safe Crack / Treasure Chest time and treasure rank (4 tiers)", "where": "Round result", "confidence": "medium" },
+    { "stat": "Joy-Con Rotation degrees (3 turns summed)", "where": "Game/result screen", "confidence": "medium" },
+    { "stat": "Boxing Gym punches, Copy Dance match rate, Gorilla love score, Runway score", "where": "Round result", "confidence": "medium" },
+    { "stat": "Plate Spin countdown from 2:00", "where": "During play", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch exclusive; a single edition released 3 March 2017. No ports found.", "confidence": "high" },
+    { "note": "Ver. 1.1.0 (early November 2017) added 30-second video capture (system firmware 4.0.0+). No new content reported.", "confidence": "high" },
+    { "note": "No demo found. Nothing found either way beyond that.", "confidence": "low" },
+    { "note": "Switch 2 plays it, but IR modes need an original Joy-Con (R). No Switch 2 Edition or content update found.", "confidence": "medium" },
+    { "note": "Regional names differ: e.g. Sneaky Dice is 'Liar Dice' in Japanese sources; Quick Draw is 'Gunman'. Console language changes on-screen text and sounds.", "confidence": "medium" },
+    { "note": "'Everybody 1-2-Switch!' (2023) is a separate game and was not used as a source of facts.", "confidence": "high" }
+  ],
+  "gaps": [
+    "MOST IMPORTANT: whether the game saves and displays any best score, record, play count or cleared marker anywhere (main menu, per-game instruction screen, result screen). Not confirmed or denied. Needs a hardware check or menu video.",
+    "Whether Quick Draw results show the shot angle in degrees in addition to reaction time.",
+    "Whether Ball Count results reveal the true ball count and each guess's error.",
+    "Numeric format and maximums for Runway, Copy Dance, Dance Off, Air Guitar, Gorilla, Samurai Training, Sword Fight, Wizard, Zen, Beach Flag, Soda, Shave; whether Zen or Beach Flag show a time.",
+    "Treasure Chest / Safe Crack treasure names and the time threshold for each of the 4 ranks.",
+    "Exact unlock threshold (4 of 7 versus 5 of 6 reports) and whether Shuffle and Team Battle have their own unlock condition.",
+    "Whether head-shaving or changed ringtone leaves any persistent unlock, or only triggers within a consecutive-play streak.",
+    "Whether Joy-Con straps are required or enforced by the game (no source found).",
+    "Which game is playable in handheld mode (likely Baby; not confirmed), and which game is the 'any number of players' one (likely Soda).",
+    "Whether a demo ever existed.",
+    "Pro Controller usability was not researched with a source.",
+    "Could not fetch: GameFAQs pages, speedrun.com guide, Press Start unlock guide, Nintendo Fandom, GamerDad, Destructoid."
+  ]
+}

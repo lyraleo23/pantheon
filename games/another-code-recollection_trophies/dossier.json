@@ -1,0 +1,1145 @@
+{
+  "game": "Another Code: Recollection",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Lost Memories crane 3 (Rex's room): short window in Ch.5 (two JP sources) vs still available in the Epilogue (Perfectly Nintendo). Treat as missable.",
+    "Two Memories cutoff for cranes 1-12: end of Ch.5 vs lab descent in Ch.6; probably the same moment.",
+    "JC Valley cranes: sources disagree on recovery in Ch.8.",
+    "Rainbow gum: comes with the last token vs random (9th/10th try).",
+    "Eco-Master Badge: show Tommy the rainbow gumball vs the gold token also works.",
+    "True ending for all cranes: one untraceable summary; other sources say no reward. Rejected.",
+    "Photo limit: 10 (remake) vs 36 (probably DS)."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Two stories in fixed order: Two Memories (7 chapters), then Journey into Lost Memories (8 chapters)",
+      "detail": "15 chapters total. Japanese names: 2つの記憶 (7章) and 記憶の扉 (8章). The second story has 8 chapters in the remake; the Wii original had 8 plus a separate Final Chapter.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/index.html",
+        "https://note.com/gentle_lion349/n/n8c29a214b23a"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.1 'Meet with D' (ディーとの出会い)",
+      "detail": "Broken bridge, landing on Blood Edward Island, gate, graveyard, mansion door. Ends on entering the mansion and meeting D.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299231647486737430.html",
+        "https://finalweapon.net/2024/01/23/another-code-two-memories-chapter-1-walkthrough/ (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.2 'Lawrence's Mansion' / 'The House of Lawrence' (ローレンスの屋敷)",
+      "detail": "Mansion 1F/2F: silver dishes, safe, Franny's room dolls, Golden Bird Room, piano performance. English wording is uncertain.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299579156310564430.html",
+        "search snippets (FinalWeapon, ChapterCheats)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.3 (パパとの再会, 'Reunion with Dad')",
+      "detail": "West wing 2F, kitchen, dining room (Mom's death article), lounge radio. Ends on reaching the entrance hall. Official English title not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299593346127524617.html",
+        "https://guias.geemugeemu.com/guias/another-code-recollection (Spanish: El rencuentro)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.4 'D's Memory' (ディーの記憶)",
+      "detail": "Entrance hall water-pressure puzzle, Silver Bird Room, wine cellar key. English title rests on one fan video.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299612164342169957.html",
+        "https://www.youtube.com/watch?v=xYBrOdN8S-8"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.5 (エドワード家の秘密, 'The Edward Family Secret')",
+      "detail": "Courtyard, Lawrence's room, star compass puzzle, Lawrence's hidden room. Ends on finding the hidden staircase. POINT OF NO RETURN for the mansion. English title is a translation.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299624034256078276.html",
+        "https://kdou.livedoor.blog/archives/10728390.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.6 'ANOTHER Activated' (アナザー起動)",
+      "detail": "Underground lab, power panel with three security keys, talk with Richard, ANOTHER is activated and Ashley restores the memory.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299635659189032366.html",
+        "https://finalweapon.net/2024/01/23/another-code-two-memories-chapter-6-walkthrough/ (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Two Memories Ch.7 'The Miracle of the Blue Moon' (蒼い月の奇跡), final chapter of part 1",
+      "detail": "Underground confrontation with Bill, then Richard and D, then the beach with D and the Captain, which ends part 1.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299641407314870629.html",
+        "GameFAQs/YouTube search snippets"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "climax",
+      "name": "Bill Edward confrontation (Two Memories)",
+      "detail": "In Ch.7, underground. Ashley recalls who killed Sayoko and the answer is Bill. Bill threatens Ashley with a gun and falls to his death. It is a story and memory-recall scene, not a boss fight. Reported remake difference: Richard jumps to try to save Bill, and Bill's motive leans to money.",
+      "trackable": "Story-gated; cannot be skipped to reach part 2.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299641407314870629.html",
+        "https://gamefaqs.gamespot.com/boards/426391-another-code-recollection/80678876 (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "story milestone",
+      "name": "D (Daniel Edward) recovers his memory and passes on",
+      "detail": "Truth per review of the remake: Henry shot D's father Thomas in the Silver Bird Room and D later died in a fall. Regains the memory around Bill's fall and then departs. Reported as automatic: the DS 'D stays earthbound' bad ending is said to be removed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.momotoyuin.com/entry/anothercode-recollection",
+        "https://cing.fandom.com/wiki/Another_Code:_Recollection_changes (search snippet, page returned 402)",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/AnotherCode (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.1 (突然の思い出; Wii English 'Sudden Flashback')",
+      "detail": "Lake Juliet campsite and guesthouse. Ashley proves her innocence to Tommy with DAS photos and brings charcoal back to camp.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299660885847221670.html",
+        "GameFAQs Wii walkthrough (English title, original only, low)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.2 (マシューとの出会い; Wii English 'Matthew's Story')",
+      "detail": "Abandoned house well, boathouse, retrieving the case with an RC boat.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299730752180872182.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.3 (伝えたい思い; Wii English 'I Want You to Know')",
+      "detail": "Old house, clock tower, roof bridge, Richard's cottage PC and floppy disk.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299747166774125558.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.4 (湖の秘密; 'Secret of the Lake')",
+      "detail": "Water analysis at the mermaid statue, John Smith, Bob's restaurant, Ryan's house. Contains dialogue choices.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299753623150183359.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.5 (鳴らない時計台; 'Silent Clock Tower')",
+      "detail": "Janet's music box, Charlotte's house, greenhouse ball-rolling minigame. Ends on opening the clock tower with the moon key. The Alfred house cannot be re-entered after leaving it.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299771689175139263.html",
+        "https://kdou.livedoor.blog/archives/10728390.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.6 'Five Years Ago' (5年前の真実)",
+      "detail": "Clock tower mechanism, search for Matthew, Crusoe Resort, first arrival at JC Valley with Ryan.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299785060247202233.html",
+        "https://finalweapon.net/2024/01/31/another-code-lost-memories-chapter-6-walkthrough/ (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.7 (JCヴァレーの謎, 'The Mystery of JC Valley')",
+      "detail": "JC Valley research floors B1 to B3. Ian, lock Sophia in via security cameras, free Richard from the liquid memory storage. Official English title not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299800572175885185.html",
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Lost Memories Ch.8 'The Truth of Memory' (記憶の中の真実), final chapter",
+      "detail": "Delete Sayoko's memories with the RAS so they do not overwrite Ashley's, phone call with Ian and Gina, Sayoko's grave on the small island (kaleidoscope tombstone puzzle, answer LOVE), farewells at the cottages, then Jessica at the bus stop. Choosing 'I'm OK' (大丈夫) ends the story and leads to credits.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299808778449076368.html",
+        "https://finalweapon.net/2024/01/31/another-code-lost-memories-chapter-8-walkthrough/ (search snippet only, English title)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "climax",
+      "name": "Ryan Gray confrontation in JC Valley (Lost Memories)",
+      "detail": "Ryan tries to implant Sayoko's memories into Ashley using ANOTHER. He is revealed as a consciousness formed from the stored memories of a boy who died in a prototype experiment. He repents on learning of Sayoko's failsafe, asks to be remembered, and vanishes. No combat. The exact chapter of each beat (7 end versus 8 start) is not pinned down; the deletion of Sayoko's memories is at the start of Ch.8.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.animefeminist.com/how-another-code-recollection-rewrote-its-villain-in-an-empathetic-way/",
+        "https://kamigame.jp/anothercode/page/299808778449076368.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "One ending per story; no alternate or true ending found for the remake",
+      "detail": "Reports say the DS bad ending for D was removed and the Switch version has no true-ending condition. No guide describes any branch. A search summary claiming that scanning all cranes unlocks a 'true ending' could not be traced to a specific source and contradicts a player who says collecting all cranes gives no reward. Do NOT design around a true ending.",
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/426391-another-code-recollection/80696001 (search snippet)",
+        "https://cing.fandom.com/wiki/Another_Code:_Recollection_changes (search snippet)",
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "epilogue",
+      "name": "Farewells, bus ride home, illustrated credits and post-credits scene",
+      "detail": "Credits show character illustrations over the ending theme 'To the Place I Call Home'. After them Charlotte's estranged daughter returns with her child, followed by 'The End'.",
+      "confidence": "low",
+      "sources": [
+        "https://www.momotoyuin.com/entry/anothercode-recollection (single review)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Journey into Lost Memories opens only after finishing Two Memories",
+      "detail": "Part 1 rolls into part 2. Even after clearing the game, New Game starts from Two Memories only; you cannot start directly at part 2.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://www.momotoyuin.com/entry/anothercode-recollection",
+        "https://www.giantbomb.com/profile/jeremyf/blog/will-i-remember-another-code-recollection/277553/ (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Ashley's original costume (classic outfit)",
+      "detail": "Unlocked by clearing both stories. Chosen only when starting a new game, applies to Two Memories, cannot be changed mid-run. The Wii outfit is not included.",
+      "trackable": "Outfit choice appears at New Game after clearing. No other visible completion marker confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299734306400539658.html",
+        "https://www.animenewsnetwork.com/review/game/nintendo-switch/another-code/recollection/.207225",
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "No chapter select; no real New Game+",
+      "detail": "A replay is a fresh New Game with the costume option. The DS/Wii second-run changes (extra report, altered puzzles, fast-forward, extra photos or letter) are absent. No text fast-forward; movies can be skipped but dialogue and choice scenes cannot. To revisit chapters players keep manual saves.",
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://minerva-room.seesaa.net/article/517924171.html (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "assist options",
+      "name": "Optional puzzle hints and exploration/navigation assist",
+      "detail": "Hints: multi-step, requested during puzzles (reported via the minus button). Navigation: ring and arrow around Ashley plus icon on the next target. Both can be turned off in options. No difficulty levels found. In-game menu labels not confirmed.",
+      "trackable": "No record of hint or assist usage is known to exist, so a 'no hints' trophy is unverifiable.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Another-Code-Recollection-2439372.html (search snippet)",
+        "https://ecranpartage.ca/en/review-another-code-test-recollection-explained-to-parents (search snippet)",
+        "https://www.animenewsnetwork.com/review/game/nintendo-switch/another-code/recollection/.207225"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable (cross-beat)",
+      "name": "Origami crane messages: 14 in Two Memories, 9 in Lost Memories",
+      "detail": "Part 1: #01-#12 lock when you go down the hidden stairs at the end of Ch.5; #13 is Ch.6 only (before the ANOTHER room); #14 is Ch.7 only. Part 2: #03 is Ch.5 only (Alfred house); #05-#09 are JC Valley only, Ch.7 (collect before the security room). Collectibles scout owns details.",
+      "trackable": "DAS messages list. Whether it shows a total or empty slots is not confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kdou.livedoor.blog/archives/10728390.html",
+        "https://www.gamereactor.eu/another-code-recollection-two-memories-a-guide-to-all-the-origami-cranes-1349303/",
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable (cross-beat)",
+      "name": "End of Lost Memories Ch.8: returning the guest card key closes the gate",
+      "detail": "Talk to cottage residents before giving the card key back to Tommy, or those optional conversations are lost for that run.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299808778449076368.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible",
+      "name": "Origami cranes (hidden messages from Richard), whole game",
+      "detail": "23 total: 14 in part 1, 9 in part 2. Scanned with the DAS camera (ZL). The DAS calls the entries Messages. Scanning unlocks in part 1 chapter 2 (the first is a tutorial/story pickup).",
+      "trackable": "DAS message list. No confirmed X/23 counter. See trackableStats.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.perfectly-nintendo.com/another-code-recollection-where-to-find-the-folded-cranes-in-two-memories/",
+        "https://www.perfectly-nintendo.com/another-code-recollection-where-to-find-the-folded-cranes-in-r-a-journey-into-lost-memories/",
+        "https://kamigame.jp/anothercode/page/299626185413889013.html",
+        "https://wccftech.com/how-to/another-code-recollection-guide-how-to-find-14-two-memories-origami-messages/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Part 1 cranes (14), all inside the Edward mansion and underground",
+      "detail": "1 Drawing Room (story, cannot be missed); 2 Butler's Room; 3 Art Studio; 4 Frannie's Room; 5 Henry and Marie's Room; 6 Golden Bird Room; 7 Kitchen; 8 Dining Room; 9 Lounge; 10 Secret Room in the Study; 11 Silver Bird Room; 12 Lawrence's Room; 13 Lab Storage Area; 14 Cave / underground, on the hydroelectric generator. Numbering is the guides' order; guides disagree on small placement details (e.g. which of rooms 5/6 uses the windowsill).",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.perfectly-nintendo.com/another-code-recollection-where-to-find-the-folded-cranes-in-two-memories/",
+        "https://wccftech.com/how-to/another-code-recollection-guide-how-to-find-14-two-memories-origami-messages/",
+        "https://kamigame.jp/anothercode/page/299626185413889013.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Part 1 crane cutoffs",
+      "detail": "Cranes 1-12 are lost once you go down from Lawrence's room into the underground lab (end of chapter 5; some English guides phrase it as 'chapter 6'). 13 is only available in chapter 6 (lost on entering the morgue). 14 is only available in chapter 7 (lost after the PC-noise investigation following Bill's death). The exact trigger points for 13 and 14 come from one blog only.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kdou.livedoor.blog/archives/10728390.html",
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://www.gamereactor.eu/another-code-recollection-two-memories-a-guide-to-all-the-origami-cranes-1349303/",
+        "https://gameline.jp/anothercode/torikaeshi/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Part 2 cranes (9)",
+      "detail": "1 Guesthouse; 2 Richard's cottage (his desk); 3 Rex's room in Elizabeth's cottage (the Alfred house in JP guides); 4 Bob's restaurant/food hut counter; 5 J.C. Valley Room 204 (Rex's office, B2F); 6 Room 202 (B2F); 7 Room 201 (B2F); 8 Room 104 (lounge, B1F); 9 Room 103 (B1F). 4 are in the Lake Juliet area, 5 in J.C. Valley.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.perfectly-nintendo.com/another-code-recollection-where-to-find-the-folded-cranes-in-r-a-journey-into-lost-memories/",
+        "https://wccftech.com/how-to/another-code-recollection-guide-how-to-find-another-code-r-origami-messages/",
+        "https://kamigame.jp/anothercode/page/299626185413889013.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Part 2 crane cutoffs (SOURCES CONFLICT)",
+      "detail": "Crane 3 (Rex's room): two JP sources say it is reachable only briefly at the start of chapter 5 and is then lost. perfectly-nintendo says cranes 1-4 can all be obtained in the Epilogue. Treat crane 3 as missable. Cranes 5-9: found in chapter 7 in J.C. Valley, with reports that 6 and 7 (one mention says 5-7) become unreachable after the security room / descent. Going to J.C. Valley also ends access to the surface for a time (gameline says finish the surface by chapter 5).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kdou.livedoor.blog/archives/10728390.html",
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://www.perfectly-nintendo.com/another-code-recollection-where-to-find-the-folded-cranes-in-r-a-journey-into-lost-memories/",
+        "https://gameline.jp/anothercode/torikaeshi/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reward",
+      "name": "No reward for collecting all cranes",
+      "detail": "One source states explicitly that there is no completion bonus. No source found any reward beyond the message text.",
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Empty cans (part 2 only)",
+      "detail": "10 cans. Fed into the recycling machines (near the campsite path by the guesthouse, and outside Bob's restaurant in the cottage area). Each gives a Lake Juliet token/medal (silver). 3 come from drinks bought at the guesthouse, 7 are litter around Lake Juliet. Reported spots include the campsite path, clock tower area (old house, big tree), yellow-door cottage, near the Graham house bridge, the boathouse, and the J.C. Valley front gate. No complete verified list of all 10. kamigame's table lists only part of them.",
+      "trackable": "No can counter confirmed. Tokens may be visible as items, not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://kamigame.jp/anothercode/page/300081992978928217.html",
+        "https://gamefaqs.gamespot.com/boards/426391-another-code-recollection/80695234 (search summary only, page returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Cans remain collectible up to chapter 8",
+      "detail": "One source says all cans can still be collected in chapter 8, just before the ending. It does not cover whether purchased drinks or the machines stay available in every state.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reward",
+      "name": "Gold Lake Juliet token/medal",
+      "detail": "Awarded for turning in all 10 cans. Commemorative only; cannot be used in the gumball machine. JP source calls it a title-like reward. Exact English item name not verified.",
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "search summary of GameFAQs threads (pages returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side activity",
+      "name": "Gumball machine at the guesthouse and the rainbow gumball",
+      "detail": "Silver tokens are spent on gumballs (flavor comments from Ashley; no gameplay effect). A rainbow gumball comes out near the end of the token supply. CONFLICT: one source says it is the last token; a JP player got it on try 10 in one playthrough and try 9 in another, implying random. The JP source mentions seven other fixed colors.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://gamefaqs.gamespot.com/boards/426391-another-code-recollection/80678605 (search summary only, 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reward",
+      "name": "Eco-Master Badge",
+      "detail": "Given by Tommy at the guesthouse after showing him the rainbow gumball. CONFLICT: a search summary also says showing the gold token works. Commemorative only. Whether there is a cutoff chapter for showing Tommy is unknown.",
+      "trackable": "Presumably appears among Ashley's items; not verified.",
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "search summary of GameFAQs threads (pages returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side activity",
+      "name": "Guesthouse souvenir shop",
+      "detail": "Optional purchases; reported items include a T-shirt, mug, brown cap, hat and Lake Juliet mascot figure(s), plus food/drinks. Items cannot be worn. Forum users report special text and a mention in the ending, and another chance to buy missed souvenirs near the end of the game. Item list may be contaminated by the Wii walkthrough. Do not build on exact item names or counts.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/426391-another-code-recollection/80707738 (search summary only, 403)",
+        "https://famiboards.com/threads/another-code-recollection-st-remember-ashley-mizuki-robbins.8628/page-3 (search summary only, 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "optional conversations",
+      "name": "Optional conversation events and object comments",
+      "detail": "Exploration triggers conversations outside the main story and character comments on objects. No count, list or tracker found.",
+      "trackable": "No tracker found.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299636921926170526.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlockable",
+      "name": "Original-version Ashley costume (DS Two Memories outfit)",
+      "detail": "Unlocked by clearing the game; kamigame says both parts must be cleared (part 1 alone is not enough). Chosen when starting a new game; cannot be changed mid-playthrough. The Wii-version costume is not included. Exact English name not verified.",
+      "trackable": "Appears as a costume choice at new game.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/anothercode/page/299734306400539658.html",
+        "https://note.com/utsukinoel/n/n12619d06253b",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/AnotherCode (search summary only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "post-game",
+      "name": "No chapter select; a replay starts from part 1",
+      "detail": "A player reports no chapter select and that after clearing part 1 they could not start a new run from part 2. So a missed crane means replaying, or an older save.",
+      "confidence": "low",
+      "sources": [
+        "https://note.com/utsukinoel/n/n12619d06253b"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "extras",
+      "name": "No gallery, music player or sound test found",
+      "detail": "No source for the Switch remake describes a gallery, art viewer, music player or character-file unlocks. One JP blogger says the Wii music player extra is absent. The DAS has a character-relationship screen that fills in automatically and a camera album (holds up to 10 photos), which are tools, not unlockable extras. The Wii music player and Wii second-playthrough extras must NOT be assumed for the remake.",
+      "confidence": "low",
+      "sources": [
+        "search summary of JP player blogs",
+        "https://kamigame.jp/anothercode/page/299668467722763204.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigames",
+      "name": "No named standalone minigame confirmed",
+      "detail": "One JP review says part 2 relies on 'minigames' and a hard-to-control ball-rolling puzzle more than on puzzles, without naming them. No source mentions fishing or basketball as playable in the remake, and none mentions optional puzzles. Treat interactive gimmicks as mandatory story puzzles (beat A/C) unless confirmed otherwise.",
+      "confidence": "low",
+      "sources": [
+        "https://note.com/papalonia/n/n0aaff6b1b503"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "demo",
+      "name": "Free eShop demo",
+      "detail": "Released December 14, 2023; covers the first chapter of part 1; progress carries over to the full game.",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Another_Code:_Recollection",
+        "https://nintendolife.com/news/2023/12/nintendo-releases-switch-eshop-demo-for-another-code-recollection (search summary only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No DLC or post-launch content found",
+      "detail": "No source mentions DLC or a content update.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.perfectly-nintendo.com/?p=591183",
+        "web searches"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "device",
+      "name": "DAS (Dual Another System)",
+      "detail": "Ashley's handheld, opened with X. Holds Characters, Camera, Album and Message functions; more functions are added as the story progresses. Available in Two Memories chapter 1 after talking to Jessica on the ship.",
+      "trackable": "Menu itself has no completion figure that any source mentions.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "kg 299668467722763204",
+        "kg 299377339672870178",
+        "nintendoJP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "menu",
+      "name": "Characters (キャラクター) / relationship chart",
+      "detail": "Shows people met, their relationships to one another, details and Ashley's feelings about them. Updates automatically.",
+      "trackable": "Visible in DAS. No entry count or percentage reported. Whether any entry or update is optional or missable is unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "nintendoJP",
+        "kg 299668467722763204"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "menu",
+      "name": "Camera and Album",
+      "detail": "Free photography (A shoots, L switches outer/inner camera, ZL launches directly). Album holds at most 10 photos; photos must be deleted to take more. An older-looking snippet quoted 36 photos, probably the DS original: do not use it.",
+      "trackable": "The album shows the current photos only. Because photos are deletable and capped at 10, there is no cumulative photo record.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "kg 299668467722763204",
+        "game8 review (snippet)",
+        "nintendoJP"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Photo overlay (画像重ね)",
+      "detail": "In Album, press Y on a photo to overlay another; left stick moves the top image, right stick the bottom, minus resets. Required in Two Memories chapter 2: overlay the earlier bird-painting photo on the sheet music to play the piano/music puzzle.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "kg 299668467722763204",
+        "kg 299579156310564430",
+        "Destructoid sheet music guide (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "menu",
+      "name": "DAS messages from origami cranes",
+      "detail": "Scanning a folded crane with the DAS camera (no photo is taken) stores a message from Richard. Selecting a message shows which room its crane was in on the map. Message titles are numbered (e.g. #08), so a hole in the numbering reveals a skipped crane. Cranes generally appear in exploration order (exception: Two Memories #10 comes before #7-9).",
+      "trackable": "YES: the DAS message list. No source reports an 'X/14' or 'X/23' counter; the numbering is the only progress indicator found.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "pnTM",
+        "tera-iso.hatenablog.com/entry/2024/02/28/163335",
+        "kdou",
+        "kg 300198787299686766"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Origami cranes, Two Memories: 14",
+      "detail": "#01 Drawing Room (story, unmissable); #02 Butler's Room; #03 Art Studio; #04 Franny's Room; #05 Henry and Marie's Room; #06 Golden Bird Room; #07 Kitchen; #08 Dining Room; #09 Lounge; #10 Secret Room behind the Study/Library; #11 Silver Bird Room; #12 Lawrence's Room; #13 Underground Lab Storage; #14 Underground Cave on the hydroelectric generator. Scanning unlocks in chapter 2.",
+      "trackable": "DAS message list.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "pnTM",
+        "gamereactor",
+        "kg 299626185413889013",
+        "wccftech 14-message guide (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Two Memories crane cutoffs",
+      "detail": "#01-12: before leaving the mansion for the lab (end of chapter 5 when descending from Lawrence's hidden room; Gamereactor words it as 'once you've descended into the lab in Chapter 6'). #13: chapter 6 only, lost on entering the Another chamber (アナザー安置所). #14: chapter 7 only, between Bill's death and checking the PC noise (single source for this exact window). The game does not announce the cutoff (community comment, snippet).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "gamereactor",
+        "note",
+        "kdou"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Origami cranes, A Journey into Lost Memories: 9",
+      "detail": "#1 guesthouse table (ch1); #2 Richard's cottage, Dad's desk (ch3); #3 Bob's restaurant counter or Rex's room in the Alfred/Elizabeth house depending on the source's numbering (ch4/ch5); #4 the other of those two; #5-9 JC Valley: Room 204 (Rex's office), Room 202, Room 201, Room 104, Room 103 (ch7). Total across both parts: 23.",
+      "trackable": "DAS message list. A single source says the Journey part can also display messages collected in Two Memories.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "pnR",
+        "wccftech R guide",
+        "kg 299626185413889013",
+        "kdou"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Journey crane in Rex's room (Alfred / Elizabeth house)",
+      "detail": "Two Japanese sources say it can only be scanned in a short window in chapter 5 (鳴らない時計台) and the house cannot be re-entered. CONFLICT: perfectly-nintendo marks it as still obtainable in the Epilogue. Treat as missable. ANN's reviewer also reports one permanently missable crane.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "note",
+        "kdou",
+        "pnR (contradicts)",
+        "https://www.animenewsnetwork.com/review/game/nintendo-switch/another-code/recollection/.207225"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "JC Valley cranes (#5-9)",
+      "detail": "Must be scanned while in JC Valley (chapter 7). kdou: #05-07 are lost after reaching the security room on B3F following Dad's rescue; #05 is still reachable early in chapter 8. note says some may be reachable early in ch8 but is unsure. The other Journey cranes (guesthouse, Dad's cottage, Bob's) remain reachable late in the game (ch8).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "pnR",
+        "kdou",
+        "note"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Empty cans (空き缶), Journey part only: 10",
+      "detail": "3 come from buying and drinking the three drinks at the guesthouse (Cool Pop, pink juice, blue juice; one of each only); 7 are outdoors around Lake Juliet (e.g. near campsite, boathouse lakeside, clock tower area, yellow-door cottage grounds, bridge by the Graham/Charlotte house, JC Valley main gate). Fed into recycling machines (near the campground; outside Bob's restaurant) for silver Lake Juliet medals. All 10 medals exchange for a gold Lake Juliet medal. All cans can reportedly still be collected in chapter 8.",
+      "trackable": "No can counter confirmed. Progress is apparently visible only as medals held, and medals are spent on gumballs.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "note",
+        "kg 300081992978928217",
+        "GameFAQs Q&A 637620 (snippet)",
+        "famiboards ST thread (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Gumball machine and Rainbow Gum",
+      "detail": "Guesthouse gumball machine, spent with the silver medals, 10 spins; each spin autosaves. Colors: green, white, red, yellow, orange, purple, light blue, rainbow. Rainbow appeared on spin 10 in one playthrough and spin 9 in another. Note: spending medals competes with the gold-medal exchange per one summary, but the exact relation (whether both gold medal and all gum can be had in one save) is UNRESOLVED.",
+      "trackable": "Unknown whether gum colors are listed in the item screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "note"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "badge",
+      "name": "Eco Master badge and gold Lake Juliet medal",
+      "detail": "Show the Rainbow Gum to Tommy at the guesthouse for the Eco Master badge. Gold medal is for trading in all ten. Both are title-like keepsakes with no story effect. These are the closest thing to in-game achievements found.",
+      "trackable": "Presumably items in inventory; not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "note",
+        "GameFAQs Q&A 637620 (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "optional",
+      "name": "Guesthouse shop purchases and Jay & El figurine",
+      "detail": "Purchases are free (on Richard). Buying the Jay & El figurine reveals a keychain that adds Ashley dialogue; buying everything changes Richard's dialogue before the ending.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "note"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Cottage residents' conversations (Journey ch8)",
+      "detail": "Returning the card key to Tommy at the guesthouse closes off the gate area; talk to cottage residents first.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "kg 299808778449076368"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "system",
+      "name": "Saving",
+      "detail": "Manual save/load from the + menu at any time, plus an autosave. Community reports say the first slot is a load-only autosave and the others are manual; the number of slots is unknown (one Amazon review says roughly enough to keep one per chapter). The demo (chapter 1) save carries into the full game; a community post says only a manual save transfers.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "kg 299375497903655150",
+        "GameFAQs board 80693380 and 80676229 (snippets)",
+        "game.watch.impress.co.jp/docs/news/1554892.html (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "system",
+      "name": "No chapter select; no starting at part two",
+      "detail": "No chapter select. New games always start at Two Memories, which flows into A Journey into Lost Memories. No New Game+ or epilogue mode. Recovering a missed crane needs an earlier manual save or a full replay.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "note",
+        "giantbomb blog by jeremyf (snippet)",
+        "VGC review (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlock",
+      "name": "Original-version costume for Ashley",
+      "detail": "Unlocked only by finishing BOTH parts. Chosen at 'New Game' (はじめから) and applies to the Two Memories replay; cannot be switched mid-playthrough. No other post-clear content and no reward for collecting everything was found.",
+      "trackable": "Offered on the new-game screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "kg 299734306400539658",
+        "note"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Hint function (ヒント機能)",
+      "detail": "Minus button. Three levels of increasing detail for puzzles. Can be turned on or off at any time in Options. No source says the game records or counts hint use.",
+      "trackable": "NO record of use found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "nintendoJP",
+        "kg 299375497903655150",
+        "kg 299377339672870178"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Navigation function (ナビゲーション機能)",
+      "detail": "Arrows around Ashley point to the next objective; toggleable. Activated with L3 per one guide. No source says use is recorded.",
+      "trackable": "NO record of use found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "nintendoJP",
+        "kg 299375497903655150",
+        "stealthoptional.com/article/another-code-recollection-navigator (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "puzzle",
+      "name": "Two Memories ch1: hand-made chair key (gyro), bridge plank, tombstone repair, graveyard door clover code, mansion door knockers",
+      "detail": "The key under the chair seat is slid out by tilting. Photographing Henry's repaired tombstone is an optional memory aid. Knocker order: right, left, right, left, right, both.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "kg 299231647486737430",
+        "finalweapon TM ch1 (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "puzzle",
+      "name": "Two Memories ch3: scorched graffiti (gyro + lighter), hummingbird bookshelves (photo), fireplace coin scale",
+      "detail": "Coin weights differ per save file (full moon, new moon, sixteenth-night moon coins; six possible answers), a form of randomisation.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "kg 299593346127524617"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "puzzle",
+      "name": "Two Memories ch4-7",
+      "detail": "Ch4: water pressure gauge, sprinklers, fountain key. Ch5: four-leaf key, star compass (星座の羅針盤), candle and brick. Ch6: power distribution panel (配電盤); also the DAS gains memory restoration by scanning Ashley's face with the inner camera (L). Ch7: name the culprit (answer: Bill).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "kg 299612164342169957",
+        "kg 299624034256078276",
+        "kg 299635659189032366",
+        "kg 299641407314870629",
+        "wccftech memory-restore guide (chapter not stated there)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "puzzle",
+      "name": "Journey ch1-4",
+      "detail": "Ch1: guesthouse security lock; prove innocence by photographing evidence and showing Tommy. Ch2: well light, boathouse lock (button holds), radio-controlled boat bag retrieval, aluminum bag dial lock. Ch3: rooftop bridge security unlock, PC password from reordered photo prints (MINDFUL). Ch4: water quality analysis (scan water with DAS, overlap molecules).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "kg 299660885847221670",
+        "kg 299730752180872182",
+        "kg 299747166774125558",
+        "kg 299753623150183359"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "puzzle",
+      "name": "Journey ch5-8",
+      "detail": "Ch5: music box repair, clock tower miniature dials, ball-rolling box in the greenhouse (gyro per an English walkthrough). Ch6: clock tower control device (Flower, Moon, Sword keys), rabbit-sticker locker dial. Ch7: B2 security gate has an added gyro unlock; time-limited door security; Sophia's room camera matching. Ch8: kaleidoscope 'LOVE' tombstone; RAS memory deletion (pick the memory that is not Ashley's); choose Richard's purpose at JC Valley.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "kg 299771689175139263",
+        "kg 299785060247202233",
+        "kg 299800572175885185",
+        "kg 299808778449076368",
+        "finalweapon R ch5 (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "device",
+      "name": "RAS (Reboot Another System)",
+      "detail": "Wristband-like device in the Journey part, from Bill; used with card-reader locks around Lake Juliet per a search summary and for the chapter 8 memory deletion. No source describes a RAS menu, log or counter.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Another_Code:_Recollection (partly snippet)",
+        "cing.fandom.com/wiki/Dual_Another_System (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "menu",
+      "name": "Item screen, backlog, system menu, options",
+      "detail": "Y opens items (examine/use); R opens the dialogue backlog with voice replay; + opens save/load, options, return to title. Options: auto-message, navigation, hint, three volumes, camera speed and inversion, text language, voice language, reset.",
+      "trackable": "No statistics, records, play-log or gallery screen appears in the option or menu listings.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "kg 299377339672870178",
+        "kg 299375497903655150"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Event dialogue cannot be skipped",
+      "detail": "Movies can be skipped but event dialogue cannot be skipped or fast-forwarded (relevant for replay cost). One full first playthrough: about 21 hours for this author; another blogger reports about 10 hours for the two parts, so playtime estimates disagree.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "note",
+        "tera-iso.hatenablog.com"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "No native achievement list",
+      "detail": "Switch-exclusive release (19 January 2024) on a console without a system achievement feature. No in-game achievement, trophy or records menu found. Only the Eco Master badge and gold medal act as keepsakes. RetroAchievements entries refer to the DS/Wii originals and are not this game.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Another_Code:_Recollection",
+        "kg index"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Completion percentage, chapter list, or clear mark on save file or title screen",
+      "where": "None confirmed. The only confirmed post-clear change is the costume option at New Game.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Origami crane messages collected",
+      "where": "DAS device message list (total/slot display unconfirmed)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Chapter reached",
+      "where": "Presumably the save slot, not verified",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Collected messages (cranes)",
+      "where": "DAS message list. Selecting/viewing entries shows a room-level location. Guide titles such as '#01' suggest the entries are numbered and titled.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Location hints for messages not yet collected",
+      "where": "DAS message list, per VGC (seen only as a search summary) and a JP player report. It does not show part 2's J.C. Valley entries until you get there. Not verified from a screenshot.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Part 1 messages still viewable during part 2",
+      "where": "DAS message list in part 2",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Total X/23 or X/14 counter, completion percentage",
+      "where": "NOT FOUND. Do not assume one exists.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Cans recycled / tokens held",
+      "where": "NOT CONFIRMED. No counter found; the gold token signals all 10 cans.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Gold token and Eco-Master Badge as owned items",
+      "where": "Presumably Ashley's items; screen not verified.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Origami crane messages (14 Two Memories + 9 Journey), numbered entries",
+      "where": "DAS message list; selecting one highlights its room on the map",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Characters and relationships (no count shown that any source mentions)",
+      "where": "DAS Characters",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Photos held (max 10, deletable; not cumulative)",
+      "where": "DAS Album",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Items, silver/gold medals, gum, badge held",
+      "where": "Item screen (Y); exact listing unconfirmed",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Completion percentage, play time, hint use, puzzles solved",
+      "where": "NOT FOUND in any menu",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Remake merges DS (2005) and Wii (2009) games into one Switch release with full 3D exploration, voice acting and largely new puzzles. Original walkthroughs do not apply.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Lost Memories story is heavily rewritten (Ryan, Richard's final-chapter role, culprit framing). The Wii Final Chapter 'Doorway to Memories' is not a separate chapter; the remake ends at Ch.8.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "DS bad ending for D's memories is reported removed; D's memories no longer gate the ending.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "DS and Wii second-playthrough content (star on save, Richard's report, altered puzzles, fast-forward, extra photos, sweet-sixteen letter) is reportedly absent. Original-version facts only.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "A demo covering the first chapter exists and its save can carry over (a manual save is reportedly needed).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Origami cranes as message carriers are described as new to the remake. The DS original used DAS cards (original-only fact).",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Part 2 is heavily changed from the Wii R. Wii-only systems (music player, second-playthrough message and puzzle changes, 100+ DAS messages) must not be carried over.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Cans, recycling, gumballs and Tommy's badge are carried over from the Wii game in altered form; the prize gumball is rainbow in the remake (red in the Wii version, original-only fact).",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Switch is the only platform. Release January 19, 2024. Only Ver. 1.0.0 listed on an update tracker (that page wrongly dates release January 12).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Remake of DS Two Memories (2005) and Wii R (2009) in one Switch-only package: full 3D, voice acting, revised puzzles and music, new hint and navigation functions, streamlined story with the second part diverging heavily.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Per one Japanese player, the originals' second-playthrough changes and the Wii costumes are absent; the only unlock is the original-version costume.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "ANN reviewer says motion controls are used less than in the originals.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "ORIGINAL-ONLY, do not apply: DS Trace Memory DAS Cards (DTS cards) and microphone save at the credits. Several English search summaries mixed these in; no remake-specific source confirmed DAS Cards as a system.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Wii R also had the can-and-token system; the remake keeps cans.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "No post-launch patches or updates found; absence of evidence only.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] No official English chapter list for the remake. Unconfirmed English titles: Two Memories Ch.3 and Ch.5; Lost Memories Ch.1-4 and Ch.7. Ch.2 and Ch.5 wording for both parts needs in-game verification.",
+    "[a] Whether the title screen or save file shows any clear marker, star, percentage, or play time after completion.",
+    "[a] Whether there is any hidden conversation or event tied to D's optional memory triggers in the remake, and whether D's memory scenes are all mandatory. The StrategyWiki trigger list is for the DS original.",
+    "[a] Whether collecting all 23 cranes changes anything in the story or unlocks a reward. One player says no; a vague 'true ending' claim is unsupported. A GameFAQs thread mention of nine cranes is likely the Lost Memories count only.",
+    "[a] Whether dialogue choices in Lost Memories have any lasting effect (no source suggests they do).",
+    "[a] Whether a clear-data save is written after credits, and what loading it does.",
+    "[a] Exact chapter placement of the Ryan confrontation beats, and exactly when the Two Memories to Lost Memories transition is saved.",
+    "[a] Post-credits scene rests on one review.",
+    "[a] Could not access GameFAQs, FinalWeapon, TV Tropes, Cing wiki or StrategyWiki pages directly (403/402); claims from them rely on search snippets.",
+    "[b] No in-game total counter for cranes, cans or anything else was confirmed. This is the biggest risk for count-based trophies.",
+    "[b] Exact layout of the DAS message list: empty slots, numbering, total, and whether uncollected entries appear.",
+    "[b] Part 2 crane 3 availability conflicts (chapter 5 only vs still obtainable in the Epilogue), and the exact cutoffs for cranes 5-9.",
+    "[b] Full verified list of all 10 can locations.",
+    "[b] Whether the rainbow gumball is guaranteed on the last token or random, and whether all tokens must be spent.",
+    "[b] Whether there is a deadline for showing Tommy the rainbow gumball, and whether the gold token alone earns the badge.",
+    "[b] Souvenir shop: exact item list, count, prices, currency, and the ending mention.",
+    "[b] Whether any gallery, music, art or profile extras exist (none found, which is not proof of absence).",
+    "[b] Whether the costume unlock needs both parts in one save, and its English name.",
+    "[b] Names and number of any optional conversations or side events; no tracker found.",
+    "[b] Whether any optional puzzles, secret areas or named minigames exist in the remake (none found).",
+    "[b] Chapter select absence rests on one player report.",
+    "[b] GameFAQs, VGC, famiboards, TV Tropes and h1g.jp refused direct fetches, so anything attributed to them comes from search summaries only. No official Nintendo manual or patch notes were read.",
+    "[c] Whether the game shows any numeric crane counter (X/14, X/23) or completion figure. None found; only numbered message titles.",
+    "[c] Conflict on the Journey crane in Rex's room: chapter-5-only window (note, kdou) versus obtainable in the Epilogue (perfectly-nintendo).",
+    "[c] Exact cutoff for JC Valley cranes #05-09 and whether any can be recovered in chapter 8.",
+    "[c] Exact Two Memories lockout moment (end of chapter 5 versus chapter 6 lab descent); #14 window has one source.",
+    "[c] Whether the Two Memories crane messages carry into the Journey part automatically, and what happens to the list on a new playthrough (no carry-over of collectibles is reported either way).",
+    "[c] Number of manual save slots; whether a clear-data save is created and where it resumes; autosave triggers.",
+    "[c] Can counter, medal/gum listing in inventory, and whether gold medal, all gum and Eco Master badge are all obtainable in one save. Rainbow gum randomness rests on one two-playthrough anecdote.",
+    "[c] Relationship chart: whether any entry or update is optional or missable.",
+    "[c] RAS: no menu or recorded data described anywhere accessible.",
+    "[c] Whether wrong answers in the chapter 7/8 memory choices can cause a failure state, and whether there is more than one ending (none reported).",
+    "[c] Whether the full gyro puzzle set was captured: chapter guides were summarised by a small model and may omit steps. Destructoid/GameRant also mention a library-maze ANOTHER key photo puzzle that was not verified.",
+    "[c] GameFAQs guides and boards, VGC guide (all 23 messages), h1g.jp wiki and Gamereactor-equivalent Journey guide returned 403 and were not read.",
+    "[c] Whether map pamphlets (mentioned once as needed for a 'map hint') form a trackable set."
+  ]
+}

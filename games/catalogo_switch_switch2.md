@@ -21,7 +21,7 @@
 | 12 Labours of Hercules VI: Race for Olympus | true | false | false | baixa | ? |
 | 12 Labours of Hercules V: Kids of Hellas | true | false | false | baixa | ? |
 | 12 Orbits | true | false | false | baixa | ? |
-| 1-2-Switch | true | false | false | alta | true |
+| 1-2-Switch | true | false | true | alta | true |
 | 13 Sentinels: Aegis Rim | true | false | false | alta | false |
 | 140 | true | false | false | média | false |
 | 15in1 Solitaire | true | false | false | baixa | ? |
@@ -247,7 +247,7 @@
 | Adrenaline Rush: Highway Extreme Traffic Racer | true | false | false | baixa | ? |
 | Adrenaline Rush: Miami Drive | true | false | false | baixa | ? |
 | A Duel Hand Disaster: Trackher | true | false | false | média | false |
-| Advance Wars 1+2: Re-Boot Camp | true | false | false | alta | true |
+| Advance Wars 1+2: Re-Boot Camp | true | false | true | alta | true |
 | Adventure Academia: The Fractured Continent | true | false | false | baixa | ? |
 | Adventure Field 4 | true | false | false | baixa | ? |
 | Adventure Field Remake | true | false | false | baixa | ? |
@@ -496,7 +496,7 @@
 | Anonymous;Code | true | false | false | média | false |
 | A Normal Lost Phone | true | false | false | média | false |
 | Ano, Subarashii o Mouichido/Saisouban HD | true | false | false | baixa | ? |
-| Another Code: Recollection | true | false | false | alta | true |
+| Another Code: Recollection | true | false | true | alta | true |
 | Another Crab's Treasure | true | true | false | média | false |
 | Another Eden Begins | true | true | false | média | false |
 | Another Lost Phone: Laura's Story | true | false | false | média | false |
@@ -1019,7 +1019,7 @@
 | Armed 7 DX | true | false | false | baixa | ? |
 | Armed Emeth | true | false | false | baixa | ? |
 | Armello | true | false | false | média | false |
-| ARMS | true | false | false | alta | true |
+| ARMS | true | false | true | alta | true |
 | Ar Nosurge DX | true | false | false | alta | false |
 | Arranger: A Role-Puzzling Adventure | true | false | false | média | false |
 | Arrest of a Stone Buddha | true | false | false | média | false |

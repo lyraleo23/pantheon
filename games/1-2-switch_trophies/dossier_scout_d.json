@@ -1,0 +1,222 @@
+{
+  "beat": "gap closing (treasure tiers, result values, screen displays, English names)",
+  "game": "1-2-Switch",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "treasure tier",
+      "name": "Safe Crack: lowest (slowest) tier is stacks of banknotes",
+      "detail": "The official screenshot shows the open safe filled with bundles of paper money. Japanese coverage captions it as the treasure from the slowest clear; Nintendo UK says its screenshots show the least valuable treasure. 'Stacks of banknotes' is a description of the picture, not an in-game item name. CONFLICT: the Waldenheim blog calls the same image the best treasure; that is outweighed by the two other sources.",
+      "trackable": "Shown when the safe opens.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ninten-switch.com/wp-content/uploads/2017/04/12switch-kakushi-youso4.jpg (image viewed)",
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://dengekionline.com/elem/000/001/500/1500508/",
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html"
+      ]
+    },
+    {
+      "category": "treasure tier",
+      "name": "Treasure Chest: lowest (slowest) tier is a small scatter of coins and trinkets",
+      "detail": "The chest is open and a few coins and small pieces lie on the deck. Visual description only, no in-game name. Same conflict note as Safe Crack.",
+      "trackable": "Shown when the chest opens; a blog reports the on-screen message 'お宝ゲット！！'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ninten-switch.com/wp-content/uploads/2017/04/12switch-kakushi-youso4.jpg (image viewed)",
+        "https://ninten-switch.com/12switch-kakushi-youso",
+        "https://blog.8090rock.com/entry/170504-nintendo-switch-1-2-switch-treasure-box"
+      ]
+    },
+    {
+      "category": "treasure tier",
+      "name": "Tiers 2, 3 and 4 and all time cut-offs: NOT FOUND",
+      "detail": "Four tiers per game is confirmed; the other three treasures, the best one and every time threshold were not found. Community best times (speedrun.com: Safe Crack 5.78 s, Treasure Chest 13.2 s) are leaderboard records, not thresholds.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "searches in English, Japanese, Korean, Chinese",
+        "https://speedrun.com/1-2-switch/level/Safe_Crack (search summary only; fetch refused)"
+      ]
+    },
+    {
+      "category": "screen display",
+      "name": "Safe Crack shows a running timer",
+      "detail": "Screenshot shows a large m:ss.cc timer (0:24.90) at the bottom during play, plus three light bulbs per player for the locks found. A pre-launch or press screenshot; final-screen layout not seen.",
+      "trackable": "On screen during the round.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.4gamer.net/games/368/G036847/20170302130/SS/015.jpg (image viewed)"]
+    },
+    {
+      "category": "screen display",
+      "name": "Shave shows a time and a percentage per player",
+      "detail": "Screenshot labelled 'Replay' shows a time (9.41) at the top and a percentage for each player (47% and 42%).",
+      "trackable": "Replay/result screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://ninten-switch.com/wp-content/uploads/2017/04/12switch-kakushi-youso2.jpg (image viewed)"]
+    },
+    {
+      "category": "screen display",
+      "name": "Quick Draw shows reaction time in seconds",
+      "detail": "Displayed after each shot. No trustworthy typical value found. Cyberscore lists 0.3 as its top entry; a Nintendo Life forum thread has self-reported values from 0.039 to 0.111 (unverified, seen only as search summaries).",
+      "trackable": "After each round; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/news/1039063.html",
+        "https://www.nintendolife.com/forums/nintendo-switch/1_2_switch_quickdraw_records",
+        "https://cyberscore.me.uk/games/3088"
+      ]
+    },
+    {
+      "category": "result values",
+      "name": "Eating Contest sandwich count",
+      "detail": "Observed: 9 (journalist) and 11 (instructor demonstrating) at the January 2017 event. Community chart top 13, second 12. So roughly 9 ordinary, 11 good, 13 top known. The tiering is an interpretation of a very small sample. The sandwich shrinks on screen as the player chews; a count is shown per the existing dossier.",
+      "trackable": "On screen for the round; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/201701/13124806.html",
+        "https://cyberscore.me.uk/charts/588995 (search summary only)"
+      ]
+    },
+    {
+      "category": "result values",
+      "name": "Baby time to sleep",
+      "detail": "One player's bests: 22 s and 29 s; he describes being unable to reach the low 20s again after becoming a parent. Community chart top 21 (presumably seconds). No screenshot of the result screen was found. Lower is better.",
+      "trackable": "Time shown after the round (per existing dossier sources).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.inside-games.jp/article/2021/01/02/130517.html",
+        "https://cyberscore.me.uk/games/3088 (search summary only)"
+      ]
+    },
+    {
+      "category": "result values",
+      "name": "Milk bottle count",
+      "detail": "Observed at the January 2017 event: 8, 9 and 12. Community chart top 16. So roughly 8-9 ordinary, 12 good, 16 top known. The amount milked updates on screen during the round.",
+      "trackable": "On screen during and after the round.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/201701/13124806.html",
+        "https://cyberscore.me.uk/games/3088 (search summary only)"
+      ]
+    },
+    {
+      "category": "result values",
+      "name": "Joy-Con Rotation degrees",
+      "detail": "Three turns summed; a voided turn scores 0. Community chart entries 783 degrees (top) and 600 degrees. A YouTube title claims 1159 degrees (unverified). No typical value found. No screenshot of the display seen.",
+      "trackable": "Degrees shown in game; exact screen location not seen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://cyberscore.me.uk/games/3088 (search summary only)",
+        "https://www.youtube.com/watch?v=387uNdAyo5M",
+        "https://www.jkong.co.uk/2017/03/19/taking-risks-on-rotations/"
+      ]
+    },
+    {
+      "category": "screen display",
+      "name": "Ball Count reveals the true number after the guesses",
+      "detail": "Players answer with the stick, then put the controllers down and the answer is shown (journalist guessed 2, answer was 3). January 2017 event build.",
+      "trackable": "Result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.famitsu.com/news/201701/13124806.html"]
+    },
+    {
+      "category": "screen display",
+      "name": "Copy Dance: numeric or percentage score NOT confirmed",
+      "detail": "No screenshot or text shows one. Cyberscore appears to have score charts for eight games (Milk, Signal Flags, Joy-Con Rotation, Eating Contest, Runway, Air Guitar, Dance Off, Gorilla) and none for Copy Dance, which hints it has no recordable number. The 'match rate' wording in the existing dossier was not corroborated.",
+      "trackable": "Unconfirmed. Do not build on a score.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://cyberscore.me.uk/games/3088 (search summary only)"]
+    },
+    {
+      "category": "result values",
+      "name": "Runway numeric score",
+      "detail": "Community records 966 (top) and 960. Maximum unknown; do not assume 1000.",
+      "trackable": "A number is recordable from the screen; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://cyberscore.me.uk/games/3088 (search summary only)", "https://cyberscore.me.uk/latest-submissions?game_id=3088 (search summary only)"]
+    },
+    {
+      "category": "result values",
+      "name": "Gorilla numeric score",
+      "detail": "Community record 2,116. Maximum unknown. Official-press screenshots of the play phases show hearts and prompts, not the final number.",
+      "trackable": "A number is recordable from the screen; not saved.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://cyberscore.me.uk/games/3088 (search summary only)", "https://www.4gamer.net/games/368/G036847/20170302130/"]
+    },
+    {
+      "category": "result values",
+      "name": "Other numeric community records",
+      "detail": "Air Guitar 6,134; Dance Off 9,609; Signal Flags 18; times: Safe Crack 0:23.26, Treasure Chest 20.2. These are thin charts with 2-4 submissions each, so they are not skill ceilings.",
+      "trackable": "Recorded by players from the screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://cyberscore.me.uk/games/3088 (search summary only)"]
+    },
+    {
+      "category": "minigame names (official Nintendo page)",
+      "name": "Quick Draw, Ball Count, Milk, Soda Shake, Table Tennis, Eating Contest, Copy Dance, Shave, Wizard, Safe Crack, Treasure Chest",
+      "detail": "Also the official mode name 'Team Battle'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/1-2-Switch-1173186.html",
+        "https://www.nintendo.com/en-gb/News/2017/August/Discover-the-secrets-of-1-2-Switch--1249050.html"
+      ]
+    },
+    {
+      "category": "minigame names (press, consistent)",
+      "name": "Fake Draw, Samurai Training, Sword Fight, Baseball, Boxing Gym, Beach Flag, Sneaky Dice, Telephone, Signal Flags, Joy-Con Rotation, Plate Spin, Zen, Dance Off, Air Guitar, Runway, Gorilla, Baby",
+      "detail": "Game Informer lists all 28 with these spellings; IB Times agrees apart from 'Sneaky Die', 'Signal Flag' and 'Treasure'; some sites write 'Beach Flags' and 'Safe Cracker'. Pre-release names ('Liar Dice', 'Shaver', 'Ping Pong') should not be used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gameinformer.com/b/features/archive/2017/03/24/funny-to-a-point-ranking-every-stinking-1-2-switch-game.aspx",
+        "https://www.ibtimes.co.uk/every-1-2-switch-mini-game-ranked-best-worst-1609387"
+      ]
+    },
+    {
+      "category": "mode names",
+      "name": "Shuffle; Team Battle",
+      "detail": "'Shuffle' is used by press and Nintendo World Report; 'Team Battle' is Nintendo's English wording ('Team Match' is a translation of the Japanese). The literal main-menu labels were not seen on screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "http://www.nintendoworldreport.com/review/44276/1-2-switch-switch-review",
+        "https://nintendoeverything.com/1-2-switch-has-shuffle-team-match-modes/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/1-2-Switch-1173186.html"
+      ]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Shave percentage and time", "where": "Replay screen", "confidence": "high" },
+    { "stat": "Safe Crack timer (m:ss.cc) and locks found", "where": "During the round", "confidence": "high" },
+    { "stat": "Ball Count true number", "where": "Answer reveal after guesses", "confidence": "medium" },
+    { "stat": "Runway, Gorilla, Air Guitar, Dance Off numeric score", "where": "End of round (inferred from player-recorded charts)", "confidence": "medium" },
+    { "stat": "Saved records", "where": "None: Cyberscore chart pages warn the record is not saved and ask players to photograph it", "confidence": "medium" }
+  ],
+  "versionNotes": [],
+  "gaps": [
+    "Names of treasure tiers 2-4 in Safe Crack and Treasure Chest, including the best one, and every time cut-off. No in-game item names found for any tier.",
+    "No trustworthy typical Quick Draw reaction time or Joy-Con Rotation degree total.",
+    "Screenshots of the result screens for Quick Draw, Eating Contest, Baby, Milk, Joy-Con Rotation, Runway and Gorilla were not seen.",
+    "Whether Copy Dance shows any numeric or percentage score.",
+    "Maximum score for Runway and Gorilla.",
+    "Literal main-menu labels for the single-game mode and Shuffle.",
+    "No video transcripts were retrievable. speedrun.com guide, GameFAQs, namu.wiki and TV Tropes refused fetches. Cyberscore pages returned unrelated filler text to the fetcher, so its values come from search-result summaries only and should be treated as approximate."
+  ]
+}

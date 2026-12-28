@@ -1,0 +1,193 @@
+{
+  "beat": "campaign",
+  "game": "ARMS",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "grand_prix_structure",
+      "name": "Grand Prix base ladder",
+      "detail": "Single-player ladder of 10 CPU matches with one fighter, who cannot be changed mid-run. Match 10 is the final. Opponents before the final are random. Extra bouts can raise the total to 11 or 12 (see Hedlok and Springtron entries).",
+      "trackable": "No persistent match counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Arms_(video_game)", "https://arms-wiki.com/article/grand-prix/", "https://jp.samurai-gamers.com/arms/arms-grand/"]
+    },
+    {
+      "category": "grand_prix_minigames",
+      "name": "V-Ball, Hoops, Skillshot",
+      "detail": "Matches 3 and 6 are minigames drawn from V-Ball, Hoops or Skillshot. One summary of the ARMS Institute wiki says a Skillshot in match 3 is not repeated in match 6. 1-on-100 is not listed as a Grand Prix bout.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://dswiipspwikips3.jp/arms/cheats-data/grand-prix.html", "https://jp.samurai-gamers.com/arms/arms-grand/", "https://primagames.com/tips/arms-grand-prix-tips-beat-max-brass-and-hedlock-nintendo-switch (search snippet)"]
+    },
+    {
+      "category": "grand_prix_rules",
+      "name": "Round format",
+      "detail": "Fights are first to 2 rounds with a 99-second limit; minigame bouts have a 60-second limit.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://jp.samurai-gamers.com/arms/arms-grand/"]
+    },
+    {
+      "category": "difficulty",
+      "name": "Levels 1 to 7",
+      "detail": "Seven levels (1 easiest, 7 hardest), all selectable from the start. Chosen on a scale after picking the fighter. Since 5.0.0 the CPU on Levels 1-6 gets stronger as the run goes on; Level 7 is strong from match 1.",
+      "trackable": "Each level on the selector has a crown (see crown entry).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/ARMS-Update-History-1482915.html", "https://twinfinite.net/2017/06/arms-how-to-change-grand-prix-difficulty (search snippet)", "https://jp.samurai-gamers.com/arms/arms-grand/"]
+    },
+    {
+      "category": "record_marker",
+      "name": "Grand Prix clear crown",
+      "detail": "Clearing a level lights a yellow crown icon on that level. A direct Level 7 clear also lights the crowns for Levels 1-7. Because the selector appears after choosing a fighter, the crowns are presumably per fighter, but no source states this.",
+      "trackable": "Difficulty selector. Per-fighter tracking NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://dswiipspwikips3.jp/arms/cheats-data/grand-prix.html", "https://twinfinite.net/2017/06/arms-how-to-change-grand-prix-difficulty (search snippet: a crown above each of 1-7)"]
+    },
+    {
+      "category": "continue",
+      "name": "Retries and save & quit",
+      "detail": "A lost match can be retried without limit, and the run can be saved and resumed. Pausing and choosing Save & Exit keeps rounds already won, which allows save-scumming. Springtron is the exception: one attempt only.",
+      "trackable": "No continue counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://jp.samurai-gamers.com/arms/arms-grand/", "https://dswiipspwikips3.jp/arms/cheats-data/grand-prix.html", "https://armswiki.org/wiki/Grand_Prix (search snippet)"]
+    },
+    {
+      "category": "boss",
+      "name": "Max Brass",
+      "detail": "Match 10 final boss on Levels 1-5 (on Levels 1-3 beating him wins the Grand Prix). On Levels 6-7 he is replaced by Dr. Coyle (5.0.0+). Fight stage is Sky Arena.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://arms-wiki.com/article/grand-prix/", "https://armswiki.org/wiki/Max_Brass (search snippet)", "https://armswiki.org/wiki/Sky_Arena (search snippet)"]
+    },
+    {
+      "category": "boss",
+      "name": "Hedlok (on Max Brass)",
+      "detail": "Extra 11th bout on Levels 4 and 5: Hedlok possesses Max Brass after he is beaten. Before 5.0.0 this applied to Levels 4-7.",
+      "trackable": "No bestiary. A badge for Grand Prix clears at Level 4+ implies the fight was beaten.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://arms-wiki.com/article/grand-prix/", "https://dswiipspwikips3.jp/arms/cheats-data/grand-prix.html", "https://jp.samurai-gamers.com/arms/arms-grand/"]
+    },
+    {
+      "category": "boss",
+      "name": "Dr. Coyle (true final boss) and Hedlok (on Dr. Coyle)",
+      "detail": "Levels 6-7, playing as any other fighter: match 10 is Dr. Coyle, match 11 is Dr. Coyle with Hedlok.",
+      "trackable": "Badges for beating Dr. Coyle and for beating her in a winning Grand Prix.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://arms-wiki.com/article/grand-prix/", "https://arms-wiki.com/article/badge/", "https://armswiki.org/wiki/Dr._Coyle (search snippet)", "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/ARMS-Update-History-1482915.html"]
+    },
+    {
+      "category": "secret_boss",
+      "name": "Springtron",
+      "detail": "Intruder bout on Level 4 or higher, placed right before the final-boss match, only if the run has been flawless so far. Sources describe the condition differently: every earlier match 2-0 (GameFAQs, ARMS Institute snippet), or first nine matches won without losing and no continue in minigames (arms-wiki.com). One attempt per run; losing or quitting moves on to the final. Added in 3.2.0.",
+      "trackable": "Badges for beating Springtron and for beating him in a winning Grand Prix.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://arms-wiki.com/article/grand-prix/", "https://armswiki.org/wiki/Springtron (search snippet)", "https://gamefaqs.gamespot.com/switch/204207-arms/answers/486704-grand-prix-springtron-help (search snippet)", "https://arms-wiki.com/article/badge/"]
+    },
+    {
+      "category": "win",
+      "name": "Championship win, ceremony and ending illustration",
+      "detail": "Winning gives the championship belt and an awards ceremony. On Level 4 or higher there is also an ending with a still illustration unique to the fighter used; Levels 1-3 do not show it. Level 5+ adds no further ending reward according to one player blog.",
+      "trackable": "Whether the illustrations are saved to the Gallery (added 5.1.0) is NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://3secondsgameover.com/e/arms_ending", "https://jp.samurai-gamers.com/arms/arms-grand/", "https://armswiki.org/wiki/Grand_Prix (search snippet)"]
+    },
+    {
+      "category": "credits",
+      "name": "Staff Credits",
+      "detail": "The track 'Staff Credits' is labelled by a community upload as the Grand Prix ending music. The exact trigger (which level, first clear only, skippable) is not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://m.soundcloud.com/thatguyjaylen/staff-credits-grand-prix-ending"]
+    },
+    {
+      "category": "unlock",
+      "name": "Ranked Match",
+      "detail": "Unlocked by clearing Grand Prix on Level 1 or higher (3.0.0+). Older guides, including several Japanese ones, still say Level 4; that is outdated.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/ARMS-Update-History-1482915.html", "https://www.perfectly-nintendo.com/arms-software-updates/"]
+    },
+    {
+      "category": "reward",
+      "name": "Grand Prix prize money",
+      "detail": "Money is paid per win, rises with level, has perfect bonuses, and is kept if the run is abandoned. Totals conflict: 30/40/40/60/60/90/90 for Levels 1-7 (dswiipspwikips3) versus 22 at Level 1 and the same figures elsewhere (samurai-gamers). Do not use the Level 1 figure.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://dswiipspwikips3.jp/arms/cheats-data/grand-prix.html", "https://jp.samurai-gamers.com/arms/arms-grand/"]
+    },
+    {
+      "category": "badges_grand_prix",
+      "name": "Grand Prix badges",
+      "detail": "Badges exist for: first Grand Prix attempt; first win; win at Level 4+; win at Level 7; win at Level 4+ with every fighter (arms-wiki.com only); win at Level 7 with every fighter; beating Springtron; beating Springtron in a winning run; beating Dr. Coyle; beating Dr. Coyle in a winning run.",
+      "trackable": "Badge collection (added 3.2.0). Whether unearned badges or their conditions are visible in game is NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://arms-wiki.com/article/badge/", "https://infendo.com/get-every-badge-arms/"]
+    },
+    {
+      "category": "roster",
+      "name": "Spring Man, Ribbon Girl, Ninjara, Master Mummy, Min Min, Mechanica, Twintelle, Byte & Barq, Kid Cobra, Helix",
+      "detail": "The 10 launch fighters, available from the start.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.co.uk/News/2017/May/Introducing-the-fighters-of-ARMS-1223651.html (search result)", "https://en.wikipedia.org/wiki/Arms_(video_game)"]
+    },
+    {
+      "category": "roster",
+      "name": "Max Brass (2.0), Lola Pop (3.0), Misango (4.0), Springtron (4.1), Dr. Coyle (5.0)",
+      "detail": "5 update fighters, 15 total. Official notes describe each as added or selectable with no unlock condition. For Dr. Coyle, one search summary and one perfectly-nintendo reading say she must be unlocked by playing Grand Prix LV6+; the official wording ('as someone other than Dr. Coyle') indicates she is already selectable and that the LV6+ event is her appearance as boss.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/ARMS-Update-History-1482915.html", "https://armswiki.org/wiki/Dr._Coyle (search snippet)"]
+    },
+    {
+      "category": "stages",
+      "name": "Spring Stadium, Ribbon Ring, Ninja College, Mausoleum, Ramen Bowl, Scrapyard, Cinema Deux, Buster Beach, Snake Park, DNA Lab",
+      "detail": "10 launch versus stages.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://nintendo.fandom.com/wiki/ARMS (search snippet)", "https://www.supercheats.com/arms/walkthrough/stages (search snippet)"]
+    },
+    {
+      "category": "stages",
+      "name": "Sky Arena (2.0), Via Dolce (3.0), Temple Grounds (4.0), Sparring Ring (3.1), [NAME REDACTED] (5.0)",
+      "detail": "5 update stages, 15 versus stages in total. '[NAME REDACTED]' appears to be the literal official name of Dr. Coyle's stage (the official patch notes print it that way). Sparring Ring arrived in 3.1.0 per a wiki snippet and official notes mention it joining Ranked in 3.1.0. V-Ball, Hoops and Skillshot use separate minigame stages.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/ARMS-Update-History-1482915.html", "https://armswiki.org/wiki/Stages (search snippet)", "https://nintendo.fandom.com/wiki/Sparring_Ring (search snippet)"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Highest/cleared Grand Prix level as crown icons", "where": "Difficulty selector after choosing a fighter (per-fighter behaviour unconfirmed)", "confidence": "medium" },
+    { "stat": "Grand Prix milestone badges, including every-fighter clears", "where": "Badge collection", "confidence": "medium" },
+    { "stat": "Special icon for Level 7 Grand Prix with all fighters (the wiki snippet also requires 1-on-100 with all)", "where": "Stats screen", "confidence": "low" },
+    { "stat": "Most used fighter, best stage, ARM accuracy, matches played", "where": "Stats on the Top Menu (2.0.0+). None of these is Grand Prix specific.", "confidence": "high" }
+  ],
+  "versionNotes": [
+    { "note": "3.0.0 lowered the Ranked Match unlock from Grand Prix Level 4 to Level 1.", "confidence": "high" },
+    { "note": "3.2.0 added the Springtron intrusion and the badge system, so launch-era guides omit both.", "confidence": "high" },
+    { "note": "5.0.0 made Dr. Coyle the final boss on Levels 6-7 and changed CPU scaling on Levels 1-6.", "confidence": "high" },
+    { "note": "Updates continued after 5.0 (up to 5.4.1 on Switch: Gallery, Tournament Mode, balance). Ver. 5.5.1 (June 2025) is a Switch 2 optimisation patch; no Grand Prix changes were seen.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Whether Grand Prix crowns are stored and shown per fighter, and whether they appear on the fighter select screen itself. Critical for any per-fighter trophy.",
+    "Whether the badge screen shows unearned badges, their conditions, or a total/progress count (e.g. x/15 fighters).",
+    "Whether the Stats screen icon for all-fighter Level 7 clears really exists and whether it also requires 1-on-100.",
+    "Final boss when playing AS Max Brass on Levels 1-5, or AS Dr. Coyle on Levels 6-7 (mirror match or substitute), and whether Hedlok still appears.",
+    "Exact Springtron trigger: whether losing a single round (not a match) or a minigame blocks him, and whether he can appear when playing as Springtron or Spring Man.",
+    "Credits: which level triggers them, whether only on first clear, whether skippable.",
+    "Whether ending illustrations are stored in the Gallery and whether the Gallery shows a completion count.",
+    "Whether continues used are recorded on any results screen. No record of times, losses or scores per fighter/level was found.",
+    "Prize money totals per level conflict between sources.",
+    "Effect of Grand Prix Level on anything beyond those listed (for example whether a Level 7 clear also satisfies the Level 4+ badge).",
+    "armswiki.org, Fandom and several guides blocked direct fetching (403/402), so citations marked 'search snippet' were seen only as search summaries."
+  ]
+}
