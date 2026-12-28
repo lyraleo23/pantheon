@@ -1,0 +1,314 @@
+{
+  "beat": "gap closing: on-screen evidence",
+  "game": "Birdie Wing: Golf Girls' Story",
+  "platform": "Nintendo Switch",
+  "method": "Screenshots opened and viewed directly. No video was watched or transcribed. Most screens come from the launch build (v1.0.1) or pre-release press; only one post-update screen (title menu, v1.2.14) was found.",
+  "findings": [
+    {
+      "category": "hud",
+      "name": "In-match HUD",
+      "detail": "One panel per golfer: portrait with a ring-shaped mental gauge, a large score relative to par (seen: 0, +1, +3), a small boxed number and the name. Top right: wind (m/s or mph), 'Hole N', 'Par4' / 'Par5', yardage, mini-map. Bottom: club (1W, AW, PT) and shot gauge with distances. Press screenshots with four players show the same layout.",
+      "trackable": "Strokes versus par and par are visible during play.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.simplelove.co/entry/20230615/1686819921 (screenshots)",
+        "Nintendo US and JP store screenshots",
+        "https://www.4gamer.net/games/697/G069719/20230331012/"
+      ]
+    },
+    {
+      "category": "hud",
+      "name": "Small boxed number = strokes on the current hole",
+      "detail": "At the tee it reads 1 for the player about to hit and 0 for the other; mid-hole it reads 3 and 4. The meaning is read from the images, not from a manual.",
+      "trackable": "Current hole stroke count.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "simplelove.co screenshots",
+        "store screenshots"
+      ]
+    },
+    {
+      "category": "label",
+      "name": "PAR",
+      "detail": "Large on-screen banner with a character animation after a hole.",
+      "trackable": "Shown once at hole-out; not a counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/697/G069719/20230331012/TN/030.jpg"
+      ]
+    },
+    {
+      "category": "label",
+      "name": "BIRDIE",
+      "detail": "Large banner with character animation.",
+      "trackable": "Shown once at hole-out; not a counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US store screenshot",
+        "https://www.4gamer.net/games/697/G069719/20230331012/TN/034.jpg"
+      ]
+    },
+    {
+      "category": "label",
+      "name": "EAGLE",
+      "detail": "Large banner with character animation. A pre-shot prompt '! FOR EAGLE' also appears on the green.",
+      "trackable": "Shown once at hole-out; not a counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/ (screenshot)",
+        "simplelove.co screenshot (FOR EAGLE, Hole 17)"
+      ]
+    },
+    {
+      "category": "label",
+      "name": "HOLE WON",
+      "detail": "Banner seen on Anri's putting course (under the viaduct). Whether it was Story Mode or Free Mode, and whether it also appears on normal courses, is not shown.",
+      "trackable": "Shown once; not a counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_HoleWon.jpg"
+      ]
+    },
+    {
+      "category": "label",
+      "name": "PERFECT (shot gauge), FEVER and DOWN (mental states)",
+      "detail": "'PERFECT' appears over the shot gauge at impact. The in-game tutorial names two mental states: FEVER (gauge at max, character-specific boost, consumed per shot) and DOWN (gauge below a threshold). Character skill screens say 'hitting a perfect shot'. No 'Nice' or 'Just Impact' label was seen.",
+      "trackable": "In-match only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "Nintendo US and JP store screenshots",
+        "simplelove.co screenshot of the mental tutorial",
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_WTFisthis.jpg"
+      ]
+    },
+    {
+      "category": "story-mode",
+      "name": "Stage select with numbered stages and padlocks",
+      "detail": "Screen titled 'Story Mode': numbered tabs 1-6 (launch build), later stages padlocked, each stage showing a title, synopsis, 'Stage Goal', course name and course description. Stages unlock in order.",
+      "trackable": "The padlock state shows how far the player has got. Cleared stages carry no check mark, rank or score in the two screenshots (stages 1-4 look identical when not selected). Whether stage 6 gets any mark after it is cleared is unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_StorySelect.jpg",
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_PuttingCourse.jpg"
+      ]
+    },
+    {
+      "category": "story-mode",
+      "name": "Stage replay",
+      "detail": "Earlier stages appear unlocked in the list while a later one is selected, which implies they can be replayed. No source states it outright.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "tiltingatpixels.com stage select screenshots (inference)"
+      ]
+    },
+    {
+      "category": "story-stage",
+      "name": "Stage 4: The Innocent Tyrant",
+      "detail": "Opponent Aoi, 14th hole, Nafrece U15 Course. Stage Goal: 'Win or Tie'.",
+      "trackable": "Stage select entry 4.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_StorySelect.jpg"
+      ]
+    },
+    {
+      "category": "story-stage",
+      "name": "Stage 5: Illegal Presence",
+      "detail": "Special Putting Course under the Viaduct (run by Anri). Stage Goal text as printed: 'One-in-one within Putting Course' (evidently a hole-in-one). One reviewer says this stage is a single shot.",
+      "trackable": "Stage select entry 5.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_PuttingCourse.jpg",
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/"
+      ]
+    },
+    {
+      "category": "story-stage",
+      "name": "Stage 6 (launch finale): six holes from hole 13",
+      "detail": "Billed as an 18-hole match but starts at hole 13 (one JP blog); another reviewer calls it a 6-hole stage. A screenshot of Hole 17 with Eve versus Aoi fits this. Title and goal text not seen.",
+      "trackable": "Stage select entry 6.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ameblo.jp/shungol-kyouwakoku/entry-12808673529.html",
+        "https://okazu.yuricon.com/2023/09/13/birdie-wing-golf-girls-story-on-nintendo-switch-guest-review-by-eleanor-w/"
+      ]
+    },
+    {
+      "category": "story-mode",
+      "name": "Other opponents seen in screenshots",
+      "detail": "Eve versus Hélène on Hole 1 (Par4, 383yd) and Eve versus CC on a night-time industrial course. Which stage numbers these are is not shown.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "simplelove.co screenshot",
+        "https://www.4gamer.net/games/697/G069719/20230331012/TN/027.jpg"
+      ]
+    },
+    {
+      "category": "ending",
+      "name": "'To Be Continued' card",
+      "detail": "Launch-build story ends on an illustration of Eve and Aoi with the text 'To Be Continued', then returns to the menu. No credits roll was seen or mentioned. The ending after the five added stages is unknown.",
+      "trackable": "A one-time on-screen card.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_TBC.jpg",
+        "Okazu review"
+      ]
+    },
+    {
+      "category": "story-mode",
+      "name": "Dialogue controls",
+      "detail": "Release-build scenes show 'Switch Auto' and 'Next' with an AUTO indicator; pre-release images show 'Next' and 'Skip'.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "tiltingatpixels.com and Nintendo store screenshots"
+      ]
+    },
+    {
+      "category": "story-update",
+      "name": "Added stages exist and are harder",
+      "detail": "A player reports after the update that story stages were added and that one opponent chipped in for eagle on hole 2 three times running. No stage numbers, titles, goals or opponent name given.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ameblo.jp/shungol-kyouwakoku/entry-12808673529.html"
+      ]
+    },
+    {
+      "category": "free-mode",
+      "name": "Rules screen: players, CPU count, CPU difficulty, shared Joy-Con",
+      "detail": "Screen 'ルール' shows: Joy-Conをシェア, プレイヤー数, CPU数, CPU難易度 (shown: 普通 / Normal). CPU difficulty is therefore selectable; the other difficulty levels were not seen. This corrects the dossier's 'no difficulty selection'.",
+      "trackable": "CPU difficulty is labelled on character select (e.g. 'CPU 普通').",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "simplelove.co screenshots"
+      ]
+    },
+    {
+      "category": "free-mode",
+      "name": "Start hole and hole count; Nafrece U15 Course, 18 holes",
+      "detail": "'Select Map' shows 'Nafrece U15 Course' with 'Total Hole 18'. The next screen sets スタートホール (start hole) and ホール数 (number of holes, shown 18) over the 18-hole map.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_TheCourse.jpg",
+        "simplelove.co screenshot"
+      ]
+    },
+    {
+      "category": "free-mode",
+      "name": "Multi-hole play continuity (conflict remains)",
+      "detail": "The hole-count setting exists, but one reviewer says a session ends after the start hole and returns to the title screen, while another user says free play has 18 holes. No end-of-round screen or scorecard was found.",
+      "trackable": "No scorecard seen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/",
+        "https://www.metacritic.com/game/birdie-wing-golf-girls-story-/user-reviews/"
+      ]
+    },
+    {
+      "category": "character",
+      "name": "Launch roster (v1.0.1): six entries, no padlocks",
+      "detail": "Eve, Eve (alternate outfit), Aoi, Aoi (alternate outfit), Hélène, CC. All selectable with no lock icon, so none appears to need unlocking. Pre-release press images show only the four Eve/Aoi entries, which explains the dossier conflict. Lily was added free in December 2023.",
+      "trackable": "Character select screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "simplelove.co screenshot",
+        "https://ameblo.jp/so29ra/entry-12808067385.html (screenshot)",
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_WTFisthis.jpg"
+      ]
+    },
+    {
+      "category": "character",
+      "name": "Character feature screen",
+      "detail": "'Show Feature' opens attributes STRENGTH, ACCURACY, SPIN, PASSIVE SKILL (numbers) and FEVER SWING lines with their trigger (e.g. CC: driver perfect shot; perfect bunker escape).",
+      "trackable": "Fixed values, not progress.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://media.tiltingatpixels.com/tilting/BirdieWing_WTFisthis.jpg"
+      ]
+    },
+    {
+      "category": "free-mode",
+      "name": "Sudden Death rules",
+      "detail": "One-on-one against an NPC or a second player on the Catherine underground golf course with random holes, continuing until one side holes out. Read from a search summary of the official VIVERSE Traditional Chinese announcement; the page itself returned 403. No screenshot of the mode or its win screen was found.",
+      "trackable": "No win counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://news.viverse.com/zh-TW/post/birdie-wing-nintendo-switch-30off-free-patch-new-dlc (search snippet)"
+      ]
+    },
+    {
+      "category": "free-mode",
+      "name": "Mini Golf on Anri's putting course",
+      "detail": "Course name seen in Story Mode: 'Special Putting Course under the Viaduct'. One reviewer: five holes, one shot each, no automatic advance. Another: 'five courses'. The Free Mode mini golf menu and any clear screen were not seen.",
+      "trackable": "No clear mark or record seen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://tiltingatpixels.com/post/Birdie-Wing-Bad/",
+        "https://www.simplelove.co/entry/20230615/1686819921"
+      ]
+    },
+    {
+      "category": "menu",
+      "name": "Main menu has no records or gallery entry",
+      "detail": "v1.0.1: ストーリーモード, フリーモード, オプション. v1.2.14 (December 2023 press image): the same three plus 新しいコンテンツ (New Content), which was not opened in any source; probably the update/DLC notice (inference). The contents of Options were not seen.",
+      "trackable": "No records, statistics, gallery or achievements entry on the main menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://prtimes.com/main/html/rd/p/000000212.000033579.html (image)",
+        "simplelove.co screenshot",
+        "https://ameblo.jp/so29ra/entry-12808067385.html (screenshot)"
+      ]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Score relative to par, per golfer", "where": "In-match HUD", "confidence": "high" },
+    { "stat": "Strokes on current hole (boxed number, interpretation)", "where": "In-match HUD", "confidence": "medium" },
+    { "stat": "Hole result label: PAR, BIRDIE, EAGLE, HOLE WON", "where": "Banner after the hole; not stored", "confidence": "high" },
+    { "stat": "Story progress (unlocked versus padlocked stages)", "where": "Story Mode stage select", "confidence": "high" },
+    { "stat": "No stored best score, record, clear rank or collection screen seen", "where": "Main menu and stage select", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Press image of the December 2023 update shows v1.2.14; launch screenshots show v1.0.1.", "confidence": "high" },
+    { "note": "Almost all on-screen evidence is from the launch build. Stage select and roster may look different after the update.", "confidence": "high" }
+  ],
+  "gaps": [
+    "Story stages 1, 2, 3: titles, opponents and goals not seen. Stage 6 title and goal text not seen.",
+    "Five added stages: no titles, numbering, opponents, goals or ending found. Total of 11 remains arithmetic.",
+    "No result screen or scorecard after a round or match was found; no HOLE IN ONE, BOGEY, win, lose or stage clear banner was seen (their existence is not ruled out).",
+    "Whether a cleared final stage gets any mark in the stage select.",
+    "Credits: none seen or mentioned.",
+    "Sudden Death win screen and any win counter.",
+    "Free Mode Mini Golf menu: number of courses versus holes, names, clear screen.",
+    "Other CPU difficulty levels besides 普通 (Normal).",
+    "Contents of the Options and New Content menu entries; save slots and autosave.",
+    "Not accessible: YouTube video content (titles only), Bahamut pages (403), VIVERSE news pages (403), Birdie Wing Fandom Switch Game page (402, not retried). No relevant note.com or X posts surfaced."
+  ]
+}

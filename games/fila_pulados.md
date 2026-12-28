@@ -5,4 +5,3 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 | nome | motivo |
 |---|---|
 | Super Mario Bros. 35 | Encerrado em 2021, não dá mais para jogar |
-| Birdie Wing: Golf Girls' Story | Sem base para uma lista verificável: nenhuma fonte confirma recordes, marca de fase concluída, nomes das fases ou regras de vitória |
