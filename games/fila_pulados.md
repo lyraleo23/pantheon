@@ -4,5 +4,4 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 
 | nome | motivo |
 |---|---|
-| Cadence of Hyrule | Lista em rascunho: não aprovada depois de duas revisões no modo --auto. As últimas correções já foram feitas, falta só auditar de novo |
 | Super Mario Bros. 35 | Encerrado em 2021, não dá mais para jogar |

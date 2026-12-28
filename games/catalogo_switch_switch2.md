@@ -1690,7 +1690,7 @@
 | Bye Sweet Carole | true | false | false | média | false | 132,99 |
 | Cabela's: The Hunt Championship Edition | true | false | false | baixa | ? | ? |
 | Cabernet | true | false | false | média | false | 59,99 |
-| Cadence of Hyrule | true | false | false | alta | true | 139,90 |
+| Cadence of Hyrule | true | false | true | alta | true | 139,90 |
 | Café Enchanté | true | false | false | baixa | ? | - |
 | Cafeteria Nipponica | true | false | false | baixa | ? | 70,00 |
 | Caged Garden Cock Robin | true | false | false | baixa | ? | - |
