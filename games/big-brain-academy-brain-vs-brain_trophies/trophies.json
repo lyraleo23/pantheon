@@ -1,0 +1,278 @@
+{
+  "game": {
+    "title": "Big Brain Academy: Brain vs. Brain",
+    "slug": "big-brain-academy-brain-vs-brain",
+    "code": "BBA",
+    "targetPlatform": "Nintendo Switch",
+    "mode": "genesis",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "genre": "Puzzle",
+    "releaseYear": 2021,
+    "estimatedDifficulty": 6,
+    "estimatedHours": "10-20h",
+    "notes": "Genesis Mode: Switch-exclusive, with no native platform achievement list. Built with the --auto defaults, not confirmed by the player: solo and offline play only, and facts confirmed by the scouts only. Ghost Clash counts towards the Platinum because it can be played alone and offline against a second profile on the same console. Party mode needs at least two players, so it sits in the separate 'Party' block, outside the Platinum. That block is not paid DLC, and it is short because the mode is not known to keep a record of wins. Test goals use the score, not the Brain Grade, because sources disagree on the grade scale. The Test targets are Pantheon's own, set from reported ranges: about 1,500 for an untrained player, about 3,000 for Dr. Lobe and 4,000 for a top grade. Medal thresholds (Gold at 400, 600 and 800 points, Platinum at 1,000) are the game's own. Collecting every avatar item is left out: items are random, one for every ten coins, and there are roughly 300 of them (Rules 10 and 21). Platinum in all 20 activities is also left out, because one guide reports an activity where it may not be reachable at normal speed. Nothing is missable. Audit round 1 (revise): removed a trophy that needed points per category, because the Test result is only known to show a chart, and a Super Practice unlock trophy that duplicated the five category trophies; added a separate multiplayer block. Audit round 2 (revise): Ghost Clash moved into the base list, and the Super Practice target raised from 400 to 800. Records are kept for each enrolled player. Audit round 3: approved, medium confidence.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "approved"
+  },
+  "trophies": [
+    {
+      "id": "BBA-001",
+      "name": "Admission Exam",
+      "description": "Finish a Test.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The result screen shows your Big Brain Brawn, your Brain Grade and your Brain Type.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-002",
+      "name": "Gold Star Student",
+      "description": "Earn a Gold medal in any Practice activity.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The result screen shows a Gold medal (400 points or more).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-003",
+      "name": "Sharp Eyes",
+      "description": "Earn a Gold medal in all four Identify activities in Practice.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The best score is 400 or more, with a Gold medal, in Whack Match, Species Spotlight, Frame Filler and Fast Focus.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-004",
+      "name": "Total Recall",
+      "description": "Earn a Gold medal in all four Memorize activities in Practice.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The best score is 400 or more, with a Gold medal, in Flash Memory, Memo-Random, Reverse Retention and Covered Cages.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-005",
+      "name": "Elementary Logic",
+      "description": "Earn a Gold medal in all four Analyze activities in Practice.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The best score is 400 or more, with a Gold medal, in Cubegame, Heavyweight, Match Blast and Speed Sorting.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-006",
+      "name": "Human Calculator",
+      "description": "Earn a Gold medal in all four Compute activities in Practice.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The best score is 400 or more, with a Gold medal, in Add Agency, Mallet Math, Tick-Tock Turn and Balloon Burst.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-007",
+      "name": "Mind's Eye",
+      "description": "Earn a Gold medal in all four Visualize activities in Practice.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The best score is 400 or more, with a Gold medal, in Get In Shape, Shadow Shift, Train Turn and True View.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-008",
+      "name": "Top of the Class",
+      "description": "Reach the Super Elite class in any activity.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The class shown during the activity changes to Super Elite.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The class goes up as you answer correctly and down when you make mistakes."
+    },
+    {
+      "id": "BBA-009",
+      "name": "Dressed for Success",
+      "description": "Open a gift.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The gift opens, and the new item can be chosen when you change your avatar.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Every ten coins open a gift with a random item."
+    },
+    {
+      "id": "BBA-010",
+      "name": "Beat the Ghost",
+      "description": "Win a Ghost Clash.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The Ghost Clash ends with you declared the winner.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The ghost of another person's profile on the same console works offline. If you play alone, create a second profile, enroll it, play some Practice or a Test with it, then challenge its ghost from your own profile. Other ghosts need Nintendo Switch Online."
+    },
+    {
+      "id": "BBA-011",
+      "name": "Extra Credit",
+      "description": "Finish a Super Practice activity.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "The result screen of the Super Practice activity appears.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Super Practice unlocks when you have a Gold medal in all 20 Practice activities."
+    },
+    {
+      "id": "BBA-012",
+      "name": "Warming Up",
+      "description": "Score 2,000 or more in a Test.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The Test result shows a Big Brain Brawn of 2,000 or more. The best scores are kept on the records screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-013",
+      "name": "Hidden Medal",
+      "description": "Earn a Platinum medal in any Practice activity.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The result screen shows a Platinum medal (1,000 points or more).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-014",
+      "name": "Honor Roll",
+      "description": "Score 800 or more in at least one Practice activity from each of the five categories.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The records screen shows a best score of 800 or more in at least one activity from each category.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "800 points is a Gold medal with three stars."
+    },
+    {
+      "id": "BBA-015",
+      "name": "Level with the Teacher",
+      "description": "Score 3,000 or more in a Test.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Test result shows a Big Brain Brawn of 3,000 or more. The best scores are kept on the records screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-016",
+      "name": "Advanced Studies",
+      "description": "Score 800 or more in at least one Super Practice activity from each of the five categories.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The records screen shows a best score of 800 or more in at least one Super Practice activity from each category.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-017",
+      "name": "Five Brilliant Lobes",
+      "description": "Earn a Platinum medal in at least one Practice activity from each of the five categories.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The records screen shows a best score of 1,000 or more in at least one activity from each category.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "BBA-018",
+      "name": "Straight Threes",
+      "description": "Score 800 or more in all 20 Practice activities.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The records screen shows a best score of 800 or more in all 20 Practice activities.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You can replay an activity as often as you like. The touchscreen is reported to be faster than buttons."
+    },
+    {
+      "id": "BBA-019",
+      "name": "Big Brain",
+      "description": "Score 4,000 or more in a Test.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The Test result shows a Big Brain Brawn of 4,000 or more. The best scores are kept on the records screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The five activities are drawn at random, one from each category."
+    },
+    {
+      "id": "BBA-020",
+      "name": "Doctor of Everything",
+      "description": "Earn every other trophy.",
+      "tier": "platinum",
+      "type": "postgame",
+      "verification": "Every other trophy on this list is marked complete in progress.md.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Party",
+      "trophies": [
+        {
+          "id": "BBAVS-001",
+          "name": "Life of the Class",
+          "description": "Win a Party match.",
+          "tier": "bronze",
+          "type": "multiplayer",
+          "verification": "The Party match ends with you declared the winner.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Needs two to four players on the same console."
+        },
+        {
+          "id": "BBAVS-002",
+          "name": "No Handicap",
+          "description": "Win a Party match after choosing Super Elite as your starting class.",
+          "tier": "silver",
+          "type": "multiplayer",
+          "verification": "You choose Super Elite before the match, and it ends with you declared the winner.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}

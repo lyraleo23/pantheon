@@ -1,0 +1,1607 @@
+{
+  "game": "Astral Chain",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Axe Legion: obtained in File 06 vs File 08. Do not name the File.",
+    "Casual revives: 4 vs 6.",
+    "Unchained: separate play style vs assist inside Casual.",
+    "Legion Fusion unlock: end of File 10 vs after File 11.",
+    "Orders: 185 (most sources) vs 180 (Twinfinite); category counts add up to 179.",
+    "Red/Blue Case totals (131/87) disagree between guides on Files 04, 07, 09, 10.",
+    "Supply crates per File differ on 05, 06, 08, 10; total 327.",
+    "Legatus max level: 9 vs 8.",
+    "Replaying an old File may discard progress in the current File."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "12 Files (File 01-11 main story, File 12 post-game)",
+      "detail": "File 01 Startup; File 02 Awake; File 03 Link; File 04 Siege; File 05 Accord; File 06 Complicit; File 07 Wild; File 08 Peace; File 09 Salvation; File 10 Madness; File 11 Reckoning; File 12 Rebirth (the title 'Rebirth' was seen only in search summaries of StrategyWiki/Twinfinite).",
+      "trackable": "File Select on the PC at Neuron HQ.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://underbuffed.com/astral-chain/",
+        "https://strategywiki.org/wiki/Astral_Chain",
+        "https://twinfinite.net/guides/astral-chain-how-many-chapters-files-there-are/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "File structure: named sections containing Cases",
+      "detail": "A File is split into named sections, each with Cases. Red Cases are combat cases and count toward the File rank; Blue Cases are side jobs. The broad flow of HQ, field investigation, then Astral Plane is partly recollection.",
+      "trackable": "Case list per File; completed Cases show a tick on replay (forum claim).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/ac-file/01-startup/",
+        "GameFAQs boards (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Case titles per File (from one guide)",
+      "detail": "File 01: Hot Pursuit, Aberration Assault, Fighting Back (all red), Highway Rescue (blue). File 02 sections Initiation/Sortie/Escape, ends with Idle Hands, Gate Crashers. File 03 'Arrow' section: Slings and Arrows. File 04 'Arm' section: Berserk Arm Legion, Chimera Takedown, Mall Cleanup, Azure Plaza, A Helping Hand. File 05 'Beast': Taming the Beast, Odd Drone, Again; 'Contact': An Old New Threat. File 07 'Warfare': Protolegion Battle, Homunculus Gamma. File 08 'Axe': Cutting Loose. File 09 'Showdown': Jena's Choice, Apotheosis. File 10 'Revolt': Akira Unchained. File 11 'Ark': Yoseph's Project, Cracking The Core, Project Noah. Case titles repeat (e.g. 'Chimera Takedown', 'Gate Disposal'), so a title alone does not identify a case.",
+      "trackable": "In-game case list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/ (per-File pages 01-11)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "legion",
+      "name": "Sword Legion",
+      "detail": "Obtained in File 01 (tutorial). A Sword Nemesis capture fight also occurs in File 02 (re-capture); see gaps.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide",
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "legion",
+      "name": "Arrow Legion (Wikipedia calls it 'Archer')",
+      "detail": "Obtained in File 03 Link; section 'Arrow', case 'Slings and Arrows'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide",
+        "https://underbuffed.com/astral-chain/ac-file/03-link/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "legion",
+      "name": "Arm Legion",
+      "detail": "Obtained in File 04 Siege; capture fight against the Arm Nemesis, case 'Berserk Arm Legion'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide",
+        "https://underbuffed.com/astral-chain/ac-file/04-siege/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "legion",
+      "name": "Beast Legion (Wikipedia calls it 'K9')",
+      "detail": "Obtained in File 05 Accord; capture fight against the Beast Nemesis, case 'Taming the Beast'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide",
+        "https://underbuffed.com/astral-chain/ac-file/05-accord/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "legion",
+      "name": "Axe Legion",
+      "detail": "CONFLICT. Rappy-World (and one other guide) say File 06 Complicit. A GameFAQs walkthrough summary says the Axe Nemesis is the final enemy of File 08 and grants the Axe Legion; Underbuffed's File 08 has a section titled 'Axe' (case 'Cutting Loose') and File 06 has none. File 08 is the better-supported answer.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/ac-file/08-peace/",
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/08-walkthrough",
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Laius",
+      "detail": "File 01, case 'Fighting Back'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/77701/file-01-startup",
+        "https://underbuffed.com/astral-chain/ac-file/01-startup/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Briareos, Enceladus, Sword Nemesis",
+      "detail": "File 02 bosses, in that order.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs File 02 guides (search summary)",
+        "https://www.youtube.com/watch?v=_AueOE4G_cM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Cerberus, Diomedes",
+      "detail": "Diomedes' first fight is reported as File 03, recurring later. Cerberus follows Sword Nemesis in a video boss order; its File is not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs Subject Logs (search summary)",
+        "https://www.youtube.com/watch?v=_AueOE4G_cM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Arm Nemesis",
+      "detail": "Late File 04.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs Subject Logs (search summary)",
+        "https://underbuffed.com/astral-chain/ac-file/04-siege/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Beast Nemesis",
+      "detail": "Midway through File 05.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs Subject Logs (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Homunculus Beta",
+      "detail": "Reported at the end of File 06 (Zone 09); the File 07 walkthrough summary also implies a Beta form was fought in the previous File.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "search summaries of community wikis and GameFAQs 07 walkthrough"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Homunculus Gamma",
+      "detail": "File 07; starts as Beta form, then stands up as Gamma. Case 'Homunculus Gamma'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/ac-file/07-wild/",
+        "GameFAQs 07 walkthrough (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Axe Nemesis",
+      "detail": "End of File 08 (see Axe Legion conflict).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs 08 walkthrough (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Jena: Aberrant, Asymptote, Apotheosis forms",
+      "detail": "End of File 09: helipad, highway, sky. Cases 'Jena's Choice' and 'Apotheosis'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs walkthrough / community wikis (search summary)",
+        "https://underbuffed.com/astral-chain/ac-file/09-salvation/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Akira (case 'Akira Unchained')",
+      "detail": "End of File 10.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/ac-file/10-madness/",
+        "GameFAQs 10 walkthrough (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Akira Clone; Noah, Soul of Ambition",
+      "detail": "File 11: Akira Clone midway, Noah, Soul of Ambition near the end.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs Subject Logs (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "finalBoss",
+      "name": "Noah Prime (second phase: Final Noah Prime)",
+      "detail": "Final enemy of File 11; presumably case 'Project Noah' (inference).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs Subject Logs (search summary)",
+        "community wikis (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending and credits, then File 12",
+      "detail": "Beat File 11, watch credits, save the cleared file, reload to get File 12. Noah is destroyed and Akira dies; Brenda restores Akira's memories into a clone. No alternate endings found.",
+      "trackable": "File 12 becomes available on the cleared save.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astral_Chain",
+        "https://gameranx.com/features/id/180505/article/astral-chain-how-to-fight-both-secret-bosses-aether-homunculus-alpha/",
+        "https://gamertweak.com/how-to-unlock-file-12-epilogue-in-astral-chain/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "File 12 (epilogue) - Olive's combat cases",
+      "detail": "Short epilogue scene, then combat cases from Olive at Neuron HQ, tiered R1/R2/R3 and unlocked progressively. Total reported as 71. Reconciliation (my inference): 69 cases, then Aether as Combat Mission 70, plus the Lappy bonus case '...Deskwork?' = 71. Per-tier counts not confirmed.",
+      "trackable": "Olive's case list; whether it shows an N/71 counter is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/post-game",
+        "https://gamefaqs.gamespot.com/boards/258621-astral-chain/77978944",
+        "https://twinfinite.net/guides/astral-chain-unlock-secret-boss-aether-how/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secretBoss",
+      "name": "Aether",
+      "detail": "File 12, Combat Mission 70; requires clearing all other Olive cases (the Lappy case excepted, per one source).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gameranx.com/features/id/180505/article/astral-chain-how-to-fight-both-secret-bosses-aether-homunculus-alpha/",
+        "https://twinfinite.net/guides/astral-chain-unlock-secret-boss-aether-how/",
+        "https://astralchain.fandom.com/wiki/Aether"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "secretBoss",
+      "name": "Jena & Homunculus Alpha",
+      "detail": "File 12, mission R1B3, after completing the standard R1 missions.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameranx.com/features/id/180505/article/astral-chain-how-to-fight-both-secret-bosses-aether-homunculus-alpha/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Lappy bonus case '...Deskwork?'",
+      "detail": "Appears in Olive's list after collecting all six Lappy costume parts.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs boards thread 77978944 (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Casual",
+      "detail": "Easy, unranked, available from the start. Revive count conflicts: 'six Revival Batteries' vs 'four AEDs'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://segmentnext.com/astral-chain-difficulty-settings-guide",
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Pt Standard",
+      "detail": "Normal, available from the start, ranked. Reported as 2 Revival Batteries (single source).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "search summaries: segmentnext, oprainfall",
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Pt Ultimate",
+      "detail": "Ranked; unlocked per File by clearing that File (guides say on Pt Standard; whether a Casual clear counts is unconfirmed). Reported no revives (single source).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astral_Chain",
+        "https://segmentnext.com/astral-chain-difficulty-settings-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Unchained",
+      "detail": "Automated combat, unranked, available from the start. Sources differ on whether it is a fourth playstyle (Wikipedia: four settings, two lowest unranked) or an assist option within Casual.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astral_Chain",
+        "https://twinfinite.net/guides/astral-chain-how-to-change-playstyle-what-it-does/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Playstyle selection",
+      "detail": "Chosen at the start of a File, or from the PC at Neuron HQ. Mid-File lock not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://attackofthefanboy.com/guides/astral-chain-how-to-select-difficulty-play-style/",
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rank",
+      "name": "Per-battle / per-case rank D to S+",
+      "detail": "Only on Pt Standard and Pt Ultimate. Score-based (combos, Sync Attacks, Backstabs, Chain Binds, speed bonus); damage and revives do not subtract. S+ reported as above 10,000 points (single source).",
+      "trackable": "Shown after each combat; best rank saved per case.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/astral-chain-s-rank-combat/",
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rank",
+      "name": "Per-File rank",
+      "detail": "Overall rank at File end, up to S+; built from red cases (plus Redshift, per one player claim). All red cases at S+ gives an S+ File. Highest rank per case is kept, so single-case replay improves it.",
+      "trackable": "File results screen and File Select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astral_Chain",
+        "GameFAQs Q&A 520924 and boards 77992820 (search summaries)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rank",
+      "name": "Game-wide rank Orders: Rank: Silver / Gold / Platinum / Pure Platinum / All Pure Platinum",
+      "detail": "Reported thresholds, all on Pt Standard or higher: Silver = overall B or higher; Gold = A or higher; Platinum = S or higher; Pure Platinum = S+. All Pure Platinum = S+ on both Pt Standard and Pt Ultimate. There are also per-File S+ Orders (e.g. clear File 01 with S+). Whether these count File 12 is unconfirmed.",
+      "trackable": "In-game Orders list; a total game rank accumulates from File ranks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://strategywiki.org/wiki/Astral_Chain/Orders",
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/orders"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "replay",
+      "name": "File Select replay",
+      "detail": "Any completed File can be replayed from the PC at Neuron HQ; this recovers missed cases and items. Caveat: one source says starting an old File while one is in progress erases the in-progress File's progress; a forum user says you can return without loss.",
+      "trackable": "File Select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/how-to-replay-a-file/",
+        "https://www.gamerevolution.com/guides/590917-astral-chain-how-to-replay-files"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable campaign content found",
+      "detail": "Everything reported as recoverable through File replay. Not officially confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs walkthrough 77701 (search summary)",
+        "Nintendo Life forum (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "orders",
+      "name": "ORDERS total",
+      "detail": "185 in-game Orders. Rewards are claimed manually from the Orders menu under Status in the Legatus menu. The final Order, Astral Perfection (JP title reads as 'proof of mastery'), requires completing all Orders.",
+      "trackable": "In-game counter 'Orders Complete X/185' (observed 44/185).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "dreager1",
+        "StrategyWiki/GameFAQs as seen in search snippets"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-structure",
+      "name": "Four categories: Base, Battle, Collect, Unique",
+      "detail": "Per-category row counts seen: Base 49 (enjoi8 oda4), Collect 77 (enjoi8 oda3), Battle 24 numbered plus an unnumbered group (enjoi8 oda2; syoyou shows 30), Unique 15 numbered plus about 7 unnumbered (enjoi8 oda; syoyou shows 23). 49+77+30+23 = 179, which is 6 short of 185. NOT RECONCILED. Do not quote per-category counts in a trophy.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "enjoi8",
+        "syoyou"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-base",
+      "name": "Clear each File (11 Orders) and clear each File with S+ (11 Orders)",
+      "detail": "Base rows 1-11 and 12-22. English names follow File titles, e.g. 'Startup' (complete File 01, reward Medicine (Mini) x1) and 'Link: S+'.",
+      "trackable": "Orders menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "enjoi8 oda4",
+        "StrategyWiki Orders (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-base",
+      "name": "Case result rank Orders (5)",
+      "detail": "Base rows 23-27: B or higher, A or higher, S or higher, S+, and a second S+ variant. The source text was garbled, so the mode or difficulty qualifier is unreadable.",
+      "confidence": "low",
+      "sources": [
+        "enjoi8 oda4"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-base",
+      "name": "Red Case count Orders (4) and Blue Case count Orders (4)",
+      "detail": "First Red Case, 25, 50, all Red Cases. First Blue Case, 25, 50, all Blue Cases.",
+      "trackable": "Orders menu. A running numeric counter is not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "enjoi8 oda4"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-base",
+      "name": "Legion training/skill and player growth Orders",
+      "detail": "Base rows 36-45: learn one skill and learn all skills for each of the five Legions. Row 46 unreadable. Row 47: reach player rank MASTER. Rows 48-49: max out upgrades (English name 'Legatus Master' = fully upgrade the Legatus).",
+      "confidence": "low",
+      "sources": [
+        "enjoi8 oda4",
+        "StrategyWiki (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-battle",
+      "name": "Enemy kill and item use Orders",
+      "detail": "Defeat 100 / 800 / 3,000 enemies. Use 30 / 300 items.",
+      "trackable": "Orders menu. No confirmed kill counter.",
+      "confidence": "medium",
+      "sources": [
+        "enjoi8 oda2",
+        "syoyou (100 kills)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-battle",
+      "name": "Skill-use 'Master' Orders (18 skill rows plus finisher and stealth rows)",
+      "detail": "Enjoi8 rows 6-23: use one specific Legion skill 30 times, battle only. Row 24 and following: finisher x30 (core extraction), stealth restraint, X-Baton, Blaster, Gladius, stylish kill, and use of environment/equipment. JP names include ラウンドソードマスター, ハウリングマスター, チェインマスター, コア抜きマスター, ステルス拘束マスター, エクスバトンマスター, ブラスターマスター, グラディエトマスター, スタイリッシュキル, 文明の利器. English names not obtained.",
+      "confidence": "low",
+      "sources": [
+        "enjoi8 oda2",
+        "syoyou"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-collect",
+      "name": "Supply crate Orders",
+      "detail": "Open the first crate, open 120, open 327 (all).",
+      "trackable": "Orders menu.",
+      "confidence": "high",
+      "sources": [
+        "enjoi8 oda3",
+        "per-File crate sum from underbuffed = 327"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-collect",
+      "name": "Dropped item and buried item Orders",
+      "detail": "落とし物コレクター (first dropped item) and 落とし物マニア (all 152). ここ掘れワンワン (first dig) and 穴掘り名犬 (all 23 buried). Rewards: Material Code Rare x3 / Premium.",
+      "confidence": "medium",
+      "sources": [
+        "zero item/droppeditem.html",
+        "zero item/burieditem.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-collect",
+      "name": "Red Matter Orders (one per File, 11)",
+      "detail": "Reach 80% or more Red Matter cleanup in each of File 01 to File 11. The requirement is 80%, not 100%. An additional all-Files row appears to follow (row 20, unreadable).",
+      "trackable": "Red Matter percentage shown per File.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "enjoi8 oda3",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/AstralChain (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-collect",
+      "name": "Rare Chimera Slime Orders ('Slime Splatter')",
+      "detail": "10 rare slimes, one in each of File 02 to File 11 (none in File 01). Area examples: 02 Grand Avenue lower level; 04 Ark Mall 1F spiral stairs; 05 Harmony Square Station; 07 Reily Plaza underground parking; 10 Water Management Bureau; 11 lowest slum level.",
+      "trackable": "Orders menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "zero order/slime.html",
+        "enjoi8 oda3"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-collect",
+      "name": "Enemy, person, location and archive photo database Orders",
+      "detail": "Enemy logs: first photo, 30, 80, all 167 (reward for all: IRIS System Voice E). Persons: 人間観察 = 20 registered (unlocks name change at the locker; English 'People Watcher'), 歩く人物図鑑 = all persons. Archives: 風景写真家 = all 28. A separate location-information Order probably exists.",
+      "trackable": "Database counters /167, /43, /28, /22.",
+      "confidence": "high",
+      "sources": [
+        "zero database pages",
+        "dreager1",
+        "thegamer"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-collect",
+      "name": "Costume/equipment collector Order",
+      "detail": "衣装コレクター style Order: collect 39 non-consumable equipment pieces (47 listed, 8 are starting gear).",
+      "confidence": "low",
+      "sources": [
+        "zero locker/equipment.html",
+        "enjoi8 oda3"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-unique",
+      "name": "Photo filter Orders (11 photo targets, 【フォトフィルター1-11】)",
+      "detail": "(1) photograph an intruder before the protagonist knows it exists (English 'I See You!', File 01, done after the camera is obtained in File 03); (2) the foster parent (Max Howard, 'Daddy Dearest'); (3) SA-R036 rampaging from a strange signal; (4) Avery wrapped by wriggling things; (5) one of the twins sleeping (Akira on a medical bed, 'Get Well Soon'); (6) a popular piping-hot item; (7) Alain under Chain Bind; (8) Lappy holding balloons; (9) Olive and Brenda together at the police station ('Best Friends'); (10) Olive holding the X-Baton in Blaster mode ('Packing Heat'); (11) officer Carlos in plain clothes. Each is tied to a specific File, replayable through File Select.",
+      "trackable": "Orders menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "syoyou",
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/photo-orders (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "orders-unique",
+      "name": "Other Unique Orders",
+      "detail": "Earn S+ in Lappy Balloon Bash (pixel filter); 'Sweet Release' / さらば、トイレの妖精; finish the Last Nurse's mega special without dropping any; do all training programs other than free battle ('Serious Student'); use Lappy's shortcut; take your first photo; fill the photo album ('Precious Memories'); resolve one remaining-enemy case in File 12; resolve all of them; resolve all of them with S+; find all Hermit hideouts (ハーミットストーカー); photograph or complete Carlos's case chain (お暇を頂いて参ったでござる); complete all Orders.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "syoyou",
+        "zero order/hermit.html",
+        "zero database/person.html",
+        "StrategyWiki (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "case-count",
+      "name": "Red Cases and Blue Cases, Files 01-11",
+      "detail": "Red/Blue per File: 01 3/1; 02 6/6; 03 14/15; 04 12/7; 05 9/7; 06 17/17; 07 12/11; 08 17/8; 09 10/4; 10 15/8; 11 16/3. Totals 131 Red, 87 Blue, 218 together. Second source's per-File totals match for Files 01, 02, 03, 05, 08, 11, roughly for 06, and differ for 04 (22 vs 19), 07 (22 vs 23), 09 (15 vs 14), 10 (22 vs 23). Do not print 131 or 87 in a trophy.",
+      "trackable": "Per-File case tally in game. Exact layout unconfirmed.",
+      "confidence": "low",
+      "sources": [
+        "zero case/red.html",
+        "zero case/blue.html",
+        "underbuffed"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Supply crates: 327 total",
+      "detail": "Per File 01-11: 3, 23, 36, 39, 40, 49, 38, 42, 12, 26, 19 (sum 327, matching the Order threshold). A second guide differs for Files 05, 06, 08, 10 and gives about 328.",
+      "trackable": "Per-File found/total item count on the chapter details or in-mission tally; no confirmed game-wide counter.",
+      "confidence": "high",
+      "sources": [
+        "underbuffed",
+        "enjoi8 oda3",
+        "zero item/supplycrates.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Dropped items: 152 total",
+      "detail": "Per File 01-11: 1, 9, 12, 21, 14, 22, 16, 14, 18, 12, 13. Two sources match on every File. Some require a specific Legion (Arrow in File 01).",
+      "trackable": "Per-File item count; game-wide counter not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "underbuffed",
+        "zero item/droppeditem.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Buried items: 23 total",
+      "detail": "Per File 01-11: 1, 1, 2, 2, 3, 3, 2, 1, 1, 4, 3. Dug up with the Beast Legion. Two sources match.",
+      "confidence": "high",
+      "sources": [
+        "underbuffed",
+        "zero item/burieditem.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "cats",
+      "name": "15 cats",
+      "detail": "One in each of File 01-11 plus 4 in File 12. JP names: キンタ, くるみ, モナ, Bran (ブラン), Smee, Danny, Nero, Chano, Miiko, Yuki, Vanilla, then Kuro, Bibi, Teo, Kohaku. English localised names differ: underbuffed gives Kinder (01), Walnut (02), Milky (03). Some flee and need an empty can thrown. File 10 cat comes from the Red Case 'Missing Cat'. File 12 cats are inside specific post-game cases.",
+      "trackable": "Orders menu (one per File including 12, plus an all-cats Order). Dedicated cat counter not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "zero order/cat.html",
+        "enjoi8 neko.html (11 story cats)",
+        "https://www.gamepur.com (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "cats",
+      "name": "Cat Orders and rewards",
+      "detail": "'Feline Friend' per File (Common Material Code x3); File 12 four-cat Order gives Cat-Eared Headband; all cats ('Phenomenal Feline Friend') gives Rare Material Code x3 and Lazy Cat Cap after talking to Marie.",
+      "confidence": "high",
+      "sources": [
+        "zero order/cat.html",
+        "thegamer"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "safe-house",
+      "name": "Max's safe house",
+      "detail": "Rescued cats live here. Feed them cat food to receive items. Reached from File 04 onward via Lappy's Shortcut; one English source says it is discovered at the end of File 03.",
+      "confidence": "medium",
+      "sources": [
+        "zero order/cat.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "toilets",
+      "name": "Portable toilets and Bel the Toilet Fairy",
+      "detail": "Bel is in the Neuron HQ B2 restroom. 12 toilet items: HQ tissue paper plus one in each of File 01-11 (01 antiseptic wipes, 02 tarp/blue sheet, 03 dead leaves, 04 old flyer, 05 subway timetable, 06 Hermit pamphlet, 07 emergency blanket, 08 dirty rag, 09 wet tissue, 10 sandpaper, 11 optical camo paper). Talk to Bel first. Delivering all completes 'Sweet Release' and gives the ARI Lab patient gown. File 12 has none.",
+      "trackable": "Orders menu ('Nature Calls'). Collect list rows 65-76 are probably the 12 per-toilet Orders (inference).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "zero order/toilet.html",
+        "toilets",
+        "thegamer"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "vending-machine",
+      "name": "Vendor No. 3 talking vending machines and 14 drinks",
+      "detail": "Machines in several locations, each with its own personality and stock. Drinks: Data Soup, Hot Cobra, Chimera Liquid, Gasoline Jelly, Mont Blanc Milk, Oshiruko Peach, Alkali Cocoa, Cream Puff Soda, Aojiru Coffee, Bone Potage, Fish Water, Gold Tea, Furinkazan, Wrappy Special (literal translations of JP names except Alkali Cocoa and Vendor, which English sources also use). In File 12 the HQ lounge machine sells all of them.",
+      "trackable": "No drink counter or 'taste every drink' Order found.",
+      "confidence": "medium",
+      "sources": [
+        "zero item/recovery.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Lappy Balloon Bash",
+      "detail": "Marie's minigame, first offered in File 08 (16-bit style). Unique Order for S+.",
+      "confidence": "high",
+      "sources": [
+        "lappy",
+        "syoyou",
+        "thegamer"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Lappy's Ultra Quiz",
+      "detail": "Blue case in File 08; at least 40 points (8 correct) to clear.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/lappys-ultra-quiz/",
+        "lappy"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Legion cleaning, box-carrying and block puzzles, traffic control",
+      "detail": "Legions collect red gunk that is cleaned at base by a petting-style minigame. Cases also include gyro cardboard carrying, Arm Legion block pushing and traffic control. No counters found.",
+      "confidence": "low",
+      "sources": [
+        "https://www.thegamer.com/astral-chain-things-didnt-know-do/",
+        "Japanese search snippets"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "costume",
+      "name": "Outfits: Neuron uniform (default), Lappy suit, Raven uniform, plain civilian clothes, ARI Lab patient gown",
+      "detail": "Lappy: six parts plus File 12 case. Raven: clear File 12 'BOSS Beginner 1'. Civilian: from Hal at start of File 10 (story). Patient gown: all toilets. Changed at the B2 locker.",
+      "trackable": "Locker. No outfit completion counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "zero locker/costume.html",
+        "https://gamerant.com/astral-chain-every-costume-how-to-unlock/ (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "costume",
+      "name": "Lappy suit parts: Badge, Arms, Wisdom, Legs, Body, Head",
+      "detail": "Badge: six blue cases in File 03 (another source says visit all Neuron facilities with Lappy). Arms: File 05 'Lappy's Lament', beat Jin and raise mood to 100. Wisdom: File 07 'Lappy's Regard'. Legs: play Balloon Bash once in File 08. Body: File 08 Ultra Quiz. Head: buy from Brenda in File 12 for 100,000 G. Then clear Olive's desk-work case in File 12.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "lappy",
+        "thegamer",
+        "zero case/file12case.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "accessory",
+      "name": "Accessories",
+      "detail": "27 listed by one guide (9 head, 12 eye, 3 mouth, 3 ear). Sources: crates, dropped items, rank-ups, Hermit shops, Order rewards. Plus equipment color sets and Legion color sets.",
+      "trackable": "No counter confirmed.",
+      "confidence": "low",
+      "sources": [
+        "zero locker/equipment.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hideout",
+      "name": "Hermit hidden hideouts",
+      "detail": "Accessible in Files 03, 04, 05, 06, 08, 10 behind holographic walls or shutters; 04 and 06 share a location, so 5 unique. Order: Hermit Stalker (IRIS System Voice J).",
+      "confidence": "medium",
+      "sources": [
+        "zero order/hermit.html",
+        "thegamer"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rank",
+      "name": "Player ranks",
+      "detail": "CADET, OFFICER, OFFICER+, SPECIALIST, SPECIALIST+, EXPERT, EXPERT+, ELITE, ELITE+, MASTER. Points from cases, helping citizens, cleaning pollution, picking up cans; vandalism and red-light crossing lose points. Source lists 300,000 points for both ELITE+ and MASTER, which looks like a typo.",
+      "trackable": "Rank shown on the records screen.",
+      "confidence": "medium",
+      "sources": [
+        "zero powerup/rank.html",
+        "dreager1"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "post-game",
+      "name": "File 12 (epilogue)",
+      "detail": "Unlocks by reloading the completed save after the credits. Olive gives remaining-enemy combat cases: 71 by two sources (62 regular plus 9 boss entries in one). Contains 4 cats, Lappy head, Raven uniform.",
+      "trackable": "Case list; three Unique Orders cover one, all, and all S+.",
+      "confidence": "high",
+      "sources": [
+        "zero case/file12case.html",
+        "GameFAQs Post Game (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "post-game",
+      "name": "Secret bosses: Jena and Homunculus Alpha; Aether",
+      "detail": "Jena/Homunculus Alpha: case R1B3 after the R1 cases. Aether: Combat Mission 70 / the '????' case after the others (WAVE Advanced).",
+      "confidence": "medium",
+      "sources": [
+        "https://gameranx.com/features/id/180505/article/astral-chain-how-to-fight-both-secret-bosses-aether-homunculus-alpha/",
+        "zero case/file12case.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No DLC",
+      "detail": "Director said in June 2019 that no extra content was planned. No DLC or add-on was found in any source, including the update history page.",
+      "confidence": "medium",
+      "sources": [
+        "https://nintendowire.com/news/2019/06/26/astral-chain-to-be-first-part-of-trilogy-no-dlc-planned/",
+        "https://www.perfectly-nintendo.com/astral-chain-switch-software-updates/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mechanic",
+      "name": "Sync Attack",
+      "detail": "Press ZL when the prompt glows blue. Triggers: after ground or air combos, Perfect Dodge, being knocked back, Chain Bind, X-Baton command skills, Perfect Call; several require Learning unlocks per Legion.",
+      "trackable": "Order 'Sync Attack Master' (count not confirmed).",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/battle/dualaction.html",
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/combat-fundamentals (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Chain Bind",
+      "detail": "Wrap the chain around an enemy to immobilise it. Repeated binds on the same target are broken more easily. Costs no Legion energy per one guide.",
+      "trackable": "Awarded as a case bonus; no dedicated order name confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/battle/dualaction.html",
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Chain Counter",
+      "detail": "Catch a charging enemy on the taut chain and fling it back, leaving it defenceless. Japanese name is チェイントラップ (Chain Trap).",
+      "trackable": "Order 'Chain Counter Master' (GameFAQs: 30 times).",
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/orders (search summary)",
+        "https://zerowiiu.kan-be.com/astralchain/battle/dualaction.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Chain Jump / Chain Jump Attack",
+      "detail": "Zip to the Legion; used offensively on enemies.",
+      "trackable": "Order 'Chain Jump Attack Master' (GameFAQs: 30 hits).",
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/orders (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Call",
+      "detail": "Summon the stowed Legion (ZL) just as an enemy strikes. Unlocked per Legion via Learning. Japanese name ジャストレギオン.",
+      "trackable": "Unknown; no dedicated order found.",
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs Legion Abilities guide (search summary)",
+        "https://zerowiiu.kan-be.com/astralchain/battle/dualaction.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Dodge",
+      "detail": "Dodge just before a hit; with the 'Perfect Dodge + Sync' skill it chains into a Sync Attack.",
+      "trackable": "Unknown.",
+      "confidence": "high",
+      "sources": [
+        "GameFAQs Combat Fundamentals (search summary)",
+        "https://zerowiiu.kan-be.com/astralchain/legion/sword.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Finishing move / core extraction",
+      "detail": "Finisher on a weakened chimera: the Legion rips out the core and restores the Legion limiter. Gives a case bonus. Exact English move and order names not confirmed (Japanese source lists a 'Core Extraction Master' order).",
+      "trackable": "Battle order for core extraction (count unknown).",
+      "confidence": "medium",
+      "sources": [
+        "https://syoyougame.jp/astralchain/0440109572",
+        "GameFAQs Ranking and Awards (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Legion Fusion (also cited as Legionic Fusion)",
+      "detail": "Late-story. Press both sticks with the resonance gauge at 100%; attacks heal; R cancels or it ends when the gauge empties. A Resomax item (sold by Brenda after FILE 12 unlock per kan-be) fills the gauge. CONFLICT on unlock: 'end of File 10' (GameFAQs/others) vs 'available after FILE 11' (kan-be).",
+      "trackable": "Resonance gauge on HUD only; no use counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/battle/fusion.html",
+        "GameFAQs Combat Fundamentals (search summary)",
+        "https://astralchain.fandom.com/wiki/Fusion (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Unchained play style",
+      "detail": "NOT the same thing as Legion fusion. It is a play style that automates much of combat for story-focused players.",
+      "trackable": "Selected play style.",
+      "confidence": "medium",
+      "sources": [
+        "https://twinfinite.net/guides/astral-chain-how-to-change-playstyle-what-it-does/ (search summary)",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/AstralChain (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Casual / Pt Standard / Pt Ultimate (plus Unchained)",
+      "detail": "Changeable between chapters. Pt Ultimate unlocks per File after clearing that File, has no revives. Only Pt Standard and Pt Ultimate give case and File ranks. Casual revive count conflicts (4 vs 6).",
+      "trackable": "Ranks shown per case and File.",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astral_Chain",
+        "Twinfinite (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "ranking",
+      "name": "Case and File rank",
+      "detail": "D, C, B, A, S, S+. Based on actions (bonus categories such as no damage, multi-kill, finishers, Chain Bind, stealth, interrogation) and clear time. Best rank per red case is kept on replay.",
+      "trackable": "Case result screen; IRIS objective marker on red cases; File Select shows highest File rank.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/case/result.html",
+        "GameFAQs Ranking and Awards and S+ board thread (search summaries)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "legion",
+      "name": "Sword, Arrow, Arm, Beast, Axe Legions",
+      "detail": "Obtained in File 01, 03, 04, 05, 06 respectively per one guide. CONFLICT: another source places the Axe capture near the end of File 08. Each Legion is developed independently.",
+      "trackable": "Stats screen shows a rank (C-Scale) per Legion.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.rappy-world.com/guide/astral_chain_legion_guide",
+        "https://en.wikipedia.org/wiki/Astral_Chain",
+        "Game Revolution Axe Legion guide (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "upgrade",
+      "name": "Legion Learning (skill trees)",
+      "detail": "Legatus menu > Legion > Learning. Spends Gene Codes, some nodes also Material Codes and a C-Scale gate. 27 nodes per tree (kan-be: Just Legion 1, Sync Attack 3, Ability Slot+ 4, Durability+ 5, Attack+ 5, Skill 7, Command Skill+ 2). Highest gate seen on Sword tree: C8+.",
+      "trackable": "The tree itself shows learned nodes; Legion rank on stats screen; orders '<Legion> Scholar' (1 node), '<Legion> Master' (all nodes), 'Legionis Dominus' (all Legions).",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/learning.html",
+        "https://zerowiiu.kan-be.com/astralchain/legion/sword.html",
+        "StrategyWiki/GameFAQs Orders (search summaries)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "upgrade",
+      "name": "Legion skills (equippable)",
+      "detail": "15 total: Hit Rush, Auto Bind, Speed Star, Sync Keep, Power Charge (general); Round Sword, Trip Sword (Sword); Slow Shot, Air Shot (Arrow); Gravity Bomb, Round Shot (Arm); Howling, Chain Drive (Beast); Crush Bomb, Blue Shield (Axe). Max 2 equipped per Legion. English spellings partly transliterated from Japanese (e.g. 'Round Shot' appears as 'Round Bullet' or 'Land Shot' elsewhere; verify).",
+      "trackable": "Per-skill 'Master' battle orders (use N times).",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/skill.html",
+        "https://syoyougame.jp/astralchain/0440109572"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "upgrade",
+      "name": "Ability Codes",
+      "detail": "Drops from enemies, cases and some objects. 1 to 3 slots each; a Legion starts with 1 slot and expands to 5 via Learning. Up to 2 random bonus effects (orange = 1, purple = 2). Inventory cap 1,000; can be deleted or sold in bulk. No fusion or appraisal system confirmed.",
+      "trackable": "Ability code list in Legatus menu > Legion. No 'codes discovered' collection counter found.",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/ability.html",
+        "https://astralchain.fandom.com/wiki/Ability_Codes (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "upgrade",
+      "name": "X-Baton",
+      "detail": "Max Lv9 (displayed as MAX). Upgraded with G plus Material Codes from the technical room (Tabitha) from File 03. Lv9 step: 40,000 G, 21 Common, 15 Rare, 6 Premium. Has Baton, Blaster and Gladiator modes; command skills unlock through Lv6.",
+      "trackable": "X-Baton level on stats screen.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/upgrade.html",
+        "https://gamefaqs.gamespot.com/boards/258621-astral-chain/77986542 (search summary)",
+        "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "upgrade",
+      "name": "Legatus",
+      "detail": "Max Lv9, same cost schedule as X-Baton. Raises limiter capacity, revive life and speed, and battery (revive) count. One Japanese site (hyperts) says max Lv8; outweighed.",
+      "trackable": "Legatus level on stats screen.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/upgrade.html",
+        "GameFAQs Personal Upgrading (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Player (police) rank",
+      "detail": "CADET, OFFICER, OFFICER+, SPECIALIST, SPECIALIST+, EXPERT, EXPERT+, ELITE, ELITE+, MASTER. Driven by duty points (gained for good conduct, lost for infractions). MASTER = 300,000 points (the fetch also attached 300,000 to ELITE+, so treat thresholds as unverified).",
+      "trackable": "Rank on stats screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/rank.html",
+        "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "investigation",
+      "name": "IRIS",
+      "detail": "Toggled with + button. Scans people, enemies, objectives, devices; holographic crime-scene replays; tailing and stealth aids. Collected keywords feed the case deduction; wrong answers cost score.",
+      "trackable": "Objective markers show case completion, red case rank, red matter removal rate, supply and item recovery. Enemy view shows whether it is registered in the codex.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/search/iris.html",
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "orders",
+      "name": "Orders (the in-game achievement system)",
+      "detail": "185 total per StrategyWiki, GameFAQs summary and a player stats screen (44/185). Twinfinite says 180 (outlier). Rewards must be claimed manually (Legatus menu > Status > Orders). Final order for completing all others (English 'Astral Perfection'; a Japanese list calls the reward a 'Badge of the Master'). Categories per a Japanese list: Base, Battle, Collect, Unique.",
+      "trackable": "Orders list with X/185 on stats screen. THIS IS THE GAME'S OWN ACHIEVEMENT LIST: trophies duplicating it should be weighed accordingly.",
+      "confidence": "high",
+      "sources": [
+        "https://strategywiki.org/wiki/Astral_Chain/Orders (search summary)",
+        "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/",
+        "https://syoyougame.jp/astralchain/0440109572"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "orders",
+      "name": "Battle orders (selection)",
+      "detail": "Defeat 100 enemies ('Rookie Neuron Officer' tier and higher tiers); Item User/Maniac; one Master order per Legion skill; Sync Attack, Chain Jump Attack, Chain Trap/Counter, Core Extraction, Stealth Bind Masters; X-Baton, Blaster, Gladiator Masters. Japanese list shows 30 battle orders.",
+      "trackable": "Orders screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://syoyougame.jp/astralchain/0440109572"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Database: Subject Logs (enemy photos)",
+      "detail": "167 entries. Some only appear in File 12 cases, some are random-gender or summon-only.",
+      "trackable": "Database on PC terminal; stats screen shows X/167. Order 'Walking enemy encyclopedia' for all.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/database/tekiseikotai.html",
+        "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Database: Persons of Interest",
+      "detail": "43 entries. Easy to miss: Jena Anderson (File 04), Douglas Bauman (File 06, before leaving the Astral Plane), Carlos Kajioka in plain clothes (multi-File chain 04, 06, 10, 11).",
+      "trackable": "Stats screen X/43.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/database/person.html",
+        "https://gnavi5.com/game/astral-chain-order/",
+        "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Database: Archives (landscape photos)",
+      "detail": "28 entries.",
+      "trackable": "Stats screen X/28; order for all 28.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/database/archves.html",
+        "https://gnavi5.com/game/astral-chain-order/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Database: Location Information",
+      "detail": "22 entries (snapshot showed 22/22 at 14h, so probably story-automatic).",
+      "trackable": "Stats screen X/22.",
+      "confidence": "low",
+      "sources": [
+        "https://dreager1.com/2019/09/07/astral-chain-stats-and-records/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Cats",
+      "detail": "15 rescue cats tallied from kan-be's table: 1 each in Files 01-11 (Kinta, Kurumi, Mona, Blanc, Sumi, Danny, Nero, Chano, Miiko, Yuki, Vanilla, Japanese romanisation) and 4 in File 12. A search summary mentioning 'all 12' most likely refers to per-File cat orders. Order for all cats ('Cat Paradise' in Japanese).",
+      "trackable": "Cat orders on Orders screen. No separate cat counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/order/cat.html",
+        "Game Revolution Feline Friends guide (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Portable toilets (Toilet Fairy)",
+      "detail": "11, one in each of Files 01-11. A separate paper pickup in HQ is not counted.",
+      "trackable": "Per-toilet and completion orders. No counter screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/order/toilet.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Rare slimes",
+      "detail": "10, one in each of Files 02-11. They flee and despawn; reappear on File retry if not killed. Once killed, gone from that File (a post-game case allows the photo).",
+      "trackable": "'Rare Slime Hunter' order; Legion Color Set rewards.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/order/slime.html",
+        "GameFAQs Orders (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Hidden hideouts (hermits)",
+      "detail": "5 distinct (Files 03, 04 or 06, 05, 08, 10).",
+      "trackable": "'Hermit Stalker' order only.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/order/hermit.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Dropped items (物資回収度, plus icon)",
+      "detail": "152 across Files 01-11, tallied from kan-be per-File counts.",
+      "trackable": "File Select case summary (top right) and MAP screen during a File, as collected/total per File.",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/item/droppeditem.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Buried items (paw icon)",
+      "detail": "23 across Files 01-11.",
+      "trackable": "Same per-File meter. Order for all 23 ('digging dog').",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/item/burieditem.html",
+        "https://gnavi5.com/game/astral-chain-order/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Supply crates (crate icon)",
+      "detail": "Grand total not obtained. A crate counts only when all its contents are taken.",
+      "trackable": "Same per-File meter; order for opening all.",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/item/supplycrates.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Red Matter cleanup",
+      "detail": "Per-File removal percentage. Orders need 80% per File in a single run. 100% reportedly hard (players stalled at 97-98%).",
+      "trackable": "File Select shows best removal percentage per File; IRIS shows it live.",
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs Orders guide and File 03 board thread (search summaries)",
+        "https://zerowiiu.kan-be.com/astralchain/search/iris.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "cases",
+      "name": "Red cases (Files 01-11)",
+      "detail": "131, tallied from kan-be's list (counts repeated names separately). Per File 3,6,14,12,9,17,12,17,10,15,16.",
+      "trackable": "Per-case rank shown; no grand-total counter confirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/case/red.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "cases",
+      "name": "Blue cases (Files 01-11)",
+      "detail": "87, tallied from kan-be. Per File 1,6,15,7,7,17,11,8,4,8,3.",
+      "trackable": "Orders for numbers of Blue cases cleared; no grand-total counter confirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/case/blue.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "postgame",
+      "name": "FILE 12",
+      "detail": "Unlocks by loading cleared save. Combat-only, fixed difficulty, no recovery items. 71 cases (two sources agree on 71) in Beginner, Intermediate, Advanced, A-Class, WAVE and extra tiers, with bosses.",
+      "trackable": "Orders for resolving one, all, and all at S+ (rewards Legion color sets and IRIS voice C).",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/case/file12case.html",
+        "https://gamefaqs.gamespot.com/switch/258621-astral-chain/faqs/78145/post-game (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "replay",
+      "name": "File Select (replay)",
+      "detail": "From the PC terminal at HQ, any cleared File can be replayed. Upgrades, items and progression carry over; photos carry over; best case ranks and best Red Matter percentage are kept; File world state resets. No New Game+. One-time rewards (marked red/bold on kan-be) are not re-granted on replay.",
+      "trackable": "File Select shows per File: highest rank, Red Matter percentage, items found out of total.",
+      "confidence": "medium",
+      "sources": [
+        "https://underbuffed.com/astral-chain/how-to-replay-a-file/",
+        "Game Revolution replay guide and GameFAQs thread 77985887 (search summaries)",
+        "Twinfinite NG+ article (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Nothing found to be permanently lost",
+      "detail": "File replay covers cats, photos, slimes, items. Caveats: some entries need a specific moment (re-obtainable only by replaying); Red Matter 80% orders need a single run; no save-slot or deletion behaviour verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs walkthrough 77701 and Kotaku tips (search summaries)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "grind",
+      "name": "RNG and grind",
+      "detail": "Ability Code bonus effects are random and drop-based. Material Codes (notably Premium) and Gene Codes gate full upgrades. Use-count Master orders and 100 plus enemy kill tiers are cumulative grind. File 12 includes a random-gender enemy needed for the codex.",
+      "trackable": "Orders screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/powerup/ability.html",
+        "https://zerowiiu.kan-be.com/astralchain/database/tekiseikotai.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "coop",
+      "name": "Two-player local co-op ('2-player play' on the SHARE screen)",
+      "detail": "One Joy-Con each, from File 02 chapter 1. In combat one player controls the officer (move, attack, dodge, items, weapon switch), the other the Legion (on/off, movement, switching, chain jump, skill 2, camera). No online play.",
+      "trackable": "Nothing tracked for co-op.",
+      "confidence": "high",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/others/share.html",
+        "https://www.imore.com/can-you-play-local-co-op-astral-chain-nintendo-switch (search summary)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "cosmetics",
+      "name": "Equipment collection",
+      "detail": "39 non-starting equipment pieces for the 'costume collector' order.",
+      "trackable": "Order; locker.",
+      "confidence": "low",
+      "sources": [
+        "https://zerowiiu.kan-be.com/astralchain/locker/equipment.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "platform",
+      "name": "No platform achievement list",
+      "detail": "Switch-only release (30 August 2019), no PC or console ports found; Nintendo Switch has no native achievements. 'Orders' is the internal equivalent.",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Astral_Chain"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Best File rank",
+      "where": "File Select (box above chapter details) and File results screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Red Matter cleared % per File (orders reportedly require only 80%)",
+      "where": "File Select",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Items found % / remaining chests, loose items, dig spots per File",
+      "where": "File Select and in-File menu",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Cases completed in a File (tick per case)",
+      "where": "Case list; File results report",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-case rank",
+      "where": "After each combat; File results (X on File Select reportedly opens the File results screen)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Money and police rank EXP earned",
+      "where": "File results screen",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Orders completion, including File rank Orders",
+      "where": "Orders menu",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Orders completed X/185",
+      "where": "Records/status screen and Orders menu",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Subject Logs (enemies) X/167",
+      "where": "Database (command room PC) and records screen",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Persons of Interest X/43",
+      "where": "Database and records screen",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Archives X/28",
+      "where": "Database and records screen",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Location Information X/22",
+      "where": "Records screen (a player's early save already showed 22/22, so it likely fills through story)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Player rank, X-Baton level, Legatus level, Legion ranks, play time",
+      "where": "Records screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Per-File Red Matter percentage (best score)",
+      "where": "File Select and in-mission File tally",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Per-File cases and items found/total",
+      "where": "In-mission tally (upper left) / chapter details",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Case result rank S+ to D",
+      "where": "Case result screen; per-File rank",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Orders completed (X/185)",
+      "where": "Legatus menu (minus button) > Status; stats screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Play time, Police rank, X-Baton level, Legatus level, rank of each of the 5 Legions",
+      "where": "Stats screen (seen in a player's post; exact screen name not stated)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Subject Logs X/167, Location Information X/22, Persons of Interest X/43, Archives X/28",
+      "where": "Same stats screen; entries viewable in Database on the PC terminal",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-File supply recovery: dropped items, supply crates, buried items (collected/total)",
+      "where": "PC > File Select > case summary (top right); Legatus MAP screen (top left) during a File",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-File best Red Matter removal percentage",
+      "where": "File Select; IRIS during File",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-File highest rank and per-red-case best rank",
+      "where": "File Select; case result screen; IRIS objective marker",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Legion limiter gauge and resonance gauge",
+      "where": "HUD",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Overall completion percentage",
+      "where": "None found. One search summary says the game keeps no overall percentage.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Nintendo Switch exclusive (2019), so no cross-platform content differences. No campaign-changing update or DLC found; not exhaustively checked.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive; no other platform versions.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Only update found is 1.0.1, available at launch (item sort, bulk selling, balance changes, fixes for a training-exit freeze and autosave corruption). No later content update found.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Completed Files can be replayed from File Select, so side content appears non-missable. Selecting an old File while mid-story discards current progress in the File being played.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "A player report says Red Matter cleanup does not accumulate across replays (the best single-run percentage counts), while collected items keep a checkmark.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Only update found is Ver. 1.0.1 (day one, 30 August 2019): item sort, multi-sell, ability code Type sort and bulk delete, balance changes, fixes for training-mode lock-up, the 'Ark Tourist' order being impossible, and a save corruption bug.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No DLC, other platform versions or later content updates found. Switch 2 specific patch not checked.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Axe Legion File: 06 (Rappy-World) vs 08 (GameFAQs summary, Underbuffed section name). Verify before naming a File in a trophy.",
+    "[a] No complete per-File boss list read from a primary page. Files 03, 05 and 06 main bosses are weakest; Cerberus' File unconfirmed; 'Homunculus Beta' for File 06 is low confidence. Spellings of chimera boss names are from search summaries.",
+    "[a] File 12: exact total (71) and its composition, per-tier R1/R2/R3 counts, and whether the game displays a File 12 completion counter are unconfirmed.",
+    "[a] Casual revive count conflicts (4 AEDs vs 6 Revival Batteries); Pt Standard and Pt Ultimate revive counts are single-source.",
+    "[a] Unchained: separate playstyle vs Casual assist option.",
+    "[a] Whether a Casual or Unchained clear unlocks Pt Ultimate for that File.",
+    "[a] Exact results screen categories and the File-rank formula (role of blue cases, Redshift, Red Matter, items) not confirmed.",
+    "[a] S+ threshold of 10,000 points is single-source and may vary per encounter or difficulty.",
+    "[a] Whether File 12 has a File rank and counts toward the game-wide rank Orders.",
+    "[a] Whether replaying a File erases progress in an in-progress File (conflicting reports).",
+    "[a] How the Sword Legion's File 01 use relates to the File 02 Sword Nemesis recapture.",
+    "[a] Official in-game Legion names (Arrow/Beast vs Wikipedia's Archer/K9) not verified against a primary source.",
+    "[b] No verbatim English list of the 185 Orders. StrategyWiki, GameFAQs, twinfinite and gamerevolution returned 403; fandom returned 402. Most Order data here comes from Japanese guides, so English Order names are mostly unverified.",
+    "[b] Per-category Order counts do not add to 185 (49 Base + 77 Collect + about 30 Battle + about 23 Unique = 179).",
+    "[b] Whether the Orders menu shows numeric progress (for example 14/30 skill uses, 250/327 crates) was not confirmed. This decides whether counts inside Orders are trackable by the player.",
+    "[b] No game-wide on-screen counter confirmed for supply crates, dropped items, buried items, cats, toilets, hideouts, outfits, accessories or cases.",
+    "[b] Red and Blue Case totals (131/87) come from one guide and disagree with a second on Files 04, 07, 09, 10.",
+    "[b] Photo album capacity for 'Precious Memories' not found.",
+    "[b] Whether any database entry (persons, archives, location info) can be permanently missed was not confirmed. Carlos requires a chain of cases; File replay should recover it but this is unverified.",
+    "[b] Whether replaying a File allows completing only the skipped Blue Cases, and whether that progress persists, was not verified in detail.",
+    "[b] Exact condition for the Unique Orders tied to the Last Nurse's mega special (food) and Lappy shortcut in English not confirmed.",
+    "[b] No drinking-related Order found; absence is not proven.",
+    "[b] Lappy Badge condition conflicts: six File 03 blue cases vs visiting all Neuron facilities with Lappy (possibly the same activity).",
+    "[b] English localised names of cats beyond Files 01-03 not obtained.",
+    "[c] Full 185-order list with exact English names, conditions and counts was not retrieved (StrategyWiki, GameFAQs refused fetch). The one Japanese list obtained had blank Base and Collect tables, and its visible rows do not add up to 185.",
+    "[c] Use counts for the Sync Attack, Core Extraction, Stealth Bind and skill Master orders are unknown; only Chain Counter, Chain Jump Attack and Chain Drive (30 each) seen in a search summary.",
+    "[c] Legion Fusion unlock point conflicts (end of File 10 vs after File 11). Fusion duration conflicts.",
+    "[c] Axe Legion acquisition conflicts (File 06 vs end of File 08).",
+    "[c] Whether the game counts total enemies defeated, sync attacks, perfect dodges, perfect calls, finishers or fusions anywhere other than order completion is unconfirmed; whether unfinished orders display progress (e.g. 12/30) is unconfirmed. This is load-bearing for count-based trophies.",
+    "[c] Exact on-screen name and layout of the stats screen; only one player's 2019 snapshot.",
+    "[c] Max Legion rank (C-Scale) value not confirmed; a Sword gate of C8+ and a player's C9+ suggest higher values exist.",
+    "[c] Total supply crates not obtained.",
+    "[c] Red and blue case totals are tallies from one fan site; verify before use.",
+    "[c] Number of save slots, New Game overwrite behaviour not found.",
+    "[c] Whether photo-dependent entries or orders can all be recovered in replays was not verified order by order; slime kills are permanent per File.",
+    "[c] Casual revive battery count conflicts (4 vs 6); whether Unchained is a separate difficulty or a modifier is described inconsistently.",
+    "[c] IRIS voice and Legion color set total counts not confirmed."
+  ]
+}

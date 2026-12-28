@@ -1085,7 +1085,7 @@
 | Astlibra Gaiden: The Cave of Phantom Mist | true | false | false | baixa | ? |
 | Astlibra Revision | true | false | false | média | false |
 | Astral Ascent | true | true | false | baixa | ? |
-| Astral Chain | true | false | false | alta | true |
+| Astral Chain | true | false | true | alta | true |
 | Astrea: Six-Sided Oracles | true | false | false | média | false |
 | A Street Cat's Tale | true | false | false | baixa | ? |
 | Astria Ascending | true | false | false | média | false |
@@ -1364,7 +1364,7 @@
 | Bibi & Tina at the Horse Farm | true | false | false | baixa | ? |
 | Big Bash Boom | true | false | false | baixa | ? |
 | Big Bobby Car: The Big Race | true | false | false | baixa | ? |
-| Big Brain Academy: Brain vs. Brain | true | false | false | alta | true |
+| Big Brain Academy: Brain vs. Brain | true | false | true | alta | true |
 | Big Buck Hunter Arcade | true | false | false | média | false |
 | Big Crown: Showdown | true | false | false | baixa | ? |
 | Big Dipper | true | false | false | baixa | ? |
