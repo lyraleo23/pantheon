@@ -11,10 +11,10 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 7,
     "estimatedHours": "30-45h",
-    "notes": "Genesis Mode: released only on Wii U (2014) and Nintendo Switch (2018), with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Original Mode and Funky Mode are both allowed for every trophy. The mode is chosen when the file is created and cannot be changed, and files do not share progress, so earn the whole list in one file. A level skipped in Funky Mode does not count as cleared until you finish it. The Platinum asks for Secret Seclusion, which already needs the KONG letters of the six main islands, and for every puzzle piece. It does not ask for 200%: every level in Hard Mode, every gold medal and the random figurines are in a separate block (Rules 10 and 20). The proof is the island map and its Progress tab, which mark letters, pieces, medals and Hard Mode for each level. The Road to 200% block is not DLC: the game has none, and the block only keeps the long optional goals of the base game apart. Not quoted because it was not confirmed on Switch: the screen that shows the completion percentage. To check in game: whether the figurine gallery shows empty places, and which characters Hard Mode offers in a Funky Mode file. Nothing is known to be missable, because every level can be replayed.",
+    "notes": "Genesis Mode: released only on Wii U (2014) and Nintendo Switch (2018), with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Original Mode and Funky Mode are both allowed for every trophy. The mode is chosen when the file is created and cannot be changed, and files do not share progress, so earn the whole list in one file. A level skipped in Funky Mode does not count as cleared until you finish it. The Platinum asks for Secret Seclusion, which already needs the KONG letters of the six main islands, and for every puzzle piece. It does not ask for 200%: every level in Hard Mode, and every gold medal, are in a separate block (Rules 10 and 20). Collecting every figurine is not asked for, because they are random and can repeat (Rule 21). The proof is the island map and its Progress tab, which mark letters, pieces, medals and Hard Mode for each level. The Road to 200% block is not DLC: the game has none, and the block only keeps the long optional goals of the base game apart. Not quoted because it was not confirmed on Switch: the screen that shows the completion percentage. To check in game: whether the Progress tab shows the shiny gold medal and the heart, and which characters Hard Mode offers in a Funky Mode file. Nothing is known to be missable, because every level can be replayed. Audit round 2: approved, medium confidence. The figurine trophy was removed after that round, on the advice of the auditor.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -235,7 +235,8 @@
       "verification": "The medal of the level has a heart in the Progress tab of the island map menu.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Check this trophy off as soon as the heart appears. A faster run in which you take damage removes it."
     },
     {
       "id": "DKTF-020",
@@ -312,18 +313,6 @@
         },
         {
           "id": "DKTF-026",
-          "name": "Shelf Space",
-          "description": "Collect every figurine from the Capsule Toy Machine.",
-          "tier": "silver",
-          "type": "collection",
-          "verification": "After you have cleared every level of the game, Funky says that he has no more figurines to sell.",
-          "missable": false,
-          "secret": false,
-          "origin": "original",
-          "notes": "The figurines are random. New ones join the machine as you advance, so it can run out for a while before that. The Tawks figurine only appears in Funky Mode, so it is not needed in an Original Mode file."
-        },
-        {
-          "id": "DKTF-027",
           "name": "Golden Wall",
           "description": "Earn a gold medal in every level of the six main islands.",
           "tier": "gold",
@@ -334,7 +323,7 @@
           "origin": "original"
         },
         {
-          "id": "DKTF-028",
+          "id": "DKTF-027",
           "name": "Two Hundred Percent Kong",
           "description": "Clear every level of the game in Hard Mode.",
           "tier": "gold",

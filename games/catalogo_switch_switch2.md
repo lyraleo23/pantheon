@@ -2273,7 +2273,7 @@
 | Dollhouse | true | false | false | baixa | ? | 59,99 |
 | Donkey Kong Bananza | false | true | true | alta | true | 389,90 |
 | Donkey Kong Country Returns HD | true | false | true | alta | true | 329,90 |
-| Donkey Kong Country: Tropical Freeze | true | false | false | alta | true | 329,90 |
+| Donkey Kong Country: Tropical Freeze | true | false | true | alta | true | 329,90 |
 | Do Not Feed the Monkeys | true | false | false | média | false | - |
 | Don't Die, Mr Robot! | true | false | false | média | false | - |
 | Don't Knock Twice | true | false | false | média | false | - |
