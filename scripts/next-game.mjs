@@ -15,7 +15,7 @@ import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 const CATALOG = "games/catalogo_switch_switch2.md";
 const SKIPPED = "games/fila_pulados.md";
-const HEADER = "nome (texto) | switch (bool) | switch 2 (bool) | lista criada (bool) | prioridade (texto) | exclusivo nintendo (bool)";
+const HEADER = "nome (texto) | switch (bool) | switch 2 (bool) | lista criada (bool) | prioridade (texto) | exclusivo nintendo (bool) | preço eshop br (R$)";
 const PRIORITIES = ["alta", "media", "baixa"];
 
 const fold = (s) => s.normalize("NFKD").replace(/[^\x00-\x7f]/g, "").toLowerCase();

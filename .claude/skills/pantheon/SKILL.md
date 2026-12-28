@@ -117,6 +117,7 @@ Columns of a new row:
 | `lista criada (bool)` | `true` |
 | `prioridade (texto)` | `alta`: published by Nintendo, or a Wikipedia article of 30 KB or more. `média`: a smaller article. `baixa`: no article, or an arcade re-release |
 | `exclusivo nintendo (bool)` | `true` if only ever released on Nintendo consoles, older ones included; `false` if on anything else; `?` if unknown |
+| `preço eshop br (R$)` | Regular price on the Brazilian eShop, not the sale price: `329,90`; `0,00` if free; `-` if not sold there; `?` if unknown |
 
 Edit only that one line; never re-sort or rewrite the file. Then commit the list and the catalogue together:
 
