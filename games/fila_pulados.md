@@ -6,3 +6,4 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 |---|---|
 | Super Mario Bros. 35 | Encerrado em 2021, não dá mais para jogar |
 | Drag x Drive | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (local de dois time trials) foi corrigido, falta auditar de novo |
+| Everybody 1-2-Switch! | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (faltava o minigame Bingo no bloco de celular) foi corrigido, falta auditar de novo |
