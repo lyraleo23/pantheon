@@ -2271,9 +2271,9 @@
 | Doki Doki Literature Club Plus! | true | false | false | alta | false | 52,99 |
 | Dokuro | true | false | false | média | false | ? |
 | Dollhouse | true | false | false | baixa | ? | 59,99 |
-| Donkey Kong Bananza | false | true | false | alta | true | 389,90 |
+| Donkey Kong Bananza | false | true | true | alta | true | 389,90 |
 | Donkey Kong Country Returns HD | true | false | true | alta | true | 329,90 |
-| Donkey Kong Country: Tropical Freeze | true | false | false | alta | true | 329,90 |
+| Donkey Kong Country: Tropical Freeze | true | false | true | alta | true | 329,90 |
 | Do Not Feed the Monkeys | true | false | false | média | false | - |
 | Don't Die, Mr Robot! | true | false | false | média | false | - |
 | Don't Knock Twice | true | false | false | média | false | - |
@@ -2353,7 +2353,7 @@
 | DREDGE | true | false | false | alta | false | 133,90 |
 | Dr. Fetus' Mean Meat Machine | true | false | false | média | false | 32,99 |
 | #Drive | true | false | false | baixa | ? | - |
-| Dr Kawashima's Brain Training for Nintendo Switch | true | false | false | alta | true | ? |
+| Dr Kawashima's Brain Training for Nintendo Switch | true | false | true | alta | true | ? |
 | Dr. Mikio Hiraiwa-Supervised Yomu Tore Go | true | false | false | baixa | ? | ? |
 | Drop Duchy | true | false | false | média | false | 122,99 |
 | Dropsy | true | false | false | média | false | 50,95 |
