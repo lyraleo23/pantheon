@@ -2353,7 +2353,7 @@
 | DREDGE | true | false | false | alta | false | 133,90 |
 | Dr. Fetus' Mean Meat Machine | true | false | false | média | false | 32,99 |
 | #Drive | true | false | false | baixa | ? | - |
-| Dr Kawashima's Brain Training for Nintendo Switch | true | false | false | alta | true | ? |
+| Dr Kawashima's Brain Training for Nintendo Switch | true | false | true | alta | true | ? |
 | Dr. Mikio Hiraiwa-Supervised Yomu Tore Go | true | false | false | baixa | ? | ? |
 | Drop Duchy | true | false | false | média | false | 122,99 |
 | Dropsy | true | false | false | média | false | 50,95 |
