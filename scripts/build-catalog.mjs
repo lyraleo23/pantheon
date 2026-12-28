@@ -95,6 +95,12 @@ function run() {
 
     const data = JSON.parse(readFileSync(file, "utf8"));
 
+    // Drafts are committed as a backup while a list is being built.
+    if (data.game?.status !== "approved") {
+      console.log(`  ⏭️  ${entry.name} — not approved, left out`);
+      continue;
+    }
+
     // Directories carry a `_trophies` suffix that the slug does not, so the
     // slug inside the JSON is the only key the app ever uses.
     const slug = data.game?.slug;
