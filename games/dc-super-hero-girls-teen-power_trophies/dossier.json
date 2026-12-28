@@ -1,0 +1,964 @@
+{
+  "game": "DC Super Hero Girls: Teen Power",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Starting roster: all three heroes vs Batgirl first.",
+    "Replay: Rematch mode vs VR mode at the Toy Store.",
+    "Clothing completion: needs the Hob's Bay fashion store vs needs New Game+.",
+    "Upgrade stars: shared pool vs per character.",
+    "Golden hamsters: about 100 vs one per battle map.",
+    "Regular hamsters: 99 on one fan map vs about a hundred.",
+    "Switching characters in battle: possible vs not possible."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Story is 7 chapters",
+      "detail": "Each chapter is split into smaller episodes, like a TV show. No source gives the number or names of the episodes/story missions.",
+      "trackable": "Not confirmed how the game displays chapter progress.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/",
+        "https://dcsuperherogirls.fandom.com/wiki/DC_Super_Hero_Girls:_Teen_Power (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 1: Project Commenced",
+      "confidence": "medium",
+      "sources": [
+        "https://dcsuperherogirls.fandom.com/wiki/DC_Super_Hero_Girls:_Teen_Power (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 2: Who'll Get More Likes?",
+      "confidence": "medium",
+      "sources": [
+        "https://dcsuperherogirls.fandom.com/wiki/DC_Super_Hero_Girls:_Teen_Power (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 3: The Giant and The Brave",
+      "confidence": "medium",
+      "sources": [
+        "Fandom wiki (search summary)",
+        "YouTube walkthrough timestamp label (search summary, chapter number not stated there)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 4: A Legendary Comic!",
+      "confidence": "medium",
+      "sources": [
+        "https://dcsuperherogirls.fandom.com/wiki/DC_Super_Hero_Girls:_Teen_Power (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 5: Underground Secrets",
+      "confidence": "medium",
+      "sources": [
+        "Fandom wiki (search summary)",
+        "YouTube walkthrough timestamp label (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 6: Fugue of Love and Hate",
+      "confidence": "medium",
+      "sources": [
+        "https://dcsuperherogirls.fandom.com/wiki/DC_Super_Hero_Girls:_Teen_Power (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 7: Best Frenemies!",
+      "detail": "Last chapter, contains the final boss.",
+      "confidence": "high",
+      "sources": [
+        "Fandom wiki (search summary)",
+        "https://www.youtube.com/watch?v=ONr4weQBqI4 (video title)",
+        "https://www.youtube.com/watch?v=U2h9bsP2jw0 (video title, search result)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "playable character",
+      "name": "Six playable: Wonder Woman, Supergirl, Batgirl, Harley Quinn, Catwoman, Star Sapphire",
+      "detail": "Battles use a team of up to three; the other two are AI allies. Some missions force a specific character. Zatanna, Bumblebee and Green Lantern (Jessica Cruz) are not playable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DC-Super-Hero-Girls-Teen-Power-1923770.html",
+        "https://cogconnected.com/review/dc-super-hero-girls-teen-power-review/",
+        "https://jamonkey.com/dc-super-hero-girls-teen-power-for-nintendo-switch-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character unlock",
+      "name": "Batgirl, Supergirl, Wonder Woman",
+      "detail": "Available from the start per one review; another review says you start as Batgirl and unlock the other heroines gradually. Possibly a Batgirl-only opening, unverified.",
+      "confidence": "low",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://3rd-strike.com/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character unlock",
+      "name": "Harley Quinn, Catwoman, Star Sapphire join through story progression",
+      "detail": "Unlocked during specific missions where you work alongside them. Exact chapter for each is unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://www.superparent.com/dc-super-hero-girls-teen-power-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://mamasgeeky.com/2021/06/dc-super-hero-girls-teen-power-review.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character unlock",
+      "name": "Star Sapphire arrives about 75% through the story",
+      "confidence": "medium",
+      "sources": [
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Giganta",
+      "detail": "Named as one of the good boss fights. Chapter not stated (the Chapter 3 title suggests it, but that is inference).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Livewire",
+      "detail": "Named as a good boss fight; a review summary describes cutting power to stop her recharging. Chapter not stated.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/",
+        "https://checkpointgaming.net/reviews/2021/06/dc-super-hero-girls-teen-power-review-smells-like-teen-spirit/ (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Recurring evil bear (exact in-game name unknown)",
+      "detail": "Recurring enemy in an evil lair that Wonder Woman fights, per one review.",
+      "confidence": "low",
+      "sources": [
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "SPOILER - Final boss is a giant robot (exact name unknown)",
+      "detail": "Fought in Chapter 7. A model-rip site lists asset names 'Prologue Robot', 'Proto Toybot' and 'Toybot' under bosses; these are not confirmed in-game names.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/",
+        "https://models.spriters-resource.com/nintendo_switch/dcsuperherogirlsteenpower/ (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "antagonist",
+      "name": "SPOILER - Lena Luthor is the mastermind; Toyman and Lex Luthor also appear",
+      "detail": "Toyman is the publicly advertised villain whose toys attack. Lex Luthor and Toyman are not playable. Do not assume either Toyman or Lena is a fightable boss by name.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.familyfriendlygaming.com/Reviews/2023/DC-Super-Hero-Girls-Teen-Power.html",
+        "Fan wikis via search summary",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DC-Super-Hero-Girls-Teen-Power-1923770.html (Toyman)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "SPOILER - Ending",
+      "detail": "After the giant robot fight, life returns to normal and the villains decide they no longer want to work with the heroes. No source mentions multiple endings. Credits are presumed but their details are unconfirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.gogglebob.com/2021/07/12/fgc-589-dc-super-hero-girls-teen-power/",
+        "https://www.familyfriendlygaming.com/Reviews/2023/DC-Super-Hero-Girls-Teen-Power.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "Content remains after the credits",
+      "detail": "Side quests and collectibles can still be done; a walkthrough shows new post-game quests (video title/description only, names unknown).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.superparent.com/dc-super-hero-girls-teen-power-review/",
+        "https://www.youtube.com/watch?v=6rTwQnEHE30 (search summary only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "New Game+",
+      "detail": "Offered after finishing the story. Lets you keep powering up characters (including villains), earn more money and buy all outfits. A GameFAQs user answer says money, abilities, clothing, hamsters and graffiti carry over.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://gamefaqs.gamespot.com/switch/313523-dc-super-hero-girls-teen-power/answers/599372-what-are-the-changes-for-new-game-plus (search summary, carry-over detail only, low)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "save system",
+      "name": "Single save slot; starting New Game+ overwrites the cleared save",
+      "detail": "Relevant to anything that depends on the pre-NG+ file (e.g. post-game state, mission ratings). What exactly is lost versus carried over is unclear.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission replay",
+      "name": "Rematch mode",
+      "detail": "Official: replays previous missions. Unlocks partway through the story. Any unlocked character can be chosen on replay.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://play.nintendo.com/news-tips/tips-tricks/powerful-tips-super-hero-girls-game/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.superparent.com/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission replay",
+      "name": "VR game at the Toy Store",
+      "detail": "Two sources say missions are replayed here; bgeek describes a Toy Store training mode where any ability can be tried for free. Whether this is the same feature as Rematch mode is unverified.",
+      "confidence": "medium",
+      "sources": [
+        "https://geekdad.com/2021/05/geekdad-first-look-dc-super-hero-girls-teen-power-for-nintendo-switch/",
+        "https://mamasgeeky.com/2021/06/dc-super-hero-girls-teen-power-review.html",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mission rating",
+      "name": "Per-mission star rating with optional objectives",
+      "detail": "Four possible ratings per mission. Objectives judge things such as time, remaining health (e.g. 80%), Just/Perfect Dodges (e.g. 3), combos; harder 'platinum' objectives add tighter time limits and no damage. Rewards are coins and Power Stars. Objectives can be retried on replay.",
+      "trackable": "Shown on the mission results screen after each mission. Whether a mission list keeps the best rating visible is NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.superparent.com/dc-super-hero-girls-teen-power-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://cogconnected.com/review/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Help Mode",
+      "detail": "Offered after repeated failures; makes the mission easier but, per the search summary, you cannot earn stars on that mission.",
+      "confidence": "low",
+      "sources": [
+        "Search summary; originating page not identified or read"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion display",
+      "name": "Newspaper article per battle",
+      "detail": "Each battle produces a newspaper article with a screenshot. Whether these are archived in a viewable collection is unknown.",
+      "confidence": "low",
+      "sources": [
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "side quest",
+      "name": "Side missions (total count)",
+      "detail": "One review says 'over a 100 side-quests'. Others only say 'quite a lot' or 'plentiful'. No exact total found. Offered in Metropolis High School, Old City and Hob's Bay areas.",
+      "trackable": "Menu 'Mission' entry lists accepted missions (Famitsu). No completed/total counter confirmed; one reviewer (Geeks Under Grace) could not find a clear side mission completion percentage in the mission log.",
+      "missable": null,
+      "confidence": "low",
+      "sources": [
+        "https://comicbookvideogames.com/2021/08/16/review-dc-super-hero-girls-teen-power/",
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side quest",
+      "name": "Side mission types",
+      "detail": "Fights against thugs or Toyman robots; photo requests (hero/villain logo graffiti, trending objects); finding items and reporting back; talking to residents; hamster collecting; errands such as searching for cats. Balloon collecting races are mentioned by a single forum post (low).",
+      "trackable": "Mission list in menu.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://www.resetera.com/threads/the-importance-of-playing-dc-super-hero-girls-teen-power-on-nintendo-switch.494664/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side quest",
+      "name": "Character-specific side missions",
+      "detail": "Some can only be accepted by a specific character; characters can be swapped freely while exploring. One review says friend missions (asking for new clothes and a costume) unlock after finishing a character's own side missions.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side quest",
+      "name": "Follower-gated side missions",
+      "detail": "At least one optional mission requires a character to have 300 followers. A GameFAQs thread mentions a '3000 followers' mission; only seen as a search summary, not verified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://gamefaqs.gamespot.com/boards/313523-dc-super-hero-girls-teen-power/79497446?page=1"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Hamsters (regular Hammy plush mascots)",
+      "detail": "A fan map author reports 99: High School 5, Old City 40, Underground 19, Hob's Bay 35. A review says 'about a hundred'. The Hamsters are Metropolis High's football team; the mascots are handed to fans for rewards. 'Super Shapes' from the assignment brief: nothing by that name was found.",
+      "trackable": "Appears as a collectible side mission that updates every few found (about 6) and pays rewards. A found/total counter and its screen are NOT confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/313523-dc-super-hero-girls-teen-power/answers/613298-how-can-i-find-all-the-regular-hamsters",
+        "https://www.vooks.net/dc-super-hero-girls-teen-power-switch-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.famitsu.com/news/202106/03221437.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Golden Hamsters",
+      "detail": "Hidden in battle missions (Famitsu: one somewhere on each battle map, hard to find). A review says there are about as many golden as regular ones (about 100), which may conflict with 'one per battle map' unless there are about 100 battle maps. Do not use a number. A forum player also describes them as among their last missing open-world items.",
+      "trackable": "Mission result screen shows reward attainment and Famitsu shows the golden mascot as one reward. No global counter confirmed.",
+      "missable": null,
+      "confidence": "low",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://www.vooks.net/dc-super-hero-girls-teen-power-switch-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.resetera.com/threads/the-importance-of-playing-dc-super-hero-girls-teen-power-on-nintendo-switch.494664/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Hero/villain logo graffiti",
+      "detail": "Must be photographed clearly to count; reported to an NPC for rewards. Spread over High School, Old City, Underground, Hob's Bay and LexCorp (fan maps exist for each). One fan's own Old City tally is 36 (after first posting 33), split per character logo. No game-wide total found.",
+      "trackable": "Per-character logo counts are implied by the fan tally; the in-game screen showing them is not identified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://gamefaqs.gamespot.com/boards/313523-dc-super-hero-girls-teen-power/79871779",
+        "https://gamefaqs.gamespot.com/switch/313523-dc-super-hero-girls-teen-power/faqs"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit",
+      "name": "Casual clothes and hero/villain costumes",
+      "detail": "Bought with coins at regular and super clothing stores; some unlocked via side missions and Hob's Bay buildings. Six playable characters. One reviewer says about five complete outfits each (hero costumes, unclear). A forum user was stuck at 100% hero costumes / 70% fashion per character until building a fashion store in Hob's Bay. Another forum post speculates that all clothes need New Game+ (unverified).",
+      "trackable": "Per-character completion percentage that includes share of clothing bought. Exact screen name not confirmed.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://gamefaqs.gamespot.com/boards/313523-dc-super-hero-girls-teen-power/79811680",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://play.nintendo.com/news-tips/tips-tricks/powerful-tips-super-hero-girls-game/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "social network",
+      "name": "Supersta (Japanese: スパスタ; also written 'Superstapost')",
+      "detail": "Post photos/selfies (expression, eye direction and pose adjustable) to gain followers, likes and comments. Each of the six characters has her own account. Posting trending subjects helps. Gates some side missions. Notifications can be turned off.",
+      "trackable": "Follower counts are displayed per character account (Famitsu compares them). No maximum or ranking found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://game.watch.impress.co.jp/docs/news/1328649.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "town building",
+      "name": "Hob's Bay Project (LexCorp rebuilding)",
+      "detail": "Donate coins to clear rubble and erect shops/buildings; more buildings are unlocked through side missions and mission rewards. One building at a time per a review; few plots; most open after the story and are tied to social media side missions. Buildings add trucks/awnings used as springboards, and new shops/outfits (ask NaviBot). Building count, names, costs and whether choices are permanent: not found. No separate Toyman/LexTech model project found.",
+      "trackable": "No progress counter confirmed.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://comicbookvideogames.com/2021/08/16/review-dc-super-hero-girls-teen-power/",
+        "https://www.maxi-geek.com/con/dc-super-hero-girls-teen-power-review",
+        "https://play.nintendo.com/news-tips/tips-tricks/powerful-tips-super-hero-girls-game/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "battle challenge",
+      "name": "Toy Store VR mode",
+      "detail": "Replay cleared battles for rewards that carry over to the main game; also training/controls, and Famitsu mentions driving cars. bgeek says abilities can be unlocked there for free and music chosen.",
+      "trackable": "Not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "battle challenge",
+      "name": "Mission optional goals and rating",
+      "detail": "Missions have optional objectives giving extra coins and Power Stars; rating considers clear time, damage taken, Just Dodges and combos.",
+      "trackable": "Result screen shows reward attainment. Whether a best rating is stored and viewable later is unknown.",
+      "missable": null,
+      "confidence": "medium",
+      "sources": [
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://screenrant.com/dc-super-hero-girls-teen-power-game-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "upgrades",
+      "name": "Power Stars upgrades",
+      "detail": "Stars are a shared pool spent on HP, attack ('smash attack') and each character's special moves (three per character: SKILL, SP, ACTION). No gem or equipment system found.",
+      "trackable": "Skill menu. Upgrade tier totals not found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.famitsu.com/news/202106/03221437.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "new game plus",
+      "name": "New Game Plus",
+      "detail": "Restarts the story keeping money, unlocked abilities and collectibles (clothing, hamsters, graffiti).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/313523-dc-super-hero-girls-teen-power/answers/599372-what-are-the-changes-for-new-game-plus"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "roster",
+      "name": "Six playable characters",
+      "detail": "Wonder Woman, Batgirl, Supergirl, then Harley Quinn, Catwoman, Star Sapphire (SPOILER: villains join through the story). Team of three; player controls one, CPU controls the other two.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DC-Super-Hero-Girls-Teen-Power-1923770.html",
+        "https://www.nintendo.com/ph/switch/arxa/index.html",
+        "https://comicbook.com/gaming/news/dc-super-hero-girls-teen-power-game-preview/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Single-button combo, smash attack, lock-on",
+      "detail": "One attack button chains combos; longer combos raise attack power and unlock a smash attack/finisher. ZL switches target/locks on. Official tip: the R-button skill performs Smash Attacks, and R at the end of a combo hits distant enemies. One review says Y attacks and B dodges.",
+      "trackable": "A combo chain number is shown during fights (forum report).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/arxaa/index.html",
+        "https://play.nintendo.com/news-tips/tips-tricks/powerful-tips-super-hero-girls-game/",
+        "https://geekdad.com/2021/05/geekdad-first-look-dc-super-hero-girls-teen-power-for-nintendo-switch/",
+        "https://www.keengamer.com/articles/reviews/switch-reviews/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.resetera.com/threads/the-importance-of-playing-dc-super-hero-girls-teen-power-on-nintendo-switch.494664/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat",
+      "name": "Just Dodge (well-timed dodge)",
+      "detail": "Timed dodge gives bonus attack power / smash opportunity (reviewers compare it to Witch Time). Just Dodges are also a mission grading criterion.",
+      "trackable": "Appears as a mission reward criterion. No lifetime total found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/arxaa/index.html",
+        "https://comicbookvideogames.com/2021/08/16/review-dc-super-hero-girls-teen-power/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "special-attack",
+      "name": "Wonder Woman: Lasso of Truth, Flying Shield, bracelet attack",
+      "detail": "Shield works as projectile and platform. One review calls the bracelet move 'Bracelet Blast' (exact name unverified).",
+      "trackable": "No per-move usage counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/ph/switch/arxa/index.html",
+        "https://comicbook.com/gaming/news/dc-super-hero-girls-teen-power-game-preview/",
+        "https://comicbookvideogames.com/2021/08/16/review-dc-super-hero-girls-teen-power/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "special-attack",
+      "name": "Supergirl: heat vision, freeze/ice breath, flight",
+      "detail": "Can fly and lift objects.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.vooks.net/dc-super-hero-girls-teen-power-switch-review/",
+        "https://thegamingoutsider.com/2021/06/21/dc-super-hero-girls-teen-power-switch-review/zparkerson/",
+        "http://ryokutya2089.com/archives/43781"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "special-attack",
+      "name": "Batgirl: Bat-Hook / grappling hook, bat rockets",
+      "detail": "'Bat rockets' comes from one review only.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://comicbook.com/gaming/news/dc-super-hero-girls-teen-power-game-preview/",
+        "https://pixelkin.org/2021/06/17/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "special-attack",
+      "name": "Harley Quinn: Pop Roulette blaster (random effects), 'No Time' bomb",
+      "detail": "Names from the official PH page and a preview.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/ph/switch/arxa/index.html",
+        "https://comicbook.com/gaming/news/dc-super-hero-girls-teen-power-game-preview/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "upgrade",
+      "name": "Powerstars spent on three special skills per character, HP and Smash power",
+      "detail": "Each character has three special abilities, unlocked and upgraded with Power Stars; HP and Smash attack power are also upgradeable. Skill names and number of upgrade tiers not found. Conflict: one review says all characters share one star pool, a Japanese review says each character's training is separate.",
+      "trackable": "Skill tree / upgrade screen. Exact screen name unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://play.nintendo.com/news-tips/tips-tricks/powerful-tips-super-hero-girls-game/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "http://ryokutya2089.com/archives/43781"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "level",
+      "name": "Experience levels / level cap: not established",
+      "detail": "Some text says characters 'level up' and gain abilities (official PH page, GameWith, some reviews); detailed descriptions show purchases with Power Stars. No level number or cap found. Do not design around a character level.",
+      "trackable": "No level display confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendo.com/ph/switch/arxa/index.html",
+        "https://gamewith.jp/switch/game/show/7420",
+        "https://www.maxi-geek.com/con/dc-super-hero-girls-teen-power-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mission-rank",
+      "name": "Per-mission reward criteria (not a single overall rank)",
+      "detail": "Missions are graded on optional goals such as clear time, damage taken, Just Dodges and combo chains; meeting them gives extra coins and stars. One blog says there is no overall rank, only per-category awards, the top one reported as 'Shards' (term uncertain). Example: mission 'Berserk Truck' top time award at about 2:00.",
+      "trackable": "Mission-clear results screen shows reward achievement status (Famitsu). Whether it can be re-viewed outside the results screen (mission log, rematch list) is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://miketendo64.com/2021/06/10/explay-dc-super-hero-girls-teen-power/",
+        "https://pyrulen.com/2021/06/11/dc-super-hero-girls-teen-power/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "replay",
+      "name": "Mission replay (VR Mode / Rematch)",
+      "detail": "Cleared missions can be replayed any number of times, accessed through toy stores / NPCs wearing VR headsets; a different character can be used. Main grind route for coins and stars.",
+      "trackable": "Replay list contents unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://geekdad.com/2021/05/geekdad-first-look-dc-super-hero-girls-teen-power-for-nintendo-switch/",
+        "https://comicbook.com/gaming/news/dc-super-hero-girls-teen-power-game-preview/",
+        "https://play.nintendo.com/news-tips/tips-tricks/powerful-tips-super-hero-girls-game/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "No selectable difficulty; Help Mode",
+      "detail": "One review states there are no difficulty settings. A Help Mode that makes enemies easier is offered (after repeated failures per one review), at the cost of reduced rewards (Famitsu).",
+      "trackable": "No record of Help Mode use found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://pixelkin.org/2021/06/17/dc-super-hero-girls-teen-power-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "social",
+      "name": "Superstapost followers",
+      "detail": "In-game social network. Photos earn followers, likes and comments; each of the six characters has their own account. At least one side mission requires 300 followers. One review mentions behaviour past 1,000 followers.",
+      "trackable": "Follower count shown in the Superstapost app, per character. Cap unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.famitsu.com/news/202106/03221437.html",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://miketendo64.com/2021/06/10/explay-dc-super-hero-girls-teen-power/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Hamster mascots (regular and golden) and hero/villain logo graffiti",
+      "detail": "Regular hamsters are found while exploring; golden hamsters are hidden inside missions (one per battle map per Famitsu); graffiti logos must be photographed. Milestones (about every six, per one review) unlock side missions with coins, stars, buildings. Vooks says about 100 regular and about 100 golden; exact totals NOT confirmed. Another scout's beat may own the counts.",
+      "trackable": "No on-screen found/total counter confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.vooks.net/dc-super-hero-girls-teen-power-switch-review/",
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "https://www.famitsu.com/news/202106/03221437.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Per-character percent completion counters (clothing / hero costumes)",
+      "detail": "A review says there are in-game percent completion counters for each character, including percent of clothes available. A forum user reports hero costumes 100% but fashion 70% per character; other outfits reportedly need a Hob's Bay fashion store and golden-hamster missions. Another user says 100% clothes seems to require New Game+. These two explanations are unreconciled.",
+      "trackable": "Per-character percentages exist; exact menu screen and full list of percentage categories unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://gamefaqs.gamespot.com/boards/313523-dc-super-hero-girls-teen-power/79811680 (search summary only, page 403)",
+        "https://www.resetera.com/threads/the-importance-of-playing-dc-super-hero-girls-teen-power-on-nintendo-switch.494664/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content confirmed",
+      "detail": "Missions are replayable for unmet rewards; a single forum reply says no side quest is missable. Risk: starting New Game+ overwrites the only save.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://witchsreviewcorner.com/2022/03/23/dc-super-hero-girls-teen-power-review-switch/",
+        "GameFAQs board (search summary only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Single save slot with auto-save",
+      "detail": "One save per user; starting New Game+ erases the completed save. Progress auto-saves. Nintendo Switch Online Save Data Cloud is supported.",
+      "trackable": "Not applicable.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "https://geekdad.com/2021/05/geekdad-first-look-dc-super-hero-girls-teen-power-for-nintendo-switch/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/DC-Super-Hero-Girls-Teen-Power-1923770.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "new-game-plus",
+      "name": "New Game+ after clearing the story",
+      "detail": "Reported to keep money, unlocked abilities and collectibles (clothing, hamsters, graffiti). Free roam also continues after the ending.",
+      "trackable": "New Game+ appears as a menu option (forum report).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/313523-dc-super-hero-girls-teen-power/answers/599372-what-are-the-changes-for-new-game-plus (search summary only)",
+        "https://www.geeksundergrace.com/gaming/review-dc-superhero-girls-teen-power/",
+        "http://ryokutya2089.com/archives/43781"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "grind",
+      "name": "Stars and coins grind",
+      "detail": "Upgrades are described as expensive/slow to fund across all characters; replaying missions is the source. Main story about 10 hours; one forum player was at 55 hours still missing items.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "http://ryokutya2089.com/archives/43781",
+        "https://bgeek.eu/reviews/dc-super-hero-girls-teen-power-review/",
+        "https://www.resetera.com/threads/the-importance-of-playing-dc-super-hero-girls-teen-power-on-nintendo-switch.494664/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "availability",
+      "name": "Still listed for sale; Nintendo Switch only; no native achievements",
+      "detail": "Released June 4, 2021. US Nintendo store page showed it purchasable at $59.99 (checked 2026-12-28); Deku Deals shows a current Brazil eShop price. Exclusive to Switch, so there is no platform achievement or trophy list (Switch has no achievement system; that last point is general knowledge).",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/dc-super-hero-girls-teen-power-switch/",
+        "https://www.dekudeals.com/items/dc-super-hero-girls-teen-power",
+        "https://comicbook.com/gaming/news/dc-super-hero-girls-teen-power-game-preview/"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Star rating / optional objectives per mission",
+      "where": "Mission end screen; persistent location not confirmed",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-character completion percentage (bought clothing counts toward it)",
+      "where": "Exact screen not stated",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Superstapost likes / followers",
+      "where": "In-game social app; an optional mission requires 300 followers",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Followers, per character",
+      "where": "Supersta accounts",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Per-character completion percentage including clothing bought",
+      "where": "Screen name unknown (reviewer and forum user both cite percentages)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Accepted side mission list",
+      "where": "Menu > Mission (ミッション). A list, not a confirmed done/total counter",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Mission reward attainment (incl. golden hamster)",
+      "where": "Mission clear result screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Collectible progress (hamsters, graffiti)",
+      "where": "Via collectible side missions that update in steps; no total counter confirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Per-character percent completion (includes clothing)",
+      "where": "In-game; exact screen unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Mission reward goals achieved",
+      "where": "Mission-clear results screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Accepted / in-progress mission list",
+      "where": "Menu > Missions (no side-mission completion percentage found there)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Followers per character",
+      "where": "Superstapost in-game social app",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Unlocked skills / HP / Smash upgrades",
+      "where": "Upgrade screen (name unconfirmed)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Combo chain count (in-fight, momentary)",
+      "where": "Battle HUD",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Nintendo Switch exclusive, released June 4, 2021, developed by TOYBOX and published by Nintendo. No other platform version; no DLC or content-changing patch found (absence not verified).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive, released 2021-06-04.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Only update found is Ver. 1.0.1 (2021-06-15 NA / 06-16 EU, JP): 'Several issues have been addressed'. No content added.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "No DLC found. Absence of evidence, not an official statement.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "No amiibo support mentioned on the Nintendo US or UK product pages; not checked against Nintendo's amiibo compatibility list.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Fan wikis host a fan-made 'Teen Power + Harley's Fun Pack' with invented side quests. It is not the game; do not use it.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Only update is Ver. 1.0.1 (June 15, 2021 NA; June 16, 2021 EU/JP). Patch notes say only that several issues were addressed.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Nintendo Switch exclusive; no ports found. Unrelated mobile title 'DC Super Hero Girls Blitz' is a different game.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No DLC was found in any source.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Story mission/episode names and total count within the 7 chapters: not found.",
+    "[a] Chapter titles 1, 2, 4 and 6 rest on a single fan wiki seen only through search summaries.",
+    "[a] Boss-to-chapter mapping: not found for any boss. The full boss roster and exact in-game boss names are unknown, including the final boss name.",
+    "[a] Whether Poison Ivy, Toyman, Lena Luthor, Harley Quinn, Catwoman or Star Sapphire are fought as bosses, and where. Superparent mentions battles against Harley Quinn and Catwoman without saying which mission.",
+    "[a] Exact chapter/mission in which Harley Quinn, Catwoman and Star Sapphire become playable.",
+    "[a] Whether there is a chapter select (only mission replay via Rematch/VR is confirmed) and whether boss fights can be replayed.",
+    "[a] Total number of replayable battle missions.",
+    "[a] Whether the game shows a story-complete marker, clear stamp, chapter list with checkmarks, or an overall completion percentage on the save file or menus.",
+    "[a] Whether best mission ratings are stored and visible anywhere after the results screen, and names of the four rating tiers.",
+    "[a] What post-game unlocks or changes (new quests, their names and count) after the credits.",
+    "[a] Which side quests or story-time content is missable within a playthrough (a GameFAQs forum question exists; no answer seen).",
+    "[a] Exactly what New Game+ resets (mission ratings, side missions, follower count).",
+    "[a] Whether Rematch mode and the Toy Store VR game are the same feature.",
+    "[a] Whether there are selectable difficulty levels.",
+    "[b] Exact side mission total, split by type/character, and list of side mission names. 'Over 100' rests on one review.",
+    "[b] Whether any done/total counter for side missions exists.",
+    "[b] Golden hamster total (sources: 'about a hundred' vs 'one per battle map') and where it is displayed.",
+    "[b] Regular hamster total (99) comes from one fan map author; no in-game counter screen confirmed.",
+    "[b] Graffiti total across all areas; only one fan's Old City tally (36).",
+    "[b] Menu names and screens where hamster, graffiti and outfit completion are shown.",
+    "[b] Outfit and costume counts per character; number of shops (a figure of 3 costume shops appeared only in a search summary of uncertain origin).",
+    "[b] Hob's Bay building count, names, costs, whether all can be built at once or choices replace each other.",
+    "[b] Follower maximum, follower milestones other than 300 (3000 unverified), whether likes are tallied.",
+    "[b] Any in-game achievements, medals or gallery: nothing found, which is not proof of absence.",
+    "[b] Minigames: none confirmed beyond a single forum mention of balloon races and VR driving.",
+    "[b] Missables: only an unverified one-word forum reply saying no subquests are missable. Also unknown whether golden hamsters can be recovered other than by VR/mission replay.",
+    "[b] 'Super Shapes' and gems: no trace; likely not features of this game.",
+    "[b] Whether New Game+ is needed to buy all clothes (forum speculation).",
+    "[c] Exact screen and layout of the per-character completion percentages, and every category they cover (clothing, costumes, others).",
+    "[c] Whether there is an overall game completion percentage (none found).",
+    "[c] Whether hamsters (regular and golden) and graffiti have an in-game found/total counter, and their exact totals.",
+    "[c] Exact number of side missions ('over 100' is one review) and whether a completed count or list is shown.",
+    "[c] Whether mission reward goals can be reviewed after the results screen (rematch list, mission log, stamps or medals).",
+    "[c] Official names of the three skills per character (especially Catwoman and Star Sapphire), upgrade tiers, star costs and maximums.",
+    "[c] Existence of character levels or a level cap.",
+    "[c] Whether lifetime stats (enemies defeated, max combo, Just Dodges, play time) are recorded anywhere; none found.",
+    "[c] Follower cap and follower-gated unlocks beyond the 300-follower mission.",
+    "[c] Exactly what carries over to New Game+ (especially followers, mission reward status, Hob's Bay buildings); source seen only as a search summary.",
+    "[c] Full missable-content audit, including photo opportunities or missions that exist only during the story.",
+    "[c] GameFAQs (guides, collectible maps, Q&A), Nintendo Life, Siliconera and the DC Fandom wiki refused fetches; their contents were not read directly. The in-game manual was not accessed."
+  ]
+}
