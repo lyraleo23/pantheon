@@ -1,0 +1,1139 @@
+{
+  "game": "Clubhouse Games: 51 Worldwide Classics",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (games)",
+    "dossier_scout_b.json (rewards_and_collections)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Total medals: 161 (one review) vs 160 (one excerpt).",
+    "Darts: any CPU level earns the trophy vs Amazing and Impossible medals.",
+    "Dominoes, Toy Tennis, Hanafuda and Slot Cars: medal conditions disagree.",
+    "Fishing: 2000 g vs 3000 mm.",
+    "Mario playing cards: given by Ricardo, Russell or Rita.",
+    "Difficulty unlock: each level opens the next vs disputed in a forum.",
+    "Trivia per game: 1 to 5 vs 4 or 5."
+  ],
+  "findings": [
+    {
+      "category": "extra",
+      "name": "Piano",
+      "detail": "Bonus, not one of the numbered 51 (some lists call it #52). Free play on a 13-key keyboard with no objective. Supports Mosaic Mode.",
+      "trackable": "Nothing found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WP",
+        "PS",
+        "NWR",
+        "GF"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "solo-only",
+      "name": "Sliding Puzzle, Mahjong Solitaire, Klondike Solitaire, Spider Solitaire",
+      "detail": "The four single-player games. Excluded from online. Score-based: Sliding Puzzle. Clear-based (Mahjong Solitaire adds time stars): the other three.",
+      "confidence": "high",
+      "sources": [
+        "NWR",
+        "https://couple-game.net/sekaino-asobi51/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "solo-score",
+      "name": "Score/completion challenges among multiplayer games",
+      "detail": "Bowling (score targets), Golf (finish solo rounds), Fishing (weight target), Shooting Gallery (point target). Yacht Dice is scored by points but its medal is a CPU win.",
+      "confidence": "medium",
+      "sources": [
+        "GF"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "solo-vs-cpu",
+      "name": "The other games can be played by one person",
+      "detail": "No source reports any of the 51 requiring a second person, console or the touch screen to earn medals. This is an inference from the per-game medal conditions, not a stated fact, and 7 games have unknown conditions. Team Tanks is a two-player co-op design; a lower-quality source says solo is possible but much harder.",
+      "confidence": "low",
+      "sources": [
+        "WP",
+        "GF"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "cpu-difficulty",
+      "name": "Normal / Hard / Amazing / Impossible",
+      "detail": "English names. Japanese: ふつう / つよい / すごい / やばい. Each next level unlocks by beating the previous one in that game. Not every game has four levels (solitaires and score games do not; Blackjack reportedly fixed).",
+      "confidence": "high",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/189706-nintendo-switch/78715541",
+        "https://glitchwave.com/game/clubhouse-games-51-worldwide-classics/",
+        "https://www.vooks.net/clubhouse-games-51-worldwide-classics-games/",
+        "PV"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "award-system",
+      "name": "Checkmark, Bronze/Silver/Gold medals, Gold Trophy",
+      "detail": "Green checkmark = played to completion with no medal. Bronze = 3 medals still to go, Silver = 2, Gold = 1. Gold Trophy = every medal of that game earned. Games have 1 to 4 medals.",
+      "trackable": "Shown per game on the game-select menu.",
+      "confidence": "high",
+      "sources": [
+        "GF standard-guide-stuff and 51-worldwide-classics pages",
+        "Nintendo Life / Glitchwave search summaries",
+        "JPW"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mosaic",
+      "name": "Mosaic Mode games",
+      "detail": "Slot Cars, Fishing, Team Tanks, Piano. Up to 4 consoles. Needs extra consoles.",
+      "confidence": "high",
+      "sources": [
+        "NWR",
+        "NUK"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "controls",
+      "name": "Two players on one console: touch-capable games",
+      "detail": "Mancala, Dots and Boxes, Yacht Dice, Four-in-a-Row, Hit and Blow, Nine Men's Morris, Hex, Checkers, Hare and Hounds, Gomoku, Chinese Checkers, Ludo, Backgammon, Renegade, Chess, Shogi, Mini Shogi, Speed, Matching, War, Takoyaki, Pig's Tail, Carrom, Air Hockey, Piano. This is about two-player on one screen only, not about single-player controls.",
+      "confidence": "medium",
+      "sources": [
+        "NWR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "controls",
+      "name": "Games needing a Joy-Con set for two players on Switch Lite (15)",
+      "detail": "Toy Tennis, Toy Soccer, Toy Curling, Toy Boxing, Toy Baseball, Golf, Billiards, Darts, Bowling, Shooting Gallery, Slot Cars, Battle Tanks, Team Tanks, Fishing, 6-Ball Puzzle. Pro Controller cannot be used in Bowling, Darts or Fishing.",
+      "confidence": "high",
+      "sources": [
+        "NJP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "controls",
+      "name": "Motion controls",
+      "detail": "Used in some games, e.g. aiming in Darts. Full per-game list and whether motion is ever mandatory not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "NUK"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "multiplayer",
+      "name": "Card games needing separate consoles for local human play",
+      "detail": "Dominoes, Hanafuda, Riichi Mahjong, Last Card, Texas Hold'em, President, Sevens (hidden hands). All are playable solo against the CPU.",
+      "confidence": "medium",
+      "sources": [
+        "NWR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "guide",
+      "name": "Guide Globe",
+      "detail": "Figurine guides on a globe, each offering a playlist of up to about five themed games. Players can make their own guide from templates and publish it online. Online guides sort players by medal counts and other traits.",
+      "trackable": "Guides visible on the Globe; no counter found.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendolife.com/reviews/nintendo-switch/clubhouse_games_51_worldwide_classics (search summary)",
+        "https://gamerant.com/nintendo-clubhouse-games-worldwide-classics-things-know-do/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "guide",
+      "name": "Daniel, Tyrone, Ryan (example themed guides)",
+      "detail": "Daniel: randomised games. Tyrone: the 'four great games'. Ryan: touch-enabled games.",
+      "confidence": "low",
+      "sources": [
+        "https://gamerant.com/nintendo-clubhouse-games-worldwide-classics-things-know-do/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario hanafuda deck",
+      "detail": "Play Hanafuda, then visit Naomi on the Guide Globe (New Zealand).",
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2020/06/05/guide-how-to-get-the-mario-themed-cards-in-51-worldwide-classics/",
+        "GF unlocks page"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario matching cards",
+      "detail": "Play Matching, then visit Rita (Madagascar). One cheats page wrongly or differently names Naomi.",
+      "confidence": "medium",
+      "sources": [
+        "miketendo64",
+        "GF unlocks page"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario playing cards",
+      "detail": "Play at least three different card games, then visit the guide who announces a gift. Name conflict: Ricardo (miketendo64, Screen Rant, GameSpot) vs Russell on Hawaii (GF guide). Probably a regional name difference, unconfirmed.",
+      "confidence": "medium",
+      "sources": [
+        "miketendo64",
+        "https://screenrant.com/clubhouse-games-unlock-mario-playing-cards/",
+        "GF unlocks page"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlockable",
+      "name": "Staff credits (Albert, Antarctica)",
+      "detail": "Play all 51 games at least once (green checkmark on each), then visit Albert. GF says mastering everything gives only a special message, no unlock.",
+      "confidence": "medium",
+      "sources": [
+        "GF unlocks page",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/ClubhouseGames (search summary; says 52 games)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "trivia",
+      "name": "Per-game trivia",
+      "detail": "Unlocked by playing/clearing; GF's Klondike page implies up to three trivia per game, one per clear.",
+      "confidence": "low",
+      "sources": [
+        "GF klondike-solitaire",
+        "https://entrogames.substack.com/p/review-51-clubhouse-games-classic-tabletop-games-on-the-nintendo-switch"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "medal_system",
+      "name": "Per-game mark ladder: green checkmark, bronze, silver, gold medal, trophy",
+      "detail": "Green checkmark = played to completion with no medal yet. Then bronze, silver, gold medals. A gold trophy marks a mastered game (all of its medals earned). No crowns found. Not every game has the full ladder: some have only one, two or three tiers.",
+      "trackable": "A mark is shown next to each game's icon.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/286602-clubhouse-games-51-worldwide-classics/faqs/78437/51-worldwide-classics",
+        "https://note.com/urifle/n/n2e91234bd354",
+        "https://nintendowire.com/reviews/clubhouse-games-51-worldwide-classics/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "medal_system",
+      "name": "CPU difficulty to medal mapping",
+      "detail": "Versus games have four CPU levels (JP: ふつう, つよい, すごい, やばい; believed EN: Normal, Hard, Amazing, Impossible). Wins give bronze, silver, gold in order, and beating the top level (やばい) gives the trophy. Luck-heavy games and target-score games are reported to give the trophy after a single win or met condition. The EN names of the two lower levels are not confirmed.",
+      "trackable": "Game icon mark.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/urifle/n/n2e91234bd354",
+        "https://w.atwiki.jp/gcmatome/pages/8381.html",
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "medal_total",
+      "name": "161 medals in total",
+      "detail": "Single source (Nintendo Life review, read via search summary). Unknown whether the trophy tier is counted inside the 161. No per-game table was found that reproduces the figure. Do not build a trophy on the number 161.",
+      "trackable": "No in-game total counter confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendolife.com/reviews/nintendo-switch/clubhouse_games_51_worldwide_classics"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Games whose trophy needs 4 wins: Last Card, President, Sevens",
+      "detail": "Single JP player write-up. Consistent with one win per CPU level.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Golf: finish both the 3-hole and 9-hole courses",
+      "detail": "No score requirement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://privatter.net/p/6050010",
+        "https://gamefaqs.gamespot.com/switch/286602-clubhouse-games-51-worldwide-classics/faqs/78437/golf"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Bowling: 80 points in Challenge mode",
+      "detail": "Widely described as the hardest mark in the game; the 80 figure comes from one source.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Sliding Puzzle: 300 points (rabbit, ウサギ)",
+      "detail": "Single source. Exact English label of the 'rabbit' puzzle/level not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Mahjong Solitaire: clear one beginner, one intermediate and one advanced layout",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Hit and Blow: clear both without and with duplicate colours",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Billiards and Darts: win every rule set",
+      "detail": "Conflict: one source says CPU strength does not matter for Darts and Billiards; a GameFAQs Darts section (search summary) speaks of Darts medals tied to beating the Amazing and Impossible CPU at 301/501.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://privatter.net/p/6050010",
+        "https://gamefaqs.gamespot.com/switch/286602-clubhouse-games-51-worldwide-classics/faqs/78437/darts"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Dominoes (35-point match is enough), Hanafuda (3-round match is enough), Hare and Hounds (playing as the hare works)",
+      "detail": "Shortest options that still award the trophy, per one JP player.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://privatter.net/p/6050010"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mastery_condition",
+      "name": "Klondike Solitaire: clear 1-card draw and 3-card draw once each",
+      "detail": "From a search summary; the exact page was not identified.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "Japanese search result summary (pureplay.jp / note.com result set)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus_software",
+      "name": "Piano",
+      "detail": "Bonus toy outside the 51. It has no medals or trophy and only ever shows the checkmark, but it does have several trivia entries, so completing trivia requires replaying it.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://okinotori.net/archives/496",
+        "https://note.com/urifle/n/n2e91234bd354"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collection",
+      "name": "Trivia (JP: ドヤ知識)",
+      "detail": "Fun facts and history for each game. One is unlocked each time a game is finished, win or lose. Per-game count conflicts: '1 to 5' vs '4 or 5'. Total number of entries not found.",
+      "trackable": "Reported viewable alongside records and medals in the player profile/records area. No 'x of y' total confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/clubhouse-games-51-worldwide-classics-switch/",
+        "https://note.com/urifle/n/n2e91234bd354",
+        "https://w.atwiki.jp/gcmatome/pages/8381.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario playing cards",
+      "detail": "Play at least three different card games; message says Ricardo has a gift; collect it from Ricardo on the Guide Globe. One GameFAQs summary named Russell instead of Ricardo, and GameRant attributes the unlock to Rita.",
+      "trackable": "Selectable as a card type in card-game options (Mario / Standard).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2020/06/05/guide-how-to-get-the-mario-themed-cards-in-51-worldwide-classics/",
+        "https://screenrant.com/clubhouse-games-unlock-mario-playing-cards/",
+        "https://www.chaptercheats.com/cheats/switch/475643/clubhouse-games-51-worldwide-classics-cheat-codes"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario Hanafuda cards",
+      "detail": "Play one game of Hanafuda, then collect the gift from Naomi on the Guide Globe. Design is the Club Nintendo hanafuda.",
+      "trackable": "Card type option in Hanafuda.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2020/06/05/guide-how-to-get-the-mario-themed-cards-in-51-worldwide-classics/",
+        "https://www.chaptercheats.com/cheats/switch/475643/clubhouse-games-51-worldwide-classics-cheat-codes"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario Matching cards",
+      "detail": "Play one game of Matching, then collect the gift from Rita on the Guide Globe.",
+      "trackable": "Card type option in Matching.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2020/06/05/guide-how-to-get-the-mario-themed-cards-in-51-worldwide-classics/",
+        "https://www.chaptercheats.com/cheats/switch/475643/clubhouse-games-51-worldwide-classics-cheat-codes"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlockable",
+      "name": "Staff Credits",
+      "detail": "Play all 51 games at least once (green checkmark or better). One guide says they are then viewed by visiting a guide named Albert in Antarctica on the Guide Globe (the Albert detail is single-source).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/286602-clubhouse-games-51-worldwide-classics/faqs/78437/unlocks",
+        "https://gamefaqs.gamespot.com/switch/286602-clubhouse-games-51-worldwide-classics/cheats"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion_reward",
+      "name": "Reward for mastering all games",
+      "detail": "No unlockable. One GameFAQs unlocks page says there is only a special message; its wording and exact trigger are unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/286602-clubhouse-games-51-worldwide-classics/faqs/78437/unlocks"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "guide_globe",
+      "name": "Game Guides on the Guide Globe",
+      "detail": "Figurines that recommend themed sets of games (examples: Daniel = random games, Tyrone = the 'four great games', Ryan = touch games). A review mentions a dozen or so guides to unlock; conditions and total unknown. All 51 games and Piano are available from the start.",
+      "trackable": "Guides appear on the globe. No counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/nintendo-clubhouse-games-worldwide-classics-things-know-do/",
+        "https://nintendowire.com/reviews/clubhouse-games-51-worldwide-classics/",
+        "https://www.4gamer.net/games/501/G050156/20200529001/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "profile",
+      "name": "Player profile (globe figurine)",
+      "detail": "Player picks a toy figurine avatar and sets favorite food, wanted item and up to five recommended games, visible to others on the globe.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clubhouse_Games:_51_Worldwide_Classics",
+        "https://w.atwiki.jp/gcmatome/pages/8381.html",
+        "https://gamerant.com/nintendo-clubhouse-games-worldwide-classics-things-know-do/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "My Records (JP: マイレコード; 'Personal Best' in EN patch notes)",
+      "detail": "Stores high scores and fastest clear times. No global leaderboard confirmed; online, the Guide Globe shows other players' recommended games and recent records.",
+      "trackable": "In-game records view.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/501/G050156/20200529001/",
+        "https://www.perfectly-nintendo.com/clubhouse-games-51-worldwide-classics-switch-software-updates/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "records",
+      "name": "Play count and win count",
+      "detail": "Per-game plays and wins are recorded; cap raised from 99 to 999 in Ver. 1.1.2. A forum user says wins are not tracked for Sliding Puzzle and Fishing, and that solo play counts appear as a top-10 list. Losses are not shown directly.",
+      "trackable": "Shown when zooming into a game and in the records view. Online-with-friends play count is also reported.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.perfectly-nintendo.com/clubhouse-games-51-worldwide-classics-switch-software-updates/",
+        "https://note.com/urifle/n/n2e91234bd354",
+        "https://gamefaqs.gamespot.com/boards/286602-clubhouse-games-51-worldwide-classics/78844494"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode_extra",
+      "name": "Mosaic Mode",
+      "detail": "2 to 4 Switch systems combine screens. Reported games: Fishing, Slot Cars, Team Tanks, Piano. Requires multiple consoles.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamerant.com/nintendo-clubhouse-games-worldwide-classics-things-know-do/",
+        "https://en.wikipedia.org/wiki/Clubhouse_Games:_51_Worldwide_Classics"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode_extra",
+      "name": "Guest Pass (EU: Local Multiplayer Guest Edition; JP: Pocket Edition)",
+      "detail": "Free eShop app, released 5 June 2020. Contains all 51 games but only Dominoes, Four-in-a-Row, President and Slot Cars are playable without a full-game owner. A full-game host opens up all multiplayer games. No online play per JP Wikipedia.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clubhouse_Games:_51_Worldwide_Classics",
+        "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E3%81%AE%E3%82%A2%E3%82%BD%E3%83%93%E5%A4%A7%E5%85%A851"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No paid DLC found",
+      "detail": "Only free software updates were found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.perfectly-nintendo.com/clubhouse-games-51-worldwide-classics-switch-software-updates/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion system",
+      "name": "Per-game medal markers",
+      "detail": "Next to each game on the selection screen: green checkmark (finished at least once, no medals), then bronze / silver / gold medals, then a gold trophy when every medal of that game is earned. Games have differing numbers of medals (some only 1, 2 or 3), so the colour reflects medals remaining/earned and not necessarily a fixed CPU tier.",
+      "trackable": "Icon beside each game in the game list; also a medal chart.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GameFAQs (snippet) 51-worldwide-classics",
+        "https://www.destructoid.com/reviews/review-clubhouse-games-51-worldwide-classics/ (snippet)",
+        "https://apptrigger.com/2020/06/13/clubhouse-games-51-worldwide-classics-review/ (snippet)",
+        "http://www.nintendoworldreport.com/review/53886/51-worldwide-games-switch-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion total",
+      "name": "Total medal count: 161",
+      "detail": "Only one source gives 161. A retail-listing review excerpt says 160. Not verified against the game or an official source.",
+      "trackable": "Unconfirmed whether the game prints a global X/161 total.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendolife.com/reviews/nintendo-switch/clubhouse_games_51_worldwide_classics (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion reward",
+      "name": "Mastering every game",
+      "detail": "GameFAQs excerpt: mastering every game gives only a special message, no unlock.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) unlocks"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "CPU levels: Normal / Hard / Amazing / Impossible",
+      "detail": "Japanese: ふつう / つよい / すごい / やばい. Highest is Impossible. Some games also allow rule adjustments. There is no level below Normal.",
+      "trackable": "Medals record which levels have been beaten.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/501/G050156/20200529001/",
+        "https://note.com/urifle/n/n2e91234bd354",
+        "https://note.com/cantaroh/n/n8cf64e195cdd",
+        "https://gamefaqs.gamespot.com/boards/189706-nintendo-switch/78715541 (snippet, English names)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Sequential unlock and per-level medals",
+      "detail": "For standard CPU games: beating a level unlocks the next; wins give bronze, silver, gold in order, and beating Impossible gives the game's trophy. Minimum three wins before Impossible can be selected. Whether a single match or a multi-round set counts depends on the game.",
+      "trackable": "Game list medal/trophy icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/urifle/n/n2e91234bd354",
+        "https://glitchwave.com/game/clubhouse-games-51-worldwide-classics/ (snippet)",
+        "GameFAQs board thread 78715541 (snippet, disputed by another poster there)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solo/score)",
+      "name": "Bowling",
+      "detail": "Three medals: 50 points in 5 frames; 100 points in 10 frames; 80 points in Challenge. Challenge is widely described as very hard.",
+      "trackable": "Medal icon; high score in records.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) bowling",
+        "https://glitchwave.com/game/clubhouse-games-51-worldwide-classics/ (snippet, difficulty of Challenge)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solo/score)",
+      "name": "Golf",
+      "detail": "Play a solo 3-hole round and a solo 9-hole round. No score requirement.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) golf",
+        "https://mixi.jp/view_diary.pl?id=1980558708&owner_id=16720988 (snippet, agrees)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solo/score)",
+      "name": "Fishing",
+      "detail": "Gather 2000 grams of fish in 3-Minute Fishing. A Japanese personal diary instead mentions reaching a '3,000mm' target (total length): unresolved conflict. An Endless mode also exists.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs (snippet) fishing",
+        "https://mixi.jp/view_diary.pl?id=1980558708&owner_id=16720988 (snippet, conflicting figure/unit)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solo/score)",
+      "name": "Shooting Gallery",
+      "detail": "Score 100 points. Negative targets exist. Whether this is the only medal is not confirmed. The game also has a star rank (a player reported 213 points = 2 stars) that is separate from the medal.",
+      "trackable": "Medal icon; score/rank shown at the end of a game.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) shooting-gallery",
+        "https://note.com/tomoguichi10mg1/n/n1212f04fd029 (star rank)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solo/score)",
+      "name": "Darts",
+      "detail": "Three medals: defeat the CPU at 301, at 501, and at Count-Up. Count-Up is 8 rounds.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) darts"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (versus CPU)",
+      "name": "Slot Cars",
+      "detail": "Defeat all CPU difficulty levels. No lap-time target was found.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) slot-cars"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solitaire)",
+      "name": "Klondike Solitaire",
+      "detail": "Two medals: clear with Draw 1; clear with Draw 3.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) klondike-solitaire"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solitaire)",
+      "name": "Spider Solitaire",
+      "detail": "Three medals: clear Beginner, Standard, Advanced. Advanced is luck-influenced according to Japanese players.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) spider-solitaire",
+        "https://note.com/tomoguichi10mg1/n/n1212f04fd029"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solitaire)",
+      "name": "Mahjong Solitaire",
+      "detail": "Three medals: complete one Beginner, one Intermediate and one Advanced design. 20 designs per level (60 total). Stars are not required for medals.",
+      "trackable": "Medal icon. Per-design star/clear markers implied but not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) mahjong-solitaire",
+        "https://note.com/tomoguichi10mg1/n/n1212f04fd029 (design counts)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (solo/score)",
+      "name": "Sliding Puzzle",
+      "detail": "Two medals: 300 points with Turtle; 300 points with Rabbit.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) sliding-puzzle"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition",
+      "name": "Team Tanks",
+      "detail": "Complete all three Fields (co-op style mode; a Japanese player singles out the Stage 3 boss tank as very hard).",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) team-tanks",
+        "https://note.com/tomoguichi10mg1/n/n1212f04fd029"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (chips)",
+      "name": "Blackjack and Texas Hold 'Em",
+      "detail": "Each: finish a game with more chips than the CPU players.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) blackjack",
+        "GameFAQs (snippet) texas-hold-em"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (single medal, luck)",
+      "name": "Yacht Dice, Pig's Tail, Takoyaki, Ludo",
+      "detail": "One medal each for beating / winning against the CPU once. GameFAQs ratings: Takoyaki 'Pure Luck', Pig's Tail 'Mostly Luck, Some Strategy', Yacht Dice described as mostly luck.",
+      "trackable": "Medal icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) yacht-dice",
+        "GameFAQs (snippet) pigs-tail",
+        "GameFAQs (snippet) takoyaki",
+        "GameFAQs (snippet) ludo"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "medal condition (versus CPU, all levels)",
+      "name": "Games reported as 'defeat all levels of CPU difficulty'",
+      "detail": "Chess, Checkers, Matching, President, Speed, Last Card, Hanafuda, Riichi Mahjong, Mancala, 6-Ball Puzzle, Toy Tennis, Toy Soccer, Toy Curling, Toy Boxing, Toy Baseball, Battle Tanks, Slot Cars. Last Card is rated 'Mostly Luck, Some Strategy'. This is NOT a complete list of such games.",
+      "trackable": "Medal/trophy icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippets) per-game pages"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "luck",
+      "name": "Luck-dependent games",
+      "detail": "Takoyaki (pure luck), Pig's Tail, Last Card, Yacht Dice, War (Japanese guide calls it a luck game), Matching on Impossible (CPU makes no mistakes, so luck is needed). Spider Advanced clear is luck-influenced. No ratings obtained for the other dice/card games.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippets)",
+        "https://xneo.jp/world-asobitaizen51/",
+        "http://www.nintendoworldreport.com/review/53886/51-worldwide-games-switch-review",
+        "https://gmshara.hatenablog.com/entry/2020/08/30/172930"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario hanafuda deck (Club Nintendo hanafuda)",
+      "detail": "After playing Hanafuda, visit Naomi (New Zealand) on the Guide Globe. One Japanese player links it to beating the hardest hanafuda CPU: trigger condition not certain.",
+      "trackable": "Guide notification / card option.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) hanafuda and unlocks",
+        "https://note.com/tomoguichi10mg1/n/n05630091c0a6"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario playing-card deck",
+      "detail": "Play card games until Russell (Hawaii on the Guide Globe) has a present. Exact number of games unconfirmed (one excerpt says three, with a different guide name).",
+      "trackable": "Guide notification / card option.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GameFAQs (snippet) unlocks",
+        "https://en.wikipedia.org/wiki/Clubhouse_Games:_51_Worldwide_Classics (deck exists)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlockable",
+      "name": "Mario Matching deck",
+      "detail": "After playing Matching, visit Rita (Madagascar). A cheats page names Naomi instead, apparently in error.",
+      "trackable": "Guide notification / card option.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) matching and unlocks",
+        "https://attackofthefanboy.com/guides/clubhouse-games-51-worldwide-classics-how-to-unlock-mario-style-matching-cards/ (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlockable",
+      "name": "Staff credits",
+      "detail": "Play all 51 games at least once, then visit Albert in Antarctica on the Guide Globe.",
+      "trackable": "Checkmarks show which games have been completed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GameFAQs (snippet) unlocks"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "extra",
+      "name": "Piano",
+      "detail": "Bonus toy, not one of the 51; icon to the right of Spider Solitaire at the end of the list. Keys are touch only (handheld).",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/世界のアソビ大全51",
+        "GameFAQs (snippet) unlocks"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "availability",
+      "name": "All games available from the start",
+      "detail": "No game is locked; only some Nintendo-themed decks are. Claims about a 'Stamp Mode' unlocking games belong to the DS Clubhouse Games and must not be used.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "GameFAQs (snippet) faq/unlocks",
+        "Press Start review (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online/local",
+      "name": "Online and multi-console requirements",
+      "detail": "Online requires Nintendo Switch Online, latest update and matching versions; Play with Friends and Play with Anyone added in 1.1.0 (launch day). Local wireless needs extra consoles (full game or free Guest Pass). Several card games need one console per player to hide hands. Mosaic Mode needs multiple consoles (up to 4). Only Ludo and Blackjack support four players on one system (GameFAQs FAQ excerpt). No medal found that requires online or a second player, but no source states outright that medals are solo/CPU only.",
+      "trackable": "Online friend play count reportedly in records (see trackableStats).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/49554",
+        "https://miketendo64.com/2021/05/14/clubhouse-games-51-worldwide-classics-update-history/",
+        "https://www.nintendo.com/sg/switch/as7t/index.html",
+        "https://www.superphillipcentral.com/2020/06/clubhouse-games-51-worldwide-classics.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No missable content found",
+      "detail": "Nothing time-limited, story-gated or permanently lockable was found. This is absence of evidence. Online matchmaking and the eShop Guest Pass are service-dependent.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "Overall search; no source reports missables"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "native achievements / platforms",
+      "name": "Switch only, no native achievement list",
+      "detail": "Developed by NDcube, published by Nintendo; no PC, PlayStation or Xbox release found. Switch has no system achievements. The in-game medals are the only achievement-like system, and a trophy list should not merely duplicate them unintentionally.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Clubhouse_Games:_51_Worldwide_Classics",
+        "https://ja.wikipedia.org/wiki/世界のアソビ大全51"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Per-game completion state (checkmark / bronze / silver / gold medal / gold trophy)",
+      "where": "Game-select menu icons",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Win count per game next to a crown icon, capped at 99",
+      "where": "Game-select screen after zooming the view",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Mahjong Solitaire speed stars per design",
+      "where": "Design selection (location assumed)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Unlocked trivia per game",
+      "where": "Each game's hub screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Guide Globe figures (other players' medal counts shown)",
+      "where": "Guide Globe",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-game mark (checkmark / bronze / silver / gold / trophy)",
+      "where": "Next to each game icon",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "My Records: high scores and best times",
+      "where": "In-game records view (exact menu path unconfirmed)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Play count and win count per game (max 999)",
+      "where": "Zoomed game view and records view",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Medals overview",
+      "where": "Records/profile view (reported); no total counter confirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Unlocked trivia",
+      "where": "Records/profile view (reported); no total counter confirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Online-with-friends play count",
+      "where": "Records view",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Medals / trophy per game (and checkmark for first completion)",
+      "where": "Icon beside each game on the game selection screen; medal chart",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Medals and records visible on the player profile (shareable with friends)",
+      "where": "Player profile",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Play count per game (cap raised from 99 to 999 in Ver. 1.1.2)",
+      "where": "Records feature; exact screen/menu path not confirmed",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Number of wins",
+      "where": "Records feature (reported by one Japanese review); per-game vs per-mode layout unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Personal best (highest score / fastest clear time)",
+      "where": "'My Records' (マイレコード). Patch 1.1.2 also references Personal Best display on the Guide Globe ('Game Globe' in the summary). Which games have a score or time entry was not confirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Play count with online friends",
+      "where": "Records view (search summary of Japanese pages, source page not readable)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Trivia collected (ドヤ知識)",
+      "where": "Records/trivia view; total number unknown",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Titled '51 Worldwide Games' in Europe/Australia, 'Clubhouse Games: 51 Worldwide Classics' in North America, '世界のアソビ大全51' in Japan. Some English guide names may differ by region (Ricardo/Russell).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "A free Guest Pass / Pocket Edition has only Dominoes, Four-in-a-Row, President and Slot Cars, without online.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch only; the DS Clubhouse Games is a different game. Missable content: none found; no source reports anything permanently missable.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.1.0/1.1.1 (June 2020, day one): added online play and globe records; required for local wireless with players on 1.1.1.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.2 (July 2020): play count cap 99 to 999, Ludo re-roll rule change, fixed incorrect Personal Best info on the globe, many stall fixes.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.3 (November 2020): online connection error fix.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 2.0.0 (June 2025): Korean language; GameShare (up to 4 players, 34 games, hosted from Switch 2) and various gameplay adjustments on Switch. Ver. 2.0.1 (July 2025): fixes. No change to medals or records was found in the notes read.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.0 / 1.1.1 (June 5, 2020, launch): online play, voice chat via the phone app, other players' records on the globe; bug fixes.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.2 (July 28, 2020): Play Count cap 99 to 999; Personal Best display fix; Ludo re-roll rule change; fixes to Riichi Mahjong, Renegade, Texas Hold'em, chess, shogi, Last Card, Chinese Checkers and others.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.3 (Nov 24, 2020): online version-check error fix.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 2.0.0 (June 3, 2025): Korean language; on Switch 2, GameShare for up to 4 players in 34 games. No new games, medals or modes beyond this were found.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 2.0.1 (July 8, 2025): unspecified fixes; latest version found. Save data carries over.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Free Guest Pass (Europe: Local Multiplayer Guest Edition; Japan: Pocket Edition): all games joinable locally with a full-game owner; solo play limited to Dominoes, Four-in-a-Row, President and Slot Cars; no online. A Nintendo World Report line about 'seven games' and a Nintendo blurb about testing four games refer to the same product with differing scope wording.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Save Data Cloud is listed as supported on the eShop page.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Medal requirements NOT found for: Hex, Checkers, Gomoku, Shogi, Mini Shogi, War. Billiards has only weak sources ('win every rule set'), with no rule-set names.",
+    "[a] The number of medals per game was not confirmed beyond what the listed conditions imply.",
+    "[a] Conflicts on medal conditions: Dominoes, Toy Tennis, Hanafuda, Slot Cars, Darts (see per-game entries). These should be checked in-game.",
+    "[a] Whether 'all-CPU' means each level must be beaten in order with no skipping, and whether beating Impossible directly is possible, not confirmed beyond the general sequential-unlock rule.",
+    "[a] Which games have fewer than four CPU levels was not listed anywhere.",
+    "[a] No per-game player-count/solo table obtained (GameFAQs table and Nintendo per-game list did not load). Solo playability of Team Tanks medals is especially unconfirmed.",
+    "[a] Win/results screen: nothing found describing what appears on winning or clearing, beyond the menu medals/checkmark.",
+    "[a] Whether the game shows best scores or best times (Bowling, Fishing, Shooting Gallery, Sliding Puzzle, solitaires) was not confirmed. One forum user said there are no win/loss records; a review said wins and losses are tallied. Treat any record-based stat as unconfirmed.",
+    "[a] Crown win counter and 99 cap rests on one forum comment.",
+    "[a] No total for Guide Globe figures, no full list of guides or their recommended collections, and no overall completion percentage or total-medal counter was found. Assume no overall counter exists until checked.",
+    "[a] Whether assist mode, hints, undo or handicaps block medals is unknown (only 6-Ball Puzzle handicap is stated as not penalised).",
+    "[b] No full per-game medal table: exact number of medals for each of the 51 games is unconfirmed, and the 161 total rests on one review.",
+    "[b] Unknown whether the trophy counts as one of the 161 medals.",
+    "[b] Unknown whether the game shows any aggregate total (medals earned, trophies out of 51, percentage). Only per-game marks are confirmed.",
+    "[b] Score thresholds for Bowling (beyond one claim of 80), Sliding Puzzle (beyond one claim of 300), 6-Ball Puzzle, Shooting Gallery, Fishing and other solo games, including their separate bronze/silver/gold thresholds.",
+    "[b] Total number of trivia entries, per-game counts, and whether a completion counter or a completion mark for trivia exists.",
+    "[b] Exact in-game menu names and path for records, medals and trivia (English build).",
+    "[b] Total number of Game Guides and how the non-initial ones unlock.",
+    "[b] Text and trigger of the 'special message' for mastering all games, or whether it exists.",
+    "[b] Whether multiplayer, online or GameShare wins count toward medals or win counts.",
+    "[b] Whether CPU medals must be earned in order, or whether beating the top level directly awards all lower medals.",
+    "[b] Official English names of the two lower CPU levels.",
+    "[b] No unlockable boards, tiles or music besides the three Mario card decks was found; absence is not officially confirmed.",
+    "[c] Total medal count: 161 rests on one review (another excerpt says 160). Could not confirm whether the game displays a global medal total or completion percentage anywhere. Do not build a trophy on a global counter without checking.",
+    "[c] Exact menu path and layout of the records screen (wins, play counts, My Records) not confirmed. Unknown whether wins are shown per difficulty, whether losses are shown, and whether online/local wins count toward them.",
+    "[c] Which games keep a best score or best time was not confirmed game by game (e.g. whether Bowling, Golf, Fishing, Shooting Gallery, Slot Cars, Sliding Puzzle, solitaires display a personal best).",
+    "[c] Medal conditions not obtained for many games, including Billiards, Air Hockey, Carrom, War, Old Maid, Dominoes, Four-in-a-Row, Hit and Blow (excerpt only says separate medals without and with duplicate colours), and most other board games. Do not assume they all follow the four-CPU-level pattern.",
+    "[c] Fishing target: 2000 g (GameFAQs excerpt) conflicts with a Japanese diary's 3,000 mm.",
+    "[c] Shooting Gallery: unknown whether 100 points is the only medal and whether it is tied to a specific round or mode.",
+    "[c] Sequential difficulty unlock is supported by player sources but was disputed in a forum thread; no official statement.",
+    "[c] Save data per user: could not confirm whether medals and records are stored per Switch user account, per in-game profile, or shared across the console. Guest Pass progress carry-over also unknown.",
+    "[c] Whether any game withholds medals from multiplayer matches is not stated outright anywhere found.",
+    "[c] Highest-CPU relative difficulty is anecdotal only: Reversi is repeatedly cited as one of the hardest at Impossible; Mancala as beatable after a few tries; Matching Impossible as luck-bound.",
+    "[c] Unlock triggers for the Mario decks (exact number of plays or wins) not confirmed.",
+    "[c] Completeness of the version history rests on Nintendo support plus a third-party mirror; no update after 2.0.1 was found as of 2026-12-28.",
+    "[c] Pages that refused fetch (GameFAQs, Nintendo Life, Destructoid, atwiki, StrategyWiki, Speedrun guides, TechRaptor) were not read in full."
+  ]
+}

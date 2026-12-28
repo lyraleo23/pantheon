@@ -1,0 +1,1198 @@
+{
+  "game": "Captain Toad: Treasure Tracker",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Crown stamp on a course: one stamp for gems plus objective vs separate stamps.",
+    "Odyssey courses: early unlock with wedding amiibo vs any Odyssey amiibo.",
+    "Challenge Times: unlock per episode vs Time Trials after floor 50 of the Maze.",
+    "Coins Galore: three different unlock conditions.",
+    "Maze requirement: 204 gems and 78 objectives on Switch vs 192 on Wii U.",
+    "Stage total: 79 vs 82 with the Coins Galore courses.",
+    "Target times: one wiki, contradicted by a fan review."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Episode 1 (18 courses)",
+      "detail": "In order 1-1 to 1-18: Plucky Pass Beginnings; Walleye Tumble Temple; Touchstone Trouble; Mushroom Mesa; Double Cherry Palace; Shy Guy Heights; Spinwheel Library; Mine Cart Tunnel Throwdown; Spinwheel Bullet Bill Base; The King of Pyropuff Peak; Piranha Creeper Cove; Briny Bowl Swimming Hole; Turnip Cannon Jungle; Pop-Up Prairie Town; Drop-Road Dash; Bizarre Doors of Boo Mansion; Blizzard on the Star Express; Wingo's Watchtower. Main episode. A prologue plays before 1-1 and is not in this count.",
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "GN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Episode 2 (18 courses)",
+      "detail": "2-1 to 2-18: Chute Scoot Slopes; Stumper Sneakaround; Mine Cart Sunset Rundown; Sinister Street Signs; Floaty Fun Water Park; Drift-Along Canyon; Sliding Slab Shuffle; Spooky Specters at Shadow Manor; Draggadon's Revenge; Spinwheel Cog Ruins; Windup Stairs; Up 'n' Down Terrace; Clear Pipe Puzzleplex; Midnight in the Wandering Woods; Double Cherry Spires; Bullet Bill's Touchy Trials; Spinwheel Sky Fort; Battle Tower Blitz. Main episode. SPOILER: Toadette is the playable lead (Captain Toad has been kidnapped).",
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "GN",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Episode 3 (28 courses)",
+      "detail": "3-1 to 3-28: Rolling Inferno; Seesaw Sizzle; Beep Block Sky Plaza; Pickax Cave Plummet; Stumpy Springs Sanctuary; Biddybud Snow Stroll; Cagey Conkdor Caper; Up 'n' Down Desert; Mine Cart Ruins Rumble; Multi-Vator Mayhem; Flip Panel Footpath; Rock Block Badlands; Secret of the Golden Realm; Shy Guy Shadow Den; Razzle-Dazzle Slider; Poison Canal Cannon Run; Fright Train Flight; No Sleep at Magikoopa Keep; Retro Ramp-Up; Twisty-Turny Planet; Ghost Gallery Gambit; Touchstone Turmoil; Color Crate Carousel; Trick-Track Hall; Deep-Space Gyromajig; Magma Road Marathon; Scalding Scaffold Sinkhole; Wingo's Whackdown. Main episode. Total main courses: 64.",
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "GN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "structure",
+      "name": "Bonus Episode, Switch (18 entries: 14 regular courses + Mummy-Me Maze Forever + 3 Coins Galore)",
+      "detail": "Super Mario Odyssey Kingdoms (4): Secret of the Inverted Pyramid; Mine Cart Cascade Crusade; Uptown, Downtown; Cookatiel's Sizzling Sprint. Toad Brigade, Move Out! (4): Toad Brigade to Mushroom Mesa!; Toad Brigade to Trick-Track Hall!; Toad Brigade to Bullet Bill Base!; Toad Brigade to Magikoopa Keep!. Curse of the Mummy-Me! (3): Mummy-Me on Flip Panel Footpath; Mummy-Me on Drop-Road Dash; Mummy-Me at Pyropuff Peak. Memories of Our Adventures (3): Episode 1 Prologue; Episode 2 Prologue; Episode 3 Prologue. Then Mummy-Me Maze Forever and Coins Galore, More Coins Galore, Even More Coins Galore. Base game = 79 courses excluding the 3 coin stages.",
+      "confidence": "high",
+      "sources": [
+        "MW-bonus",
+        "MW",
+        "GN",
+        "SLB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "version",
+      "name": "Super Mario Odyssey courses replace Super Mario 3D World courses",
+      "detail": "Wii U only: Super Bell Hill, Conkdor Canyon, Shadow-Play Alley, Clear Pipe Cruise (chapter 'Expedition to the Sprixie Kingdom', gated on having 3D World save data per MW-bonus). Switch/3DS replace them with the 4 Odyssey courses named above.",
+      "confidence": "high",
+      "sources": [
+        "MW-bonus",
+        "MW-port",
+        "https://www.nintendolife.com/news/2018/06/captain_toad_treasure_tracker_appears_to_have_removed_its_super_mario_3d_world-inspired_levels"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "gem gate",
+      "name": "Episode 1 gates",
+      "detail": "1-10 The King of Pyropuff Peak: 12 Super Gems. 1-17 Blizzard on the Star Express: 30.",
+      "trackable": "Gem total; where it is displayed was not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "GN",
+        "PB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "gem gate",
+      "name": "Episode 2 gates",
+      "detail": "2-9 Draggadon's Revenge: 55. 2-13 Clear Pipe Puzzleplex: 60. 2-18 Battle Tower Blitz: 75.",
+      "confidence": "high",
+      "sources": [
+        "GN",
+        "PB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "gem gate",
+      "name": "Episode 3 gates",
+      "detail": "3-4 Pickax Cave Plummet: 80. 3-9 Mine Cart Ruins Rumble: 100. 3-13 Secret of the Golden Realm: 110. 3-18 No Sleep at Magikoopa Keep: 120. 3-21 Ghost Gallery Gambit: 130. 3-24 Trick-Track Hall: 140. 3-27 Scalding Scaffold Sinkhole: 155. No gate listed for 3-28 Wingo's Whackdown.",
+      "confidence": "high",
+      "sources": [
+        "GN",
+        "PB"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "gem gate",
+      "name": "Bonus Episode gates (Switch)",
+      "detail": "Toad Brigade: Mushroom Mesa 160, Trick-Track Hall 170, Bullet Bill Base 180, Magikoopa Keep 190. Mummy-Me: Flip Panel Footpath 165, Drop-Road Dash 175, Pyropuff Peak 185. Mummy-Me Maze Forever 204. None listed for the Odyssey courses or prologues. Single source.",
+      "confidence": "medium",
+      "sources": [
+        "GN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Bonus Episode",
+      "detail": "Unlocks after beating Episode 3.",
+      "confidence": "high",
+      "sources": [
+        "MW-bonus",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Super Mario Odyssey courses",
+      "detail": "Available after clearing Episode 3, or earlier by tapping a Super Mario Odyssey wedding-outfit amiibo (Mario, Peach or Bowser). MW-bonus says 'Super Mario Odyssey series amiibo'. No amiibo is required.",
+      "confidence": "medium",
+      "sources": [
+        "MW-bonus",
+        "WP",
+        "https://www.fandom.com/articles/captain-toad-treasure-tracker-bonus-odyssey-levels"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Episode prologues (Memories of Our Adventures)",
+      "detail": "Each unlocks at 100% completion of its episode. A Japanese source words this as the episode's crown mark.",
+      "confidence": "medium",
+      "sources": [
+        "MW-bonus",
+        "Japanese search summary (originating page not isolated)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Mummy-Me Maze Forever",
+      "detail": "Switch/3DS: all 204 Super Gems and all 78 bonus objectives. Wii U: 192 gems and 78 objectives. 50 rooms of randomly generated mazes; losing a life restarts the whole course. Its own bonus objective (collect 5,000 coins; 3DS 3,000) is outside the 78. Reward: a crown Captain Toad and Toadette wear afterwards (SPOILER).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MW-maze",
+        "MW-gem",
+        "GN"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Unlimited Coins Galore",
+      "detail": "Coins Galore, More Coins Galore and Even More Coins Galore become replayable in the Bonus Episode after clearing Mummy-Me Maze Forever's bonus objective (5,000 coins).",
+      "confidence": "medium",
+      "sources": [
+        "MW-coins"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "temporary stage",
+      "name": "Random bonus pages (Coins Galore and Mummy-Me chase)",
+      "detail": "Coins Galore / More Coins Galore / Even More Coins Galore occasionally appear on the Episode 1 / 2 / 3 level select after clearing a course. GN says Mummy-Me maze bonus pages also appear in Episodes 2 and 3 and that a bonus page disappears once played. They recur at random; not a permanent loss.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MW-coins",
+        "GN bonus.html",
+        "https://mario.fandom.com/wiki/Bonus_Episode_(Captain_Toad:_Treasure_Tracker)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Draggadon",
+      "detail": "1-10 The King of Pyropuff Peak; 2-9 Draggadon's Revenge; reappears in the bonus course Mummy-Me at Pyropuff Peak.",
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "MW-bonus"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Gold Draggadon",
+      "detail": "3-13 Secret of the Golden Realm. SPOILER.",
+      "confidence": "medium",
+      "sources": [
+        "MW"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Wingo",
+      "detail": "1-18 Wingo's Watchtower; 3-28 Wingo's Whackdown (final boss); Special Episode course Wingo's Double Trouble (DLC). At the end of 2-18 Battle Tower Blitz he appears and grabs Toadette in a story event; no fight is documented there. SPOILER.",
+      "confidence": "high",
+      "sources": [
+        "MW",
+        "MW-battle",
+        "MW-whack",
+        "MW-special"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Episode 3 ending (Switch)",
+      "detail": "SPOILER. Wingo is defeated and releases Toadette and the Power Star; the player pulls Toadette out of the treasure and collects the star. The Switch/3DS ending then has Captain Toad follow a Super Mario Odyssey Power Moon/star lead-in. Wii U instead has him follow a Green Star into the Super Mario 3D World pipe.",
+      "confidence": "medium",
+      "sources": [
+        "MW-whack",
+        "WP"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Special Episode ending (paid DLC)",
+      "detail": "SPOILER. Ends with the Super Crown on floor 30 of Chaos in the Grand Labyrinth. A video title indicates a separate credits sequence with the Super Crown.",
+      "confidence": "medium",
+      "sources": [
+        "MW-special",
+        "https://www.youtube.com/watch?v=Ozkd74jQzow (title only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "DLC",
+      "name": "Special Episode (18 courses, Switch only, paid, released 2019-03-14)",
+      "detail": "Accessible after the Episode 1 prologue once purchased. 'The Search for the Legendary Crown': Shifty Shrine; Crown Capture at Mushroom Ruins; Boo Spotting at Darkly Cove; Goomba Galleon; Crown Capture on the Touchstone; Boo Spotting at Shadow Den; Mine Cart Scalding Scaffold. 'Where Is the Crown?': Cocoa Meltdown; Crown Capture at Up 'n' Down Terrace; Boo Spotting at Shy Guy Heights; Flip Panel Panic; Crown Capture at Pop-Up Prairie Town; Boo Spotting on the Fright Train; Spinning Starmaze; Boo Spotting at Multi-Vator Mayhem; Wingo's Double Trouble. 'The Hunt Continues': Crown Capture in Wandering Woods; Chaos in the Grand Labyrinth. Its purple Super Gems do not count toward gates. Not part of the 'Bonus Episode'.",
+      "confidence": "high",
+      "sources": [
+        "MW-special",
+        "MW-gem",
+        "MW-port"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion marks",
+      "name": "Crown stamp on a course's book page",
+      "detail": "Most sources: a course gets a crown stamp once all 3 Super Gems are collected AND the bonus objective is done. Conflict: two English reviews (MyGamer, Tom's Guide) describe a separate stamp for the objective. The Pixel Toad is also described as giving its own stamp.",
+      "trackable": "On the level's book page.",
+      "confidence": "medium",
+      "sources": [
+        "https://giantbomb.com/reviews/captain-toad-treasure-tracker-review (search summary)",
+        "https://gamerheadlines.com/captain-toad-treasure-tracker/",
+        "https://www.mygamer.com/captain-toad-treasure-tracker-wii-review/ (search summary)",
+        "https://www.tomsguide.com/us/captain-toad-treasure-tracker-tips,news-27643.html (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion marks",
+      "name": "Three Toad Stamps on each episode book cover",
+      "detail": "1st: finish the episode. 2nd: all gems in the episode. 3rd: all gems and all bonus objectives. Cheat-site claim seen only via search summary; whether the Bonus and Special books have them is unknown. Claim dates from guides that may describe Wii U.",
+      "trackable": "Front cover of each episode book.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.supercheats.com/switch/captain-toad-treasure-tracker/2293/unlock-toad-stamps/ (search summary; fetch blocked)",
+        "https://www.cheatcc.com/articles/captain-toad-treasure-tracker-cheats-codes-cheat-codes-walkthrough-guide-faq-unlockables-for-switch-switch/ (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion marks",
+      "name": "Challenge Times and glittering star",
+      "detail": "After an episode is fully stamped, target times (Challenge Times) appear for its courses; beating all of them adds a star decoration to the book. Per-course target times are listed by MariOWiki.",
+      "confidence": "low",
+      "sources": [
+        "Japanese and cheat-site search summaries",
+        "MW-bonus (target times)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible",
+      "name": "Super Gems (main game, Switch)",
+      "detail": "BASE GAME. 204 on Switch and 3DS, 192 on Wii U. 3 per gem course. The difference is the 4 Super Mario Odyssey courses (Switch/3DS). Arithmetic check: (18 Ep1 + 18 Ep2 + 28 Ep3 + 4 Odyssey) x 3 = 204. So Toad Brigade, Mummy-Me, Prologue, Maze and Coins Galore courses appear to carry no gems (inference).",
+      "trackable": "Per course in the book; see trackableStats. Episode-wide completion shown by the second Toad Stamp.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Super_Gem",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://www.mariowiki.com/Mummy-Me_Maze_Forever"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus objective",
+      "name": "Bonus objectives (one per course)",
+      "detail": "BASE GAME. Hidden until the course is cleared once. Switch: 78 required to open Mummy-Me Maze Forever, plus the Maze's own (5,000 coins) = 79. The 78 matches 18+18+28 + 4 Odyssey + 4 Toad Brigade + 3 Mummy-Me + 3 Prologues. Coins Galore courses have none.",
+      "trackable": "Shown on the course's book page and stamped when done (display is from search summaries and recollection, not seen in game). Episode total rolls into the third Toad Stamp.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mummy-Me_Maze_Forever",
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus objective list",
+      "name": "Episode 1 (target time in seconds / objective)",
+      "detail": "Plucky Pass Beginnings 16/Gold Mushroom; Walleye Tumble Temple 40/leave bridge intact; Touchstone Trouble 5/3 touches; Mushroom Mesa 22/all enemies; Double Cherry Palace 65/70 coins; Shy Guy Heights 38/slip past all Shy Guys; Spinwheel Library 10/Gold Mushroom; Mine Cart Tunnel Throwdown 73/all Para-Biddybuds; Spinwheel Bullet Bill Base 51/Gold Mushroom; The King of Pyropuff Peak 67/45 coins; Piranha Creeper Cove 9/70 coins; Briny Bowl Swimming Hole 17/hidden Gold Mushroom; Turnip Cannon Jungle 19/one shot; Pop-Up Prairie Town 37/1-Up Mushroom; Drop-Road Dash 43/defeat no Para-Biddybuds; Bizarre Doors of Boo Mansion 32/4 touches; Blizzard on the Star Express 65/1-Up Mushroom; Wingo's Watchtower 127/70 coins.",
+      "trackable": "Per course page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus objective list",
+      "name": "Episode 2 (target time / objective)",
+      "detail": "Chute Scoot Slopes 35/Gold Mushroom; Stumper Sneakaround 33/all Piranha Creepers; Mine Cart Sunset Rundown 70/140 coins; Sinister Street Signs 21/all Mud Troopers; Floaty Fun Water Park 38/all Goombas; Drift-Along Canyon 85/no damage; Sliding Slab Shuffle 23/4 touches; Spooky Specters at Shadow Manor 25/1-Up Mushroom; Draggadon's Revenge 73/no damage; Spinwheel Cog Ruins 30/hidden Gold Mushroom; Windup Stairs 20/hidden Gold Mushroom; Up 'n' Down Terrace 28/switches 3 times; Clear Pipe Puzzleplex 17/70 coins; Midnight in the Wandering Woods 28/hidden Gold Mushroom; Double Cherry Spires 52/Gold Mushroom; Bullet Bill's Touchy Trials 45/hidden Gold Mushroom; Spinwheel Sky Fort 38/no damage; Battle Tower Blitz 130/170 coins.",
+      "trackable": "Per course page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus objective list",
+      "name": "Episode 3 (target time / objective)",
+      "detail": "Rolling Inferno 3/75 coins; Seesaw Sizzle 33/defeat no Spikes; Beep Block Sky Plaza 43/no damage; Pickax Cave Plummet 43/break no Rock Blocks; Stumpy Springs Sanctuary 40/hidden Gold Mushroom; Biddybud Snow Stroll 23/break no tiles; Cagey Conkdor Caper 42/hidden Gold Mushroom; Up 'n' Down Desert 27/switches 8 times; Mine Cart Ruins Rumble 140/1-Up Mushroom; Multi-Vator Mayhem 20/5 Toads; Flip Panel Footpath 25/45 coins; Rock Block Badlands 50/10 shots or fewer; Secret of the Golden Realm 80/10 touches; Shy Guy Shadow Den 23/slip past all Shy Guys; Razzle-Dazzle Slider 5/fall into no holes; Poison Canal Cannon Run 36/4 Toadettes; Fright Train Flight 45/all Mud Troopers; No Sleep at Magikoopa Keep 90/190 coins; Retro Ramp-Up 48/break all Blocks; Twisty-Turny Planet 25/hidden Gold Mushroom; Ghost Gallery Gambit 108/hidden Gold Mushroom; Touchstone Turmoil 26/6 touches; Color Crate Carousel 3/Gold Mushroom; Trick-Track Hall 40/hidden Gold Mushroom; Deep-Space Gyromajig 35/no damage; Magma Road Marathon 39/150 coins; Scalding Scaffold Sinkhole 55/200 coins; Wingo's Whackdown 240/220 coins.",
+      "trackable": "Per course page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "bonus episode",
+      "name": "Bonus Episode courses (target time / objective), Switch",
+      "detail": "BASE GAME, 18 courses including 3 Coins Galore. Odyssey (replace Wii U's Sprixie Kingdom courses Super Bell Hill, Conkdor Canyon, Shadow-Play Alley, Clear Pipe Cruise): Secret of the Inverted Pyramid 60/Gold Mushroom; Mine Cart Cascade Crusade 115/320 coins (3DS: 140); Uptown, Downtown 105/all enemies; Cookatiel's Sizzling Sprint 62/clear with 4 Toads (3DS: 230 coins). Toad Brigade: Mushroom Mesa 50/90 coins; Trick-Track Hall 86/150; Bullet Bill Base 100/100; Magikoopa Keep 110/240. Curse of the Mummy-Me: Flip Panel Footpath 48/160 coins; Drop-Road Dash 45/190; Pyropuff Peak 65/170. Memories: Episode 1/2/3 Prologue 9, 9, 13/hidden Gold Mushroom. Mummy-Me Maze Forever: no target time/5,000 coins. Coins Galore, More Coins Galore, Even More Coins Galore: no objective.",
+      "trackable": "Per course page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Episode",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://www.mariowiki.com/Secret_of_the_Inverted_Pyramid"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock",
+      "name": "Odyssey courses access",
+      "detail": "BASE GAME. Open through normal progression (reported as after finishing the main story). amiibo not required: Wedding Mario, Wedding Peach or Wedding Bowser only open them early.",
+      "trackable": "Appear in the book.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://gamefaqs.gamespot.com/boards/234537-captain-toad-treasure-tracker/76735289 (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock",
+      "name": "Episode Prologue bonus courses",
+      "detail": "Each of the 3 'Memories of Our Adventures' Prologue courses unlocks at 100% of its Episode.",
+      "trackable": "Course appears in the Bonus Episode.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Episode",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "time challenge",
+      "name": "Challenge Times (target times)",
+      "detail": "Unlock per Episode book after collecting all gems and completing all bonus objectives of that Episode. A faint target number sits at the bottom of the course page; best time is shown after clearing. Beating one adds a small star next to the time. Mummy-Me Maze Forever has none. Beating them is reportedly tied to unlocking Coins Galore (see gaps).",
+      "trackable": "Star beside the best time per course; all beaten in an Episode adds glittering stars around the 3 Toad Stamps on the book cover.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/wii-u/805615-captain-toad-treasure-tracker/cheats (search summary, Wii U page)",
+        "https://gamefaqs.gamespot.com/switch/234537-captain-toad-treasure-tracker/cheats (search summary)",
+        "https://en.namu.wiki/w/Captain%20Toad:%20Treasure%20Tracker (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion marker",
+      "name": "Toad Stamps on each Episode book cover",
+      "detail": "Up to 3 per book: 1st for finishing the Episode, 2nd for all Super Gems, 3rd for all gems plus all bonus objectives. Then glittering stars for all Challenge Times. Whether the Bonus Episode book follows the same tiers is unconfirmed.",
+      "trackable": "Book cover.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamefaqs.gamespot.com/switch/258610-captain-toad-treasure-tracker-special-episode/cheats (search summary)",
+        "https://www.supercheats.com/switch/captain-toad-treasure-tracker/2293/unlock-toad-stamps/ (search result)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hide-and-seek",
+      "name": "Pixel Toad",
+      "detail": "BASE GAME on Switch, NO amiibo needed: unlocks on a course once that course is cleared (Wii U required a Toad amiibo, from update 1.1.0, March 2015). 8-bit Toad hidden in the stage; tap with the touchscreen or aim a Joy-Con/Pro Controller pointer. Gives audio clues. Clear message reads 'Found him!' on Switch (single source).",
+      "trackable": "A Pixel Toad stamp is marked on each course where he was found. Finding all in one Episode puts a Pixel Toad stamp/badge (reported as golden) on that book's cover.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Pixel_Toad",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://www.gamepur.com/guides/pixel-toads-episode-one-giuide (search summary, for the per-Episode reward)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "coin bonus stages",
+      "name": "Coins Galore / More Coins Galore / Even More Coins Galore",
+      "detail": "BASE GAME. 3 courses under 'Unlimited Coins Galore', reusing the coin bonus stages of Episodes 1-3. No bonus objective, no target, no gems apparent. 100 coins = 1 extra life. Exact rules and unlock not confirmed.",
+      "trackable": "The game records the highest coin count per course (general statement; not confirmed specifically for these).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Episode",
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "final challenge",
+      "name": "Mummy-Me Maze Forever",
+      "detail": "SPOILER. BASE GAME, course 'Keep on Tracking, Captain Toad!'. Requires all 204 Super Gems and all 78 other bonus objectives on Switch. 50 floors, rest points at rooms 10, 20, 35. Bonus objective: 5,000 coins (3DS: 3,000).",
+      "trackable": "Bonus objective stamp on its page. No target time.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mummy-Me_Maze_Forever",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reward",
+      "name": "Crown from Mummy-Me Maze Forever",
+      "detail": "SPOILER. Collected at floor 50; Captain Toad and Toadette wear it permanently afterward. This is the reward for full gem + objective completion (not for Pixel Toad or Challenge Times, which are not listed as requirements).",
+      "trackable": "Visible on the character model.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mummy-Me_Maze_Forever",
+        "https://www.supercheats.com/switch/captain-toad-treasure-tracker/",
+        "https://touriantourist.blogspot.com/2025/05/ (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo effects (Switch)",
+      "detail": "Toad amiibo: free Invincibility Mushroom. Any other amiibo: 1-Up Mushrooms. Wedding Mario/Peach/Bowser: early Odyssey access. Update 1.4.2 (March 2026) added support for the Captain Toad & Talking Flower amiibo (specific effect not confirmed). No content requires amiibo.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker_(Nintendo_Switch_/_Nintendo_3DS)",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://www.nintendolife.com/news/2026/03/captain-toad-treasure-tracker-has-received-a-small-patch-today (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "co-op",
+      "name": "Assist Mode (base) and Adventure for Two (free update 1.1.0)",
+      "detail": "BASE: Assist Mode, second player is a pointer firing turnips. FREE UPDATE 1.1.0 (13 February 2019): Adventure for Two, second player is a purple Captain Toad (Toadette in Special Episode). The same update's Restart costs no life.",
+      "trackable": "No co-op statistic or marker found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://www.mariowiki.com/Captain_Toad:_Treasure_Tracker_(Nintendo_Switch_/_Nintendo_3DS)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "DLC",
+      "name": "Special Episode",
+      "detail": "PAID DLC, Switch only. 18 courses in 3 chapters (5 new locations, 13 remixes). First course Shifty Shrine 14 February 2019 as purchase bonus, rest 14 March 2019 (ver. 1.2.0). Playable after the Episode 1 prologue. Its gems do not count toward main-game unlocks. Goal is a Shiny Crown instead of a Star; in Crown Capture courses, 5 Crown Chips collected against the clock form the Shiny Crown, and gems appear only between certain chips. Other course types include Boo Spotting.",
+      "trackable": "Per course page in the DLC book.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Special_Episode",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/",
+        "https://www.mariowiki.com/Crown_Capture_on_the_Touchstone",
+        "https://www.nintendo.com/en-za/DLC/Captain-Toad-Treasure-Tracker-Special-Episode-1567139.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "DLC course list",
+      "name": "Special Episode courses (bonus objective / challenge time in seconds)",
+      "detail": "PAID DLC. S-1 Shifty Shrine: peel 3 posters/28; S-2 Crown Capture at Mushroom Ruins: hidden Gold Mushroom/24; S-3 Boo Spotting at Darkly Cove: light all fires/20; S-4 Goomba Galleon: 200 coins/75; S-5 Crown Capture on the Touchstone: 9 touches/21; S-6 Boo Spotting at Shadow Den: light all fires/21; S-7 Mine Cart Scalding Scaffold: 200 coins/118; S-8 Cocoa Meltdown: hidden Gold Mushroom/40; S-9 Crown Capture at Up 'n' Down Terrace: switches 4 times/32; S-10 Boo Spotting at Shy Guy Heights: light all fires/50; S-11 Flip Panel Panic: no damage/69; S-12 Crown Capture at Pop-Up Prairie Town: no damage/30; S-13 Boo Spotting on the Fright Train: light all fires/45; S-14 Spinning Starmaze: 100 coins/42; S-15 Boo Spotting at Multi-Vator Mayhem: defeat all Big Boos/45; S-16 Wingo's Double Trouble: don't hit the fake Wingo with a turnip/65; S-17 Crown Capture in Wandering Woods: no damage/50; S-Mummy Chaos in the Grand Labyrinth: clear with all Brigade members/none. 18 bonus objectives.",
+      "trackable": "Per course page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Special_Episode",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "DLC reward",
+      "name": "Super Crown",
+      "detail": "SPOILER. PAID DLC. Found at the top of Chaos in the Grand Labyrinth. No separate reward for 100% of the Special Episode was found.",
+      "trackable": "Unconfirmed whether it is worn or recorded afterward.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Special_Episode",
+        "https://superluigibros.com/captain-toad-treasure-tracker-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "DLC collectible",
+      "name": "Special Episode Super Gems total",
+      "detail": "Would be 54 if all 18 courses have 3 gems. Arithmetic assumption only; no source states a total or confirms Grand Labyrinth has gems.",
+      "trackable": "Per course page.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "inference"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mechanic",
+      "name": "Core movement and goal",
+      "detail": "Captain Toad cannot jump. A course is cleared by grabbing the Power Star (Shiny Crown in the Switch Special Episode). Running, camera rotate/zoom, headlamp on Y.",
+      "trackable": "Clear status icon on the course page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_MAIN",
+        "WIKI_SPECIAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Two hit points and lives",
+      "detail": "A hit turns him into Small Captain Toad; a hit while small, a fall or lava costs a life. A Super Mushroom restores full size. Losing a life at zero lives = game over; 'Continue' starts a minigame that returns you to play. Manual is Wii U; Switch behaviour of the continue minigame not separately confirmed.",
+      "trackable": "Lives remaining shown in the in-course HUD and on the course select screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Coins and extra lives",
+      "detail": "One extra life per 100 coins. 1-Up Mushroom gives one life.",
+      "trackable": "Current course coin count in HUD; best coin count on the course page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_MAIN"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Pluck Patch and Turnip",
+      "detail": "Pull patches for items; pull turnips and throw them. Mine Cart sections are aimed turnip shooting (stick or gyro); Turnip Cannon likewise.",
+      "trackable": "No counter found for turnips thrown, patches pulled or enemies defeated.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Super Pickaxe",
+      "detail": "Timed: he swings it for a while, defeating enemies and breaking certain blocks.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Double Cherry",
+      "detail": "Creates a copy of Captain Toad. At least one Switch/3DS bonus objective counts clones ('Clear with 4 Toads', Cookatiel's Sizzling Sprint).",
+      "trackable": "Only through the bonus objective checkmark.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL",
+        "https://www.mariowiki.com/Bonus_Episode"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Touch blocks, pointer and gyro (Switch)",
+      "detail": "Handheld uses the touch screen; TV mode uses a pointer (Joy-Con or stick) to move blocks, stop enemies, reveal invisible coins. Gyro camera tilt is optional. Propeller Platforms (Wii U microphone) are ordinary Lifts on Switch.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIKI_PORT",
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "course-page marker",
+      "name": "Clear star",
+      "detail": "Star icon on cleared courses.",
+      "trackable": "Course select book page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "course-page marker",
+      "name": "Super Gems (3 per normal course)",
+      "detail": "Gems kept are shown per course; a running total is shown at the top of course select. Gems persist through a restart.",
+      "trackable": "Course page icons, course select total, in-course HUD.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_MAIN",
+        "WIKI_PORT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "course-page marker",
+      "name": "Bonus challenge checkmark",
+      "detail": "The objective is hidden until the course is cleared once, then shown on the page; a check appears when done.",
+      "trackable": "Course select book page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "course-page marker",
+      "name": "Crown stamp",
+      "detail": "Awarded per course for all Super Gems + Power Star + bonus challenge.",
+      "trackable": "Stamp on the course page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "record",
+      "name": "Best coin run and date last played",
+      "detail": "Per course: 'Played: <date>' and 'Best coin run'. Coins from a clear made with an Invincibility Mushroom are NOT counted.",
+      "trackable": "Course select book page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "record",
+      "name": "Best time / Challenge Times (target times)",
+      "detail": "Each course has a developer target time. Guides say Challenge Times unlock per episode after all gems and all bonus challenges in it. Another line says 'Time Trials' unlock at floor 50 of Mummy-Me Maze Forever. These may be the same or different things: UNRESOLVED. Wiki says completion time is tracked, but the 2014 manual's page screenshot shows only date and best coins. Restarting after a checkpoint means the time is not recorded as a best.",
+      "trackable": "Wiki says the game keeps time per level; exact screen and unlock point not verified.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "WIKI_MAIN",
+        "WIKI_PORT",
+        "CHEATS_KDRAMA",
+        "GAMEFAQS_SNIPPET"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion marker",
+      "name": "Toad Stamps on each Episode book cover (3 per book)",
+      "detail": "1st: finish the episode. 2nd: all gems in the episode. 3rd: all gems and all Bonus Challenges in the episode. Not verified whether the Special Episode and Bonus books follow the same rule, nor the in-game name 'Toad Stamp'.",
+      "trackable": "Front cover of each Episode book.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "CHEATS_CHAPTER",
+        "GAMEFAQS_SNIPPET"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion marker",
+      "name": "Golden Pixel Toad on book cover",
+      "detail": "Added when Pixel Toad has been found on every level of that episode book.",
+      "trackable": "Front cover of the Episode book.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GAMEFAQS_SNIPPET",
+        "https://www.gamepur.com/guides/pixel-toads-episode-one-giuide (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion marker",
+      "name": "Glittering stars around the stamps",
+      "detail": "Guides say: have all three Toad Stamps, then beat the Challenge Times of each level.",
+      "trackable": "Episode book cover.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "CHEATS_CHAPTER",
+        "https://m.cheatingdome.com/switch/captaintoadtreasuretracker-cheats.htm (snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "optional activity",
+      "name": "Pixel Toad Hide-and-Seek",
+      "detail": "Switch/3DS: unlocks on a course after clearing it once, no amiibo needed (Wii U needed a Toad amiibo). Tap/point at Pixel Toad. Total number of eligible courses not confirmed here.",
+      "trackable": "A Pixel Toad stamp is marked on the level where he was caught.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_PIXEL",
+        "WIKI_PORT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bonus course",
+      "name": "Mummy-Me Maze Forever",
+      "detail": "50 randomised rooms; rest rooms at 10, 20 and 35. Unlock on Switch: all 204 Super Gems and all 78 bonus objectives (Wii U: 192 gems). Objective: collect 5,000 coins (3DS: 3,000). Coin counter can reach 9999. Losing a life shows the total coins and you restart. Gem/objective totals are for the campaign scout to verify.",
+      "trackable": "Objective checkmark; coins presumably under 'Best coin run'. No floor-reached record was confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_MMMF"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "reward",
+      "name": "Crown for Captain Toad and Toadette",
+      "detail": "Awarded on reaching room 50 of Mummy-Me Maze Forever; worn afterwards.",
+      "trackable": "Visible on the character model.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_MMMF",
+        "GAMEFAQS_SNIPPET"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "bonus course",
+      "name": "Coins Galore / More Coins Galore / Even More Coins Galore",
+      "detail": "Timed (about 10 s) coin grabs with a choice of two Mystery Boxes (Super Pickaxe or Double Cherry). Appear randomly as a one-time page that vanishes after one play; later become permanently replayable. CONFLICT on the permanent unlock: (a) clearing the Mummy-Me Maze Forever bonus objective, (b) finishing every level, (c) beating Challenge Times.",
+      "trackable": "Coin count on screen at the end; the Wii U manual screenshot shows 'Best coin run' on the Coins Galore page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_COINS",
+        "WIKI_BOX",
+        "CHEATS_KDRAMA"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Invincibility Mushroom (Assist Pluck Patch)",
+      "detail": "Appears after losing five lives in one course; invincible for the whole level. Not offered on courses already completed or with no enemies. Using it voids the coin record for that clear. On Switch, Toad amiibo (and Captain Toad & Talking Flower amiibo, Ver. 1.4.2) also grant one.",
+      "trackable": "No record of assist use found beyond the uncounted coins.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_MAIN",
+        "UPDATES",
+        "WIKI_PIXEL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Non-Toad amiibo",
+      "detail": "Grant 1-Up Mushroom(s), limited number at a time with a wait before reuse. Makes lives-based trophies farmable.",
+      "trackable": "Lives counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_MAIN"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "replay",
+      "name": "Free replay of courses",
+      "detail": "Any unlocked course can be selected again from the book; a course can be exited from the pause menu. A Restart button was added in Ver. 1.1.0 (restarting costs no life, resets timer and coins, keeps gems). Exception: the one-time random Coins Galore page.",
+      "trackable": "Course select.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_PORT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "Courses are replayable; Pixel Toad and bonus challenges can be done later. The one-time Coins Galore page is the only temporary thing and it becomes permanent later.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIIU_MANUAL",
+        "WIKI_COINS"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Single save file, autosave",
+      "detail": "One save file, autosaves at certain points such as course clear (Wii U and 3DS manuals). On Switch this would be one save per user profile (inference, not sourced). Erasing restarts all progress.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIIU_MANUAL",
+        "3DS_MANUAL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "co-op",
+      "name": "Assist Mode (second player as pointer)",
+      "detail": "Switch only. P2 aims a pointer and fires red turnips; cannot hit switches or damage bosses. Optional.",
+      "trackable": "Nothing tracked for co-op found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_PORT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "co-op",
+      "name": "Adventure for Two (Ver. 1.1.0+)",
+      "detail": "Both players control Toad Brigade members on all courses; P2 is Purple Captain Toad (Toadette in the Special Episode). Solo play is enough for all content as far as found: co-op is never required.",
+      "trackable": "Nothing tracked for co-op found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_PORT",
+        "UPDATES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "DLC",
+      "name": "Special Episode (paid)",
+      "detail": "18 courses, Shiny Crowns, Crown Chips (five per chip course, each timed), deep-blue Super Gems that do not count toward level unlocks. Each course has a bonus objective and a challenge time (the final course has no challenge time). Available after the Episode 1 prologue. Final course: Chaos in the Grand Labyrinth.",
+      "trackable": "Own course pages; exact markers on them not verified.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "WIKI_PORT",
+        "WIKI_SPECIAL",
+        "https://mariowiki.com/Crown_Chip"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo-only releases, no native achievement list",
+      "detail": "Wii U (2014), Switch and 3DS (July 2018), Switch 2 support via updates. No PC or other-platform release found, and no in-game achievement list found. The Toad Stamps, crown stamps and golden Pixel Toad are the closest in-game equivalent.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Captain_Toad:_Treasure_Tracker",
+        "UPDATES"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Super Gems collected (of 204 on Switch, base game)",
+      "where": "Used by gem gates, so the game tracks a total; exact on-screen location NOT confirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-course crown stamp (gems + objective)",
+      "where": "Course page in the episode book",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-episode Toad Stamps (3)",
+      "where": "Episode book cover",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Star decoration for beating all Challenge Times",
+      "where": "Episode book",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Super Gems collected per course (3 slots)",
+      "where": "Course page in the book (recollection for exact layout)",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Bonus objective completed per course",
+      "where": "Course page stamp (recollection for exact layout)",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Best clear time per course, with star if Challenge Time beaten",
+      "where": "Course page",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Highest coins per course",
+      "where": "Game records it; on-screen location assumed to be the course page",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Pixel Toad found per course",
+      "where": "Stamp on the course",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Episode completion tiers (finish / all gems / all objectives), Challenge Time stars, Pixel Toad stamp",
+      "where": "Episode book cover",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Global Super Gem total",
+      "where": "Used to gate courses, so likely displayed somewhere; location NOT confirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Super Gems collected (total)",
+      "where": "Top of course select book",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Lives remaining",
+      "where": "Course select and in-course HUD",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Super Gems per course (3)",
+      "where": "Course page and HUD",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Course cleared (star icon)",
+      "where": "Course page",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Bonus challenge done (check)",
+      "where": "Course page, visible after first clear",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Crown stamp (gems + star + challenge)",
+      "where": "Course page",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Best coin run and date last played",
+      "where": "Course page",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Pixel Toad found",
+      "where": "Stamp on the course page",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Toad Stamps (3 per episode)",
+      "where": "Episode book front cover",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Golden Pixel Toad (all found in episode)",
+      "where": "Episode book front cover",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Best time per course",
+      "where": "Presumably course page once Challenge Times unlock; NOT verified",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Challenge Times beaten (glittering stars)",
+      "where": "Episode book cover",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Wii U: 4 Super Mario 3D World courses, 192 gems, 3D World lead-in ending. Switch/3DS: 4 Odyssey courses, 204 gems, Odyssey lead-in ending. 78 bonus objectives on all.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "3DS has lower coin targets on some courses (Mine Cart Cascade Crusade 140 vs 320; Maze 3,000 vs 5,000; Battle Tower Blitz 120 vs 170). Cookatiel's Sizzling Sprint objective: MW-port gives 'clear with 4 Toads' (Switch) and 230 coins (3DS).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Special Episode DLC is Switch only.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch patches: 1.4.0 (June 2025) added Switch 2 support and GameShare; 1.4.1 (Oct 2025) fixes; 1.4.2 (March 2026) added Captain Toad & Talking Flower amiibo support giving an Invincibility Mushroom for Toad amiibo and a 1-Up for others. No new courses found.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Super Gems: Switch/3DS 204, Wii U 192.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Switch/3DS replace the 4 Wii U Sprixie Kingdom (Super Mario 3D World) courses with 4 Odyssey courses; Power Moons there act like Power Stars.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Pixel Toad: amiibo required on Wii U; free on Switch/3DS after clearing a course. Toad amiibo gives Invincibility Mushroom on Switch.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Mine Cart Cascade Crusade: 320 coins Switch, 140 3DS. Cookatiel's Sizzling Sprint: 4 Toads Switch, 230 coins 3DS. Maze: 5,000 coins Switch/Wii U, 3,000 3DS.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Special Episode (paid) and Adventure for Two (free) are Switch only.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Update history: 1.1.0 co-op (Feb 2019), 1.2.0 Special Episode (Mar 2019), 1.3.0 Labo VR support (July 2019, free, needs the VR Goggles; course list not researched), 1.4.0 Switch 2 support/GameShare (June 2025), 1.4.1 fixes (Oct 2025), 1.4.2 new amiibo (Mar 2026).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Switch adds two-player co-op (1.1.0), paid Special Episode (first course in 1.1.0, rest in 1.2.0, March 2019), Labo VR mode with 4 courses (1.3.0, mid-2019; requires Labo VR Goggles), Switch 2 visuals/HDR/GameShare (1.4.0, June 2025), fixes (1.4.1, Oct 2025), Captain Toad & Talking Flower amiibo (1.4.2, March 2026).",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Switch and 3DS replace the four Wii U Sprixie Kingdom courses (needed Super Mario 3D World save data or completion) with four Super Mario Odyssey courses.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Super Gem total: 192 Wii U vs 204 Switch/3DS. MMMF coin goal: 5,000 Wii U/Switch, 3,000 3DS.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "3DS received no updates: no co-op, DLC or VR. Its amiibo use needs New 3DS or an NFC reader.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Wii U 1.1.0 (March 2015) added amiibo support; Pixel Toad there requires a Toad amiibo.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Course-page markers, assist rules and best-coin record are sourced from the Wii U manual; Switch parity is assumed, not verified.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Where the game shows the running Super Gem total, and whether it shows a denominator (x/204), was not confirmed. No overall completion percentage or completed-objective counter was found.",
+    "[a] Whether an uncleared or partially cleared course page shows gem slots and the bonus objective text (objectives are reported hidden until first clear). Needs a screenshot or video.",
+    "[a] Exact appearance of a merely-cleared course on the course select, versus fully completed, was not confirmed.",
+    "[a] Crown stamp requirement conflicts across reviews (single combined stamp vs separate gem and objective stamps).",
+    "[a] Toad Stamps and Challenge Time unlock/star are not confirmed by a fetched primary or wiki page, nor specifically for Switch.",
+    "[a] Bonus Episode gem gates come from a single source (GN).",
+    "[a] Credits: could not confirm exactly when the staff roll plays relative to the Episode 1, 2 and 3 endings. TV Tropes mentions a 'The End' fake-out but the page could not be fetched.",
+    "[a] Whether Odyssey courses count toward the Mummy-Me Maze requirement when unlocked early by amiibo is consistent with the 204 total but was not separately tested.",
+    "[a] Could not fetch Neoseeker, GameFAQs, NamuWiki, TV Tropes, or SuperCheats (HTTP 403).",
+    "[b] In-game UI not verified by any source: exact layout of gem slots and objective stamp on the course page, and whether any screen shows a running total of gems (x/204), objectives, or Pixel Toads.",
+    "[b] Coins Galore unlock: a search summary says beating Challenge Times unlocks Coins Galore stages; the wiki only says they are the Episode 1-3 coin bonus stages. Which requirement opens each of the three is unconfirmed, as are their rules/time limit.",
+    "[b] Whether Pixel Toad is available in Bonus Episode courses, Mummy-Me Maze Forever and Special Episode courses, and therefore the total number of Pixel Toads. Do not state a total.",
+    "[b] Whether the Bonus Episode and Special Episode books get Toad Stamps, glittering stars or a Pixel Toad stamp.",
+    "[b] Whether Special Episode Challenge Times exist in the same way (the wiki column is labelled challenge time) and what unlocks them.",
+    "[b] No 100% reward or marker found for the Special Episode beyond the Super Crown at the end of the final course.",
+    "[b] Target times come from a single wiki. A fan review quoted 2:00 for Wingo's Watchtower, 1:30 for Spinwheel Sky Fort and 1:00 for Multi-Vator Mayhem, against the wiki's 127, 38 and 20 s. Those review figures may be something else (e.g. course timers), but the conflict is unresolved.",
+    "[b] Conflict: SuperCheats states 192 gems for unlocking the Maze (Wii U figure); Switch is 204 per Mario Wiki and Super Luigi Bros.",
+    "[b] Conflict: Mario Wiki says 79 stages but its tables total 82 (the difference matches the 3 Coins Galore courses; inference).",
+    "[b] Conflict: sources describe Special Episode gem colour as deep blue vs deep royal purple. Do not mention colour.",
+    "[b] Gold Mushroom naming: sources also write 'Golden Mushroom'; in-game string not verified.",
+    "[b] GameFAQs, Neoseeker, Nintendo Life, Gamepur and NamuWiki pages refused direct fetch; claims from them rest on search summaries.",
+    "[c] Maximum lives (cap) and starting lives: not found. 99 and 999 appear only on cheat-code sites; do not use.",
+    "[c] Mummy-Me Maze Forever: whether the highest floor/room reached is recorded or displayed anywhere. Do not assume it is; only coins are plausibly recorded.",
+    "[c] Where and when best times and target times appear on screen, and whether the Switch course page differs from the Wii U manual layout.",
+    "[c] What Time Trials unlocked by MMMF consist of.",
+    "[c] Whether there is any title-screen or file-level completion percentage or 100% mark beyond book stamps (none found).",
+    "[c] Whether Special Episode and Bonus books get Toad Stamps, golden Pixel Toad or glittering stars.",
+    "[c] Which courses support Pixel Toad (Bonus, Special Episode, boss, mine cart courses) and whether the Pixel Toad stamp counts toward anything besides the cover.",
+    "[c] Whether crown stamps on course pages count Pixel Toad or target time (manual says no: gems + star + challenge).",
+    "[c] No counter found for enemies defeated, total coins, total lives lost, turnips thrown or playtime.",
+    "[c] Whether GameShare/co-op clears record stamps and times identically to solo clears.",
+    "[c] Switch save-slot behaviour and autosave points not confirmed by a Switch-specific source."
+  ]
+}

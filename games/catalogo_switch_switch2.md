@@ -1723,7 +1723,7 @@
 | Captain Blood | true | false | false | média | false | 115,00 |
 | Captain Sabertooth and the Magic Diamond | true | false | false | média | ? | - |
 | Captain StarOne | true | false | false | baixa | ? | - |
-| Captain Toad: Treasure Tracker | true | false | false | alta | true | 219,90 |
+| Captain Toad: Treasure Tracker | true | false | true | alta | true | 219,90 |
 | Captain Tsubasa: Rise of New Champions | true | false | false | média | false | 199,50 |
 | Caravan SandWitch | true | false | false | média | false | 43,99 |
 | Caravan Stories | true | false | false | baixa | ? | ? |
@@ -1886,7 +1886,7 @@
 | Cloudpunk | true | false | false | média | false | - |
 | Clouds & Sheep 2 | true | false | false | baixa | ? | 54,99 |
 | CloverPit | false | true | false | média | false | 32,99 |
-| Clubhouse Games: 51 Worldwide Classics | true | false | false | alta | true | 219,90 |
+| Clubhouse Games: 51 Worldwide Classics | true | false | true | alta | true | 219,90 |
 | Clue: The Classic Mystery Game | true | false | false | alta | ? | 83,50 |
 | Clumsy Rush | true | false | false | baixa | ? | - |
 | ClusterPuck99 | true | false | false | baixa | ? | - |
@@ -2123,7 +2123,7 @@
 | DayZ | false | true | false | alta | false | ? |
 | DayZ: Cool Edition | false | true | false | alta | false | 349,99 |
 | DC League of Super-Pets: The Adventures of Krypto and Ace | true | false | false | baixa | ? | - |
-| DC Super Hero Girls: Teen Power | true | false | false | alta | true | 329,90 |
+| DC Super Hero Girls: Teen Power | true | false | true | alta | true | 329,90 |
 | DC Universe Online | true | false | false | alta | false | - |
 | Dead Age 2 | false | true | false | baixa | ? | 54,99 |
 | Deadbolt | true | false | false | média | false | - |
@@ -2204,7 +2204,7 @@
 | Destroy All Humans! | true | true | false | média | false | 203,95 |
 | Destroy All Humans! 2: Reprobed | false | true | false | média | false | 229,90 |
 | Detective Instinct: Farewell, My Beloved | true | false | false | média | false | 59,99 |
-| Detective Pikachu Returns | true | false | false | alta | true | 279,90 |
+| Detective Pikachu Returns | true | false | true | alta | true | 279,90 |
 | Detention | true | false | false | média | false | 41,99 |
 | Devil May Cry | true | false | false | alta | false | 82,50 |
 | Devil May Cry 2 | true | false | false | alta | false | 82,50 |

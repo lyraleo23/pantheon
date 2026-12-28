@@ -1,0 +1,1092 @@
+{
+  "game": "Detective Pikachu Returns",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Local Concerns total: 27 (4/5/7/11, Quiz Professor included) vs 23 (3/4/6/10 or 4/4/5/10).",
+    "Chapter numbering: Prologue counted as chapter 1 or not.",
+    "Newspaper timing: chapter end vs start of the next chapter vs after the main case.",
+    "Fossils in The Fabled Aurora or Detainee Pikachu: two vs three spots.",
+    "Pikachu Signs: absent (player) vs present (guide snippet).",
+    "Local Concerns done through Story Jump: whether they are kept is unconfirmed."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Six story parts: Prologue plus five titled chapters",
+      "detail": "In order: Prologue; The Missing Jewel; The Fabled Aurora; Detainee Pikachu; Memories of the Bamboo Forest; A Plan That Transcends Time. Numbering differs by source: Serebii calls the last one 'Chapter 6' (Prologue counted as 1), while others treat the Prologue as chapter zero. Do not put chapter numbers in trophy text; use the titles.",
+      "trackable": "Cleared stories are marked on the Story Jump mode screen (see trackableStats).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284190200559602714.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Prologue",
+      "detail": "Fountain Plaza. Medal ceremony; segments listed as The Event Crasher (Corviknight steals Pikachu's cap), Pidove in Peril, Applin to Applin (mash A to climb Alolan Exeggutor), The Night after the Ceremony. No Local Concerns. No partner Pokemon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/prologue.shtml"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "The Missing Jewel",
+      "detail": "Fountain Plaza, Denis Residence, Serenity Park, Hi-Hat Cafe. Theft of the Aurora Drop from jeweler Sanjeev Denis. Partner: Growlithe.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/themissingjewel.shtml",
+        "https://en.wikipedia.org/wiki/Detective_Pikachu_Returns"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "The Fabled Aurora",
+      "detail": "Southern Ruins and surroundings; Hi-Hat Cafe. Professor Trevor Gordon is trapped. Partner: Galarian Darmanitan. Professor Gordon's Slowpoke also helps (fills a chasm with water). Puzzles include the Passimian statues and berry-curry pedestal. Action prompts: lure Darmanitan (timed A), free Pikachu (mash A), defeat Mamoswine (mash A).",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/thefabledaurora.shtml",
+        "https://en.wikipedia.org/wiki/Detective_Pikachu_Returns"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Detainee Pikachu",
+      "detail": "Fountain Plaza, 2nd Street / 2nd Avenue, Ryme City Police Department, Hi-Hat Cafe. Pikachu is arrested; partner: Luxray (sees through walls). Stealth sections (vents, avoiding officers). A Japanese chart splits it into Day 1, Day 2, Day 3. Culprit deductions involve a Ditto and Butler.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/detaineepikachu.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284190200559602714.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "Memories of the Bamboo Forest",
+      "detail": "Bamboo Borough and Bamboo Forest. Partner: Pangoro (pushes boulders). Has flashbacks to Harry and Pikachu. Action prompts: slow Lairon (mash A), unleash Thunderbolt (mash A), stop Golem in two parts (mash A, then timed A).",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/memoriesofthebambooforest.shtml"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter",
+      "name": "A Plan That Transcends Time",
+      "detail": "Final chapter. Pokemon Unity Lab, floors 1F and B1F to B5F. Growlithe, Luxray, Galarian Darmanitan and Pangoro all return. Antagonist Charles Merloch fuses with Deoxys; Mewtwo fights it. Final action prompt 'Hit Deoxys with Energy' (mash A). No Local Concerns.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/aplanthattranscendstime.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284190200559602714.html",
+        "https://www.thegamer.com/detective-pikachu-returns-ending-explained/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Growlithe",
+      "detail": "Scent tracking; Pikachu rides on her back. The Missing Jewel and A Plan That Transcends Time.",
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/helperpokemon.shtml",
+        "https://detectivepikachu.pokemon.com/en-us/",
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Galarian Darmanitan",
+      "detail": "Breaks boulders, ice and pylons. The Fabled Aurora and A Plan That Transcends Time.",
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/helperpokemon.shtml",
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Luxray",
+      "detail": "Sees through walls. Detainee Pikachu and A Plan That Transcends Time.",
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/helperpokemon.shtml",
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "partner",
+      "name": "Pangoro",
+      "detail": "Pushes boulders. Memories of the Bamboo Forest and A Plan That Transcends Time.",
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/helperpokemon.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284449264480843167.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mechanic",
+      "name": "Case notebook and deductions",
+      "detail": "Testimony and evidence are collected into the case notebook; deductions are multiple-choice. Reportedly opened with X (a GameFAQs control snippet and NationHive agree). Pikachu can be consulted for hints (D-pad left) and chatted with (D-pad right); the official JP page says the hint feature can be toggled and there is an answer-display option.",
+      "trackable": "No count of deductions or notebook completion display found.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/detective-pikachu-returns-switch/",
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/",
+        "https://www.nationhive.com/en/games/detective-pikachu-returns/guide/how-use-journal",
+        "GameFAQs controls page (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mechanic",
+      "name": "Wrong answers and failure have no lasting consequence",
+      "detail": "A wrong deduction is rejected and you pick again. No game over, score or rank found. Being caught in stealth sections restarts the section or floor. Reviewers state it is impossible to fail. A 'no mistakes' or 'never caught' trophy would have no in-game record to check against.",
+      "trackable": "Not tracked (no mistake counter found).",
+      "confidence": "high",
+      "sources": [
+        "https://www.shacknews.com/article/137304/detective-pikachu-returns-review-score",
+        "https://www.nintendolife.com/reviews/nintendo-switch/detective-pikachu-returns (search snippet)",
+        "https://www.gamespot.com/reviews/detective-pikachu-returns-review-soft-boiled/1900-6418128/ (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "side content (context only)",
+      "name": "Local Concerns, per chapter",
+      "detail": "Appear in the four middle chapters only. Including the Quiz Professor quiz: The Missing Jewel 4, The Fabled Aurora 5, Detainee Pikachu 7, Memories of the Bamboo Forest 11, total 27. ScreenRant excludes the four quizzes and lists 3/4/6/10 = 23; the difference is exactly the quiz. Whether the in-game list counts the quiz as a concern was not verified on screen. Belongs to the side-content scout.",
+      "trackable": "Accepted concerns are listed in a concerns list opened with Y. No confirmed solved counter or total.",
+      "missable": "Missable within a playthrough once the chapter ends; recoverable through Story Jump (persistence of completion unverified).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/localconcerns.shtml",
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/",
+        "https://screenrant.com/detective-pikachu-returns-local-concerns-solve/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "side content (context only)",
+      "name": "Newspaper articles for solved Local Concerns",
+      "detail": "Solved concerns produce articles in the newspaper read at Tim's apartment at the start of the next chapter.",
+      "trackable": "Per-chapter feedback only; no confirmed archive or total.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/ (search snippet)",
+        "https://bulbapedia.bulbagarden.net/wiki/Local_concern (search snippet)",
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "side content (context only)",
+      "name": "Pikachu Talk (optional chats with Pikachu)",
+      "detail": "Available when a Pikachu icon appears at bottom-left; press D-pad right. Varies by story progress and area. English in-game name unverified.",
+      "trackable": "No count or log confirmed.",
+      "missable": "Unknown",
+      "confidence": "low",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/285273639597641329.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Ending",
+      "detail": "A single linear ending; no alternate endings found. Harry's mind was in Pikachu (placed there by Mewtwo after a car accident); Pikachu separates the two and Harry returns in his own body, reuniting with Tim and family.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.thegamer.com/detective-pikachu-returns-ending-explained/",
+        "https://www.serebii.net/detectivepikachureturns/chapters/aplanthattranscendstime.shtml"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-credits",
+      "name": "Epilogue scene after the credits",
+      "detail": "Family leaves the Hi-Hat Cafe; Pikachu stays behind sniffing the pavement and finds a new clue.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.thegamer.com/detective-pikachu-returns-ending-explained/",
+        "https://punishedbacklog.com/detective-pikachu-returns-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post-game",
+      "name": "No post-game",
+      "detail": "Loading the clear save puts you back at the final scene; no new content, no different second playthrough.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/284687056687356355.html",
+        "https://dotesports.com/pokemon/news/detective-pikachu-returns-review-a-bitter-blend-of-pokemon-potential (search snippet)",
+        "https://punishedbacklog.com/detective-pikachu-returns-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "replay",
+      "name": "Story Jump mode",
+      "detail": "Chapter select on the title screen (JP: tsumamigui mode), unlocked by clearing the Prologue, not by beating the game. Any chapter can be started, including unplayed ones; jumping to parts within a chapter requires having finished that chapter.",
+      "trackable": "Marks cleared stories.",
+      "confidence": "high",
+      "sources": [
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/",
+        "https://kamigame.jp/detective-pikachu/page/284415040872808071.html",
+        "https://www.serebii.net/detectivepikachureturns/chapters.shtml",
+        "Siliconera / Prima Games (search snippets)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "side-quest-system",
+      "name": "Local Concerns (JP: みんなの困りごと)",
+      "detail": "Optional requests from people and Pokemon. Accepted ones are listed in a journal/concerns list opened with the Y button, which shows solved concerns and clues for unsolved ones. No item, money or stat reward. The payoff is a newspaper article.",
+      "trackable": "Y-button list. No numeric counter or total reported by any source.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/localconcerns.shtml",
+        "https://www.charlieintel.com/pokemon/detective-pikachu-returns-what-are-local-concerns-and-how-to-solve-them-278770/",
+        "https://kamigame.jp/detective-pikachu/page/284280811685984535.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest-count",
+      "name": "Total Local Concerns: 27 (Ch2 4, Ch3 5, Ch4 7, Ch5 11; Prologue 0, final chapter 0)",
+      "detail": "Count includes one Quiz Professor concern per chapter in chapters 2-5. Serebii and switchtoit list exactly these numbers. Screen Rant gives 3/4/6/10 = 23 because it does not count the Quiz Professor. kamigame shows 23 entries with a different split: it keeps the quiz in Ch2, handles later quizzes elsewhere and omits the Ch4 jam jar.",
+      "trackable": "No in-game total found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/localconcerns.shtml",
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/",
+        "https://screenrant.com/detective-pikachu-returns-local-concerns-solve/",
+        "https://kamigame.jp/detective-pikachu/page/284280811685984535.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch2 The Missing Jewel: Find the lost Lillipup",
+      "detail": "jp 迷子のヨーテリーを捜そう. Lillipup is in the Back Alley. Sources differ on the route and on where the owner stands.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii localconcerns",
+        "screenrant",
+        "shacknews 137328",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch2: Find a practice partner for the soccer boy",
+      "detail": "jp サッカー少年の練習相手を捜そう. Partner is a Raboot in Serenity Park.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "shacknews 137328",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch2: Find the Cutiefly that left to gather nectar",
+      "detail": "jp ミツ集めにでかけたアブリーたちを捜そう. From Ribombee in Serenity Park. Two Cutiefly, tracked with Growlithe.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch2: Quiz Professor's quiz",
+      "detail": "Serenity Park. Answers Lickitung, Purrloin, Falinks.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "serebii",
+        "shacknews 137328"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch3 The Fabled Aurora: Deliver leaf clothes to Swadloon",
+      "detail": "jp クルマユに葉っぱの服を届けよう. Two Swadloon; request from Leavanny.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch3: Find the missing Ursaring",
+      "detail": "jp 行方不明のリングマを捜そう. Frozen Ursaring in the ruins, freed with Darmanitan.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch3: Find the hiding Cleffa",
+      "detail": "jp かくれんぼちゅうのピィを見つけよう. Three Cleffa.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch3: Excavate the Pokemon fossils (Fossil Collector)",
+      "detail": "jp 遺跡に眠るポケモンのカセキを発掘しよう. Break rocks with Darmanitan. Serebii names an Armor Fossil and a Skull Fossil (2); Screen Rant describes three rock locations. Fossil count unresolved.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch3: Quiz Professor's quiz",
+      "detail": "Serebii answers: Rowlet, Charjabug, Eldegoss.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters/thefabledaurora.shtml"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4 Detainee Pikachu: Find the Gossifleur choir members",
+      "detail": "jp 合唱隊のヒメンカを捜そう. Two Gossifleur. Tim handles this chapter's concerns without Pikachu (Screen Rant).",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4: Retrieve the wedding ring",
+      "detail": "jp 建物のすきまから結婚指輪を取り出そう. Furret fetches it.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4: Berries for the hungry Pignite",
+      "detail": "jp チャオブーのためにきのみを探そう.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4: Find the truth behind the mysterious voice",
+      "detail": "jp 噴水広場の謎の声の正体を突き止めよう. The source is a Taillow.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4: Retrieve the ball for the man's children",
+      "detail": "jp こどものためにボールを取ってきてあげよう. Uses Aipom.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4: Open the jar of jam",
+      "detail": "From Pablo. Uses Machamp. Absent from kamigame's list.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "switchtoit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch4: Quiz Professor's quiz",
+      "detail": "Serebii answers: Lilligant, Delcatty, Hatenna.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "serebii"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5 Memories of the Bamboo Forest: Stop Vikavolt and Heracross fighting",
+      "detail": "jp 一触即発のクワガノンとヘラクロスを止めよう. Uses Sylveon.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Find the scattered Bellossom",
+      "detail": "jp 散り散りになっているキレイハナたちを捜そう.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Find Meowth's brooch",
+      "detail": "jp ニャースのブローチを探してあげよう. Alolan Meowth per Serebii.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Bring curry for Gumshoos",
+      "detail": "jp デカグースにカレーの味を教えよう.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Find the lost Dreepy",
+      "detail": "jp 迷子のドラメシヤを捜そう.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Find the elusive Pokemon (Dunsparce)",
+      "detail": "jp めったに見かけない珍しいポケモンを発見しよう.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Find a sweet Berry for Skwovet",
+      "detail": "jp ホシガリスのためにあまいきのみを見つけてこよう. Nanab Berry per Screen Rant.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Fix Mimikyu's disguise",
+      "detail": "jp ミミッキュの首を直す方法は？ Mirror from the souvenir shop.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Find the Pokemon that cut the bamboo",
+      "detail": "jp 切れ味鋭い腕の立つポケモンを捜そう. Sirfetch'd, near a Pawniard.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Bring food to the hungry Yamper",
+      "detail": "jp はらぺこなワンパチのもとへ食べものを届けよう. Pizza from the pizzeria.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "serebii",
+        "screenrant",
+        "kamigame"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "side-quest",
+      "name": "Ch5: Quiz Professor's quiz",
+      "detail": "Serebii answers: Deino, Noctowl, Grovyle.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "serebii"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "uncounted-side-task",
+      "name": "Minior rescue (Ch3 ruins)",
+      "detail": "Uncovering Minior with Darmanitan is optional but Screen Rant says it is not a journal Local Concern. Number of Minior unconfirmed.",
+      "trackable": "Not in the concerns list per Screen Rant.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "screenrant",
+        "https://www.serebii.net/detectivepikachureturns/chapters/thefabledaurora.shtml"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "newspaper",
+      "name": "Newspaper articles about solved concerns",
+      "detail": "Read at Tim's home. Which headlines appear depends on which concerns were completed; an unsolved concern has no article. Quiz Professor answers reportedly appear in its crossword. Timing is described differently: at chapter end (kamigame), at the start of the next chapter (a review), or after the main case (Switchaboo). The name 'Tales of Ryme City' was not found anywhere.",
+      "trackable": "Articles are visible in the paper. No article counter or archive screen found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/284280811685984535.html",
+        "https://www.switchaboo.com/detective-pikachu-returns-switch-review/",
+        "https://bulbapedia.bulbagarden.net/wiki/Local_concern (search snippet only, page returned 403)",
+        "Neoseeker walkthrough (search snippet only, page returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missability",
+      "name": "Concerns expire when their chapter ends",
+      "detail": "Accept and finish each concern before the chapter ends. Some only appear after story progress, and some need a specific partner Pokemon. Story Jump allows replaying a chapter.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/",
+        "screenrant"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Story Jump (JP: つまみぐいモード)",
+      "detail": "Play any chapter, including cleared or unplayed ones. Unlocks after clearing the prologue (official site). Some guides report checkpoints inside chapters. One Japanese source claims it unlocks only late; the official site overrides it.",
+      "trackable": "Chapter select under the title menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "optional-conversations",
+      "name": "Optional skits / Pikachu calling Tim over to points of interest",
+      "detail": "A review reportedly says Pikachu sometimes calls you to a spot for an exclusive skit with other Pokemon. No count, list or viewer found.",
+      "trackable": "None found.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "web search summary, original review not opened"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "post-game",
+      "name": "No notable post-game content",
+      "detail": "No New Game Plus carry-over and no extra post-credit challenges. A Japanese player reports the original 3DS game's Pikachu Sign viewing does not appear to be present; a guide snippet (altema, 403) mentions seeing all Pikachu signs. Conflict unresolved.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://bitouroupoki.hateblo.jp/entry/2024/01/04/233000",
+        "wazap and altema search snippets only"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "pokemon-roster",
+      "name": "Serebii web list: 122 entries, 120 species",
+      "detail": "A fan-site listing of Pokemon encountered (Meowth appears as three forms). This is NOT an in-game list and must not be used as an in-game total.",
+      "trackable": "No in-game Pokemon list, bestiary or Pokedex confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/pokemon.shtml"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements",
+      "name": "No in-game achievements, medals, Detective Level or rank found",
+      "detail": "Absence of evidence only. A medal awarded by the mayor is a story event (spoiler), not a game system.",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "multiple searches, no hits"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectibles",
+      "name": "No collectible set found",
+      "detail": "No source describes a collectible category with a count. Items gathered inside cases are story evidence. Absence of evidence only.",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "multiple searches, no hits"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "No amiibo support found",
+      "detail": "Nintendo store page mentions none; a player thread reports no prompt and no effect. The Detective Pikachu amiibo belongs to the 3DS game's feature set.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/detective-pikachu-returns-switch/",
+        "https://gamefaqs.gamespot.com/boards/265096-detective-pikachu-returns/80587155 (search snippet)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No DLC",
+      "detail": "None listed on the Nintendo store page.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/detective-pikachu-returns-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "updates",
+      "name": "Only Ver. 1.0.0 listed",
+      "detail": "No patches recorded.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.perfectly-nintendo.com/detective-pikachu-returns-switch-all-the-updates/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rank",
+      "name": "Detective Level / rank",
+      "detail": "NOT FOUND. No English or Japanese source consulted mentions any detective level, rank, grade or XP system. Treat it as not existing for design purposes unless someone verifies it in game. This is absence of evidence, not an official denial.",
+      "confidence": "low",
+      "sources": [
+        "searches in EN and JA; https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/ describes no such feature"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "structure",
+      "name": "Chapters",
+      "detail": "Prologue; The Missing Jewel; The Fabled Aurora; Detainee Pikachu; Memories of the Bamboo Forest; A Plan That Transcends Time (six entries including the prologue).",
+      "confidence": "high",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/chapters.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284280811685984535.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "notebook",
+      "name": "Case notebook (JA: 推理ノート)",
+      "detail": "Collects evidence and testimony. Opened with X once enough is gathered (or earlier). Choosing to begin deducing gives multiple-choice questions. Tab names and layout NOT confirmed.",
+      "trackable": "No confirmed notebook counter or completion mark.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/284713976367954188.html",
+        "https://www.superparent.com/detective-pikachu-returns-review/",
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "side_content_system",
+      "name": "Local Concerns (JA: みんなの困りごと)",
+      "detail": "Optional requests from characters with a blue speech bubble; present in the four middle chapters only, none in the Prologue or A Plan That Transcends Time. Some require a helper Pokemon or story progress before they can be accepted. No gameplay reward; solved concerns change newspaper articles read after the chapter.",
+      "trackable": "Accepted concerns are listed, with their description, in a list opened with Y. Whether the list marks them solved, keeps past chapters, or shows a total/found count is NOT confirmed. One Japanese review says the remaining ones cannot be known.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/localconcerns.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284280811685984535.html",
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/",
+        "https://monstervine.com/2023/10/detective-pikachu-returns-review-a-great-return/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "count_conflict",
+      "name": "Total number of Local Concerns",
+      "detail": "CONFLICT, do not print a total. Per chapter in order (Missing Jewel / Fabled Aurora / Detainee / Bamboo Forest): Serebii and switchtoit 4/5/7/11 = 27 (counted per NPC, Quiz Professor included); nationhive 2/5/6/11 (its total claim of 27 includes unfilled final-chapter entries, which contradicts others); kamigame 4/4/5/10 = 23; ScreenRant 3/4/6/10 = 23; Shacknews lists 3 for The Missing Jewel. Part of the gap may be whether the Quiz Professor counts (Serebii and switchtoit include it).",
+      "confidence": "low",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/localconcerns.shtml",
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/",
+        "https://kamigame.jp/detective-pikachu/page/284280811685984535.html",
+        "https://screenrant.com/detective-pikachu-returns-local-concerns-solve/",
+        "https://www.nationhive.com/en/games/detective-pikachu-returns/guide/local-concerns-list",
+        "https://www.shacknews.com/article/137328/missing-jewel-local-concerns-detective-pikachu-returns"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Local Concerns close when the chapter ends",
+      "detail": "Must be accepted and solved before the chapter ends on the current playthrough. Recoverable by replaying through Story Jump (see next entry). Whether a Story Jump solve writes back to the main save is NOT confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://switchtoit.com/column/detective-pikachu-returns-local-concerns/",
+        "https://primagames.com/tips/what-is-story-jump-mode-in-detective-pikachu-returns-answered (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "chapter_replay",
+      "name": "Story Jump (JA: つまみぐいモード)",
+      "detail": "On the title screen; unlocked by clearing the Prologue. Starts from parts of chapters, including ones not yet cleared (so it can skip and spoil story). Has its own manual saves and autosave, separate from the normal story. Guides recommend it for picking up missed Local Concerns.",
+      "trackable": "Cleared story parts carry a mark on the Story Jump selection screen (single source). This marks story only, not Local Concerns as far as confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/",
+        "https://monstervine.com/2023/10/detective-pikachu-returns-review-a-great-return/",
+        "https://kamigame.jp/detective-pikachu/page/284415040872808071.html",
+        "https://noisypixel.net/detective-pikachu-returns-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "side_content_system",
+      "name": "Quiz Professor",
+      "detail": "Appears in each of the four middle chapters with a three-clue Pokemon quiz. No reward for doing all of them is documented.",
+      "trackable": "No cross-chapter counter confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.serebii.net/detectivepikachureturns/localconcerns.shtml",
+        "https://kamigame.jp/detective-pikachu/page/284288519122246751.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "side_content_system",
+      "name": "Pikachu Talk (JA: ピカチュウトーク)",
+      "detail": "Optional chats when the icon shows at lower left; press D-pad right. Content changes by area and story progress.",
+      "trackable": "No list, count or record screen confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/285273639597641329.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "wrong_answers",
+      "name": "Wrong deductions have no lasting penalty",
+      "detail": "The wrong option is rejected or crossed out and you pick again. The game cannot be failed; botched action/QTE sections only set you back slightly. No score, grade or mistake count was found, so a 'no mistakes' trophy cannot be verified in game.",
+      "confidence": "high",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/284713976367954188.html",
+        "https://www.superparent.com/detective-pikachu-returns-review/",
+        "https://www.thesixthaxis.com/2023/10/16/detective-pikachu-returns-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "saves",
+      "name": "Save slots and autosave",
+      "detail": "6 slots for the normal story and 6 for Story Jump (12 total), split into two tabs switched with L/R on the load screen; other guide wording reads this as 5 manual + 1 autosave per tab. Autosave is on and has no off option. Loading the post-clear autosave resumes at the final scene.",
+      "trackable": "No completion percentage or counter on save files was found (not confirmed absent).",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/284592473404137940.html",
+        "https://monstervine.com/2023/10/detective-pikachu-returns-review-a-great-return/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "No difficulty levels; optional assists",
+      "detail": "Correct answer display (JA 正解表示; reported in English as 'Correct selection indicator') marks right choices in deductions and scene investigation. Pikachu hints with D-pad left when the bulb icon appears. Other settings: sound, playback speed, text display, auto text advance, dialogue fast-forward, fast movement; display and voice language (title screen only). A review also says QTEs can be removed (single source, and not in the kamigame settings list).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.pokemon.co.jp/ex/detective_pikachu/ja/howtoplay/",
+        "https://kamigame.jp/detective-pikachu/page/284302360711322719.html",
+        "https://kamigame.jp/detective-pikachu/page/284427515387215495.html",
+        "https://nintendoplayers.uk/news/review-detective-pikachu-returns/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "post_game",
+      "name": "No New Game Plus or post-game unlocks",
+      "detail": "No second playthrough with carry-over and no post-clear content; what remains is Story Jump and leftover Local Concerns.",
+      "confidence": "medium",
+      "sources": [
+        "https://kamigame.jp/detective-pikachu/page/284687056687356355.html",
+        "Wazap post-clear guide (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "availability",
+      "name": "Still sold; Nintendo-only",
+      "detail": "Released 6 October 2023. Still sold digitally on the US Nintendo Store at US$49.99 (checked December 2026); listed as supported on Nintendo Switch 2 with behaviour consistent with Switch. Supports Save Data Cloud (NSO). No release on a non-Nintendo platform and no native achievement list found.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/detective-pikachu-returns-switch/",
+        "https://www.nintendo.com/au/games/nintendo-switch/detective-pikachu-returns",
+        "https://en.wikipedia.org/wiki/Detective_Pikachu_Returns"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Chapter/story cleared mark",
+      "where": "Story Jump mode screen (title screen)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "List of accepted Local Concerns (no confirmed solved count or total)",
+      "where": "Concerns list, Y button",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Completion percentage, deduction count, mistakes, rank",
+      "where": "None found. Absence of evidence, not proof of absence.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Solved vs unsolved Local Concerns (list, no numeric total)",
+      "where": "Concerns list / journal opened with Y",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Newspaper articles reflecting solved concerns (not a counter)",
+      "where": "Newspaper at Tim's home",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Completion percentage, rank, Pokemon list, medal or achievement screen",
+      "where": "NONE FOUND",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Story progress: cleared marks on story parts",
+      "where": "Story Jump selection screen",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Accepted Local Concerns (list; solved marks and totals unconfirmed)",
+      "where": "In-game list opened with Y",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Solved Local Concerns reflected as newspaper article changes (not a counter)",
+      "where": "Newspaper at the end of each chapter",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch is the only release found (6 October 2023). No DLC, patch content or regional differences were researched in depth or found.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Do not use facts from the 2018 3DS 'Detective Pikachu' (chapters, Pika Prompts, amiibo); many search results mix them in.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive release. Runs on Switch 2 via compatibility with consistent behavior per Nintendo's store page.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Do not import 3DS Detective Pikachu (2018) features: Pika Prompts/coffee notes, amiibo movie viewing, Pikachu Signs.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Only Ver. 1.0.0 is listed by the one update tracker found; no patches known. Its date (29 September 2023) precedes the 6 October release.",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Switch only; no separate Switch 2 Edition seen. The 2018 3DS game is a different work.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Whether Local Concerns completed during a Story Jump replay are saved, persist to the main save, or show up in the newspaper.",
+    "[a] Whether Story Jump permits starting a replay without overwriting main-save progress.",
+    "[a] Whether the concerns list marks entries as solved, shows totals, or is kept across chapters.",
+    "[a] Whether the game awards or displays anything for finishing the whole story beyond the cleared marks (no title-screen emblem or certificate found).",
+    "[a] Whether there is an in-game Pokemon or character profile collection. None was found, but a JP wiki lists finding all Pokemon as a post-clear goal without saying the game counts it.",
+    "[a] Pikachu Talk: total number, any log or counter, missability, and official English name.",
+    "[a] Full list of deductions per chapter and their in-game names.",
+    "[a] Action prompts in The Missing Jewel and Detainee Pikachu: Serebii lists none, which does not prove there are none. The final chapter may have more than the one listed.",
+    "[a] Whether a missed action prompt simply repeats (only general 'cannot fail' statements found).",
+    "[a] Exact English section names inside Story Jump.",
+    "[a] Growlithe's exact availability: scent-gated concerns require her; whether she is usable outside the two listed chapters is unconfirmed.",
+    "[a] Bulbapedia, GameFAQs, Neoseeker, Altema, StrategyWiki and Siliconera returned errors on direct fetch; anything from them rests on search snippets.",
+    "[b] Exact in-game English titles of all 27 concerns. Bulbapedia, Neoseeker and GameFAQs pages returned 403.",
+    "[b] Whether the in-game Y list counts the Quiz Professor as a Local Concern (decides 27 vs 23). Most lists include her; Screen Rant excludes her.",
+    "[b] Whether the Y list persists across chapters, shows completed chapters, or shows any n/N total or checkmark.",
+    "[b] Whether replaying a chapter with Story Jump keeps, overwrites or accumulates concern completion and newspaper articles. This decides whether 'missable' is permanent and whether an all-concerns trophy can be verified.",
+    "[b] Whether there is any reward, special article or screen for solving every concern (none found; Screen Rant says none).",
+    "[b] Exact newspaper timing, whether past issues can be re-read, and whether the final chapter has a summary issue.",
+    "[b] Whether the notebook has a profiles tab for people or Pokemon.",
+    "[b] Number, triggers and tracking of optional skits and Pikachu conversations.",
+    "[b] Names and count of minigames/action sequences, and whether any records a score or grade. Reviews only mention easy minigames and puzzles; no scoring found.",
+    "[b] Whether the game counts hint usage or wrong answers (Pikachu Hint and Correct Answer Display are optional assists per the official site; no statistic found).",
+    "[b] Number of fossils and Minior in Ch3.",
+    "[b] Pikachu Sign presence in Returns (sources conflict).",
+    "[c] No Detective Level/rank system found anywhere; needs an in-game check if the brief assumes one exists.",
+    "[c] Notebook tab names and layout not found.",
+    "[c] Whether the Y-button list marks concerns as solved, shows totals, or keeps previous chapters' concerns.",
+    "[c] Whether a Local Concern solved in Story Jump counts in the main save or changes its newspaper; also what state Story Jump starts from (earlier concerns solved or not).",
+    "[c] Exact total of Local Concerns (23 vs 27) and per-chapter counts.",
+    "[c] Whether there is any completion percentage, bestiary, character/Pokemon profile screen, clear flag on save files, or record menu. None was found, but kamigame mentions 'find all Pokemon, each with a short description' without saying a collection screen exists.",
+    "[c] Whether Pikachu Talks are recorded or counted.",
+    "[c] Any reward or feedback for solving all concerns or all quizzes.",
+    "[c] Official Nintendo update history not checked directly (only a third-party tracker).",
+    "[c] Blocked (403) and unread: Bulbapedia, Siliconera, Altema, hyperts, GameFAQs, Destructoid and Prima Games pages; points from them rest on search snippets only."
+  ]
+}
