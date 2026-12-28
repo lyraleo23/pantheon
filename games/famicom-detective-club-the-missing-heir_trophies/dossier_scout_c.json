@@ -1,0 +1,198 @@
+{
+  "beat": "systems",
+  "game": "Famicom Detective Club: The Missing Heir (2021 Switch remake)",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "command menu",
+      "name": "Command-based investigation",
+      "detail": "Commands cited by a walkthrough (RPGSite, chapters 1-4): Talk, Look/Examine, Travel, Call/Engage, Take, Show, Remember, Speculate. Commands appear only when usable in the scene. Examine/Take move a cursor (magnifying glass) over the scene. The full command set and exact on-screen English labels were not verified against an in-game list.",
+      "trackable": "No counter of commands or topics used was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.rpgsite.net/feature/11123-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-1", "https://en.wikipedia.org/wiki/Famicom_Detective_Club", "https://www.gaminghell.co.uk/FamicomDetectiveClub.html"]
+    },
+    {
+      "category": "command menu",
+      "name": "Highlighted new commands/topics",
+      "detail": "New commands, items and topics are highlighted (one review says in yellow). Some highlighted options lead nowhere until later. Progress often requires repeating the same option several times.",
+      "trackable": "Highlight only; not a counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.hardcoregaming101.net/famicom-detective-club-switch-remakes/", "https://www.gaminghell.co.uk/FamicomDetectiveClub.html", "https://www.heypoorplayer.com/2021/06/01/famicom-detective-club-the-missing-heir-review-switch/"]
+    },
+    {
+      "category": "notebook",
+      "name": "Notebook / investigation memo",
+      "detail": "Records characters (and, per the Japanese official page, places) investigated and updates as information is learned. Added by the remake, following the Super Famicom remake of the sequel. The exact English menu name was not confirmed. A review says it cannot be opened while typing an answer (stated about Part I).",
+      "trackable": "Viewable in game. No source mentions a completion percentage, an 'x of y' count of entries, or a way to tell whether it is full.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/jp/switch/aw3ca/index.html", "https://thegamehoard.com/2023/12/22/famicom-detective-club-the-missing-heir-switch/", "https://www.gaminghell.co.uk/FamicomDetectiveClub.html", "https://unlimitedream.com/2021/06/08/switch-famicon-detective/"]
+    },
+    {
+      "category": "typed answer",
+      "name": "Protagonist name entry",
+      "detail": "The player types the protagonist's name at the start, using the Switch software keyboard. A save from The Girl Who Stands Behind can carry over the name only.",
+      "trackable": "Not a statistic.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.kmzwakr.net/g81.html", "https://www.rpgsite.net/feature/11123-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-1", "https://appmedia.jp/fc_dc/6387202"]
+    },
+    {
+      "category": "typed answer",
+      "name": "[SPOILER] Tobacco (first typed deduction)",
+      "detail": "Chapter 8 'Cause of Death'. RPGSite places the prompt at Kagura Temple; a Japanese chart (platform not stated) places it at Kumada Clinic via the Remember command. The answer agrees; the location conflicts. Japanese answer: たばこ. The exact question wording was not found.",
+      "trackable": "Not tracked or scored as far as any source shows.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.rpgsite.net/feature/11124-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-2", "https://kouryakunotou.com/blog/famitan1-2-4/", "https://xneo.jp/famicom-tantei-club/"]
+    },
+    {
+      "category": "typed answer",
+      "name": "[SPOILER] Kanda (second typed deduction)",
+      "detail": "Chapter 8, Utsugi's office, during the Speculate command. Japanese answer: かんだ. The exact question wording was not found.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.rpgsite.net/feature/11124-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-2", "https://kouryakunotou.com/blog/famitan1-2-4/", "https://xneo.jp/famicom-tantei-club/"]
+    },
+    {
+      "category": "typed answer",
+      "name": "[SPOILER] Storage (third typed deduction)",
+      "detail": "Chapter 11 'The Vanished Successor', Ayashiro residence, after showing the Key. Japanese answer: どぞう (storehouse). The exact question wording was not found.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.rpgsite.net/feature/11124-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-2", "https://xneo.jp/famicom-tantei-club/"]
+    },
+    {
+      "category": "wrong answer",
+      "name": "Wrong typed answer has no lasting penalty",
+      "detail": "Sources describe no failure state: a wrong input gets a confused reaction or nothing and the player tries again. A review implies you can learn whether an answer is right by getting it wrong first. The exact in-game wrong-answer text and any retry limit were not found.",
+      "trackable": "No count of wrong answers is shown or mentioned anywhere.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.gaminghell.co.uk/FamicomDetectiveClub.html", "https://thegamehoard.com/2023/12/22/famicom-detective-club-the-missing-heir-switch/", "https://twinfinite.net/reviews/famicom-detective-club-duology-review/"]
+    },
+    {
+      "category": "maze",
+      "name": "[SPOILER] Storehouse maze (Chapter 11)",
+      "detail": "First-person grid maze. A opens the command menu, B closes it, Up/Down move forward/back, Left/Right turn 90 degrees. Use Remember to turn on the flashlight; use Remember near the wall drawing to realise the hand mirror is a map, which then appears on screen. Push the painted walls in order: Horse, Rabbit, then the bird (called Rooster by Nintenpedia).",
+      "trackable": "On-screen map only; no step count, timer or score mentioned.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.kmzwakr.net/g81.html", "https://www.rpgsite.net/feature/11124-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-2", "https://nintenpedia.com/how-to-complete-the-maze-in-chapter-11-of-famicom-detective-club-the-missing-heir/", "https://www.hardcoregaming101.net/famicom-detective-club-switch-remakes/"]
+    },
+    {
+      "category": "maze",
+      "name": "Maze retire option",
+      "detail": "A 'retire' option in the maze menu returns you to the state before entering. No source mentions any way to fail the maze, a timer or an enemy. The English label of the option was not confirmed.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.kmzwakr.net/g81.html"]
+    },
+    {
+      "category": "game over",
+      "name": "No true game over or soft lock",
+      "detail": "A review covering both games states neither has a true game over or a walking-dead state. The fake game overs it describes belong to The Girl Who Stands Behind, not this game.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.gaminghell.co.uk/FamicomDetectiveClub.html", "https://thegamehoard.com/2023/12/22/famicom-detective-club-the-missing-heir-switch/"]
+    },
+    {
+      "category": "end evaluation",
+      "name": "No end-of-game score or evaluation in The Missing Heir",
+      "detail": "The sources that describe the affinity score (out of 20, with Ayumi) and personality assessment attribute them only to The Girl Who Stands Behind. One Japanese review explicitly wished The Missing Heir had something comparable. Do NOT carry that score over to this game.",
+      "trackable": "No score, rank or grade found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.higopage.com/wp/2021/05/famicom-detective-club-review-side-b/", "https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "https://www.gaminghell.co.uk/FamicomDetectiveClub.html"]
+    },
+    {
+      "category": "save",
+      "name": "3 manual save slots plus 1 autosave",
+      "detail": "Saving is under the in-story 'Quit Investigation' command, which appears at the bottom of the command list where saving is allowed (available from Chapter 1). It saves and does not necessarily quit. Loading is done from the + system menu and offers an optional voiced recap of the story so far.",
+      "trackable": "Save slot screen. What each slot displays (chapter, date, play time) was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "https://www.gaminghell.co.uk/FamicomDetectiveClub.html", "https://www.kmzwakr.net/g81.html", "https://www.rpgsite.net/feature/11123-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-1"]
+    },
+    {
+      "category": "convenience",
+      "name": "Text log, auto mode, skip, voice settings",
+      "detail": "There is a log of past dialogue, an auto mode, adjustable message speed and a skip for read text (L button per an accessibility guide). Voices can be turned off per character, and there is a 'retro' electronic text sound option. Touch input is reported as unsupported.",
+      "trackable": "Not statistics.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "https://www.kmzwakr.net/g81.html", "https://www.nintendoworldreport.com/review/57253/famicom-detective-club-the-missing-heir-switch-review", "https://sourcegaming.info/2024/09/26/review-famicom-detective-club-trilogy-switch/"]
+    },
+    {
+      "category": "music option",
+      "name": "Soundtrack selection in Config",
+      "detail": "Switch between the new arrangements and the original Famicom Disk System sound during play. An SFC option is disputed: a pre-release note (4Gamer via Perfectly Nintendo) and one review mention three choices, but another says the SFC version exists only in Part 2 (The Girl Who Stands Behind), which fits the fact that only Part 2 had a Super Famicom remake. Treat The Missing Heir as having two choices: Switch and FC.",
+      "trackable": "Settings menu only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "https://www.nintendo.com/us/store/products/famicom-detective-club-the-missing-heir-switch/", "https://www.perfectly-nintendo.com/famicom-detective-club-to-feature-a-music-selection-option/"]
+    },
+    {
+      "category": "post-clear unlock",
+      "name": "Music mode (sound player)",
+      "detail": "Unlocked by clearing the game and selected from the title screen (title-screen detail from a fan wiki seen only as a search snippet). Plays the Switch arrangements only. It is the only post-clear unlock any source reports for this game. Number of tracks and whether the list has locked entries were not found.",
+      "trackable": "Its presence on the title screen shows the game was cleared.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.rpgfan.com/review/famicom-detective-club-the-missing-heir/", "https://unlimitedream.com/2021/06/08/switch-famicon-detective/", "https://www.gaminghell.co.uk/FamicomDetectiveClub.html", "https://nintendo.fandom.com/wiki/Famicom_Detective_Club:_The_Missing_Heir_(Switch)"]
+    },
+    {
+      "category": "chapters",
+      "name": "Tutorial/Intro plus Chapters 1-11, no confirmed chapter select",
+      "detail": "Chapter names 5-11: The Second Victim; The Wandering Corpse; The Other Successor; Cause of Death; Symbol of the Successor; Resurrected Memories; The Vanished Successor (spoiler-sensitive). No source reports chapter select or chapter replay for this 2021 game. Chapter select is documented for Emio - The Smiling Man, a different game; do not transfer it.",
+      "trackable": "Chapters are labelled in game (walkthroughs are organised by them); no chapter list or chapter-completion screen was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.rpgsite.net/feature/11124-famicom-detective-club-the-missing-heir-spoiler-free-walkthrough-part-2", "https://appmedia.jp/fc_dc/6387202"]
+    },
+    {
+      "category": "missable",
+      "name": "Optional dialogue and minor scenes",
+      "detail": "A review says some incidental details and a few non-essential scenes and characters can be missed if you advance quickly. It does not list which ones belong to this game. Since no chapter select was found, replaying them would need an earlier save or a new game.",
+      "trackable": "Not tracked anywhere.",
+      "missable": true,
+      "confidence": "low",
+      "sources": ["https://www.gaminghell.co.uk/FamicomDetectiveClub.html"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Completion percentage", "where": "None found in any source", "confidence": "medium" },
+    { "stat": "Play time", "where": "No in-game display found. The Switch system profile records play time, which is not an in-game statistic (recollection).", "confidence": "low" },
+    { "stat": "Notebook entries", "where": "Notebook is viewable, but no total or counter was found", "confidence": "medium" },
+    { "stat": "Score / rank / evaluation", "where": "None in The Missing Heir", "confidence": "high" },
+    { "stat": "Game cleared", "where": "Music mode becomes available after clearing", "confidence": "high" },
+    { "stat": "Save slots used", "where": "Save/load screen (3 manual + 1 autosave)", "confidence": "high" },
+    { "stat": "Wrong answers, deaths, retries, maze steps", "where": "No counter found", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch remake released worldwide 14 May 2021; first official English release. Sold as a standalone digital title, and physically in a Japanese Collector's Edition / two-game bundle with The Girl Who Stands Behind.", "confidence": "high" },
+    { "note": "Nintendo's US store page lists it as compatible with Switch 2 with behaviour consistent with Switch. No Switch 2 edition or exclusive content found.", "confidence": "medium" },
+    { "note": "Remake additions over the Famicom Disk System original: new art and arranged music, Japanese voice acting with subtitles, notebook, highlighted new commands, on-screen maze map, text log.", "confidence": "high" },
+    { "note": "No game update or patch (for example Ver. 1.0.1) was found. This is absence of evidence, not proof there is none.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Exact English wording of the three typed-answer prompts, what the game says on a wrong entry, and whether spelling or case variants are accepted.",
+    "Location of the Tobacco prompt: Kagura Temple (RPGSite) versus Kumada Clinic (Japanese chart, platform not stated).",
+    "Whether the three typed answers are the only ones in the Switch remake. Three are listed by both an English walkthrough and Japanese charts, but no source states a total.",
+    "Exact English names of the notebook menu, the music mode, the maze retire option and the Config entries.",
+    "Whether the notebook shows any count or completion marker, and whether any entries are optional.",
+    "Whether save slots show chapter, date or play time.",
+    "Whether the game has a clear-data marker, chapter select or anything else unlocked besides the music mode. None found, not proven absent.",
+    "Number of tracks in the music mode and whether any are unlocked individually.",
+    "Which specific optional scenes can be missed in this game.",
+    "Update/version history: nothing found either way.",
+    "Cloud save support: the store page wording was unclear.",
+    "GameFAQs, StrategyWiki, Nintendo Life guides, TV Tropes and the Nintendo Fandom page could not be fetched (403/402), so no full walkthrough beyond RPGSite was read directly."
+  ]
+}
