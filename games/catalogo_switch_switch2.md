@@ -1643,7 +1643,7 @@
 | Bubsy: Paws on Fire! | true | false | false | média | false | - |
 | Bucket Knight | true | false | false | baixa | ? | - |
 | Buddy Collection if: Shukumei no Akai Ito | true | false | false | baixa | ? | ? |
-| Buddy Mission Bond | true | false | false | alta | true | ? |
+| Buddy Mission Bond | true | false | true | alta | true | ? |
 | Buddy Simulator 1984 | true | false | false | média | false | 49,99 |
 | Bud Spencer & Terence Hill: Slaps and Beans | true | false | false | média | false | - |
 | Bug Academy | true | false | false | baixa | ? | - |
