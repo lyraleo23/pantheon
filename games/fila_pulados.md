@@ -13,3 +13,4 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 | Fitness Boxing 3: Your Personal Trainer | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (como comprovar os 30 dias de treino e a falta de um troféu de alongamento) foram corrigidos, falta auditar de novo |
 | Flip Wars | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (área verde sem troféu e contagem de nocautes sem confirmação offline) foram corrigidos, falta auditar de novo |
 | Game Builder Garage | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (descrição do desafio extra 37 e motivo da escolha) foram corrigidos, falta auditar de novo |
+| Go Vacation | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento sério (como comprovar todos os campos de minigolfe) e os menores foram corrigidos, falta auditar de novo |

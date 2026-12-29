@@ -130,7 +130,7 @@
       "description": "Clear every stage of Street Race in Motor Fest.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The result screen shows the last stage as cleared.",
+      "verification": "The result screen shows the final stage as cleared, and there is no other stage after it.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -152,7 +152,7 @@
       "description": "Clear every stage of the Slalom Challenge in Snow Races.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The result screen shows the last stage as cleared.",
+      "verification": "The result screen shows the final stage as cleared, and there is no other stage after it.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -174,7 +174,7 @@
       "description": "Clear every stage of Coin Collect in Horseback Riding.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The result screen shows the last stage as cleared.",
+      "verification": "The result screen shows the final stage as cleared, and there is no other stage after it.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -196,7 +196,7 @@
       "description": "Clear every stage of Score Attack in Water Gun Battle.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The result screen shows the last stage as cleared.",
+      "verification": "The result screen shows the final stage as cleared, and there is no other stage after it.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -207,7 +207,7 @@
       "description": "Clear every level of Rifle Shooting playing alone.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The result screen shows the last level as cleared.",
+      "verification": "The result screen shows the final level as cleared, and there is no other level after it.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -215,14 +215,13 @@
     {
       "id": "GOVA-018",
       "name": "Below Par",
-      "description": "Clear all the courses of Mini Golf.",
-      "tier": "silver",
+      "description": "Clear a course of the longest length in Mini Golf.",
+      "tier": "bronze",
       "type": "challenge",
-      "verification": "The result screen shows the last course as cleared.",
+      "verification": "The result screen shows the course as cleared, after you chose the longest length.",
       "missable": false,
       "secret": false,
-      "origin": "original",
-      "notes": "There are courses of different lengths, and all of them count."
+      "origin": "original"
     },
     {
       "id": "GOVA-019",
@@ -394,19 +393,20 @@
     {
       "id": "GOVA-033",
       "name": "Best Friend",
-      "description": "Explore a resort with a dog.",
+      "description": "Add a dog that you met in a resort to your Dog List.",
       "tier": "bronze",
-      "type": "mechanic",
-      "verification": "The dog you chose follows you, and it is on the Dog List.",
+      "type": "sidequest",
+      "verification": "The Dog List shows the dog that you met.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "These dogs wait in fixed places of the resorts and of the Villa Grounds."
     },
     {
       "id": "GOVA-034",
       "name": "Orienteering Expert",
       "description": "Complete the three challenges of the Daily Orienteering of one day.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "challenge",
       "verification": "Lily, at the Information Center, shows the three challenges of the day as complete.",
       "missable": false,
