@@ -11,7 +11,7 @@
     "releaseYear": 2025,
     "estimatedDifficulty": 5,
     "estimatedHours": "30-45h",
-    "notes": "Genesis Mode: Switch 2 exclusive, no native list anywhere. The in-game Checklists are an internal achievement system and do not block the entry gate; the list picks representative blocks and quotes their text as proof. Block texts were read from the WiKirby wikitext (dossier_checklists.json), current for Ver. 1.1.0 and later. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (Online Checklist, ranked play and limited-time events left out), and repetitive post-game completion goes in a separate block outside the base Platinum. Hydra is in that block because one part depends on seeing every random field event; Leo because it needs 140 Road Trip blocks. No paid DLC exists. amiibo can unlock some riders early but are never required. Points to check in game: the completion mark of a Lessons category comes from one source; whether cumulative blocks show partial progress; estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch 2 exclusive, no native list anywhere. The in-game Checklists are an internal achievement system and do not block the entry gate; the list picks representative blocks and quotes their text as proof. Block texts were read from the WiKirby wikitext (dossier_checklists.json), current for Ver. 1.1.0 and later. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (Online Checklist, ranked play and limited-time events left out), and repetitive post-game completion goes in a separate block outside the base Platinum. Hydra and the secret rooms are in that block because they depend on random field events; Leo because it needs 140 Road Trip blocks. No paid DLC exists. amiibo can unlock some riders early but are never required. Points to check in game: the completion mark of a Lessons category comes from one source; whether cumulative blocks show partial progress; estimated hours and difficulty are editorial guesses. Audit round 1: revise (secret rooms depend on a random event, full boards under-tiered, small text fixes); all findings addressed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -23,7 +23,7 @@
       "description": "Finish in 1st place in a Laps race on Floria Fields in Air Ride.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The Air Ride Checklist shows this block filled: \"Finish in 1st place\". Clear it by playing, not with an Open Block filler.",
+      "verification": "The Air Ride Checklist shows this block filled: \"Finish in 1st place\". Clear it by playing, not with an Open Block filler. Pick the one labelled Floria Fields.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -61,10 +61,22 @@
       "verification": "The Air Ride Checklist shows this block filled: \"Find and defeat the special enemy, Gemaine\". Clear it by playing, not with an Open Block filler.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "It can turn up on any course, in front of a rider who has fallen to last place."
     },
     {
       "id": "KARS-005",
+      "name": "Borrowed Powers",
+      "description": "Copy the same Copy Ability at least 2 times in a single Air Ride race.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The Air Ride Checklist shows this block filled: \"Copy the same Copy Ability at least 2 times in a single race\". Clear it by playing, not with an Open Block filler.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KARS-006",
       "name": "Never Touch the Brakes",
       "description": "Complete an entire Air Ride Free Run lap without dropping below 30 km/h.",
       "tier": "bronze",
@@ -75,7 +87,19 @@
       "origin": "original"
     },
     {
-      "id": "KARS-006",
+      "id": "KARS-007",
+      "name": "Against the Clock",
+      "description": "Set Time Attack records in Air Ride with at least 10 kinds of machines.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Air Ride Checklist shows this block filled: \"Set records with at least 10 kinds of machines\". Clear it by playing, not with an Open Block filler. Pick the one labelled Time Attack.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Any course counts, so you can use a short one."
+    },
+    {
+      "id": "KARS-008",
       "name": "The Road to Galactic Nova",
       "description": "Win a total of 15 times in Air Ride.",
       "tier": "silver",
@@ -86,7 +110,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-007",
+      "id": "KARS-009",
       "name": "Around the World in Eighteen Courses",
       "description": "Play every Air Ride course.",
       "tier": "silver",
@@ -98,7 +122,7 @@
       "notes": "Most of the locked courses open by filling other blocks of the Air Ride Checklist."
     },
     {
-      "id": "KARS-008",
+      "id": "KARS-010",
       "name": "Fountain of Rivals",
       "description": "Win against a Lv. 8 or higher CPU rider in a Laps race on Nebula Belt in Air Ride.",
       "tier": "silver",
@@ -109,7 +133,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-009",
+      "id": "KARS-011",
       "name": "Clockwork Precision",
       "description": "Finish a Laps race on Machine Passage in Air Ride within 2:00.00.",
       "tier": "silver",
@@ -120,7 +144,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-010",
+      "id": "KARS-012",
       "name": "Everyone Gets a Turn",
       "description": "Finish an Air Ride Laps race with every rider.",
       "tier": "gold",
@@ -129,10 +153,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You need the full roster first. Riders are rewards for blocks across the Checklists, and the last one comes from the true ending of Road Trip."
+      "notes": "You need the full roster first. Riders are rewards for blocks across the Checklists, and the last one comes late in Road Trip."
     },
     {
-      "id": "KARS-011",
+      "id": "KARS-013",
       "name": "Small Course, Big Trouble",
       "description": "Hit a rider with a Course Quaker in Top Ride.",
       "tier": "bronze",
@@ -143,7 +167,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-012",
+      "id": "KARS-014",
       "name": "Back-to-Back",
       "description": "Win 2 consecutive times in Top Ride.",
       "tier": "bronze",
@@ -154,7 +178,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-013",
+      "id": "KARS-015",
       "name": "Behind the Steam",
       "description": "Go through the hidden passage on Steam in Top Ride and finish within 0:55.00.",
       "tier": "bronze",
@@ -165,7 +189,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-014",
+      "id": "KARS-016",
       "name": "Seen from Above",
       "description": "Win on all Top Ride courses.",
       "tier": "silver",
@@ -177,7 +201,7 @@
       "notes": "The last course, Nova, opens after 15 Top Ride wins."
     },
     {
-      "id": "KARS-015",
+      "id": "KARS-017",
       "name": "Nova at Your Fingertips",
       "description": "Win against a Lv. 5 or higher CPU rider on Nova in Top Ride.",
       "tier": "silver",
@@ -188,7 +212,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-016",
+      "id": "KARS-018",
       "name": "Test Driver",
       "description": "Swap to 3 different kinds of machines in a single City Trial match.",
       "tier": "bronze",
@@ -199,7 +223,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-017",
+      "id": "KARS-019",
       "name": "Finders Keepers",
       "description": "Steal a machine that another rider is actively riding in City Trial.",
       "tier": "bronze",
@@ -210,19 +234,18 @@
       "origin": "original"
     },
     {
-      "id": "KARS-018",
-      "name": "Shortcut to Glory",
-      "description": "Win a Short Race in City Trial.",
+      "id": "KARS-020",
+      "name": "Above the Clouds",
+      "description": "Soar 100 m up into the air and fly above the garden in the sky in City Trial.",
       "tier": "bronze",
-      "type": "sidequest",
-      "verification": "The City Trial Checklist shows this block filled: \"Win a Short Race\". Clear it by playing, not with an Open Block filler.",
+      "type": "exploration",
+      "verification": "The City Trial Checklist shows this block filled: \"Soar 100 m up into the air and fly above the garden in the sky\". Clear it by playing, not with an Open Block filler.",
       "missable": false,
       "secret": false,
-      "origin": "original",
-      "notes": "Short Races are field events that start at random during a match."
+      "origin": "original"
     },
     {
-      "id": "KARS-019",
+      "id": "KARS-021",
       "name": "Sky's Not the Limit",
       "description": "Fly to a height of 100 m in the High Jump Stadium.",
       "tier": "bronze",
@@ -233,7 +256,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-020",
+      "id": "KARS-022",
       "name": "Sticking the Landing",
       "description": "Land on the 1,000-point platform in Skydive 1.",
       "tier": "bronze",
@@ -244,7 +267,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-021",
+      "id": "KARS-023",
       "name": "Festival of Contests",
       "description": "Play 8 different kinds of Stadium contests in City Trial.",
       "tier": "bronze",
@@ -255,7 +278,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-022",
+      "id": "KARS-024",
       "name": "Eye of the Storm",
       "description": "Land the final blow on Kracko in City Trial.",
       "tier": "silver",
@@ -264,10 +287,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Kracko appears as a random field event."
+      "notes": "Kracko appears as a random field event, so it can take several matches. Only the final blow counts."
     },
     {
-      "id": "KARS-023",
+      "id": "KARS-025",
       "name": "Last One Rolling",
       "description": "Win a Dustup Derby Stadium without being defeated at all.",
       "tier": "silver",
@@ -278,18 +301,18 @@
       "origin": "original"
     },
     {
-      "id": "KARS-024",
-      "name": "Urban Explorer",
-      "description": "Enter all secret rooms in City Trial.",
+      "id": "KARS-026",
+      "name": "Rail Tour of Skyah",
+      "description": "Ride grind rails around the entire island once in a single City Trial match.",
       "tier": "silver",
       "type": "exploration",
-      "verification": "The City Trial Checklist shows this block filled: \"Enter all secret rooms\". Clear it by playing, not with an Open Block filler.",
+      "verification": "The City Trial Checklist shows this block filled: \"Ride grind rails around the entire island once in a single match\". Clear it by playing, not with an Open Block filler.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
-      "id": "KARS-025",
+      "id": "KARS-027",
       "name": "Tuned to Perfection",
       "description": "Power up all your machine's stats to at least 12 in a single City Trial match.",
       "tier": "silver",
@@ -301,7 +324,7 @@
       "notes": "Longer matches give you more time to collect patches."
     },
     {
-      "id": "KARS-026",
+      "id": "KARS-028",
       "name": "Wings of the Dragon",
       "description": "Unlock Dragoon, the legendary machine.",
       "tier": "gold",
@@ -313,7 +336,7 @@
       "notes": "The three parts come from collecting 20 legendary-machine parts in total, swapping to vacant machines 100 times, and playing 16 different kinds of Stadium contests."
     },
     {
-      "id": "KARS-027",
+      "id": "KARS-029",
       "name": "Hitting the Road",
       "description": "Clear a stage of Road Trip without retrying.",
       "tier": "bronze",
@@ -324,7 +347,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-028",
+      "id": "KARS-030",
       "name": "Party Crasher",
       "description": "Clear an intruder's challenge in Road Trip.",
       "tier": "bronze",
@@ -335,7 +358,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-029",
+      "id": "KARS-031",
       "name": "Curious Crossroads",
       "description": "Witness 3 different kinds of incidents at crossroads in Road Trip.",
       "tier": "bronze",
@@ -346,7 +369,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-030",
+      "id": "KARS-032",
       "name": "The Hard Shoulder",
       "description": "Clear challenges on Hard difficulty or higher 15 times in Road Trip.",
       "tier": "silver",
@@ -357,7 +380,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-031",
+      "id": "KARS-033",
       "name": "End of the Road?",
       "description": "Watch the normal ending in Road Trip.",
       "tier": "silver",
@@ -368,7 +391,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-032",
+      "id": "KARS-034",
       "name": "Old Foes on the Highway",
       "description": "Defeat Marx, Robo Dedede, Zero Two and Nightmare in Road Trip.",
       "tier": "silver",
@@ -380,7 +403,7 @@
       "notes": "They appear on different routes, so you may need more than one trip. Beating them only in a Stadium does not fill these blocks."
     },
     {
-      "id": "KARS-033",
+      "id": "KARS-035",
       "name": "Journey's True End",
       "description": "Defeat the true boss in Road Trip and watch the ending.",
       "tier": "gold",
@@ -392,7 +415,7 @@
       "notes": "After your first clear, play New Game+ and collect every machine. Routes that lead to machines you are missing are marked with an exclamation mark."
     },
     {
-      "id": "KARS-034",
+      "id": "KARS-036",
       "name": "Student Driver",
       "description": "Finish every lesson in the Basics category of Lessons.",
       "tier": "bronze",
@@ -403,7 +426,7 @@
       "origin": "original"
     },
     {
-      "id": "KARS-035",
+      "id": "KARS-037",
       "name": "Made to Order",
       "description": "Create a custom machine with My Machine.",
       "tier": "bronze",
@@ -414,19 +437,19 @@
       "origin": "original"
     },
     {
-      "id": "KARS-036",
+      "id": "KARS-038",
       "name": "Halfway Across the Stars",
       "description": "Fill at least half of the blocks (75 of 150) on each of the Air Ride, Top Ride, City Trial and Road Trip Checklists.",
       "tier": "gold",
       "type": "collection",
-      "verification": "Each of the four Checklist grids has 75 or more filled blocks. The grid is 15 blocks wide, so that is the same as 5 full rows.",
+      "verification": "Each of the four Checklists shows at least 75 of its 150 blocks filled, anywhere on the grid.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "Open Block fillers count here."
     },
     {
-      "id": "KARS-037",
+      "id": "KARS-039",
       "name": "Legend of the Starlit Road",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -443,6 +466,18 @@
       "trophies": [
         {
           "id": "KARSPG-001",
+          "name": "Urban Explorer",
+          "description": "Enter all secret rooms in City Trial.",
+          "tier": "silver",
+          "type": "exploration",
+          "verification": "The City Trial Checklist shows this block filled: \"Enter all secret rooms\". Clear it by playing, not with an Open Block filler.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "The rooms only open during a random field event. Follow the marker to the nearest one and open as many as you can. Opened rooms stay open for the rest of the match."
+        },
+        {
+          "id": "KARSPG-002",
           "name": "The Many-Headed Machine",
           "description": "Unlock Hydra, the legendary machine.",
           "tier": "gold",
@@ -454,7 +489,7 @@
           "notes": "One of the parts asks you to experience all field events. Events are random, so this takes many matches."
         },
         {
-          "id": "KARSPG-002",
+          "id": "KARSPG-003",
           "name": "Friend of Legend",
           "description": "Ride on Leo's back in offline City Trial.",
           "tier": "gold",
@@ -466,10 +501,10 @@
           "notes": "Its parts only start to appear after you defeat the true final boss of Road Trip and fill in at least 140 blocks of the Road Trip Checklist."
         },
         {
-          "id": "KARSPG-003",
+          "id": "KARSPG-004",
           "name": "Air Ride Perfected",
           "description": "Fill every block of the Air Ride Checklist.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "postgame",
           "verification": "All 150 blocks are filled, and the finished picture is revealed on the Air Ride Checklist.",
           "missable": false,
@@ -478,10 +513,10 @@
           "notes": "Open Block fillers count, but some blocks do not accept them."
         },
         {
-          "id": "KARSPG-004",
+          "id": "KARSPG-005",
           "name": "Top Ride Perfected",
           "description": "Fill every block of the Top Ride Checklist.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "postgame",
           "verification": "All 150 blocks are filled, and the finished picture is revealed on the Top Ride Checklist.",
           "missable": false,
@@ -490,7 +525,7 @@
           "notes": "Open Block fillers count, but some blocks do not accept them."
         },
         {
-          "id": "KARSPG-005",
+          "id": "KARSPG-006",
           "name": "City Trial Perfected",
           "description": "Fill every block of the City Trial Checklist.",
           "tier": "gold",
@@ -502,7 +537,7 @@
           "notes": "Open Block fillers count, but some blocks may not accept them."
         },
         {
-          "id": "KARSPG-006",
+          "id": "KARSPG-007",
           "name": "Road Trip Perfected",
           "description": "Fill every block of the Road Trip Checklist.",
           "tier": "gold",
