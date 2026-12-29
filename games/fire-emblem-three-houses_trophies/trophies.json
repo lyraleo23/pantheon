@@ -91,13 +91,25 @@
       "description": "Use a gambit in battle.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The battalion attacks on screen.",
+      "verification": "The battalion acts on screen, and the gambit has one use less.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
       "id": "FETS-008",
+      "name": "Shell Breaker",
+      "description": "Break every barrier of a monster.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The last barrier of the monster disappears from its tiles during the battle.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The barriers cover the tiles the monster stands on. Hit all of them; gambits help."
+    },
+    {
+      "id": "FETS-009",
       "name": "Passing Grade",
       "description": "Pass a certification exam for an Intermediate class.",
       "tier": "bronze",
@@ -109,7 +121,7 @@
       "notes": "The unit needs level 10 and an Intermediate Seal."
     },
     {
-      "id": "FETS-009",
+      "id": "FETS-010",
       "name": "A New Seat in Class",
       "description": "Recruit a student from another house.",
       "tier": "bronze",
@@ -121,7 +133,7 @@
       "notes": "Do this before the end of Chapter 11, to be safe. Each student asks for one of Byleth's stats and one of Byleth's skills; a higher support level lowers them."
     },
     {
-      "id": "FETS-010",
+      "id": "FETS-011",
       "name": "The Fire in the Forge",
       "description": "Forge a weapon at the blacksmith.",
       "tier": "bronze",
@@ -133,7 +145,7 @@
       "notes": "It opens after the quest \"Forge the Way\", in Chapter 5."
     },
     {
-      "id": "FETS-011",
+      "id": "FETS-012",
       "name": "Hidden Potential",
       "description": "Unlock the budding talent of a unit.",
       "tier": "bronze",
@@ -145,7 +157,7 @@
       "notes": "The talent is in a skill marked with stars. Keep training that skill."
     },
     {
-      "id": "FETS-012",
+      "id": "FETS-013",
       "name": "Master of the Field",
       "description": "Win the Battle of the Eagle and Lion.",
       "tier": "bronze",
@@ -156,19 +168,19 @@
       "origin": "original"
     },
     {
-      "id": "FETS-013",
+      "id": "FETS-014",
       "name": "Promise at the Tower",
       "description": "See the scene at the Goddess Tower.",
       "tier": "bronze",
       "type": "story",
       "verification": "The scene plays in Chapter 9.",
-      "missable": true,
+      "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "It happens on the night of the ball. The character with the highest support appears; talk to the Gatekeeper that month to choose another one."
+      "notes": "It happens on the night of the ball. Build support with a character who can reach level S with Byleth. The one with the highest support appears; talk to the Gatekeeper that month to choose another one."
     },
     {
-      "id": "FETS-014",
+      "id": "FETS-015",
       "name": "Friends and Rivals",
       "description": "Clear a paralogue in Part I.",
       "tier": "silver",
@@ -180,8 +192,8 @@
       "notes": "Most of them open between Chapters 7 and 9 and close after Chapter 11. Each one needs certain characters."
     },
     {
-      "id": "FETS-015",
-      "name": "Belle of the Ball",
+      "id": "FETS-016",
+      "name": "Star of the Ballroom",
       "description": "Win the White Heron Cup.",
       "tier": "silver",
       "type": "sidequest",
@@ -189,10 +201,10 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "It takes place only once, in Chapter 9. Choose a student with high Charm before the deadline, and practice with them that month."
+      "notes": "It takes place only once, in Chapter 9. Choose a student before the deadline and aim for at least 13 Charm. Dance practice that month adds up to 5. Save before the cup."
     },
     {
-      "id": "FETS-016",
+      "id": "FETS-017",
       "name": "Five in a Row",
       "description": "Win a tournament at the training grounds.",
       "tier": "silver",
@@ -204,7 +216,7 @@
       "notes": "Tournaments start in Chapter 4. Your unit fights five opponents, one after another."
     },
     {
-      "id": "FETS-017",
+      "id": "FETS-018",
       "name": "Blessing of a Saint",
       "description": "Restore a saint statue until it gives one more use of Divine Pulse.",
       "tier": "silver",
@@ -213,10 +225,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The statues open with the quest \"Tending to the Saints\", in Chapter 5. This bonus needs 3,000 renown in one statue."
+      "notes": "The statues open with the quest \"Tending to the Saints\", in Chapter 5. This bonus is the fifth reward of each statue, marked 3,000."
     },
     {
-      "id": "FETS-018",
+      "id": "FETS-019",
       "name": "Before the Dawn",
       "description": "Finish Part I.",
       "tier": "silver",
@@ -227,7 +239,30 @@
       "origin": "original"
     },
     {
-      "id": "FETS-019",
+      "id": "FETS-020",
+      "name": "Deeper into the War",
+      "description": "Clear Chapter 16.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "Chapter 17 begins.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "FETS-021",
+      "name": "Errands in Wartime",
+      "description": "Complete a quest in Part II.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The Quests menu shows the quest as completed.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "Quests appear at the monastery during exploration."
+    },
+    {
+      "id": "FETS-022",
       "name": "Unfinished Business",
       "description": "Clear a paralogue in Part II.",
       "tier": "silver",
@@ -236,10 +271,10 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Each one closes after some chapters. The house leader has one that needs no other student: \"Insurmountable\" (Edelgard, Chapters 15-17), \"The Silver Maiden\" (Dimitri, Chapters 19-21) and \"The Sleeping Sand Legend\" (Claude, Chapters 17-21). Without a house leader, \"Eternal Guardian\" (Chapters 16-21) needs support level C with Rhea."
+      "notes": "Each one needs all of its characters recruited and alive, and closes after some chapters. Play one as soon as it appears, and keep the students of your own house alive."
     },
     {
-      "id": "FETS-020",
+      "id": "FETS-023",
       "name": "A Bond That Lasts",
       "description": "Reach support level A between two units.",
       "tier": "silver",
@@ -251,7 +286,7 @@
       "notes": "Most A conversations open only in Part II."
     },
     {
-      "id": "FETS-021",
+      "id": "FETS-024",
       "name": "A Ring for the Future",
       "description": "Reach support level S with a character.",
       "tier": "silver",
@@ -260,10 +295,10 @@
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "Reach level A with that character before the final battle, and keep a save from before the last chapter."
+      "notes": "Not everyone can reach level S, and it also depends on Byleth's gender, so check that your choice is possible. Reach level A with that character before the final battle, and keep a save from before the last chapter."
     },
     {
-      "id": "FETS-022",
+      "id": "FETS-025",
       "name": "Reaper's Defeat",
       "description": "Defeat the Death Knight in Chapter 6.",
       "tier": "gold",
@@ -275,7 +310,7 @@
       "notes": "You can also win this battle without fighting him."
     },
     {
-      "id": "FETS-023",
+      "id": "FETS-026",
       "name": "Distinguished Professor",
       "description": "Reach Professor Level A.",
       "tier": "gold",
@@ -287,19 +322,19 @@
       "notes": "Spend your activity points every free day, and fish and garden often."
     },
     {
-      "id": "FETS-024",
+      "id": "FETS-027",
       "name": "Top of the Class",
-      "description": "Master a Master class.",
+      "description": "Pass a certification exam for a Master class.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The class is shown as mastered for the unit.",
+      "verification": "The result screen shows that the unit passed.",
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The unit needs level 30, a Master Seal and Professor Level C. Pass the exam early in Part II, and then fight with that class."
+      "notes": "The unit needs level 30, a Master Seal and Professor Level C, before the final battle."
     },
     {
-      "id": "FETS-025",
+      "id": "FETS-028",
       "name": "The War Is Over",
       "description": "Finish the story on any route.",
       "tier": "gold",
@@ -310,7 +345,7 @@
       "origin": "original"
     },
     {
-      "id": "FETS-026",
+      "id": "FETS-029",
       "name": "Light of Fódlan",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -326,7 +361,7 @@
       "name": "The Four Routes (optional)",
       "trophies": [
         {
-          "id": "FETS-027",
+          "id": "FETS-030",
           "name": "Moon over Faerghus",
           "description": "Finish the Azure Moon route.",
           "tier": "silver",
@@ -338,7 +373,7 @@
           "notes": "Choose the Blue Lions."
         },
         {
-          "id": "FETS-028",
+          "id": "FETS-031",
           "name": "Wind across Leicester",
           "description": "Finish the Verdant Wind route.",
           "tier": "silver",
@@ -350,7 +385,7 @@
           "notes": "Choose the Golden Deer."
         },
         {
-          "id": "FETS-029",
+          "id": "FETS-032",
           "name": "Snow on the Monastery",
           "description": "Finish the Silver Snow route.",
           "tier": "silver",
@@ -362,10 +397,10 @@
           "notes": "Choose the Black Eagles. In Chapter 11, stand against Edelgard."
         },
         {
-          "id": "FETS-030",
+          "id": "FETS-033",
           "name": "Flower of the Empire",
           "description": "Finish the Crimson Flower route.",
-          "tier": "gold",
+          "tier": "silver",
           "type": "story",
           "verification": "The final battle ends in victory, and the credits play after the last chapter, \"To the End of a Dream\".",
           "missable": true,
@@ -379,7 +414,7 @@
       "name": "Expansion Pass",
       "trophies": [
         {
-          "id": "FETS-031",
+          "id": "FETS-034",
           "name": "House Number Four",
           "description": "Clear Chapter 1 of Cindered Shadows.",
           "tier": "bronze",
@@ -390,7 +425,7 @@
           "origin": "original"
         },
         {
-          "id": "FETS-032",
+          "id": "FETS-035",
           "name": "Ashes and Shadows",
           "description": "Finish Cindered Shadows.",
           "tier": "silver",
@@ -401,7 +436,7 @@
           "origin": "original"
         },
         {
-          "id": "FETS-033",
+          "id": "FETS-036",
           "name": "Wolves among the Students",
           "description": "Recruit one of the Ashen Wolves in the main story.",
           "tier": "bronze",
@@ -410,10 +445,10 @@
           "missable": true,
           "secret": false,
           "origin": "original",
-          "notes": "Talk to Yuri, Balthus, Constance or Hapi in Part I. Each of them joins only after you clear certain chapters of Cindered Shadows."
+          "notes": "Talk to Yuri, Balthus, Constance or Hapi in Part I. Each of them joins only after you clear a chapter of Cindered Shadows: Constance after Chapter 2, Balthus after Chapter 4, Hapi after Chapter 5, and Yuri after Chapter 6."
         },
         {
-          "id": "FETS-034",
+          "id": "FETS-037",
           "name": "Business in Abyss",
           "description": "Clear \"A Cursed Relic\" or \"Black Market Scheme\".",
           "tier": "silver",
