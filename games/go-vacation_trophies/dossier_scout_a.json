@@ -1,0 +1,93 @@
+{
+  "beat": "campaign (main structure)",
+  "game": "Go Vacation",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "NOA": "https://www.nintendo.com/us/store/products/go-vacation-switch/",
+    "NUK": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/GO-VACATION-1381935.html",
+    "NUK2011": "https://www.nintendo.com/en-gb/News/2011/Break-out-the-beachwear-and-head-to-a-tropical-paradise-in-Go-Vacation-252779.html (Wii)",
+    "WP": "https://en.wikipedia.org/wiki/Go_Vacation",
+    "MH": "https://govacation.miraheze.org/wiki/ (fan wiki, many pages are stubs; page name appended)",
+    "LG": "https://ladiesgamers.com/go-vacation-nintendo-switch-review/",
+    "SPC": "https://www.superphillipcentral.com/2018/08/go-vacation-nsw-review.html",
+    "MT": "https://miketendo64.com/2018/07/31/nintendo-switch-go-vacation-review/",
+    "CDB": "http://www.cheat-database.com/display/switch.php?id=153505 (Wii thresholds)"
+  },
+  "findings": [
+    {"category": "platform", "name": "Nintendo consoles only", "detail": "Released on Wii (2011) and Nintendo Switch (worldwide 27 July 2018; Japan 27 December 2018 per Wikipedia). No other platform found.", "confidence": "high", "sources": ["WP", "NOA"]},
+    {"category": "platform", "name": "No system achievements", "detail": "The Switch has no system-level achievement/trophy feature. This is platform knowledge, not confirmed by a game-specific page. The RetroAchievements set that appears in searches is a third-party emulator set for the Wii version and is not official.", "confidence": "high", "sources": ["platform knowledge"]},
+
+    {"category": "resort", "name": "Marine Resort", "detail": "1st resort, the only one open on a new file. Tropical beach. Times of day: Afternoon, Sunset. Gear: ATV, Marine Bike.", "confidence": "high", "sources": ["MH:Resorts", "MH:Marine_Resort", "SPC", "WP"]},
+    {"category": "resort", "name": "City Resort", "detail": "2nd resort, unlocks at 4 stamps. Smallest.", "confidence": "high", "sources": ["MH:Stamp_Dash", "MH:City_Resort", "CDB", "WP"]},
+    {"category": "resort", "name": "Snow Resort", "detail": "3rd resort, unlocks at 8 stamps. Times of day: Afternoon, Night. Gear: Skis, Snowboard, Snowmobile, Snow Tube.", "confidence": "high", "sources": ["MH:Stamp_Dash", "MH:Snow_Resort", "CDB"]},
+    {"category": "resort", "name": "Mountain Resort", "detail": "4th resort, unlocks at 12 stamps.", "confidence": "high", "sources": ["MH:Stamp_Dash", "MH:Mountain_Resort", "CDB"]},
+    {"category": "area", "name": "Villa Grounds", "detail": "Not counted as one of the four resorts. No activities. Unlocks at 20 stamps.", "confidence": "high", "sources": ["MH:Villa_Grounds", "NUK2011", "MT"]},
+
+    {"category": "opening", "name": "Start of game", "detail": "Only the Marine Resort is open. A guide (Lily, at the Information Center) recommends activities and the Stamp Dash begins. Marine Bike Races must be completed before other activities. A reviewer says activities like tennis start with automatic movement and free-roaming and motion controls unlock after the first stage (the exact meaning of this is unclear).", "confidence": "medium", "sources": ["MH:Stamp_Dash", "MH:Information_Center", "SPC"]},
+
+    {"category": "stamp objective", "name": "Stamp Dash (also 'Kawawii Island Stamp Dash')", "detail": "Main goal. A stamp is earned by playing an activity for the first time. 47 stamps on Switch, 48 on Wii. Stamps can come from any unlocked resort. Each resort has a recommended order, but the fan wiki says activities can be played in any order (after Marine Bike Races). Several reviews and a Nintendo summary say a stamp is given for the recommended or new activity; one review says playing a non-recommended activity gives no stamp. That conflicts with the wiki.", "trackable": "'Stamp Dash Menu' / stamp book. Exact menu path on Switch not confirmed.", "confidence": "medium", "sources": ["MH:Stamp_Dash", "NUK2011", "SPC", "MT"]},
+    {"category": "stamp threshold", "name": "1 stamp: Daily Gift; 3 stamps: Information Center; 4: City Resort; 8: Snow Resort; 12: Mountain Resort; 16: other times of day; 20: Villa Grounds and own villa; 47 (Switch) / 48 (Wii): credits", "detail": "4/8/12/16/20 are corroborated by a second (Wii) source. The 1, 3 and 47/48 entries come from the fan wiki only.", "confidence": "medium", "sources": ["MH:Stamp_Dash", "CDB", "NUK2011"]},
+    {"category": "ending", "name": "Credits", "detail": "There are end credits. The fan wiki ties them to 47 stamps on Switch. SuperPhillip Central mentions other players' ghost data becoming available 'once the credits have been viewed' but does not say what triggers them. A search summary (GameSpot cheats page, not readable directly, probably Wii) says collecting all 78 Silver Keys replays the credits and unlocks a Kawawii Island diorama.", "confidence": "low", "sources": ["MH:Stamp_Dash", "SPC", "https://gamespot.com/go-vacation/cheats (search snippet only)"]},
+    {"category": "stamp objective", "name": "Bungee jumping as the 47th stamp", "detail": "INFERENCE ONLY. The per-resort tables give 46 named Switch activities (10+15+11+10), but the Stamp Dash has 47 stamps. Bungee jumping (10 spots) is the likeliest 47th. Not confirmed.", "confidence": "low", "sources": ["inference from MH:Activities and MH:Stamp_Dash"]},
+
+    {"category": "post-stamp unlock", "name": "Online features and daily challenges", "detail": "One review says online features (ghosts and other players' villas) unlock after the Stamp Dash; SPC says ghosts after the credits. Daily challenges (sets of three) are Switch content; fan wiki says they appear after the Stamp Dash. Whether 'after Stamp Dash' means 20 or 47 stamps is not stated.", "confidence": "low", "sources": ["LG", "SPC", "MH:Version_Differences", "NUK"]},
+    {"category": "post-game", "name": "Higher levels and extra modes per activity", "detail": "After the first play of an activity, further modes and levels unlock. On Switch, completing a level/challenge unlocks the next. There is no global difficulty setting: one reviewer says there are no difficulty options and that difficulty is very low.", "trackable": "Per-activity level/mode select (inferred, not confirmed).", "confidence": "medium", "sources": ["LG", "MH:Marine_Bike_Races", "MH:Skydiving", "https://www.senses.se/en/review-go-vacation-switch/"]},
+
+    {"category": "free roam", "name": "Free roaming of resorts", "detail": "Each resort is an open area explored on foot or with gear (marine bike, ATV, skates/skateboard, skis, snowboard, snowmobile, horse, off-road car), with fast travel points. Up to 4 players split-screen. No separate mode literally named 'Free Roam' was confirmed. Once unlocked, resorts can be chosen from the main menu, pause menu, or the NPC at an Information Center.", "confidence": "medium", "sources": ["WP", "NOA", "MH:Resorts"]},
+    {"category": "menu", "name": "Activities launchable from Main Menu", "detail": "Only activities already found/played inside a resort can be launched directly from the main menu.", "trackable": "The main menu activity list shows which ones are unlocked. Whether it shows a count or percentage is unconfirmed.", "confidence": "medium", "sources": ["SPC", "LG"]},
+
+    {"category": "activity list", "name": "Marine Resort (10 on Switch), likely recommended order", "detail": "1 Marine Bike Races, 2 Skydiving, 3 Beach Volleyball, 4 ATV Racing, 5 Scuba Diving, 6 Surfing, 7 Water Gun Battle, 8 ATV Tricks, 9 Marine Bike Tricks, 10 Triathlon. Positions 1,2,3,5,6,8,9,10 are stated on individual pages; 4 and 7 are inferred from table order.", "confidence": "high", "sources": ["MH:Marine_Resort", "MH:Activities", "individual MH activity pages"]},
+    {"category": "activity list", "name": "City Resort (15 on Switch)", "detail": "Motor Fest, Pie Throwing, Hang-Gliding, Wheel Slider, Table Hockey, Glass Harp, Skate Tricks, Grind Master, Mole Panic, Power Hitter, Bucket Ball, Power Boxer, Mini Golf, Halfpipe, Ace Pitcher. Table order; full recommended order not confirmed (Pie Throwing is stated as 3rd).", "confidence": "high", "sources": ["MH:City_Resort", "MH:Activities"]},
+    {"category": "activity list", "name": "Snow Resort (11 named on Switch)", "detail": "Snowball Fight, Dog Sledding, Snow Races, Ski Jump, Snowmobile Race, Snow Tricks, Snow Tubing, Mogul, Trick Challenge, Snowman Making, Ice Fishing. The wiki infobox says 12, but its 12th table row is Keep the Flag (Wii only).", "confidence": "medium", "sources": ["MH:Snow_Resort", "MH:Activities"]},
+    {"category": "activity list", "name": "Mountain Resort (10)", "detail": "Horseback Riding, Tennis, Paragliding, Kayaking, Rafting, Off-Road, Target Shooting, Rifle Shooting, Clay Shooting, Quick Draw. Clay Shooting is stated as 9th recommended. Some reviews call Off-Road 'car racing'.", "confidence": "high", "sources": ["MH:Mountain_Resort", "MH:Activity"]},
+    {"category": "activity (other)", "name": "Bungee Jumping", "detail": "10 spots: 1 Marine (Pirate Rock), 3 City, 3 Snow (Monster's Mouth, Tonga Blanca Peak, Bison Rock), 3 Mountain. City and Mountain spot names not retrieved.", "confidence": "medium", "sources": ["MH:Activity", "MH:Marine_Resort", "MH:Snow_Resort"]},
+    {"category": "activity (other)", "name": "Fishing (Switch only; Marine and Mountain)", "detail": "Separate from Ice Fishing. Nintendo: 30+ fish species. Wiki lists 22 Marine species; Mountain table is unfilled (15 placeholder rows). Not confirmed to give a stamp.", "trackable": "Fish list; in-game screen not confirmed.", "confidence": "medium", "sources": ["NUK", "MH:Fishing"]},
+
+    {"category": "player count", "name": "Game-wide", "detail": "1-4 players on one system, 2-4 via local wireless, one controller (single Joy-Con allowed) per player. The 'online: 1' features are asynchronous. No live online multiplayer.", "confidence": "high", "sources": ["NOA", "NUK", "SPC", "MT"]},
+    {"category": "player count", "name": "Modes that need 2+ players", "detail": "Confirmed on fan wiki: Quick Draw 'Play Together'; Target Shooting 'Play Together'; Snow Tubing 'Target Tubing'; Pie Throwing 'Pie Throwing Fest'. Each of these activities also has a solo mode. This list is NOT exhaustive: many activity pages give no player data.", "confidence": "medium", "sources": ["MH:Quick_Draw", "MH:Target_Shooting", "MH:Snow_Tubing", "MH:Pie_Throwing"]},
+    {"category": "player count", "name": "Solo play of activities", "detail": "No activity (as a whole) was found to require 2+ players. Nintendo's 2011 Wii release says the 50 activities are playable solo or against the computer. This does not cover individual modes.", "confidence": "medium", "sources": ["NUK2011"]},
+    {"category": "CPU", "name": "CPU opponents and partners", "detail": "Races have CPU opponents (Triathlon: 1 human vs 4 CPU). Skydiving fills a 4-person group with buddies/CPU. Rafting is a 4-person co-op raft with CPU fill. Table Hockey Elimination is 1P or 2P co-op. No selectable CPU difficulty found.", "confidence": "medium", "sources": ["MH:Triathlon", "MH:Skydiving", "MH:Rafting", "MH:Table_Hockey"]},
+    {"category": "companions", "name": "Buddies and dog", "detail": "NPC buddies (19 avatar names listed by wiki, plus Miis) and a dog can accompany the player. How buddies are recruited was not confirmed.", "confidence": "medium", "sources": ["MH:Buddies", "MT"]},
+
+    {"category": "villa", "name": "15 villas", "detail": "Default (2): Log Cabin, Southern European. By keys (8): Country, Mediterranean, Northern European, Girly, Half-timbered, Asian, Latin American, Modern. By quests (2): Eastern (Lost Memories quest, Marine Resort), Royal (Stamp Trade quest, Mountain Resort). Special (3): Tree House, Haunted House, UFO (Daily Gift on Switch; Gold Keys on Wii). Villa feature itself requires 20 stamps.", "trackable": "Villa Remodeling menu in Villa Grounds (assumed); no confirmed x/15 counter.", "confidence": "medium", "sources": ["MH:Villa", "MH:Villa_Grounds"]},
+    {"category": "villa", "name": "450+ furniture pieces", "detail": "Official figure. No confirmed collected/total counter.", "confidence": "high", "sources": ["NOA", "NUK"]},
+    {"category": "keys", "name": "Keys and player level (Switch)", "detail": "Switch: keys come from levelling up (XP from challenges, tricks, orienteering, balloons, gift boxes). Keys unlock furniture and villas. Wii: Silver Keys from completing activity modes, Gold Keys (12) from island-wide tasks; Gold Keys are removed on Switch. Wiki lists 78 Silver Keys; whether the Switch total is also 78 is unknown.", "trackable": "Wii: key list in the pause stats menu after the Stamp Dash (forum answer). Switch screen not confirmed.", "confidence": "medium", "sources": ["MH:Version_Differences", "MH:Keys", "MT", "https://miiwiki.org/wiki/Keys (search snippet only)"]},
+
+    {"category": "length", "name": "HowLongToBeat figures (secondhand)", "detail": "Main 21 h, Main+Extra 53.5 h, Completionist 108 h as reproduced by DekuDeals. Not checked on HowLongToBeat itself; sample size unknown. A reviewer calls the Stamp Dash 'fairly short'.", "confidence": "low", "sources": ["https://www.dekudeals.com/items/go-vacation", "LG"]},
+
+    {"category": "missable", "name": "Nothing permanently missable found", "detail": "No source describes permanently missable content in the main structure. Absence of evidence, not confirmation. Daily Gifts are date-gated: a 30-day sequence, one per real day, requiring a resort visit before the next one. They affect Tree House, Haunted House, UFO villas, the unicorn horse, dog breeds, outfits and furniture sets.", "missable": false, "confidence": "low", "sources": ["MH:Daily_Gift", "NUK"]}
+  ],
+  "trackableStats": [
+    {"stat": "Stamps (47 on Switch)", "where": "Stamp Dash menu / stamp book. Exact navigation and whether an x/47 number is printed are unconfirmed.", "confidence": "medium"},
+    {"stat": "Next recommended activities and daily orienteering progress", "where": "Lily at each resort's Information Center", "confidence": "medium"},
+    {"stat": "Unlocked activities", "where": "Main menu activity selection", "confidence": "medium"},
+    {"stat": "Player level (XP)", "where": "Exists on Switch; display screen not confirmed", "confidence": "low"},
+    {"stat": "Keys", "where": "Switch screen not confirmed. Wii: list in pause-menu stats after Stamp Dash.", "confidence": "low"},
+    {"stat": "Animal photos (40+ animals)", "where": "In-game animal photo book (other scout's beat for detail)", "confidence": "high"},
+    {"stat": "Treasure chests (7 per resort)", "where": "Count per resort stated by wiki; no in-game counter confirmed", "confidence": "low"},
+    {"stat": "Scuba Diving chart percentage", "where": "Diving Chart (wiki references 30% and 80% milestones)", "confidence": "medium"},
+    {"stat": "Hints (204, Switch)", "where": "Main menu hint list shows hints already seen; no confirmed counter", "confidence": "low"}
+  ],
+  "versionNotes": [
+    {"note": "Wii-only activities removed on Switch: Windsurfing, Dance, Sword Fighting, Keep the Flag (one per resort).", "confidence": "high"},
+    {"note": "Stamp Dash: 48 stamps on Wii (includes Dance), 47 on Switch.", "confidence": "medium"},
+    {"note": "Switch removes Gold Keys; their villa/furniture unlocks moved to Daily Gifts. Keys come from player level instead of activity completion.", "confidence": "medium"},
+    {"note": "Switch adds fishing (Marine, Mountain), a camera and animal photo collecting, daily gifts, daily challenges, plane-dropped XP boxes, ghosts from other players, hearts for other players' villas.", "confidence": "medium"},
+    {"note": "On Wii, Scuba Diving Fish Search stages were gated by Casual Diving rank; the wiki says Switch removed this.", "confidence": "low"},
+    {"note": "Old Wii guides about silver/gold keys and challenge-based key rewards do not apply to Switch.", "confidence": "medium"}
+  ],
+  "gaps": [
+    "No official manual (Switch or Wii) was found or read.",
+    "What exactly triggers the credits on Switch: only the fan wiki says 47 stamps. Whether there is a distinct ending scene is unknown.",
+    "Identity of the 47th stamp (46 named activities vs 47 stamps). Bungee jumping is an inference; fishing cannot be ruled out.",
+    "Exact name and menu path of the stamp screen on Switch, and whether it shows a numeric counter.",
+    "Whether stamps require only participating, or finishing/winning the first playthrough, and whether non-recommended activities count before 20 stamps (sources conflict).",
+    "Full recommended order for City, Snow and Mountain resorts.",
+    "Solo/multiplayer status of every mode: only four multiplayer-only modes confirmed; many activities have no player data.",
+    "Level counts per activity and mode (only partially documented); this and per-activity unlock rules need a fuller source.",
+    "Total key count and maximum player level on Switch, and whether any screen shows collected/total for keys, villas or furniture.",
+    "Whether villa quests (Lost Memories, Stamp Trade) have any missable condition; their full unlock conditions were not retrieved.",
+    "City and Mountain bungee spot names.",
+    "Not readable (blocked): GameFAQs, Fandom wiki, GameSpot, Nintendo Life review, Japanese atwiki, TV Tropes."
+  ]
+}
