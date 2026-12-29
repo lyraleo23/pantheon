@@ -11,7 +11,7 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 4,
     "estimatedHours": "35-50h",
-    "notes": "Genesis Mode: the game exists only on Wii and Nintendo Switch, both without system achievements, and the research found no list of titles or achievements inside it. This list is for the Switch version: Windsurfing, Dance, Sword Fighting, Keep the Flag, the Gold Keys and the hint balloons are only on Wii, so guides for the Wii do not apply. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Ghosts and visits to other villas are online and have no trophy. The Daily Gifts need 30 different days and have no trophy either, and with them the Tree House, Haunted House and UFO villas. The research did not agree on the total of stamps or animals, so the list never gives those numbers: the screens of the Stamp Dash and of the Animal Photo Book show what is missing. The number of treasure chests and photo spots found appears in the hints of each resort, and only after you unlock those hints. The research did not confirm whether the game saves the best rank or the stages cleared in each activity, so those trophies are proven on the result screen. The only date limit found is the Daily Gifts; nothing on this list can be missed.",
+    "notes": "Genesis Mode: the game exists only on Wii and Nintendo Switch, both without system achievements, and the research found no list of titles or achievements inside it. This list is for the Switch version: Windsurfing, Dance, Sword Fighting, Keep the Flag, the Gold Keys and the hint balloons are only on Wii, so guides for the Wii do not apply. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Ghosts and visits to other villas are online and have no trophy. The Daily Gifts need 30 different days and have no trophy either, and with them the Tree House, Haunted House and UFO villas. The research did not agree on the total of stamps or animals, so the list never gives those numbers: the screens of the Stamp Dash and of the Animal Photo Book show what is missing. The hints of each resort count the treasure chests and photo spots you found, but a hint only stays in the main menu after it appears on a loading screen, so these trophies use the outfits of the chests and the list of Photo Spots as proof. The research did not confirm whether the game saves the best rank or the stages cleared in each activity, so those trophies are proven on the result screen. The two quests that give a villa come from a fan wiki; the other quests of the residents were not confirmed for the Switch and have no trophy. The research found nothing on this list that can be missed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -43,30 +43,18 @@
     },
     {
       "id": "GOVA-003",
-      "name": "First Snow",
-      "description": "Open Snow Resort.",
+      "name": "Mountain Air",
+      "description": "Open the four resorts of the island.",
       "tier": "bronze",
       "type": "story",
-      "verification": "Snow Resort can be chosen as a destination.",
+      "verification": "Marine, City, Snow and Mountain Resort can be chosen as destinations.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It opens with 8 stamps."
+      "notes": "Snow Resort opens with 8 stamps and Mountain Resort with 12."
     },
     {
       "id": "GOVA-004",
-      "name": "Mountain Air",
-      "description": "Open Mountain Resort.",
-      "tier": "bronze",
-      "type": "story",
-      "verification": "Mountain Resort can be chosen as a destination.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "It opens with 12 stamps."
-    },
-    {
-      "id": "GOVA-005",
       "name": "A Place of Your Own",
       "description": "Open the Villa Grounds and get your villa.",
       "tier": "silver",
@@ -78,7 +66,7 @@
       "notes": "The Villa Grounds open with 20 stamps."
     },
     {
-      "id": "GOVA-006",
+      "id": "GOVA-005",
       "name": "Seen It All, Done It All",
       "description": "Earn every stamp of the Stamp Dash.",
       "tier": "gold",
@@ -90,19 +78,19 @@
       "notes": "You earn the stamp of an activity the first time you play it. Lily, at the Information Center, tells you which one to try next."
     },
     {
-      "id": "GOVA-007",
+      "id": "GOVA-006",
       "name": "Through the Hoops",
       "description": "Clear every stage of the Hoop Challenge in Marine Bike Races.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The result screen shows the last stage as cleared.",
+      "verification": "The result screen shows stage 5 as cleared.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each stage opens the next one."
+      "notes": "There are 5 stages, and each one opens the next."
     },
     {
-      "id": "GOVA-008",
+      "id": "GOVA-007",
       "name": "Big Air",
       "description": "Get Rank 4 or higher in Jump Tricks of ATV Tricks.",
       "tier": "bronze",
@@ -113,30 +101,31 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-009",
+      "id": "GOVA-008",
       "name": "Deep Blue",
       "description": "Clear every level of Fish Search in Scuba Diving.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The result screen shows the last level as cleared.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "GOVA-010",
-      "name": "Marine Biologist",
-      "description": "Complete 80% of the Diving Chart.",
-      "tier": "gold",
-      "type": "collection",
-      "verification": "The Diving Chart shows 80% or more.",
+      "verification": "The result screen shows level 12 as cleared.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Photograph fish in Casual Diving. New areas open as you find more kinds."
+      "notes": "There are 12 levels, each with a limit of 5 minutes."
     },
     {
-      "id": "GOVA-011",
+      "id": "GOVA-009",
+      "name": "Marine Biologist",
+      "description": "Open Mystery Sea in Scuba Diving.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "Mystery Sea can be chosen as a diving area.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It opens when you reach the rank of Dive Master, by photographing different kinds of fish in Casual Diving."
+    },
+    {
+      "id": "GOVA-010",
       "name": "Street King",
       "description": "Clear every stage of Street Race in Motor Fest.",
       "tier": "silver",
@@ -147,7 +136,7 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-012",
+      "id": "GOVA-011",
       "name": "Park Legend",
       "description": "Get Rank 4 or higher in Park Tricks of Skate Tricks.",
       "tier": "silver",
@@ -158,7 +147,7 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-013",
+      "id": "GOVA-012",
       "name": "Between the Gates",
       "description": "Clear every stage of the Slalom Challenge in Snow Races.",
       "tier": "bronze",
@@ -169,7 +158,7 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-014",
+      "id": "GOVA-013",
       "name": "Halfpipe Hero",
       "description": "Get Rank 4 or higher in Halfpipe Tricks of Snow Tricks.",
       "tier": "silver",
@@ -180,7 +169,7 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-015",
+      "id": "GOVA-014",
       "name": "Pony Express",
       "description": "Clear every stage of Coin Collect in Horseback Riding.",
       "tier": "bronze",
@@ -191,7 +180,51 @@
       "origin": "original"
     },
     {
+      "id": "GOVA-015",
+      "name": "Ride the Giant",
+      "description": "Get Rank A in Big Wave Ride of Surfing.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The result screen shows Rank A or higher.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
       "id": "GOVA-016",
+      "name": "Soaked",
+      "description": "Clear every stage of Score Attack in Water Gun Battle.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The result screen shows the last stage as cleared.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "GOVA-017",
+      "name": "Dead Center",
+      "description": "Clear every level of Rifle Shooting playing alone.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The result screen shows the last level as cleared.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "GOVA-018",
+      "name": "Below Par",
+      "description": "Finish a course of Mini Golf at par or better.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The score at the end of the course is equal to par or lower.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "GOVA-019",
       "name": "Tough Crowd",
       "description": "Win a match of Tennis, Table Hockey or Beach Volleyball against Tough Opponents.",
       "tier": "silver",
@@ -203,7 +236,7 @@
       "notes": "Press X on the Mode Selection screen in Free Play."
     },
     {
-      "id": "GOVA-017",
+      "id": "GOVA-020",
       "name": "Leap of Faith",
       "description": "Do a bungee jump.",
       "tier": "bronze",
@@ -214,7 +247,7 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-018",
+      "id": "GOVA-021",
       "name": "Buried Treasure",
       "description": "Open a treasure chest.",
       "tier": "bronze",
@@ -225,53 +258,55 @@
       "origin": "original"
     },
     {
-      "id": "GOVA-019",
+      "id": "GOVA-022",
       "name": "Treasure Map",
       "description": "Open the 7 treasure chests of one resort.",
       "tier": "silver",
       "type": "collection",
-      "verification": "The hints of the resort in the main menu say that you found 7 of the 7 treasure chests.",
+      "verification": "You have the outfits of the 7 chests of that resort, in the choice of outfits at its Information Center.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The hint is called Treasure Map, and it counts the chests of its resort."
+      "notes": "Each chest has a different outfit. The hint called Treasure Map also counts the chests of its resort, but it only stays in the main menu after it appears on a loading screen."
     },
     {
-      "id": "GOVA-020",
+      "id": "GOVA-023",
       "name": "X Marks Every Spot",
       "description": "Open the 28 treasure chests of the four resorts.",
       "tier": "gold",
       "type": "collection",
-      "verification": "The hints of each resort in the main menu say that you found 7 of the 7 treasure chests.",
+      "verification": "You have the outfits of the 7 chests of each resort, in the choice of outfits at its Information Center.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "There are 7 chests in each resort. The Treasure Map hint of each resort, once it appears on a loading screen, also shows how many you found."
     },
     {
-      "id": "GOVA-021",
+      "id": "GOVA-024",
       "name": "Say Cheese",
       "description": "Take a photo at all 7 Photo Spots of one resort at the same time of day.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The hints of the resort in the main menu say that you took photos at 7 of the 7 Photo Spots of that time of day.",
+      "verification": "The list of Photo Spots in the main menu has the 7 spots of that resort and time of day.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "The Photo Spots hint shows the same number, but only after it appears on a loading screen."
     },
     {
-      "id": "GOVA-022",
+      "id": "GOVA-025",
       "name": "Holiday Album",
       "description": "Take a photo at all the Photo Spots of the four resorts, at both times of day.",
-      "tier": "silver",
+      "tier": "gold",
       "type": "collection",
-      "verification": "The hints of each resort in the main menu say 7 of 7 for the Photo Spots of each time of day.",
+      "verification": "The list of Photo Spots in the main menu has 7 spots for each resort and time of day.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "There are 56 in total. The second time of day opens with 16 stamps."
     },
     {
-      "id": "GOVA-023",
+      "id": "GOVA-026",
       "name": "Nature Lover",
       "description": "Register 10 different animals in the Animal Photo Book.",
       "tier": "bronze",
@@ -283,7 +318,7 @@
       "notes": "The animal must be large in the picture."
     },
     {
-      "id": "GOVA-024",
+      "id": "GOVA-027",
       "name": "Wild at Heart",
       "description": "Fill every entry of the Animal Photo Book.",
       "tier": "gold",
@@ -292,10 +327,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The Hints section of the book helps you find the ones that are missing. Some animals appear only at one time of day."
+      "notes": "The Hints section of the book helps you find the ones that are missing. A fan wiki lists 52 animals. Some appear only at one time of day or with a certain weather, which is random: leave the resort and come back to change it."
     },
     {
-      "id": "GOVA-025",
+      "id": "GOVA-028",
       "name": "It Does Exist!",
       "description": "Photograph the Yeti.",
       "tier": "silver",
@@ -304,10 +339,10 @@
       "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "Look in the ice cave in the east of Snow Resort during a cloudy day."
+      "notes": "Look in the ice cave in the east of Snow Resort during a cloudy day. The weather is random: leave the resort and come back until it is cloudy."
     },
     {
-      "id": "GOVA-026",
+      "id": "GOVA-029",
       "name": "Catch of the Day",
       "description": "Catch 10 different kinds of fish.",
       "tier": "bronze",
@@ -319,7 +354,7 @@
       "notes": "You can fish in Marine Resort and Mountain Resort."
     },
     {
-      "id": "GOVA-027",
+      "id": "GOVA-030",
       "name": "Home Makeover",
       "description": "Use a key to unlock a set of furniture and place a piece of it in your villa.",
       "tier": "bronze",
@@ -331,7 +366,40 @@
       "notes": "You get keys when your Player Level goes up."
     },
     {
-      "id": "GOVA-028",
+      "id": "GOVA-031",
+      "name": "Lost Memories",
+      "description": "Complete the Lost Memories quest in Marine Resort.",
+      "tier": "silver",
+      "type": "sidequest",
+      "verification": "The Eastern villa can be chosen in the remodeling of your villa.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "GOVA-032",
+      "name": "Fair Trade",
+      "description": "Complete the Stamp Trade quest in Mountain Resort.",
+      "tier": "silver",
+      "type": "sidequest",
+      "verification": "The Royal villa can be chosen in the remodeling of your villa.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "GOVA-033",
+      "name": "Best Friend",
+      "description": "Explore a resort with a dog.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The dog you chose follows you, and it is on the Dog List.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "GOVA-034",
       "name": "Orienteering Expert",
       "description": "Complete the three challenges of the Daily Orienteering of one day.",
       "tier": "bronze",
@@ -343,7 +411,7 @@
       "notes": "The challenges change every day. They appear after the Stamp Dash."
     },
     {
-      "id": "GOVA-029",
+      "id": "GOVA-035",
       "name": "The Perfect Vacation",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
