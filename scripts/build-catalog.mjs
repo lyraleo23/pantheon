@@ -42,6 +42,26 @@ function countTiers(trophies) {
   return counts;
 }
 
+/**
+ * What the site publishes. The working notes, the dropped entries and where the
+ * source list came from are about making the list, not playing it: they stay in
+ * games/. Anything new in the JSON stays out until it is added here.
+ */
+function publish({ game, trophies, dlc }) {
+  const {
+    title, slug, code, targetPlatform, mode, developer, publisher, genre,
+    releaseYear, estimatedDifficulty, estimatedHours, listVersion, rulesetVersion,
+  } = game;
+  return {
+    game: {
+      title, slug, code, targetPlatform, mode, developer, publisher, genre,
+      releaseYear, estimatedDifficulty, estimatedHours, listVersion, rulesetVersion,
+    },
+    trophies,
+    dlc,
+  };
+}
+
 /** The card on the home screen. Everything else stays in the per-game file. */
 function summarise(data) {
   const { game, trophies } = data;
@@ -60,7 +80,6 @@ function summarise(data) {
     code: game.code,
     targetPlatform: game.targetPlatform,
     mode: game.mode,
-    status: game.status || "draft",
     developer: game.developer,
     genre: game.genre,
     releaseYear: game.releaseYear,
@@ -116,7 +135,7 @@ function run() {
 
     ids.set(slug, new Set([...data.trophies, ...(data.dlc ?? []).flatMap((p) => p.trophies)].map((t) => t.id)));
 
-    writeFileSync(join(OUT_GAMES_DIR, `${slug}.json`), JSON.stringify(data));
+    writeFileSync(join(OUT_GAMES_DIR, `${slug}.json`), JSON.stringify(publish(data)));
     catalog.push(summarise(data));
     console.log(`  ✅ ${slug} — ${data.trophies.length} trophies`);
   }
@@ -142,6 +161,15 @@ function run() {
   console.log(`\n  📦 catalog.json — ${catalog.length} games, ${trophies} trophies (+${dlc} DLC)`);
 
   buildChallenges(ids);
+}
+
+/**
+ * The site speaks English and Portuguese, so every text of a challenge comes in
+ * both. A plain string is the old format: it still builds, shown as is in both.
+ */
+function isText(text) {
+  if (typeof text === "string") return text.trim() !== "";
+  return Boolean(text?.en?.trim() && text?.pt?.trim());
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
@@ -173,6 +201,21 @@ function buildChallenges(ids) {
 
     if (!c.id || !c.title || !DAY.test(c.start) || !DAY.test(c.end)) {
       fail("needs id, title, start and end (YYYY-MM-DD)");
+    }
+    const texts = [
+      ["title", c.title],
+      ["condition", c.condition],
+      ["rationale", c.rationale ?? "-"],
+      ...(c.suggestions?.games ?? []).flatMap((g) => [
+        [`genre of "${g.title}"`, g.genre ?? "-"],
+        [`why of "${g.title}"`, g.why ?? "-"],
+      ]),
+    ];
+    for (const [field, text] of texts) {
+      if (!isText(text)) fail(`${field} needs { "en": "…", "pt": "…" }`);
+    }
+    if (texts.some(([, text]) => typeof text === "string" && text !== "-")) {
+      console.log(`  ⚠️  ${c.id} — has text in a single language`);
     }
 
     // The slot number in the file name is what caps the month: two files can't
@@ -227,7 +270,7 @@ function buildChallenges(ids) {
     challenges.push(c);
     const unit = countBy === "game" ? `, counted by game (${games} games)` : "";
     const tips = suggested.length ? `, ${suggested.length} suggested games` : "";
-    console.log(`  🎯 ${c.id} — ${c.title}, ${c.pool.length} trophies${unit}${tips}`);
+    console.log(`  🎯 ${c.id} — ${c.title.en ?? c.title}, ${c.pool.length} trophies${unit}${tips}`);
   }
 
   // Newest month first; inside a month, in slot order.

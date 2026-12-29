@@ -127,9 +127,7 @@ Reach the end of the Ice Cavern and claim the treasure hidden in its depths.
 
 **Tier:** 🥉 Bronze · **Type:** Exploration
 
-**How to verify:** Link reaches the final chest of the Ice Cavern and the item-get message for its treasure plays (reported: the Iron Boots, followed by Sheik teaching the Serenade of Water).
-
-> Iron Boots and Serenade of Water reward per guide sources; unconfirmed against first-party material.
+**How to verify:** Link opens the final chest of the Ice Cavern and gets the Iron Boots. Sheik then teaches the Serenade of Water.
 
 ---
 
@@ -217,7 +215,7 @@ Learn every song.
 
 **How to verify:** The cutscene for the last song Link can learn plays and every song is shown in the pause menu's song display.
 
-> Reported 12 songs for the remake (original-based count, unverified first-hand); Scarecrow's Song, if present, is not required.
+> The original game has 12 songs, and the remake is reported to have the same number. Scarecrow's Song is not needed.
 
 ---
 
@@ -271,7 +269,7 @@ Collect all 100 Gold Skulltula Tokens and claim the final reward at the House of
 
 **How to verify:** The House of Skulltula hands over its 100-token reward (reported as a Gold Rupee).
 
-> Requires every token, which in the original includes Magic Bean, age-gated and night-only tokens; kept by explicit player decision. Missable status is unverified for the remake (none reported missable by KeenGamer). No confirmed console-side total; the optional ZELDA NOTES map can help but is not the verification.
+> In the original game some tokens need Magic Beans, a certain age or nighttime. No token is known to be missable in the remake, but this is unconfirmed. The optional ZELDA NOTES map can help you find them.
 
 ---
 

@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react'
-import type { Tier, TrophyList, TrophyType } from '../data/types'
-import { loadCatalog, loadGame } from '../data/catalog'
-import { useAsync } from '../hooks/useAsync'
+import type { Tier, TrophyList } from '../data/types'
+import { useLists } from '../hooks/useCatalog'
+import { usePageMeta } from '../hooks/usePageMeta'
+import { useMessages } from '../i18n'
 import { toggleTrophy, useGameProgress, useProgress } from '../store/progress'
 import { usePrefs } from '../store/prefs'
 import {
@@ -13,7 +14,9 @@ import {
 } from '../lib/pending'
 import { PLATFORMS } from '../lib/platforms'
 import { DRAW_TARGETS, draw, randomSeed, todaySeed, type DrawResult } from '../lib/draw'
-import { TIER_ICON, TIER_LABEL, TYPE_LABEL } from '../lib/labels'
+import { TIER_ICON, TYPES } from '../lib/labels'
+import { pageMeta } from '../lib/meta'
+import { ROUTES } from '../lib/routes'
 import { progress as makeProgress } from '../lib/stats'
 import { ProgressBar } from '../components/ProgressBar'
 import { TrophyRow } from '../components/TrophyRow'
@@ -125,11 +128,10 @@ function DrawRow({ item }: { item: PendingItem }) {
 }
 
 export function DrawPage() {
+  const t = useMessages()
+  usePageMeta(pageMeta(ROUTES.draw))
   const state = useProgress()
-  const { data, error, loading } = useAsync(
-    () => loadCatalog().then((c) => Promise.all(c.games.map((g) => loadGame(g.slug)))),
-    [],
-  )
+  const { lists, error, loading } = useLists()
 
   const [seed, setSeed] = useState<string>(() => todaySeed())
   const isDaily = seed === todaySeed()
@@ -161,7 +163,7 @@ export function DrawPage() {
   // senão "novo sorteio" e depois "voltar pro de hoje" perderia de vista o que
   // já tinha sido marcado no sorteio original do dia.
   const results = useMemo((): DrawResult[] => {
-    if (!data) return []
+    if (!lists) return []
 
     if (isDaily) {
       const stored = loadStored()
@@ -170,20 +172,20 @@ export function DrawPage() {
           tier: r.tier,
           available: r.available,
           items: r.picks
-            .map((p) => resolvePick(data, p))
+            .map((p) => resolvePick(lists, p))
             .filter((item): item is PendingItem => item !== null),
         }))
       }
     }
 
-    const pool = filterPending(collectPending(data, state.games), filters, state.games)
+    const pool = filterPending(collectPending(lists, state.games), filters, state.games)
     const fresh = draw(pool, effectiveSeed)
     if (isDaily) saveStored(effectiveSeed, filters, fresh)
     return fresh
     // `state.games` fica de fora de propósito: marcar um troféu não pode
     // remontar o sorteio de hoje. Os filtros entram via `effectiveSeed`.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [data, effectiveSeed])
+  }, [lists, effectiveSeed])
 
   const total = results.reduce((sum, r) => sum + r.items.length, 0)
   const done = results.reduce(
@@ -196,20 +198,18 @@ export function DrawPage() {
 
   // Só os tipos que existem entre os pendentes viram chip — mesmo critério dos
   // tiers em Pendentes. O pool sem filtro é barato e não alimenta o sorteio.
-  const allPending = collectPending(data ?? [], state.games)
-  const typesPresentes = (Object.keys(TYPE_LABEL) as TrophyType[]).filter((t) =>
-    allPending.some((i) => i.trophy.type === t),
-  )
+  const allPending = collectPending(lists ?? [], state.games)
+  const typesPresentes = TYPES.filter((type) => allPending.some((i) => i.trophy.type === type))
 
   return (
     <>
       <header className="header">
         <div className="header__titles">
-          <h1>Sorteio</h1>
+          <h1>{t.draw.title}</h1>
           <p className="header__sub">
             {loading
-              ? 'Carregando…'
-              : `${isDaily ? 'Sorteio de hoje' : 'Sorteio avulso'} · ${done}/${total} conquistados`}
+              ? t.common.loading
+              : t.draw.summary(isDaily ? t.draw.today : t.draw.extra, done, total)}
           </p>
         </div>
       </header>
@@ -218,7 +218,7 @@ export function DrawPage() {
         {error && (
           <div className="empty">
             <div className="empty__icon">⚠️</div>
-            <p className="empty__title">Não deu para carregar as listas</p>
+            <p className="empty__title">{t.common.listsFailed}</p>
             <p className="hint">{error.message}</p>
           </div>
         )}
@@ -227,11 +227,11 @@ export function DrawPage() {
           <>
             <div className="row row--wrap" style={{ gap: 8 }}>
               <button type="button" className="btn" onClick={() => setSeed(randomSeed())}>
-                🎲 Novo sorteio
+                {t.draw.again}
               </button>
               {!isDaily && (
                 <button type="button" className="btn btn--ghost" onClick={() => setSeed(todaySeed())}>
-                  ↺ Sorteio de hoje
+                  {t.draw.backToday}
                 </button>
               )}
               <button
@@ -240,7 +240,8 @@ export function DrawPage() {
                 onClick={() => setShowFilters(!showFilters)}
                 aria-expanded={showFilters}
               >
-                ⚙️ Filtros{activeCount > 0 && ` (${activeCount})`}
+                {t.draw.filters}
+                {activeCount > 0 && ` (${activeCount})`}
               </button>
             </div>
 
@@ -261,7 +262,7 @@ export function DrawPage() {
                     onClick={() => setFilters({ ...filters, backlog: !filters.backlog })}
                     aria-pressed={filters.backlog}
                   >
-                    📚 Incluir backlog
+                    {t.draw.withBacklog}
                   </button>
                   <button
                     type="button"
@@ -269,7 +270,7 @@ export function DrawPage() {
                     onClick={() => setFilters({ ...filters, startedOnly: !filters.startedOnly })}
                     aria-pressed={filters.startedOnly}
                   >
-                    🎮 Iniciados
+                    {t.draw.started}
                   </button>
                   <button
                     type="button"
@@ -277,7 +278,7 @@ export function DrawPage() {
                     onClick={() => setFilters({ ...filters, missable: !filters.missable })}
                     aria-pressed={filters.missable}
                   >
-                    ⚠️ Perdíveis
+                    {t.common.missable}
                   </button>
                 </div>
 
@@ -290,7 +291,7 @@ export function DrawPage() {
                       onClick={() => setFilters({ ...filters, types: toggleIn(filters.types, value) })}
                       aria-pressed={filters.types.includes(value)}
                     >
-                      {TYPE_LABEL[value]}
+                      {t.type[value]}
                     </button>
                   ))}
                 </div>
@@ -315,7 +316,7 @@ export function DrawPage() {
               <section className="card" style={{ marginTop: 12 }}>
                 <ProgressBar
                   progress={overall}
-                  label={overall.complete ? '🎉 Sorteio completo' : 'Progresso do sorteio'}
+                  label={overall.complete ? t.draw.complete : t.draw.progress}
                 />
                 <div className="tier-stats">
                   {results.map((r) => {
@@ -328,7 +329,7 @@ export function DrawPage() {
                         key={r.tier}
                         className={tierDone === r.items.length ? 'tier-stat is-complete' : 'tier-stat'}
                         style={{ ['--tier' as string]: `var(--${r.tier})` }}
-                        title={TIER_LABEL[r.tier]}
+                        title={t.tier[r.tier]}
                       >
                         {TIER_ICON[r.tier]} {tierDone}/{r.items.length}
                       </span>
@@ -345,22 +346,21 @@ export function DrawPage() {
             {allPending.length === 0 ? (
               <>
                 <div className="empty__icon">💎</div>
-                <p className="empty__title">Nada pendente</p>
-                <p className="hint">Você conquistou tudo que há para conquistar.</p>
+                <p className="empty__title">{t.common.nothingPending}</p>
+                <p className="hint">{t.common.nothingPendingHint}</p>
               </>
             ) : activeCount > 0 ? (
               <>
                 <div className="empty__icon">🔍</div>
-                <p className="empty__title">Nenhum troféu com esses filtros</p>
+                <p className="empty__title">{t.common.noTrophyMatch}</p>
               </>
             ) : (
               // Filtros no padrão e pool vazio: só sobrou pendente no backlog.
               <>
                 <div className="empty__icon">📚</div>
-                <p className="empty__title">Nada pendente na lista principal</p>
+                <p className="empty__title">{t.draw.emptyMain}</p>
                 <p className="hint">
-                  O backlog fica fora do sorteio. Adicione um jogo à lista principal ou ligue
-                  “Incluir backlog” nos filtros.
+                  {t.draw.emptyMainHint}
                 </p>
               </>
             )}
@@ -371,9 +371,9 @@ export function DrawPage() {
           r.items.length === 0 ? null : (
             <div key={r.tier}>
               <h2 className="section-title">
-                {TIER_ICON[r.tier]} {TIER_LABEL[r.tier]}
+                {TIER_ICON[r.tier]} {t.tier[r.tier]}
                 {r.available < DRAW_TARGETS[r.tier as 'bronze' | 'silver' | 'gold'] &&
-                  ` · só ${r.available} disponíveis`}
+                  t.draw.only(r.available)}
               </h2>
               <div className="trophy-list">
                 {r.items.map((item) => (

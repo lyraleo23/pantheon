@@ -69,7 +69,7 @@ Manual operations:
 
 ```bash
 node scripts/validate.mjs games/<slug>/trophies.json   # mechanical rule checks
-node scripts/validate.mjs --all
+node scripts/validate.mjs --all                        # add --approved to skip drafts
 node scripts/render.mjs games/<slug>/trophies.json     # JSON → Markdown
 node scripts/build-catalog.mjs                         # JSON → app/public/data
 ```
@@ -78,21 +78,29 @@ node scripts/build-catalog.mjs                         # JSON → app/public/dat
 
 ## 📱 The app
 
-`app/` is a small PWA that turns the lists into something you can actually tick off — on a phone, offline, installable from the browser.
+`app/` is the public site: a page for each list, in English and Portuguese, that you can tick off on a phone or a computer. It works offline and installs from the browser.
 
 ```bash
 cd app
 npm install
-npm run dev
+npm run dev       # local server
+npm test          # unit tests
+npm run build     # site in app/dist
 ```
 
 Open a game, tap a trophy to mark it earned, and watch the tier counts move. Secret trophies stay masked until you reveal them, missable ones are flagged, and DLC packs are counted apart — the Platinum lights up on its own once every other trophy in the base list is earned, and never before.
 
 The app never reads `games/` at runtime. `scripts/build-catalog.mjs` runs before every build and copies the lists into `app/public/data/`, which the service worker precaches. Generating a list with `/pantheon` and pushing is all it takes for the game to show up on your phone.
 
+The build ends by writing one ready-made HTML file per page (`app/scripts/prerender.mjs`), plus the sitemap, so search engines and link previews can read the lists. `game.notes` and `excluded` stay in the repository: they are about making the list, not playing it. A trophy's own `notes` do show on the site, so write them for the player.
+
+The site address lives in `app/site.config.ts`. Progress is tied to that address: before moving to a new domain, ask players to export a backup.
+
+Interface texts are in `app/src/i18n/`, English first. Challenge texts carry both languages in `challenges/*.json`.
+
 Progress lives in the browser's own storage, on that device. There is no account and no server. **Settings → Backup** exports it as a `.json` and imports it back, which is how you move a save between your phone and your desktop.
 
-A push to `main` builds and publishes it to GitHub Pages.
+A push to `main` validates the approved lists, runs the tests, builds the site and publishes it to GitHub Pages.
 
 ---
 

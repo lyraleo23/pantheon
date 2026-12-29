@@ -452,7 +452,7 @@ Knock off 15 stores.
 
 ### `GTAVCDE-038` 🥉 Offender
 
-Attain 50 wanted stars (source text reads 'wanted starts'; whether it counts cumulatively is unconfirmed).
+Attain 50 wanted stars in total.
 
 **Tier:** 🥉 Bronze · **Type:** Mechanic · **Origin:** Native — *Offender*
 

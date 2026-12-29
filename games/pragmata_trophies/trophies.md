@@ -230,7 +230,7 @@ Complete the game on Lunatic difficulty.
 
 **How to verify:** The ending and credits roll on a save started on Lunatic difficulty.
 
-> Lunatic unlocks after one clear and needs a fresh New Game, not New Game+. Sources disagree on whether a Casual clear unlocks it.
+> Finish the game once to unlock Lunatic; recent guides say a Casual clear counts. It needs a fresh New Game, not New Game+.
 
 ---
 
@@ -334,7 +334,7 @@ Complete the main objective in every Training Sim.
 
 **How to verify:** The Training Sim selection shows each sim's main objective as cleared.
 
-> Sources disagree on the number of sims (6 Training Data pickups vs about 30 sims), so no count is stated.
+> Guides count the sims in different ways, so go by the selection screen, not by a number.
 
 ---
 
@@ -368,7 +368,7 @@ Print all obtainable weapons, hacking nodes and abilities during the main story.
 
 ⚠️ **MISSABLE**
 
-> Unknown Signal restarts just before the final boss on the cleared save, which may allow a late catch-up. That is unconfirmed, so the flag stays.
+> Unknown Signal restarts just before the final boss on the cleared save. It may let you catch up, but that is unconfirmed, so print everything before the ending.
 
 ---
 

@@ -1,6 +1,7 @@
 import { useState, type ReactNode } from 'react'
 import type { Trophy } from '../data/types'
-import { ORIGIN_LABEL, TIER_ICON, TIER_LABEL, TYPE_LABEL } from '../lib/labels'
+import { useMessages } from '../i18n'
+import { TIER_ICON } from '../lib/labels'
 import { formatDate } from '../lib/format'
 import { CheckIcon } from './icons'
 
@@ -33,6 +34,7 @@ export function TrophyRow({
   muted,
   onToggle,
 }: Props) {
+  const t = useMessages()
   // `null` = segue o padrão; o toque no corpo é que grava uma escolha manual.
   const [override, setOverride] = useState<boolean | null>(null)
   const [revealedHere, setRevealedHere] = useState(false)
@@ -64,10 +66,10 @@ export function TrophyRow({
           aria-pressed={earned}
           aria-label={
             derived
-              ? 'A Platina acende sozinha ao completar a lista'
-              : `Marcar ${hidden ? 'troféu oculto' : trophy.name} como obtido`
+              ? t.trophy.platinumLocked
+              : t.trophy.mark(hidden ? t.trophy.hiddenLower : trophy.name)
           }
-          title={derived ? 'Acende sozinha quando todos os outros forem obtidos' : undefined}
+          title={derived ? t.trophy.platinumTitle : undefined}
         >
           <CheckIcon />
         </button>
@@ -81,13 +83,13 @@ export function TrophyRow({
           <span aria-hidden="true">{TIER_ICON[trophy.tier]}</span>
           <span className="trophy__label">
             <span className={hidden ? 'trophy__name is-hidden' : 'trophy__name'}>
-              {hidden ? 'Troféu oculto' : trophy.name}
+              {hidden ? t.trophy.hidden : trophy.name}
             </span>
             {subtitle && <span className="trophy__sub">{subtitle}</span>}
           </span>
           <span className="trophy__flags">
-            {trophy.missable && <span title="Perdível">⚠️</span>}
-            {trophy.secret && <span title="Secreto">🔒</span>}
+            {trophy.missable && <span title={t.trophy.missable}>⚠️</span>}
+            {trophy.secret && <span title={t.trophy.secret}>🔒</span>}
           </span>
         </button>
 
@@ -99,7 +101,7 @@ export function TrophyRow({
           {hidden ? (
             <>
               <p className="hint" style={{ margin: 0 }}>
-                Este troféu é secreto. Ver a descrição entrega parte do jogo.
+                {t.trophy.hiddenHint}
               </p>
               <div>
                 <button
@@ -107,7 +109,7 @@ export function TrophyRow({
                   className="btn btn--sm"
                   onClick={() => setRevealedHere(true)}
                 >
-                  Revelar mesmo assim
+                  {t.trophy.revealAnyway}
                 </button>
               </div>
             </>
@@ -117,18 +119,18 @@ export function TrophyRow({
                 {trophy.description}
               </p>
               <p className="trophy__field" style={{ margin: 0 }}>
-                <b>Como verificar:</b> {trophy.verification}
+                <b>{t.trophy.verify}</b> {trophy.verification}
               </p>
               <p className="trophy__field" style={{ margin: 0 }}>
-                <b>{trophy.id}</b> · {TIER_LABEL[trophy.tier]} · {TYPE_LABEL[trophy.type]}
+                <b>{trophy.id}</b> · {t.tier[trophy.tier]} · {t.type[trophy.type]}
                 {trophy.origin !== 'original' &&
-                  ` · ${ORIGIN_LABEL[trophy.origin]}${trophy.originId ? `: ${trophy.originId}` : ''}`}
+                  ` · ${t.origin[trophy.origin]}${trophy.originId ? `: ${trophy.originId}` : ''}`}
               </p>
               {trophy.notes && <p className="trophy__note">{trophy.notes}</p>}
             </>
           )}
 
-          {earned && <p className="trophy__earned-at">Obtido em {formatDate(earnedAt)}</p>}
+          {earned && <p className="trophy__earned-at">{t.trophy.earnedOn(formatDate(earnedAt, t.locale))}</p>}
         </div>
       )}
     </div>

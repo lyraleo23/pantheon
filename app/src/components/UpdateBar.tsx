@@ -1,4 +1,5 @@
 import { useRegisterSW } from 'virtual:pwa-register/react'
+import { useMessages } from '../i18n'
 
 /** De quanto em quanto tempo um app deixado aberto procura versão nova. */
 const CHECK_INTERVAL = 60 * 60 * 1000
@@ -24,6 +25,7 @@ function watchForUpdates(registration: ServiceWorkerRegistration) {
  * pede, em vez de recarregar a página no meio do uso.
  */
 export function UpdateBar() {
+  const t = useMessages()
   const {
     needRefresh: [needRefresh, setNeedRefresh],
     updateServiceWorker,
@@ -37,9 +39,9 @@ export function UpdateBar() {
 
   return (
     <div className="update-bar" role="status">
-      <span className="update-bar__text">Nova versão disponível.</span>
+      <span className="update-bar__text">{t.update.available}</span>
       <button type="button" className="btn btn--sm btn--ghost" onClick={() => setNeedRefresh(false)}>
-        Agora não
+        {t.update.later}
       </button>
       <button
         type="button"
@@ -48,11 +50,11 @@ export function UpdateBar() {
           // A troca leva um instante e termina recarregando a página; o botão
           // travado evita um segundo toque nesse meio-tempo.
           event.currentTarget.disabled = true
-          event.currentTarget.textContent = 'Atualizando…'
+          event.currentTarget.textContent = t.update.updating
           void updateServiceWorker()
         }}
       >
-        Atualizar
+        {t.update.now}
       </button>
     </div>
   )

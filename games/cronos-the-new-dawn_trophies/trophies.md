@@ -123,7 +123,7 @@ Find all of the comic books.
 
 **Tier:** 🥈 Silver · **Type:** Collection · **Origin:** PlayStation — *Unadulterated Joy*
 
-**How to verify:** Player-tracked: find all 10 comic books (the in-game collection screen is unconfirmed).
+**How to verify:** Count them as you go: there are 10 comic books.
 
 ---
 
@@ -133,7 +133,7 @@ Find all of the Travelogs.
 
 **Tier:** 🥈 Silver · **Type:** Collection · **Origin:** PlayStation — *The Archivist*
 
-**How to verify:** Player-tracked: find all 27 Travelogs (the in-game collection screen is unconfirmed).
+**How to verify:** Count them as you go: there are 27 Travelogs.
 
 > Three late Travelogs only appear after the Steelworks, Unity Hospital and the Abbey. Anything missed can be picked up in New Game+.
 

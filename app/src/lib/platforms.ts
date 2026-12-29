@@ -15,6 +15,13 @@ export const PLATFORMS: { id: string; label: string; match: RegExp }[] = [
   { id: 'wiiu', label: 'Wii U', match: /wii u/ },
 ]
 
+/** "Switch / Switch 2": o que cabe num título, no lugar da frase de `targetPlatform`. */
+export function shortPlatforms(targetPlatform: string): string {
+  const target = normalize(targetPlatform)
+  const labels = PLATFORMS.filter((p) => p.match.test(target)).map((p) => p.label)
+  return labels.join(' / ') || targetPlatform
+}
+
 /** O jogo roda em algum dos consoles escolhidos? Seleção vazia = sem restrição. */
 export function matchesPlatforms(targetPlatform: string, ids: string[]): boolean {
   if (ids.length === 0) return true

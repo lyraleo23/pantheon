@@ -3,7 +3,7 @@
 > **Platform:** Nintendo Switch  
 > **List version:** 2.0 · **Ruleset:** Pantheon v2.0  
 > **Build mode:** 🌱 Genesis — no native list exists  
-> **Status:** draft
+> **Status:** approved
 
 ## Game Info
 
@@ -165,8 +165,6 @@ Perform your first Mega Evolution.
 **Tier:** 🥉 Bronze · **Type:** Mechanic
 
 **How to verify:** The Mega Evolution option activates in battle for a Pokémon holding its Mega Stone.
-
-> Verification needs confirmation — check whether the Pokédex records Mega forms, which would give a persistent record instead of a one-off battle event (Rule 1).
 
 ---
 

@@ -1,5 +1,6 @@
 import { getState, type ChallengeProgress, type GameProgress, type ProgressState } from './progress'
 import { getPrefs, type Prefs } from './prefs'
+import { getMessages } from '../i18n'
 
 /**
  * O progresso mora no aparelho, então o backup é a única ponte entre o celular
@@ -36,7 +37,7 @@ export function downloadBackup() {
   const url = URL.createObjectURL(blob)
   const link = document.createElement('a')
   link.href = url
-  link.download = `pantheon-progresso-${new Date().toISOString().slice(0, 10)}.json`
+  link.download = `${getMessages().backup.filename}-${new Date().toISOString().slice(0, 10)}.json`
   link.click()
   URL.revokeObjectURL(url)
 }
@@ -53,30 +54,31 @@ export interface ParsedBackup {
 
 /** Lança com mensagem legível: é o que a tela mostra quando o arquivo não serve. */
 export function parseBackup(text: string): ParsedBackup {
+  const errors = getMessages().backup
   let parsed: unknown
   try {
     parsed = JSON.parse(text)
   } catch {
-    throw new Error('O arquivo não é um JSON válido.')
+    throw new Error(errors.notJson)
   }
 
   const backup = parsed as Partial<Backup>
   if (backup.format !== FORMAT) {
-    throw new Error('Este arquivo não é um backup do Pantheon.')
+    throw new Error(errors.notBackup)
   }
   if (typeof backup.version !== 'number' || backup.version > VERSION) {
-    throw new Error('Backup gerado por uma versão mais nova do app.')
+    throw new Error(errors.tooNew)
   }
 
   const games = backup.progress?.games
   if (!games || typeof games !== 'object') {
-    throw new Error('O backup não tem progresso dentro.')
+    throw new Error(errors.empty)
   }
 
   const clean: Record<string, GameProgress> = {}
   for (const [slug, game] of Object.entries(games)) {
     if (!game || !isEarnedMap(game.earned)) {
-      throw new Error(`Progresso inválido para "${slug}".`)
+      throw new Error(errors.invalid(slug))
     }
     clean[slug] = {
       earned: game.earned,
@@ -112,7 +114,10 @@ export function parseBackup(text: string): ParsedBackup {
 
   // As preferências são acessório: `replacePrefs` descarta o que não reconhece,
   // então um arquivo sem elas — ou com lixo — importa o progresso do mesmo jeito.
-  return { progress: { version: 1, games: clean, challenges }, prefs: backup.prefs }
+  return {
+    progress: { version: 1, games: clean, challenges },
+    prefs: backup.prefs,
+  }
 }
 
 /** Resumo mostrado na confirmação, antes de sobrescrever o que já existe. */

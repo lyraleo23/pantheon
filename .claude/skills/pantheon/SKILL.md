@@ -71,6 +71,7 @@ While designing, hold on to these:
 
 - **Every trophy needs a `verification` field that names where in the game the player confirms it.** If you cannot write that sentence honestly, the trophy violates Rule 1 and should not exist.
 - Trophy names and descriptions are always in **English**, including ported ones.
+- A trophy's `notes` show on the public site: write them as a tip for the player (what to do first, what can be missed), never as design reasoning or rule numbers. That goes in `game.notes`, which is not published.
 - The Platinum gets a thematic name (Rule 18), sits last, and is always `origin: original`.
 - IDs run `CODE-001` upward with no gaps. Pick a short uppercase `code` from the title.
 

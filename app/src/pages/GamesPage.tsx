@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { loadCatalog } from '../data/catalog'
 import type { CatalogEntry } from '../data/types'
-import { useAsync } from '../hooks/useAsync'
+import { useCatalog } from '../hooks/useCatalog'
+import { usePageMeta } from '../hooks/usePageMeta'
+import { useMessages } from '../i18n'
 import { useProgress, shelfOf, EMPTY_GAME, type Shelf } from '../store/progress'
 import { catalogProgress, platinumEarnedAt, type Progress } from '../lib/stats'
-import { PLATFORMS, matchesPlatforms } from '../lib/platforms'
+import { PLATFORMS, matchesPlatforms, shortPlatforms } from '../lib/platforms'
+import { DEFAULT_META } from '../lib/meta'
+import { gamePath, ROUTES } from '../lib/routes'
 import { normalize } from '../lib/format'
 import { ProgressBar } from '../components/ProgressBar'
 
@@ -13,20 +16,16 @@ import { ProgressBar } from '../components/ProgressBar'
  * Concluídos não é uma lista que se escolhe: o jogo platinado aparece lá sozinho
  * e, se perder a Platina, volta para a principal ou o backlog, onde estava.
  */
-type Tab = Shelf | 'done'
+type Place = Shelf | 'done'
+
+/** "Todos" é o catálogo inteiro: é onde cai quem chega sem ter escolhido nada. */
+type Tab = Place | 'all'
 
 type SortKey = 'progress' | 'title'
 
-const SORT_OPTIONS: { value: SortKey; label: string }[] = [
-  { value: 'progress', label: 'Progresso' },
-  { value: 'title', label: 'A–Z' },
-]
+const SORTS: SortKey[] = ['progress', 'title']
 
-const TAB_OPTIONS: { value: Tab; label: string }[] = [
-  { value: 'main', label: '⭐ Principal' },
-  { value: 'backlog', label: '📚 Backlog' },
-  { value: 'done', label: '💎 Concluídos' },
-]
+const TABS: Tab[] = ['all', 'main', 'backlog', 'done']
 
 interface View {
   shelf: Tab
@@ -35,7 +34,7 @@ interface View {
   platforms: string[]
 }
 
-const DEFAULT_VIEW: View = { shelf: 'main', sort: 'progress', platforms: [] }
+const DEFAULT_VIEW: View = { shelf: 'all', sort: 'progress', platforms: [] }
 
 /**
  * Abrir um jogo desmonta esta página: sem guardar a vista, voltar dele zeraria
@@ -63,7 +62,7 @@ function loadView(): View {
     if (!parsed || typeof parsed !== 'object') return DEFAULT_VIEW
     // Campo por campo: um valor que não reconhecemos volta ao padrão sozinho.
     return {
-      shelf: parsed.shelf === 'backlog' || parsed.shelf === 'done' ? parsed.shelf : 'main',
+      shelf: TABS.find((tab) => tab === parsed.shelf) ?? DEFAULT_VIEW.shelf,
       sort: parsed.sort === 'title' ? 'title' : 'progress',
       platforms: Array.isArray(parsed.platforms)
         ? parsed.platforms.filter((id) => PLATFORMS.some((p) => p.id === id))
@@ -78,21 +77,23 @@ function loadView(): View {
 interface Item {
   entry: CatalogEntry
   progress: Progress
-  tab: Tab
+  tab: Place
   /** Quando a Platina acendeu. Só existe nos concluídos. */
   completedAt?: number
 }
 
 function byTitle(a: Item, b: Item): number {
-  return a.entry.title.localeCompare(b.entry.title, 'pt-BR')
+  return a.entry.title.localeCompare(b.entry.title, 'en')
 }
 
 /**
- * O mais perto da Platina vem antes. `earned` desempata o arredondamento: 1 de
+ * O mais perto da Platina vem antes, e o que já chegou lá vai para o fim: só em
+ * "Todos" os dois se misturam. `earned` desempata o arredondamento: 1 de
  * 300 dá 0%, e mesmo assim é um jogo em andamento, não um que nem começou.
  */
 function byProgress(a: Item, b: Item): number {
   return (
+    Number(a.progress.complete) - Number(b.progress.complete) ||
     b.progress.percent - a.progress.percent ||
     b.progress.earned - a.progress.earned ||
     byTitle(a, b)
@@ -105,7 +106,9 @@ function byCompletion(a: Item, b: Item): number {
 }
 
 export function GamesPage() {
-  const { data, error, loading } = useAsync(() => loadCatalog(), [])
+  const t = useMessages()
+  usePageMeta(DEFAULT_META)
+  const { games: entries, error, loading } = useCatalog()
   const state = useProgress()
 
   const [view, setView] = useState<View>(loadView)
@@ -129,7 +132,7 @@ export function GamesPage() {
     }
   }, [view])
 
-  const games: Item[] = (data?.games ?? []).map((entry) => {
+  const games: Item[] = entries.map((entry) => {
     const game = state.games[entry.slug] ?? EMPTY_GAME
     const progress = catalogProgress(entry, game)
     if (!progress.complete) return { entry, progress, tab: shelfOf(game) }
@@ -141,6 +144,8 @@ export function GamesPage() {
     }
   })
 
+  /** Sem nada marcado nem escolhido: ainda precisa saber onde caiu. */
+  const isNew = Object.keys(state.games).length === 0
   const platinums = games.filter((g) => g.progress.complete).length
   const earned = games.reduce((sum, g) => sum + g.progress.earned, 0)
   const total = games.reduce((sum, g) => sum + g.progress.total, 0)
@@ -150,12 +155,13 @@ export function GamesPage() {
     matchesPlatforms(g.entry.targetPlatform, view.platforms) &&
     (!needle || normalize(g.entry.title).includes(needle))
 
-  const onTab = games.filter((g) => g.tab === view.shelf)
+  const isOn = (g: Item, tab: Tab) => tab === 'all' || g.tab === tab
+  const onTab = games.filter((g) => isOn(g, view.shelf))
   // A busca olha só a aba aberta; o que ela achar nas outras vira atalho no vazio.
   const elsewhere = needle
-    ? TAB_OPTIONS.filter((t) => t.value !== view.shelf)
-        .map((t) => ({ ...t, count: games.filter((g) => g.tab === t.value && matches(g)).length }))
-        .filter((t) => t.count > 0)
+    ? TABS.filter((tab) => tab !== view.shelf && tab !== 'all')
+        .map((tab) => ({ tab, count: games.filter((g) => isOn(g, tab) && matches(g)).length }))
+        .filter(({ count }) => count > 0)
     : []
   const visible = onTab
     .filter(matches)
@@ -173,17 +179,29 @@ export function GamesPage() {
           <h1>🏛️ Pantheon</h1>
           <p className="header__sub">
             {loading
-              ? 'Carregando…'
-              : `${games.length} jogos · ${earned}/${total} troféus · ${platinums} platinas`}
+              ? t.common.loading
+              : isNew
+                ? t.home.summaryNew(games.length, total)
+                : t.home.summary(games.length, earned, total, platinums)}
           </p>
         </div>
       </header>
 
-      <div className="page">
+      <div className="page page--wide">
+        {!loading && isNew && (
+          <section className="hero">
+            <h2 className="hero__title">{t.home.heroTitle}</h2>
+            <p className="hero__text">{t.home.heroText}</p>
+            <p className="hero__text">
+              <b>{t.home.heroPoints}</b> <Link to={ROUTES.about}>{t.home.heroLink}</Link>
+            </p>
+          </section>
+        )}
+
         {error && (
           <div className="empty">
             <div className="empty__icon">⚠️</div>
-            <p className="empty__title">Não deu para carregar o catálogo</p>
+            <p className="empty__title">{t.home.failed}</p>
             <p className="hint">{error.message}</p>
           </div>
         )}
@@ -191,10 +209,7 @@ export function GamesPage() {
         {!loading && !error && games.length === 0 && (
           <div className="empty">
             <div className="empty__icon">🏛️</div>
-            <p className="empty__title">Nenhuma lista ainda</p>
-            <p className="hint">
-              Gere uma com <code>/pantheon</code> e rode o build de novo.
-            </p>
+            <p className="empty__title">{t.home.empty}</p>
           </div>
         )}
 
@@ -203,14 +218,14 @@ export function GamesPage() {
             <input
               className="input"
               type="search"
-              placeholder="Buscar jogo…"
+              placeholder={t.home.search}
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              aria-label="Buscar jogo pelo nome"
+              aria-label={t.home.search}
             />
 
-            <div className="segmented">
-              {TAB_OPTIONS.map(({ value, label }) => (
+            <div className="segmented" role="group" aria-label={t.home.tabsLabel}>
+              {TABS.map((value) => (
                 <button
                   key={value}
                   type="button"
@@ -218,12 +233,12 @@ export function GamesPage() {
                   onClick={() => patch({ shelf: value })}
                   aria-pressed={view.shelf === value}
                 >
-                  <span>{label}</span>
+                  <span>{t.home.tabs[value]}</span>
                   <span className="segmented__count">
                     {/* Buscando, a contagem mostra onde estão os resultados. */}
                     {
                       games.filter(
-                        (g) => g.tab === value && (!needle || normalize(g.entry.title).includes(needle)),
+                        (g) => isOn(g, value) && (!needle || normalize(g.entry.title).includes(needle)),
                       ).length
                     }
                   </span>
@@ -232,7 +247,7 @@ export function GamesPage() {
             </div>
 
             <div className="chip-grid">
-              {SORT_OPTIONS.map(({ value, label }) => (
+              {SORTS.map((value) => (
                 <button
                   key={value}
                   type="button"
@@ -240,7 +255,11 @@ export function GamesPage() {
                   onClick={() => patch({ sort: value })}
                   aria-pressed={view.sort === value}
                 >
-                  {value === 'progress' && view.shelf === 'done' ? 'Recentes' : label}
+                  {value === 'title'
+                    ? t.home.sortTitle
+                    : view.shelf === 'done'
+                      ? t.home.sortRecent
+                      : t.home.sortProgress}
                 </button>
               ))}
             </div>
@@ -273,18 +292,18 @@ export function GamesPage() {
               <>
                 <div className="empty__icon">🔍</div>
                 <p className="empty__title">
-                  {needle ? 'Nenhum jogo com essa busca nesta aba' : 'Nenhum jogo com esses filtros'}
+                  {needle ? t.home.noneSearch : t.home.noneFilter}
                 </p>
                 {elsewhere.length > 0 && (
                   <div className="chip-grid" style={{ justifyContent: 'center', marginTop: 8 }}>
-                    {elsewhere.map(({ value, label, count }) => (
+                    {elsewhere.map(({ tab, count }) => (
                       <button
-                        key={value}
+                        key={tab}
                         type="button"
                         className="chip-option"
-                        onClick={() => patch({ shelf: value })}
+                        onClick={() => patch({ shelf: tab })}
                       >
-                        {label} · {count}
+                        {t.home.tabs[tab]} · {count}
                       </button>
                     ))}
                   </div>
@@ -293,53 +312,56 @@ export function GamesPage() {
             ) : view.shelf === 'done' ? (
               <>
                 <div className="empty__icon">💎</div>
-                <p className="empty__title">Nenhum jogo concluído ainda</p>
-                <p className="hint">Jogo platinado vem para cá sozinho.</p>
+                <p className="empty__title">{t.home.noneDone}</p>
+                <p className="hint">{t.home.noneDoneHint}</p>
               </>
             ) : view.shelf === 'main' ? (
               <>
                 <div className="empty__icon">📚</div>
-                <p className="empty__title">Lista principal vazia</p>
+                <p className="empty__title">{t.home.noneMain}</p>
                 <p className="hint">
-                  Jogo não iniciado fica no backlog. Abra um e toque em “Adicionar à lista principal”.
+                  {t.home.noneMainHint}
                 </p>
+                <button
+                  type="button"
+                  className="btn"
+                  style={{ marginTop: 12 }}
+                  onClick={() => patch({ shelf: 'all' })}
+                >
+                  {t.home.noneMainAction}
+                </button>
               </>
             ) : (
               <>
                 <div className="empty__icon">⭐</div>
-                <p className="empty__title">Backlog vazio</p>
-                <p className="hint">Nenhum jogo esperando a vez.</p>
+                <p className="empty__title">{t.home.noneBacklog}</p>
+                <p className="hint">{t.home.noneBacklogHint}</p>
               </>
             )}
           </div>
         )}
 
-        <div className="stack" style={{ marginTop: 16 }}>
+        <div className="game-grid">
           {visible.map(({ entry, progress }) => (
             <Link
               key={entry.slug}
-              to={`/jogo/${entry.slug}`}
+              to={gamePath(entry.slug)}
               className={progress.complete ? 'game-card is-platinum' : 'game-card'}
             >
               <div className="row row--between">
                 <span className="game-card__title">{entry.title}</span>
                 {progress.complete && (
-                  <span className="chip chip--platinum" title="Platina conquistada">
+                  <span className="chip chip--platinum" title={t.home.platinumEarned}>
                     💎
                   </span>
                 )}
               </div>
 
-              <p className="game-card__meta">{entry.targetPlatform}</p>
+              <p className="game-card__meta">{shortPlatforms(entry.targetPlatform)}</p>
 
-              {(entry.status === 'draft' || entry.dlcPacks > 0) && (
+              {entry.dlcPacks > 0 && (
                 <div className="chip-grid" style={{ marginTop: 8 }}>
-                  {entry.status === 'draft' && <span className="chip chip--warn">rascunho</span>}
-                  {entry.dlcPacks > 0 && (
-                    <span className="chip">
-                      +{entry.dlcTotal} de DLC
-                    </span>
-                  )}
+                  <span className="chip">{t.home.dlc(entry.dlcTotal)}</span>
                 </div>
               )}
 

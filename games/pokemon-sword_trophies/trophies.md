@@ -233,7 +233,7 @@ Reach at least the Great Ball Tier in the postgame Battle Tower.
 
 **How to verify:** The Battle Tower's tier display shows Great Ball Tier or higher reached.
 
-> Phrased as a one-time 'reach' milestone rather than a maintained streak, since sources disagreed on whether Battle Tower rank can regress after a loss.
+> This is about reaching the rank once, not keeping it.
 
 ---
 
@@ -311,7 +311,7 @@ Complete the Curry Dex by cooking all 151 curry recipes.
 
 **How to verify:** The Curry Dex screen shows 151/151 and the Gold Cooking Utensils reward is granted.
 
-> The Curry Dex is a discrete, fully game-tracked collection built from buying varied ingredients across Galar's towns rather than repetitive farming, so a full-completion Gold trophy is coherent with Rule 20 rather than excessive grinding.
+> Ingredients are sold in towns across Galar, so buy new ones as you travel.
 
 ---
 
@@ -419,7 +419,7 @@ Evolve Kubfu into Urshifu by conquering one of the Towers of Two Fists.
 
 ⚠️ **MISSABLE**
 
-> Only one Urshifu style is obtainable per playthrough via this method without trading for a second Kubfu; flagged missable per Rule 15.
+> You only get one Kubfu per playthrough, so you choose one style. Having both takes a trade.
 
 ---
 
@@ -521,7 +521,7 @@ Solve the Split-Decision Ruins puzzle and catch either Regieleki or Regidrago.
 
 ⚠️ **MISSABLE**
 
-> Regieleki and Regidrago are mutually exclusive on a single save; flagged missable per Rule 15.
+> You can only choose one of the two on each save file.
 
 ---
 

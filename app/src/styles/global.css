@@ -6,13 +6,12 @@
   --border: #2a303b;
   --text: #eef1f5;
   --text-dim: #98a2b3;
-  --text-faint: #6b7688;
+  --text-faint: #8590a2;
   --accent: #f0b429;
   --accent-ink: #1a1204;
   --accent-soft: rgba(240, 180, 41, 0.14);
   --danger: #f87171;
   --danger-soft: rgba(248, 113, 113, 0.13);
-  --warn: #fbbf24;
 
   /* Os quatro tiers do Pantheon. Também colorem a borda de cada troféu. */
   --bronze: #cd7f4d;
@@ -76,7 +75,73 @@ h3 {
 }
 
 .page {
-  padding: 0 16px calc(var(--tabbar-h) + 28px + env(safe-area-inset-bottom));
+  padding: 0 16px 28px;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* O rodapé é o fim de toda página: é ele que abre espaço para a barra de abas. */
+.footer {
+  padding: 18px 16px calc(var(--tabbar-h) + 24px + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--border);
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}
+
+.footer .footer__links {
+  margin-bottom: 10px;
+}
+
+.footer__links a {
+  color: var(--text-dim);
+}
+
+/* Apresentação da página inicial, só para quem ainda não marcou nada. */
+.hero {
+  padding: 8px 0 20px;
+}
+
+.hero__title {
+  font-size: 26px;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.hero__text {
+  max-width: 62ch;
+  margin: 10px 0 0;
+  color: var(--text-dim);
+}
+
+.hero__text b {
+  color: var(--text);
+}
+
+.prose {
+  max-width: 68ch;
+  color: var(--text-dim);
+}
+
+.prose h2 {
+  margin: 24px 0 8px;
+  color: var(--text);
+  font-size: 18px;
+}
+
+.prose p {
+  margin: 0 0 12px;
 }
 
 .header {
@@ -335,6 +400,14 @@ h3 {
   margin-top: 12px;
 }
 
+/* Uma coluna no celular; quantas couberem numa tela larga. */
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr));
+  gap: 10px;
+  margin-top: 16px;
+}
+
 /* --- Etiquetas ------------------------------------------------------- */
 
 .chip {
@@ -353,11 +426,6 @@ h3 {
 .chip--accent {
   background: var(--accent-soft);
   color: var(--accent);
-}
-
-.chip--warn {
-  background: rgba(251, 191, 36, 0.14);
-  color: var(--warn);
 }
 
 .chip--platinum {
@@ -867,4 +935,72 @@ h3 {
 
 .modal__actions .btn {
   flex: 1;
+}
+
+/* --- Tela larga ------------------------------------------------------ */
+
+/* As abas sobem para o topo e viram o menu do site; o conteúdo ganha largura. */
+@media (min-width: 900px) {
+  .app {
+    max-width: 760px;
+    padding-top: var(--tabbar-h);
+  }
+
+  .app:has(.page--wide) {
+    max-width: 1080px;
+  }
+
+  .header {
+    top: var(--tabbar-h);
+    padding-top: 20px;
+  }
+
+  .header h1 {
+    font-size: 26px;
+  }
+
+  .footer {
+    padding-bottom: 32px;
+  }
+
+  .tabbar {
+    top: 0;
+    bottom: auto;
+    border-top: none;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .tabbar__inner {
+    max-width: 1080px;
+    padding: 0 8px;
+    justify-content: center;
+  }
+
+  .tab {
+    flex: none;
+    flex-direction: row;
+    gap: 8px;
+    padding: 0 18px;
+    font-size: 14px;
+  }
+
+  .tab:hover {
+    color: var(--text);
+  }
+
+  .game-card:hover {
+    border-color: var(--text-faint);
+  }
+
+  .segmented {
+    max-width: 560px;
+  }
+
+  .update-bar {
+    bottom: 20px;
+  }
+
+  .modal-backdrop {
+    align-items: center;
+  }
 }
