@@ -11,7 +11,7 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 4,
     "estimatedHours": "12-20h",
-    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (co-op Scramble Blast and local multiplayer left out), only confirmed facts used, no DLC block because no paid DLC exists. Chapter titles and episode numbers are left out because they come from a single community source; story milestones use Rider unlocks, visible as padlocks. That Riders unlock through the story is confirmed by the manual; the order comes from one unlock list. Points to check in game: the 22 figures and 36 posters come from launch-era manual screenshots and may have changed with updates; what counts towards the 100% clear rate; whether Woz needs unlocking; the 12-upgrade limit was only seen on Zi-O; English menu labels of the Asian release were not seen. Estimated hours and difficulty are editorial guesses based on a 4-5 hour story. Audit round 1: revise (upgrade levels start at 0, result screen also shown on defeat, Free Battle settings); all findings addressed.",
+    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (co-op Scramble Blast and local multiplayer left out), only confirmed facts used, no DLC block because no paid DLC exists. Chapter titles and episode numbers are left out because they come from a single community source; story milestones use Rider unlocks, visible as padlocks. That Riders unlock through the story is confirmed by the manual; the order comes from one unlock list. Points to check in game: the 22 figures and 36 posters come from launch-era manual screenshots and may have changed with updates; what counts towards the 100% clear rate; whether Woz needs unlocking; English menu labels of the Asian release were not seen. Estimated hours and difficulty are editorial guesses based on a 4-5 hour story. Audit round 1: revise (upgrade levels start at 0, result screen also shown on defeat, Free Battle settings); all findings addressed. Audit round 2: revise (Free Battle wins could be claimed on a time-up, upgrade cap trophy was possible grind); settings now force a knockout win, the upgrade cap trophy was cut, the two first-item trophies were merged.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -87,7 +87,7 @@
       "id": "KRCS-007",
       "name": "The Orange Stage",
       "description": "Unlock Kamen Rider Gaim in Story mode.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "story",
       "verification": "The padlock on Kamen Rider Gaim is gone on the character select and My Rider screens.",
       "missable": false,
@@ -122,11 +122,11 @@
       "description": "Win a Free Battle as the hidden Rider, Shadow Moon, against at least one COM that is not set to stand still.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "Your Rider is ranked first on the Free Battle result screen.",
+      "verification": "With no time limit and a fixed number of lives, the match ends with your side winning, and the Free Battle result screen ranks you first.",
       "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "He is unlocked by playing through the story."
+      "notes": "He is unlocked by playing through the story. Set the time limit to infinite and lives to a fixed number, so that only knockouts can decide the match."
     },
     {
       "id": "KRCS-011",
@@ -162,7 +162,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Hard opens on a stage once you have met both of its conditions."
+      "notes": "Hard opens on a stage once you have met both of its conditions. Meet both again on the higher difficulty to be sure the rate goes up."
     },
     {
       "id": "KRCS-014",
@@ -173,7 +173,8 @@
       "verification": "My Page > Player Data: the story clear rate for Very Hard is above 0%.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Very Hard opens on a stage once you have met both of its conditions. Meet both again on the higher difficulty to be sure the rate goes up."
     },
     {
       "id": "KRCS-015",
@@ -214,27 +215,17 @@
     {
       "id": "KRCS-018",
       "name": "First on the Shelf",
-      "description": "Obtain a figure.",
+      "description": "Obtain your first figure and your first poster.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "My Page > Player Data: the figure total is at least 1.",
+      "verification": "My Page > Player Data: the figure total and the poster total are both at least 1.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Both are story rewards, shown in the reward box of a mission."
     },
     {
       "id": "KRCS-019",
-      "name": "Something for the Wall",
-      "description": "Obtain a poster.",
-      "tier": "bronze",
-      "type": "collection",
-      "verification": "My Page > Player Data: the poster total is at least 1.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "KRCS-020",
       "name": "Half the Wall Covered",
       "description": "Obtain half of the posters.",
       "tier": "silver",
@@ -245,7 +236,7 @@
       "origin": "original"
     },
     {
-      "id": "KRCS-021",
+      "id": "KRCS-020",
       "name": "The Museum of Riders",
       "description": "Obtain every figure.",
       "tier": "gold",
@@ -257,7 +248,7 @@
       "notes": "Figures are story rewards. Check the reward box of each mission before you start, and meet the mission condition to be sure of the reward."
     },
     {
-      "id": "KRCS-022",
+      "id": "KRCS-021",
       "name": "Wall to Wall Heroes",
       "description": "Obtain every poster.",
       "tier": "gold",
@@ -269,7 +260,7 @@
       "notes": "Posters are story rewards. Check the reward box of each mission before you start, and meet the mission condition to be sure of the reward."
     },
     {
-      "id": "KRCS-023",
+      "id": "KRCS-022",
       "name": "Power Up",
       "description": "Buy your first upgrade on the My Rider screen.",
       "tier": "bronze",
@@ -281,7 +272,7 @@
       "notes": "Open My Rider with X on the story map. Upgrades can be reset."
     },
     {
-      "id": "KRCS-024",
+      "id": "KRCS-023",
       "name": "Peak Condition",
       "description": "Raise one stat of any Rider to Lv. 5.",
       "tier": "silver",
@@ -293,19 +284,7 @@
       "notes": "The cost of the higher levels is unconfirmed. Points belong to the Rider who earned them, so stick with one. Bonus Missions pay more."
     },
     {
-      "id": "KRCS-025",
-      "name": "Fully Tuned",
-      "description": "Use every upgrade available to one Rider.",
-      "tier": "silver",
-      "type": "mechanic",
-      "verification": "The My Rider screen shows that Rider's upgrade count at its limit (12 of 12 for Zi-O).",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "The cost of the higher levels is unconfirmed. Points belong to the Rider who earned them, so stick with one. The limit does not let you max out all four stats."
-    },
-    {
-      "id": "KRCS-026",
+      "id": "KRCS-024",
       "name": "Class Dismissed",
       "description": "Complete a tutorial lesson.",
       "tier": "bronze",
@@ -316,7 +295,7 @@
       "origin": "original"
     },
     {
-      "id": "KRCS-027",
+      "id": "KRCS-025",
       "name": "Scramble Time",
       "description": "Activate a Scramble Blast in battle.",
       "tier": "bronze",
@@ -328,7 +307,7 @@
       "notes": "Press L and R together when the gauge is full."
     },
     {
-      "id": "KRCS-028",
+      "id": "KRCS-026",
       "name": "Time Break",
       "description": "Land a super finisher during a Scramble Blast.",
       "tier": "bronze",
@@ -340,7 +319,7 @@
       "notes": "Press L and R again while the Scramble Blast is active. You get one per activation."
     },
     {
-      "id": "KRCS-029",
+      "id": "KRCS-027",
       "name": "Boost Collector",
       "description": "Pick up 3 Rider Boosts in a single battle.",
       "tier": "bronze",
@@ -351,43 +330,43 @@
       "origin": "original"
     },
     {
-      "id": "KRCS-030",
+      "id": "KRCS-028",
       "name": "The Prophet's Blessing",
       "description": "Win a Free Battle as Kamen Rider Woz against at least one COM that is not set to stand still.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "Your Rider is ranked first on the Free Battle result screen.",
+      "verification": "With no time limit and a fixed number of lives, the match ends with your side winning, and the Free Battle result screen ranks you first.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Woz comes with the free Ver. 1.2.0 update. It is unconfirmed whether you must play part of the story to unlock him."
+      "notes": "Set the time limit to infinite and lives to a fixed number, so that only knockouts can decide the match. Woz comes with the free Ver. 1.2.0 update. It is unconfirmed whether you must play part of the story to unlock him."
     },
     {
-      "id": "KRCS-031",
+      "id": "KRCS-029",
       "name": "King of the Hill",
       "description": "Win a solo Free Battle against three COMs at the highest level, with all four fighters on different teams.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "You are ranked first among four fighters on the Free Battle result screen.",
+      "verification": "With no time limit and a fixed number of lives, you are the last fighter standing, and the Free Battle result screen ranks you first of four.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
+      "notes": "Set the time limit to infinite and lives to a fixed number, so that only knockouts can decide the match. Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
     },
     {
-      "id": "KRCS-032",
+      "id": "KRCS-030",
       "name": "Not Even Once",
       "description": "Win a solo Free Battle against a COM at the highest level without being knocked out.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The Free Battle result screen shows you in first place with 0 times knocked out.",
+      "verification": "With no time limit and a fixed number of lives, you win, and the Free Battle result screen shows 0 times knocked out for you.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
+      "notes": "Set the time limit to infinite and lives to a fixed number, so that only knockouts can decide the match. Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
     },
     {
-      "id": "KRCS-033",
+      "id": "KRCS-031",
       "name": "King of All Riders",
       "description": "Earn every other trophy.",
       "tier": "platinum",
