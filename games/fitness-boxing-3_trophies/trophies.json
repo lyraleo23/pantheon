@@ -10,8 +10,8 @@
     "genre": "Fitness, Rhythm",
     "releaseYear": 2024,
     "estimatedDifficulty": 3,
-    "estimatedHours": "10-20h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch and Nintendo Switch 2, with no system achievements. It has its own achievement list in My Data, but the research found no complete copy of it, so this list uses it as proof only for the few entries that were confirmed. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The list is for the Nintendo Switch version and also works in the Nintendo Switch 2 Edition of 2026; nothing in it needs the exclusive features of that edition (Boost Up, Advanced Judgment, camera play and GameShare). The game has no story mode with an ending, so the list follows the habit of training. The Platinum takes at least 30 days, which do not need to be in a row. These goals were left out: paid packs, two-player mode, the EX Achievements, all 45 sessions of Box and Bond, seasonal items (they depend on the date), a complete list of open exercises (the game shows no total), streaks of days, body weight, and the extra EX exercises (their conditions are not clear). Records of the first two games can be moved to this one. They do not count here: the Lounge shows the days of this game alone, and the play report lists the punches of each earlier game separately.",
+    "estimatedHours": "18-25h",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch and Nintendo Switch 2, with no system achievements. It has its own achievement list in My Data, but the research found no complete copy of it, so this list uses it as proof only for the few entries that were confirmed. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The list is for the Nintendo Switch version and also works in the Nintendo Switch 2 Edition of 2026; nothing in it needs the exclusive features of that edition (Boost Up, Advanced Judgment, camera play and GameShare). The game has no story mode with an ending, so the list follows the habit of training. The Platinum takes at least 30 days, which do not need to be in a row. These goals were left out: paid packs, two-player mode, the EX Achievements, the Box and Bond sessions of every instructor, seasonal items (they depend on the date), a complete list of open exercises (the game shows no total), streaks of days, body weight, the extra EX exercises (their conditions are not clear), and a target for the Fitness Age (the game does not explain how it is calculated). Records of the first two games can be moved to this one. They do not count here: count only the days you played this game. The play report lists the punches of each earlier game separately.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -66,14 +66,15 @@
     },
     {
       "id": "FBX3-005",
-      "name": "Loosen Up",
-      "description": "Complete a Stretch routine in Free Training.",
+      "name": "Slow and Steady",
+      "description": "Complete a Tai Chi routine with Kurogane.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The routine plays to its end.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Tai Chi is in Free Training, and only Kurogane teaches it. Both came in the free update 1.3.0."
     },
     {
       "id": "FBX3-006",
@@ -81,7 +82,7 @@
       "description": "Open a locked exercise in Free Training.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The exercise no longer shows a padlock in the list.",
+      "verification": "An exercise that showed a condition can now be started.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -152,7 +153,7 @@
       "description": "Train on 7 days in this game.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The Lounge shows the number of days for Fitness Boxing 3 alone: 7 or more. The calendar also shows the stamp of each day.",
+      "verification": "The monthly report shows on how many days you played. Add up the months: 7 days or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -197,7 +198,7 @@
       "id": "FBX3-016",
       "name": "Picked by the Pro",
       "description": "Put together an outfit that your instructor approves.",
-      "tier": "silver",
+      "tier": "bronze",
       "type": "collection",
       "verification": "The achievement for the outfit of that instructor is earned in My Data.",
       "missable": false,
@@ -215,7 +216,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The advanced combinations open after other exercises. The list shows what each one asks for. In Japanese they are called 上級コンビネーション."
+      "notes": "The advanced combinations open after other exercises. They come one level after the intermediate combinations; sort the list by difficulty with ZR to find them, and select one to see what it asks for."
     },
     {
       "id": "FBX3-018",
@@ -235,11 +236,11 @@
       "description": "Clear the five Box and Bond sessions of one instructor.",
       "tier": "gold",
       "type": "sidequest",
-      "verification": "The fifth session ends with two stars or more.",
+      "verification": "The fifth session ends with two stars or more. The achievement for the friendship with that instructor, in My Data, also shows it.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Players report about 90 exercises with the same instructor."
+      "notes": "One player reports 90 to 99 exercises with the same instructor."
     },
     {
       "id": "FBX3-020",
@@ -247,7 +248,7 @@
       "description": "Train on 30 days in this game.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The Lounge shows the number of days for Fitness Boxing 3 alone: 30 or more. The calendar also shows the stamp of each day.",
+      "verification": "The monthly report shows on how many days you played. Add up the months: 30 days or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -255,15 +256,15 @@
     },
     {
       "id": "FBX3-021",
-      "name": "Thirty Thousand Punches",
-      "description": "Throw 30,000 punches in total.",
+      "name": "Sixty Thousand Punches",
+      "description": "Throw 60,000 punches in total.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The monthly report shows the total of all time for this game: 30,000 punches or more. The achievement for the total number of punches, in My Data, shows it too.",
+      "verification": "The monthly report shows the total of all time for this game: 60,000 punches or more. The achievement for the total number of punches, in My Data, shows it too.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It takes about 9 hours of exercise."
+      "notes": "It takes about 18 hours of exercise."
     },
     {
       "id": "FBX3-022",
