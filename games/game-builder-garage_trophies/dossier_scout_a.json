@@ -1,0 +1,240 @@
+{
+  "beat": "campaign",
+  "game": "Game Builder Garage",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Interactive Lessons order",
+      "detail": "Intro ('Programming 101') -> 'Checkpoints - An Introduction' -> Lesson 1 -> Checkpoint 1 -> Lesson 2 -> Checkpoint 2 -> ... -> Lesson 6 -> Checkpoint 6 -> Lesson 7 -> Extra Checkpoint. Strictly linear: a later lesson cannot be picked early, and each checkpoint must be fully cleared to open the next lesson. English titles of the intro segments come from a fan wiki seen only in search snippets.",
+      "trackable": "Lesson selection screen lists the lessons and checkpoints.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://game.watch.impress.co.jp/docs/review/rev1/1328694.html", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/", "https://arschool.co.jp/blog/archives/7211", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq"]
+    },
+    {
+      "category": "lesson",
+      "name": "Tag Showdown",
+      "detail": "Lesson 1. Two-player tag action game. 7 steps. Unlocked by clearing 'Checkpoints - An Introduction'. Japanese: 二人対戦！おにごっこバトル.",
+      "trackable": "Step list on the lesson screen; progress resumes from the last cleared step.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/game-builder-garage-switch/", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/", "https://arschool.co.jp/blog/archives/7211"]
+    },
+    {
+      "category": "lesson",
+      "name": "On a Roll",
+      "detail": "Lesson 2. Motion-controlled (tilt) top-down ball maze. 8 steps (step count from one source). Unlocked by clearing Checkpoint 1.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/us/store/products/game-builder-garage-switch/", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"]
+    },
+    {
+      "category": "lesson",
+      "name": "Alien Blaster",
+      "detail": "Lesson 3. Scrolling shooter (UFO firing shots). 10 steps (one source). Unlocked by clearing Checkpoint 2.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://game-builder-garage.fandom.com/wiki/Programming_101 (search snippet)", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"]
+    },
+    {
+      "category": "lesson",
+      "name": "Risky Run",
+      "detail": "Lesson 4. Side-view action platformer with a boss (genre label inferred from step names: camera follows person, seesaw, moving platforms, punch item, boss, goal). 10 steps (one source). Unlocked by clearing Checkpoint 3.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"]
+    },
+    {
+      "category": "lesson",
+      "name": "Mystery Room",
+      "detail": "Lesson 5. 3D puzzle / escape-room game. 9 steps (one source). Unlocked by clearing Checkpoint 4.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/", "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html"]
+    },
+    {
+      "category": "lesson",
+      "name": "Thrill Racer",
+      "detail": "Lesson 6. Racing game against a computer driver. 8 steps (one source). Unlocked by clearing Checkpoint 5.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/us/store/products/game-builder-garage-switch/", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"]
+    },
+    {
+      "category": "lesson",
+      "name": "Super Person World",
+      "detail": "Lesson 7. 3D platformer. 7 steps (one source). Unlocked by clearing Checkpoint 6. Final step (Japanese: はじめてプログラマーの第一歩) has no guided instructions; the player customizes freely. An iMore article calls the seventh 'My Game'; treat that as an outlier.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/super-person-world.html", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints6.html", "https://puromin.com/navi-04/", "https://game-builder-garage.fandom.com/wiki/Programming_101 (search snippet)"]
+    },
+    {
+      "category": "count",
+      "name": "Lesson steps total",
+      "detail": "59 steps across the 7 lessons (7+8+10+10+9+8+7). Only one source gives the per-lesson breakdown; another confirms the 7-to-10 range. Do not build on the exact total without a second check.",
+      "trackable": "Per-lesson step list. No confirmed game-wide step total.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/", "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html"]
+    },
+    {
+      "category": "checkpoint",
+      "name": "Checkpoints - An Introduction",
+      "detail": "1 puzzle (make the Person jump to get the apple), run by Alice, before Lesson 1.",
+      "trackable": "Cleared state gates Lesson 1.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints-an-introduction.html", "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html"]
+    },
+    {
+      "category": "checkpoint",
+      "name": "Checkpoint 1 to Checkpoint 6",
+      "detail": "Six checkpoints of 5 puzzles each (30), numbered 1-1 to 6-5. Checkpoint N follows Lesson N and unlocks Lesson N+1. All puzzles are mandatory. Typical goal: change the program so the Person reaches an Apple. Hint bubbles and locked functions make them hard to fail.",
+      "trackable": "Puzzle selection screen per checkpoint; a 'Checkpoint 1 - All Clear!' banner is reported.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html", "https://geekdad.com/2021/06/game-builder-garage-review/", "https://www.gamespot.com/reviews/game-builder-garage-review-building-blocks/1900-6417690/", "https://www.engadget.com/nintendo-switch-game-builder-garage-review-140010567.html"]
+    },
+    {
+      "category": "checkpoint",
+      "name": "Extra Checkpoint",
+      "detail": "50 optional puzzles (numbered 1-50), unlocked after all 7 lessons are completed. No help videos (one review). Some use Nodon never taught in the lessons. Mandatory lesson-path puzzles are 31; with the Extra set the game has 81.",
+      "trackable": "Numbered puzzle list. Whether it shows a cleared mark per puzzle or an X/50 counter is unconfirmed; an all-clear state is not confirmed for this set.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://ja.wikipedia.org/wiki/ナビつき!_つくってわかる_はじめてゲームプログラミング", "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html", "https://studio.beatnix.co.jp/category/kids-it/kids-programming/hajimete-game-programming/"]
+    },
+    {
+      "category": "unlock",
+      "name": "Free Programming",
+      "detail": "Opens after completing Lesson 1 (Tag Showdown). Each completed lesson game is added to Free Programming, where it can be played and edited. Lesson games use save slots (64 slots total).",
+      "trackable": "Main menu mode; completed lesson games appear in the game list.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq", "https://ja.wikipedia.org/wiki/ナビつき!_つくってわかる_はじめてゲームプログラミング", "https://geekdad.com/2021/06/game-builder-garage-review/"]
+    },
+    {
+      "category": "ending",
+      "name": "End of Lesson 7: thank-you message and Nodon farewells",
+      "detail": "A player blog reports a 'Thank you for playing' message and individual closing lines from the Nodon after the final lesson.",
+      "trackable": "One-time scene; rewatch option unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.mo3ore.com/hajimete-game-programing-2/"]
+    },
+    {
+      "category": "ending",
+      "name": "Completion certificate",
+      "detail": "Received for finishing all lessons, per one player blog; one Japanese guide shows an image captioned as an all-lessons certificate. A UK review instead describes a certificate per finished lesson game. Scope (per lesson vs. whole course) and where it can be viewed again are unresolved.",
+      "trackable": "Unknown whether it is stored and viewable in a menu.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.mo3ore.com/hajimete-game-programing-2/", "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html", "https://www.familyonthego.co.uk/reviews/video-game-review/review-of-nintendo-s-game-builder-garage/ (search snippet)"]
+    },
+    {
+      "category": "ending",
+      "name": "Credits",
+      "detail": "Reviews quote the game's credits as listing untaught Nodon as 'the Nodon you didn't meet', so a credits sequence exists. When it plays is not confirmed (presumably after Lesson 7).",
+      "trackable": "No known counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendolife.com/reviews/nintendo-switch/game_builder_garage (search snippet)", "https://inversezone.com/2021/06/10/game-builder-garage-review-switch/ (search snippet)"]
+    },
+    {
+      "category": "character",
+      "name": "Bob",
+      "detail": "Blue-dot guide who leads the lesson steps. The Nodon call him Dr. Bob in Japanese (ボブ博士, single source).",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://miketendo64.com/2021/06/12/explay-game-builder-garage/", "https://www.superparent.com/game-builder-garage-review/", "https://gamingtrend.com/reviews/unity-for-youngsters-game-builder-garage-review/"]
+    },
+    {
+      "category": "character",
+      "name": "Alice",
+      "detail": "Pink-dot guide who runs the Checkpoints and Alice's Guide (Nodon reference tutorials). Guide entries are added as lesson steps are cleared (one source); the systems scout should verify.",
+      "trackable": "Alice's Guide menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://miketendo64.com/2021/06/12/explay-game-builder-garage/", "https://www.superparent.com/game-builder-garage-review/", "https://dswiipspwikips3.jp/game-builder-garage/contents/game-system.html"]
+    },
+    {
+      "category": "character",
+      "name": "Nodon",
+      "detail": "Creature-like programming blocks with faces and personalities (e.g. Person Nodon). Not all of them appear in the lessons.",
+      "trackable": "Nodon reference is the systems beat.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Game_Builder_Garage", "https://ja.wikipedia.org/wiki/ナビつき!_つくってわかる_はじめてゲームプログラミング"]
+    },
+    {
+      "category": "length",
+      "name": "Lesson length",
+      "detail": "About 8 hours for all lessons, excluding checkpoints (Engadget); 40 to 90 minutes per lesson. Each lesson displays an estimated duration.",
+      "trackable": "Estimated time shown per lesson.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.engadget.com/nintendo-switch-game-builder-garage-review-140010567.html", "https://www.superparent.com/game-builder-garage-review/"]
+    },
+    {
+      "category": "demo",
+      "name": "Free demo",
+      "detail": "eShop demo containing the first lesson, Tag Showdown. Whether it is still listed and whether its save carries to the full game are unconfirmed.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/au/games/nintendo-switch/game-builder-garage/ (search snippet)", "https://nintendowire.com/news/2021/06/11/game-builder-garage-demo-lets-you-test-drive-through-its-first-lesson/ (search snippet)", "https://www.gamespot.com/articles/game-builder-garage-is-available-now-with-a-free-demo/1100-6492959/ (search result title)"]
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo Switch exclusive",
+      "detail": "Released June 11, 2021 by Nintendo, on Switch only. Runs on Switch 2.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Game_Builder_Garage", "https://www.nintendo.com/us/store/products/game-builder-garage-switch/"]
+    },
+    {
+      "category": "platform",
+      "name": "No native achievements",
+      "detail": "Nintendo Switch has no system-level achievement system, and no source mentions in-game achievements. Not specifically searched; rests on general platform knowledge.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["general platform knowledge"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Lessons completed (7)", "where": "Interactive Lessons selection screen (sequential unlock); a 'Lesson N - Game Complete' banner on finishing; completed game added to Free Programming", "confidence": "medium" },
+    { "stat": "Steps cleared within a lesson (7 to 10 per lesson)", "where": "Lesson step list; resume from last cleared step", "confidence": "high" },
+    { "stat": "Checkpoint puzzles cleared (1 + 6x5)", "where": "Checkpoint puzzle selection screen; 'All Clear!' banner", "confidence": "medium" },
+    { "stat": "Extra Checkpoint puzzles cleared (50)", "where": "Extra Checkpoint puzzle list; the form of the cleared mark is not confirmed", "confidence": "low" },
+    { "stat": "Game-wide completion percentage, stamps or stars", "where": "None found in any source. Absence is not proven; do not assume one exists.", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Only one platform release. On Switch 2 it runs via compatibility, and a free update adds display optimizations and Joy-Con 2 mouse controls.", "confidence": "high" },
+    { "note": "Joy-Con 2 has no IR Motion Camera, so IR-related Nodon are unavailable with those controllers. No source says this affects lessons or checkpoints.", "confidence": "medium" },
+    { "note": "'Game Builder Garage 2' and 'NSO Edition' pages on fantendo are fan fiction wiki content; ignore them.", "confidence": "high" }
+  ],
+  "gaps": [
+    "No missable content was identified in the lessons or checkpoints, but no source states outright that nothing is missable.",
+    "Whether completed lessons and checkpoint puzzles can be replayed, and whether lesson progress can be reset, was not confirmed.",
+    "Whether deleting a saved lesson game affects lesson completion status was not confirmed.",
+    "No source describes the visual completion mark (check, stamp, star) on the lesson or checkpoint selection screens. A video or in-game screenshot would settle this.",
+    "Whether the Extra Checkpoint shows a cleared count or mark per puzzle, or any reward or message for clearing all 50, was not found.",
+    "Certificate: per lesson or for the whole course, whether it is stored, and whether it carries a player name are unresolved.",
+    "Credits timing and the end-of-Lesson-7 sequence are weakly sourced.",
+    "Per-lesson step counts (total 59) rest mainly on one Japanese guide.",
+    "English puzzle names inside Checkpoints 1-6 and the Extra Checkpoint were not confirmed (only 'Moving a Movable Object' and 'Just the Right Range' from GeekDad). The Japanese names are at dswiipspwikips3.jp; do not use translations of them as in-game English names.",
+    "English step names were not collected.",
+    "Demo: current availability and save carry-over unconfirmed.",
+    "The official manual was not found; fandom wiki pages could not be opened (HTTP 402) and are cited only from search snippets."
+  ]
+}
