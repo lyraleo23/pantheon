@@ -36,6 +36,17 @@ export interface ChallengeProgress {
   ignored: string[]
   /** Vence a escolha de cada jogo, só neste desafio. Sem ela, vale a do jogo. */
   revealSecrets?: boolean
+  /**
+   * Períodos em que o desafio, já encerrado, voltou a valer. O que for obtido
+   * dentro deles soma ao que valeu no mês original. É o histórico da retomada.
+   */
+  resumed?: ResumeWindow[]
+}
+
+/** Instantes em ms: `from` inclusivo, `to` exclusivo. */
+export interface ResumeWindow {
+  from: number
+  to: number
 }
 
 export interface ProgressState {
@@ -187,6 +198,21 @@ export function setShelf(slug: string, shelf: Shelf) {
 function updateChallenge(id: string, change: Partial<ChallengeProgress>) {
   const current = state.challenges?.[id] ?? { ignored: [] }
   commit({ ...state, challenges: { ...state.challenges, [id]: { ...current, ...change } } })
+}
+
+/** Volta a contar um desafio encerrado, de agora até `until`. */
+export function resumeChallenge(challengeId: string, until: number) {
+  const resumed = state.challenges?.[challengeId]?.resumed ?? []
+  updateChallenge(challengeId, { resumed: [...resumed, { from: Date.now(), to: until }] })
+}
+
+/** Encerra a retomada agora. O que foi obtido até aqui continua valendo. */
+export function stopResume(challengeId: string) {
+  const now = Date.now()
+  const resumed = (state.challenges?.[challengeId]?.resumed ?? []).map((w) =>
+    w.from <= now && now < w.to ? { ...w, to: now } : w,
+  )
+  updateChallenge(challengeId, { resumed })
 }
 
 /** Tira o troféu das indicações do desafio, ou devolve se já estava fora. */

@@ -97,10 +97,16 @@ export function parseBackup(text: string): ParsedBackup {
   const challenges: Record<string, ChallengeProgress> = {}
   for (const [id, challenge] of Object.entries(backup.progress?.challenges ?? {})) {
     if (!Array.isArray(challenge?.ignored)) continue
+    const resumed = Array.isArray(challenge.resumed)
+      ? challenge.resumed.filter(
+          (w) => typeof w?.from === 'number' && typeof w?.to === 'number' && w.from <= w.to,
+        )
+      : []
     challenges[id] = {
       ignored: challenge.ignored.filter((key) => typeof key === 'string'),
       revealSecrets:
         typeof challenge.revealSecrets === 'boolean' ? challenge.revealSecrets : undefined,
+      resumed: resumed.length > 0 ? resumed : undefined,
     }
   }
 
