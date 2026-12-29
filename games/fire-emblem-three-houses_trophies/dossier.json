@@ -1,0 +1,1875 @@
+{
+  "game": "Fire Emblem: Three Houses",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Last month to recruit students in Part I: Chapter 11 (GameWith, for the Crimson Flower route) or Chapter 12 (Serenes Forest). Use Chapter 11 as the safe limit.",
+    "Saint statues: the renown numbers are cumulative (10,000 for one full statue) according to scout C and several guides; scout B left it open.",
+    "Lost items: 102 or 117. Not used as a total.",
+    "S support prompt: just before or just after the final battle, depending on the source."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Part I and Part II",
+      "detail": "Part I (called White Clouds) is a Prologue plus Chapters 1-12. A five-year timeskip follows, then Part II. There are four Part II routes. Black Eagles gets its own Chapter 12 variant when Byleth sides with Edelgard.",
+      "trackable": "The current chapter is shown in game. Exact display location not verified.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses",
+        "https://www.rpgsite.net/feature/8833-fire-emblem-three-houses--routes-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "chapter_list_part1",
+      "name": "Shared Part I chapters",
+      "detail": "Prologue: An Inevitable Encounter (boss Kostas). 1: Three Houses (mock battle against the other house leaders). 2: Familiar Scenery (Kostas). 3: Mutiny in the Mist (Lonato). 4: The Goddess's Rite of Rebirth (Death Knight, Mysterious Mage). 5: Tower of Black Winds (Miklan). 6: Rumors of a Reaper (Death Knight). 7: Field of the Eagle and Lion (other house leaders). 8: The Flame in the Darkness (Solon). 9: The Cause of Sorrow. 10: Where the Goddess Dwells (Kronya, Solon). 11: Throne of Knowledge (Flame Emperor). 12: To War (Edelgard), or on Crimson Flower, Outset of a Power Struggle (Rhea). Boss column comes from a single wiki table parsed automatically, so treat bosses below final-chapter level as medium.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "route",
+      "name": "Silver Snow",
+      "detail": "Black Eagles, siding with the Church. Also the default if the Crimson Flower prerequisites are not met. Part II is Chapters 13-21 (9 chapters): 13 Reunion at Dawn (Pallardó); 14 A King Without a Kingdom (Randolph); 15 Valley of Torment (Gwendal); 16 The Rose-Colored River (Ladislava and others); 17 The Impregnable Fortress (Death Knight); 18 The Chaos of War (Hubert, Death Knight); 19 Conclusion of the Crossing Roads (Edelgard); 20 The City Without Light (Thales); 21 Following a Dream. Final boss: Rhea as The Immaculate One.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses",
+        "https://fireemblemwiki.org/wiki/Following_a_Dream",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "route",
+      "name": "Azure Moon",
+      "detail": "Blue Lions, chosen at the start of the game; no later branch. Part II is Chapters 13-22 (10 chapters): 13 Reunion at Dawn (Pallardó); 14 The Delusional Prince (Randolph); 15 Valley of Torment (Gwendal); 16 The Rose-Colored River (Ladislava and others); 17 Blood of the Eagle and Lion (Edelgard, Claude); 18 The King's Triumphant Return (Cleobulus); 19 The Golden Deer's Plea (Lord Arundel); 20 The Impregnable Fortress (Death Knight); 21 Our Chosen Paths (Hubert); 22 Oath of the Dagger. Final boss: Hegemon Edelgard.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses",
+        "https://fireemblemwiki.org/wiki/Oath_of_the_Dagger"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "route",
+      "name": "Verdant Wind",
+      "detail": "Golden Deer, chosen at the start of the game; no later branch. Part II is Chapters 13-22 (10 chapters): 13 Reunion at Dawn (Pallardó); 14 The Alliance Leader's Ambitions (Randolph); 15 Valley of Torment (Gwendal); 16 The Rose-Colored River (Ladislava and others); 17 Blood of the Eagle and Lion (Edelgard, Dimitri); 18 The Golden Scheme (Death Knight and others); 19 The Chaos of War (Hubert, Death Knight); 20 Conclusion of the Crossing Roads (Edelgard); 21 The City Without Light (Thales); 22 Fódlan's New Dawn. Final boss: Nemesis.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses",
+        "https://fireemblemwiki.org/wiki/Fodlan%27s_New_Dawn"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "route",
+      "name": "Crimson Flower",
+      "detail": "Black Eagles, siding with Edelgard. Chapter 12 is Outset of a Power Struggle, then Part II is Chapters 13-18 (6 chapters): 13 Beyond Escape (Judith); 14 The Master Tactician (Claude); 15 Tempest of Swords and Shields (Seteth, Flayn and others); 16 Lady of Deceit (Cornelia and others); 17 Field of Revenge (Dimitri and others); 18 To the End of a Dream. Final boss: The Immaculate One (Rhea). Shortest route.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Crimson_Flower",
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses",
+        "https://fireemblemwiki.org/wiki/To_the_End_of_a_Dream"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "route_choice",
+      "name": "House selection",
+      "detail": "The house (Black Eagles, Blue Lions, Golden Deer) is picked near the start of the game and cannot be changed in that playthrough. Blue Lions leads to Azure Moon, Golden Deer to Verdant Wind, Black Eagles to Crimson Flower or Silver Snow. Seeing all four routes needs at least three campaigns, plus either a second Black Eagles campaign or a save kept before the split.",
+      "missable": true,
+      "spoiler": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.rpgsite.net/feature/8833-fire-emblem-three-houses--routes-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Crimson Flower prerequisites (hidden split)",
+      "detail": "Black Eagles only, Chapter 11 (Pegasus Moon). All of the following: (1) C+ support or higher with Edelgard; GameWith gives the date as 2/8, i.e. the start of the chapter's month. (2) During monastery exploration in that month (GameWith window: 8th to 22nd), talk to Edelgard and agree to go with her to Enbarr (her coronation). This ends the exploration day and skips the next instruction period; on the 22nd there is no lost lesson. (3) After the Chapter 11 story battle (dated the 29th), choose '(I must protect Edelgard.)'. Refusing her, lacking C+, or never talking to her locks Silver Snow. Meeting 1 and 2 and then choosing the other option also gives Silver Snow.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Throne_of_Knowledge",
+        "https://gamewith.net/fire-emblem-three-houses/article/show/10464",
+        "https://www.rpgsite.net/feature/8833-fire-emblem-three-houses--routes-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "route_consequence",
+      "name": "Crimson Flower departures",
+      "detail": "Choosing Crimson Flower removes Rhea, Flayn, Seteth, Cyril and Catherine from your side. GameWith also says Hubert leaves and warns their gear and items are lost; the Hubert part looks doubtful or temporary, so do not build on it.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://gamewith.net/fire-emblem-three-houses/article/show/10464"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "White Heron Cup (Dancer class)",
+      "detail": "Chapter 9 (Ethereal Moon), calendar date the 16th. One chosen student competes; the winner unlocks the Dancer class. Only chance per playthrough. Winning depends mainly on the entrant's Charm. Losing means no Dancer that run.",
+      "trackable": "The winner gets Dancer certification; no dedicated record screen confirmed.",
+      "missable": true,
+      "spoiler": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.fireemblemwiki.org/wiki/The_Cause_of_Sorrow",
+        "https://gameranx.com/?p=178157",
+        "https://www.rpgsite.net/feature/8831-fire-emblem-three-houses-dancer-guide-unlocking-the-dancer-via-the-white-heron-cup-plus-best-dancer-suggestions"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Goddess Tower scene",
+      "detail": "Chapter 9 ball night. Byleth meets one character there: the highest support by default, or one picked by talking to the Gatekeeper that month (only S-support-eligible units). One per playthrough.",
+      "trackable": "Replayable from the Goddess Tower page of the Event Gallery (Extras, after a clear; added in v1.0.2). Whether locked entries or a total are shown is not confirmed.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://www.fireemblemwiki.org/wiki/The_Cause_of_Sorrow",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Last Part I window (recruitment and paralogues)",
+      "detail": "Chapter 11 is, on Crimson Flower, the last monastery month to recruit students from other houses before Part I ends, and the last chance for Part I paralogues except Dividing the World. Exact recruit-by-route rules and paralogue deadlines belong to the side content scout.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Throne_of_Knowledge (seen through search summary of the Fandom page as well)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "milestone",
+      "name": "Shared story milestones",
+      "detail": "Byleth gains Sothis and Divine Pulse (Prologue); picks a house (Chapter 1); receives the Sword of the Creator (Chapter 4); White Heron Cup and ball, then Jeralt's death (Chapter 9); Sothis merges fully with Byleth (Chapter 10); Holy Tomb and the Flame Emperor's identity (Chapter 11); attack on Garreg Mach (Chapter 12); five-year timeskip and reunion (Chapter 13; on Crimson Flower, Chapter 13 is Beyond Escape).",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_chapters_in_Fire_Emblem:_Three_Houses",
+        "search summaries of TV Tropes for Chapter 4 and 11; chapter placement of other events partly recollection"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss_optional",
+      "name": "Death Knight (Chapter 6, Rumors of a Reaper)",
+      "detail": "Optional. Victory is 'Defeat the Death Knight or rout all other enemies', 25-turn limit. Killing him before the last other enemy is said to drop a Dark Seal (weaker source).",
+      "trackable": "No kill record confirmed; the Dark Seal in inventory is the only trace.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://samurai-gamers.com/fire-emblem-three-houses/chapter-6-rumors-of-a-reaper-story-walkthrough/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss_optional",
+      "name": "Death Knight (Chapter 4, The Goddess's Rite of Rebirth)",
+      "detail": "Appears in the Holy Mausoleum battle and does not need to be defeated to win. Recollection, not confirmed by search.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "low",
+      "sources": [
+        "recollection"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss_mandatory",
+      "name": "Route final bosses",
+      "detail": "Mandatory: The Immaculate One (Silver Snow Ch.21; Crimson Flower Ch.18), Hegemon Edelgard (Azure Moon Ch.22), Nemesis (Verdant Wind Ch.22). Other chapter bosses are mandatory or optional depending on each map's victory condition, which was not checked map by map.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Following_a_Dream",
+        "https://fireemblemwiki.org/wiki/To_the_End_of_a_Dream",
+        "https://fireemblemwiki.org/wiki/Oath_of_the_Dagger",
+        "https://fireemblemwiki.org/wiki/Fodlan%27s_New_Dawn"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Normal, Hard, Maddening",
+      "detail": "Maddening was added free in v1.0.2 (September 2019) and is selectable on a new game or New Game+. Difficulty can only be lowered mid-run, never raised (source covers Normal/Hard; whether Maddening can be lowered is unconfirmed, though the same rule probably applies). Maddening allows fewer Divine Pulse uses (one summary says max 10 instead of 13).",
+      "trackable": "No in-game clear-by-difficulty record confirmed. The only confirmed persistent mark is the title screen change for a Maddening clear without New Game+ data. Hard and Normal clears leave no confirmed difficulty record.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamewith.net/fire-emblem-three-houses/article/show/10291",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses",
+        "https://nintendoeverything.com/fire-emblem-three-houses-update-out-now-version-1-0-2-wave-2-expansion-pass-dlc-maddening-mode/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Classic / Casual",
+      "detail": "Classic has permadeath; in Casual fallen units return after the battle. Chosen at the start of a game and cannot be changed during that playthrough. Can be chosen again when starting New Game+.",
+      "trackable": "No record that a clear was done on Classic was found.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://gamewith.net/fire-emblem-three-houses/article/show/10291",
+        "https://www.rpgsite.net/feature/8750-fire-emblem-three-houses-new-game-plus-and-renown-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "One story ending per route, plus character epilogues",
+      "detail": "Each of the four routes has its own story ending. Byleth's epilogue varies by S-support partner (or solo / with Sothis), and other characters get paired or solo epilogues from their supports. No bad or alternate ending per route was found. Titles for Byleth: Ruler of Dawn (Verdant Wind), Guardian of Order (Azure Moon), Wings of the Hegemon (Crimson Flower), and for Silver Snow the wiki summary gave 'Wandering Flame' (verify).",
+      "trackable": "No ending list or ending counter found.",
+      "missable": false,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Byleth/Endings_(Three_Houses)",
+        "https://fireemblemwiki.org/wiki/Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "S support choice",
+      "detail": "Only Byleth can reach S, with one partner per playthrough. The partner needs A support before the final battle and must be on your roster. Sources conflict on the exact timing of the prompt (before the final battle on the last calendar day vs. just after it); the S scene plays before the credits. Making a save before the final chapter is the safe advice.",
+      "trackable": "No collection screen for S supports seen across playthroughs was confirmed.",
+      "missable": true,
+      "spoiler": true,
+      "confidence": "medium",
+      "sources": [
+        "search summaries of TV Tropes, game8 and supercheats walkthroughs",
+        "https://www.supercheats.com/fire-emblem-three-houses/walkthrough/chapter-22-fodlans-new-dawn"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "post_clear",
+      "name": "Cleared-game data and title screen",
+      "detail": "After the credits of any route you are prompted to create Cleared-Game Data. Such saves and New Game+ saves carry a Sothis mark. The Event Gallery unlocks in Extras. Loading or having a clear reportedly puts a sleeping Sothis on the title screen throne. Clearing Maddening on a file that did not load previous clear data changes the title screen (yellow light over the throne); Nintendo of America announced this change.",
+      "trackable": "Sothis mark on the save slot; title screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://x.com/NintendoAmerica/status/1171592687004209152",
+        "https://fireemblemwiki.org/wiki/New_Game%2B",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses",
+        "TV Tropes via search summary (sleeping Sothis, low-medium on its own)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "new_game_plus",
+      "name": "New Game+",
+      "detail": "Start a new game and load Cleared-Game Data. Carries over Renown, hired battalions, shop and saint statue levels, play time. A journal in Byleth's room lets you spend Renown to restore professor level, skill levels, class masteries, Byleth's supports and buy Crest items; most need to have been achieved in the clear file. Some Crest items are free according to the route cleared. You can change house, difficulty, Classic/Casual and Byleth's gender. Character levels and gold do not carry over. Renown bonus for NG+ grows with playthroughs and difficulty (exact figures conflict between sources).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/New_Game%2B",
+        "https://www.rpgsite.net/feature/8750-fire-emblem-three-houses-new-game-plus-and-renown-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Hours",
+      "detail": "Director: about 80 hours for one route without skipping voices or cutscenes. Other outlets: about 40 hours for a brisk story run; 200+ hours for everything. Game Rant lists about 48.5 main story and 192 completionist. No reliable per-route figures; Crimson Flower is shortest (18 chapters vs 21-22). Howlongtobeat could not be fetched.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendolife.com/news/2019/07/fire_emblem_three_houses_director_reveals_it_took_him_80_hours_to_complete_one_pathway",
+        "https://gamerant.com/how-long-to-beat-fire-emblem/",
+        "https://primagames.com/tips/fire-emblem-three-houses-chapters-guide-story-paths"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievements",
+      "name": "No native system achievements",
+      "detail": "Nintendo Switch has no system-level achievement or trophy feature. No official statement was fetched; a search only surfaced a petition asking Nintendo to add one. Nothing found suggests Three Houses has its own in-game achievement list.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.change.org/p/nintendo-bring-achievements-to-the-switch-and-switch-2",
+        "general platform knowledge"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Tales of the Red Canyon",
+      "detail": "Ch 8-10. Focus Sothis (Byleth). Boss Wild Demonic Beast. Reward: +3 Divine Pulse charges, Umbral Steel; fe3h also lists Knowledge Gem. One Game8 snippet shows Ch 8 only and calls it hard-mode tied; whether difficulty gates it is unconfirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "War for the Weak",
+      "detail": "Ch 6-11. BL only. Dedue. Reward: Duscur Heavy Soldiers battalion, bullions; fe3h adds Steel Sword, Talisman.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "True Chivalry",
+      "detail": "Ch 8-11. Felix. Reward: Aegis Shield, Wo Dao, Fraldarius Soldiers, bullions.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Falling Short of Heaven",
+      "detail": "Ch 9-11. Ashe and/or Catherine. Reward: Critical Ring, Shoes of the Wind, Umbral Steel, Gaspard Knights.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "The Forgotten",
+      "detail": "Ch 7-11. Sylvain. Reward: Gautier Knights, Longbow, bullions, Talisman (the last two depend on how many Thieves are defeated). Lance of Ruin only if not already claimed in Ch 5.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "W-PAR",
+        "https://fireemblemwiki.org/wiki/The_Forgotten",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Rumored Nuptials",
+      "detail": "Ch 7-11. Dorothea and/or Ingrid. Reward: Luin (Lúin), Goddess Ring, Galatea Pegasus Co.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Land of the Golden Deer",
+      "detail": "Ch 7-11. Lorenz. Boss Acheron. Reward: Thyrsus, Gloucester Knights.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Death Toll",
+      "detail": "Ch 8-11. Raphael and/or Ignatz. Reward: Leicester Mercenaries, Victor Private Military, Killer Bow, Short Axe, Short Spear, bullions.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Sword and Shield of Seiros",
+      "detail": "Ch 7-11. Alois and/or Shamir. Reward: Seiros Archers, Holy Knights of Seiros, Seraph Robe, bullions.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "Oil and Water",
+      "detail": "Ch 8-11. Hanneman and/or Manuela. Reward: Rapier, Experience Gem, Macuil Evil Repelling Co., Indech Sword Fighters.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part1",
+      "name": "An Ocean View",
+      "detail": "Ch 9-11. Seteth and/or Flayn. Reward: Spear of Assal, Caduceus Staff, Cichol Wyvern Co., Cethleann Monks.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-both",
+      "name": "Dividing the World",
+      "detail": "Ch 10-18 (spans the time skip). Not available on CF. Hilda and Cyril. Reward: Freikugel, Hexlock Shield, Goneril Valkyries, Almyra Mercenaries, Large Bullion. Some sources write the name as 'A Divided World' / 'A World Divided'. BE players need the Church branch.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "W-CHL",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-dlc",
+      "name": "A Cursed Relic",
+      "detail": "PAID DLC. Ch 8-11. Yuri and/or Constance. Boss Myson. Reward: Fetters of Dromi, Mockingbird's Thieves, Nuvelle Fliers Corps.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-dlc",
+      "name": "Black Market Scheme",
+      "detail": "PAID DLC. Ch 7-11. Balthus and/or Hapi. Boss Baron Ochs. Reward: Vajra-Mushti, Leicester Dicers Corps, Timotheos Magi Corps.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-dlc",
+      "name": "The Secret Merchant",
+      "detail": "PAID DLC (Wave 3). Anna. Boss Pallardó. BL/GD: Ch 9-11. CF: Ch 13-17 with Anna and Jeritza. Reward: Secret Transport Force, bullions, Elixirs, Concoctions, Hammer, Horseslayer, Venin Axe, Venin Lance. Availability on SS is not stated.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "W-CHL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Eternal Guardian",
+      "detail": "Ch 16-21. Not CF. Rhea. Requires Byleth C support with Rhea. Reward: Seiros Shield.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "The Silver Maiden",
+      "detail": "Ch 19-21. AM only. Dimitri. Boss Hubert. Reward: Blue Lion Knights, stat items.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Insurmountable",
+      "detail": "Ch 15-17. CF only. Edelgard. Boss Nader. Reward: Holst's Chosen, Aurora Shield, Silver Shield, stat items.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "The Sleeping Sand Legend",
+      "detail": "Ch 17-21. VW only. Claude. Boss The Wind Caller. Reward: Sword of Begalta.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "https://fireemblemwiki.org/wiki/Sword_of_Begalta"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "The Face Beneath",
+      "detail": "Ch 15-19. Not CF. Mercedes and Caspar. Boss Death Knight. Reward: Rafail Gem, Scythe of Sariel, Church Soldiers, Bergliez War Group.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Weathervanes of Fódlan",
+      "detail": "Ch 14-18. AM only. Annette and Gilbert, at least C support with each other. Boss Baron Dominic. Reward: Crusher, School of Sorcery Soldiers.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Darkness Beneath the Earth",
+      "detail": "Ch 15-17. CF only. Hubert. Reward: Arrow of Indra, Seraph Robe.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Retribution",
+      "detail": "Ch 17-21. Not CF. Ferdinand and Lysithea. Reward: Lance of Zoltan, Ochain Shield, Aegir Astral Knights, Ordelia Sorcery Co.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Legend of the Lake",
+      "detail": "Opens Ch 15, all routes. Leonie and Linhardt. Reward: The Inexhaustible, Hevring Prayer Troops, Sauin Militia. Last chapter: 17 on CF, 21 on SS/AM, 22 on VW. On CF it is reportedly lost if Seteth and Flayn die (rather than retreat) in Ch 15.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Legend_of_the_Lake",
+        "https://www.fe3h.com/paralogues/legend_of_the_lake",
+        "W-PAR"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Foreign Land and Sky",
+      "detail": "Ch 15-21. Bernadetta and Petra. Boss Hubert (SS/AM/VW) or Catherine (CF). Reward: Varley Archers, Brigid Hunters, Brigid Mercenaries.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "W-CHL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "paralogue-part2",
+      "name": "Forgotten Hero",
+      "detail": "Ch 15-22. Marianne, Byleth needs C support with her. Boss Wandering Beast. Reward: Blutgang, Edmund Troops.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-rule",
+      "name": "Student recruitment basics",
+      "detail": "From Ch 2, students from other houses. Higher support with Byleth lowers requirements; at A support (reachable via New Game+) there are none. At B+ support a student may also ask to join (not Caspar or Ferdinand per Serenes). Refused offers reopen the next weekend. Deadline is the end of Part I; sources disagree whether the last chance is Ch 11 or Ch 12 (see gaps).",
+      "trackable": "Recruited units appear in the roster; no 'recruited X of Y' counter found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SF-REC"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-student-BE",
+      "name": "Ferdinand, Linhardt, Caspar, Bernadetta, Dorothea, Petra",
+      "detail": "Requirements (stat, skill): Ferdinand Dex 10 / Heavy Armor C; Linhardt Mag 10 / Reason C; Caspar Str 10 / Brawling C; Bernadetta Str 20 / Bow C; Dorothea Cha 25 / Authority B; Petra Dex 10 / Riding C.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SF-REC"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-student-BL",
+      "name": "Felix, Ashe, Sylvain, Mercedes, Annette, Ingrid",
+      "detail": "Felix Spd 15 / Sword B+; Ashe Cha 15 / Lance C; Sylvain Cha 25 / Reason C (joins automatically for female Byleth); Mercedes Mag 15 / Bow C; Annette Mag 10 / Faith B; Ingrid Dex 15 / Flying D. Ashe leaves at Part II unless Edelgard or Dimitri is present, but can be recruited again by defeating him in Ch 15.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SF-REC",
+        "https://gamewith.net/fire-emblem-three-houses/article/show/10305 (stat/skill types only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-student-GD",
+      "name": "Lorenz, Raphael, Ignatz, Lysithea, Marianne, Hilda, Leonie",
+      "detail": "Lorenz Cha 20 / Reason C (leaves at Part II unless Edelgard or Claude present; re-recruit by defeating him in Ch 16); Raphael Str 20 / Heavy Armor C; Ignatz Dex 10 / Authority B; Lysithea Mag 15 / Faith B (also recruitable by defeating Edelgard's side in Ch 14, CF, if spared); Marianne Mag 10 / Riding C; Hilda Cha 30 / Axe C (for BE, only in Ch 12 after siding with the Church); Leonie Str 15 / Lance C.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SF-REC",
+        "https://fireemblemwiki.org/wiki/Lysithea"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-locked",
+      "name": "Never recruitable outside their house",
+      "detail": "Edelgard, Hubert, Dimitri, Dedue, Claude. Edelgard and Hubert leave if BE sides with the Church in Ch 11.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "SF-REC"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-faculty",
+      "name": "Church of Seiros staff",
+      "detail": "Catherine: Ch 4, Lv 15. Cyril: Ch 5, Lv 10. Shamir: Ch 6, Lv 15. Flayn: Ch 7, automatic. Hanneman and Manuela: Ch 8, Lv 15. Alois: Ch 11, Lv 15. Seteth: Ch 12, automatic. Gilbert: AM only, automatic in Ch 13. For BE: Catherine and Cyril are only available from Ch 12 after siding with the Church (then automatic), Shamir joins automatically then. CF loses Seteth and Flayn; Catherine, Cyril, Gilbert not available on CF.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "SF-REC"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-dlc",
+      "name": "Yuri, Balthus, Constance, Hapi",
+      "detail": "PAID DLC. Talk to them in the monastery/Abyss, Part I only. Each requires a Cindered Shadows chapter cleared: Constance after Ch 2, Balthus after Ch 4, Hapi after Ch 5, Yuri after Ch 6. Another guide claims Ch 1 is enough to find them. Missing the Part I window: whether they can still join later is unconfirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-CS",
+        "https://www.cbr.com/fire-emblem-ashen-wolves/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-dlc",
+      "name": "Anna",
+      "detail": "PAID DLC, game v1.1.0+. No stat or support requirement; talk to her in the monastery (W-CS says after Cindered Shadows Ch 3; another guide says available from main-story Ch 3). She has no supports.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "W-CS",
+        "https://samurai-gamers.com/fire-emblem-three-houses/how-to-recruit-characters-from-other-houses/",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "recruit-free-update",
+      "name": "Jeritza",
+      "detail": "CF only. Joins automatically at the start of Part II, added by free update 1.1.0.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "search result citing patch 1.1.0",
+        "NOA (confirms new Part 2 allies, not the name)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "quest",
+      "name": "Monastery quests",
+      "detail": "Wiki lists 69 quest entries: 49 Part I, 20 Part II, with mutually exclusive alternates. Per route: SS 65, AM 66, VW 66, CF 66 (wiki totals). 17 entries are PAID DLC (10 Part I, 7 Part II), so base-game totals are lower. Chapter-limited: Troubling Rumors (Ch 2 only), Catherine's Request / Shamir's Request (Ch 8 only, mutually exclusive), The White Heron Cup (Ch 9 only). Eagle Eye (Ch 12) is absent on CF. Whether other unfinished quests expire is not stated.",
+      "trackable": "In-game quest list exists; no completed-count confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-QUEST"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "quest",
+      "name": "Activity unlock quests",
+      "detail": "Informal Introductions, Green Thumb Beginnings (greenhouse), Fresh Catch (fishing), Share a Bite (dining), Creative Cuisines (cooking), A Passion for Music (choir), Learning from the Best (faculty training, Ch 3), Tea for Two (tea, Ch 4), Tending to the Saints (statues, Ch 5), Fishing Tournament (Ch 7), The White Heron Cup (Ch 9).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "W-QUEST",
+        "W-MON"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Tea party",
+      "detail": "Unlocks Ch 4. 1 activity point; free on a birthday. Guest from your house or with C support. Choose liked tea and topics, three topics then a final response for 'extra time'. Can give Byleth and/or guest +1 Charm; a forum reports a cap of +2 Charm per character per month.",
+      "trackable": "No count of tea parties or perfect tea times found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/monastery/tea-party/",
+        "W-MON"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Fishing",
+      "detail": "No activity points, uses bait. 21 distinct fish in wiki reward tables: Airmid Goby, Albinean Herring, White Trout, Caledonian Crayfish, Tiny/Small/Regular/Large/Huge Fódlan Carp, Carassius, Teutates Loach, Airmid Pike, Caledonian Gar, Queen Loach, Bullhead, Teutates Herring, Silverfish, Golden Fish, Platinum Fish, Fódlandy, Goddess Messenger. Special calendar days change which fish appear.",
+      "trackable": "No fish catalog, size record or catch counter found. Treat as untracked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Fishing"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "event",
+      "name": "Fishing Tournament",
+      "detail": "Quest from Shamir, Ch 7 (Wyvern Moon, reportedly day 5). Reward: Pure Water, Fishing Float, 200 Renown; showing qualifying fish to other participants gives extra items.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Fishing_Tournament",
+        "https://www.neoseeker.com/fire-emblem-three-houses/walkthrough/Month_10_Free_Time",
+        "W-QUEST"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Gardening (Greenhouse)",
+      "detail": "No activity points. Plant seeds, harvest next exploration; once per free day. Stat boosters are fixed at planting.",
+      "trackable": "No harvest counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-MON",
+        "https://serenesforest.net/three-houses/monastery/greenhouse/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Dining Hall: Share a Meal and Cooking Together",
+      "detail": "1 activity point each. Share a Meal unlocks Ch 1, Cooking Together Ch 2.",
+      "trackable": "No meals-eaten or recipes-cooked collection found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-MON"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Choir Practice",
+      "detail": "Cathedral, 1 activity point, up to two units; raises Faith (and Byleth's Authority). Free random-partner sessions on some days.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-MON"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Faculty Training / Advanced Drills",
+      "detail": "1 activity point, same instructor once per weekend. Unlocks Ch 3; replaced in Part II by Advanced Drills. Some instructors absent in certain chapters.",
+      "trackable": "Skill levels visible on unit screens.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/monastery/faculty-training/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Monthly tournament",
+      "detail": "From Ch 4. Enter one unit (not Byleth), 1 activity point, five opponents; gold and weapons scale with wins. Weapon type by month and prize list not confirmed.",
+      "trackable": "No tournament-wins record found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-MON"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity-dlc",
+      "name": "Sauna",
+      "detail": "PAID DLC (Wave 3), v1.1.0+. Unlocked by quest Sauna Time from Ch 5; automatic in Part II. Invite each unit once per month, 1 activity point. Version 1.2.0 reportedly added a sauna statistic.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-MON",
+        "W-QUEST",
+        "https://3dsvc.nintendolife.com/news/2020/02/here_are_the_full_patch_notes_for_fire_emblem_three_houses_version_1_2_0"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity-dlc",
+      "name": "Animal feeding quests / Feline and Canine Friends",
+      "detail": "PAID DLC. 1.2.0 added dog and cat breed names.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-CS",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "activity",
+      "name": "Saint statues",
+      "detail": "Four statues: Saint Cethleann, Saint Cichol, Saint Macuil, Saint Indech. Unlocked by quest Tending to the Saints (Ch 5). Spend Renown. Nine tiers each, marked 200, 500, 1000, 2000, 3000, 4000, 5000, 7500, 10000; top bonuses raise stat caps (+5: Cethleann Luck/Charm, Cichol Str/Spd, Macuil Mag/Dex, Indech Def/Res). CONFLICT: a guide says these numbers are cumulative (10,000 total to max one statue); summing them as separate costs gives 33,200. Levels carry over to New Game+.",
+      "trackable": "Statue levels are shown at the Saint Statue Artisan.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-STAT",
+        "https://primagames.com/tips/fire-emblem-three-houses-renown-guide-saint-statues",
+        "https://fireemblemwiki.org/wiki/New_Game%2B"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Lost items",
+      "detail": "Picked up around the monastery from Ch 3 (quest Lost? Found!), returned to the owner for support and motivation; owner must be recruited. CONFLICT on count: fireemblemwiki lists 102, Serenes Forest lists 117 across 42 characters (the figure probably depends on DLC/version but that is not established). Rhea can receive them from 1.2.0. Whether any expire or are lost at the time skip: not confirmed.",
+      "trackable": "NO counter or collection screen found.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Lost_item",
+        "https://serenesforest.net/three-houses/monastery/gifts-lost-items/",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "event",
+      "name": "Battle of the Eagle and Lion",
+      "detail": "Ch 7 story battle. Blessed Lance for defeating at least 12 units. Killer Lance in a chest; Chest Key from Bernadetta or Ashe. No separate prize for simply winning is listed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Field_of_the_Eagle_and_Lion"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "event",
+      "name": "White Heron Cup",
+      "detail": "Ch 9 (Ethereal Moon): pick a representative by end of week 2; contest on the 16th. Any student of your house, including recruits. 13 Charm wins; practice gives up to +5 Charm with no activity points. Winner is certified as Dancer, the only route to that class (sources say so for this cup). Quest reward Morfis Plum x2, Lavender Blend x2, gold (300/500/550 reported) and Renown.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/The_Cause_of_Sorrow",
+        "W-QUEST"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "event",
+      "name": "Garreg Mach ball and Goddess Tower",
+      "detail": "Ch 9, Ethereal Moon 25. Talking to the Gatekeeper lets you choose the Goddess Tower partner among students who can reach S rank with Byleth; in the main story the highest-support character appears.",
+      "trackable": "Goddess Tower events have a page in the Extras Event Gallery (added v1.0.2).",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/The_Cause_of_Sorrow",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "relic",
+      "name": "Sword of the Creator",
+      "detail": "Obtained by clearing Ch 4.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "relic",
+      "name": "Lance of Ruin",
+      "detail": "Clear Ch 5; The Forgotten only grants it if not claimed in Ch 5.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "GW-REL",
+        "https://fireemblemwiki.org/wiki/The_Forgotten"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "relic",
+      "name": "Thunderbrand",
+      "detail": "Catherine's weapon; comes by recruiting her. Also reported obtainable by defeating her in Ch 18 (CF).",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "relic",
+      "name": "Areadbhar, Failnaught, Aymr",
+      "detail": "Lord relics, obtained through the story in Part II: Areadbhar (Dimitri, AM, Ch 13 per GameWith), Failnaught (Claude, VW, Ch 13 per GameWith; one forum says also AM), Aymr (Edelgard, CF, chapter unconfirmed).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "GW-REL",
+        "https://gamefaqs.gamespot.com/boards/204445-fire-emblem-three-houses/78049517"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "relic",
+      "name": "Paralogue relics and sacred weapons",
+      "detail": "Missable with their paralogue: Lúin, Thyrsus, Aegis Shield, Freikugel, Blutgang, Crusher, Rafail Gem, Scythe of Sariel, Sword of Begalta, The Inexhaustible, Ochain Shield, Lance of Zoltan, Arrow of Indra, Seiros Shield, Spear of Assal, Caduceus Staff, Fetters of Dromi (DLC), Vajra-Mushti (DLC). This is not a verified complete relic list.",
+      "trackable": "No relic collection screen found; items show only in inventory.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "W-PAR",
+        "F3H",
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "monster",
+      "name": "Monster types",
+      "detail": "Demonic Beasts (Wild, Experimental, Flying, Altered, Giant variants), Golem, Altered Golem, Titanus, Black Beast, White Beast, Wandering Beast, Lord of the Lake, Lord of the Desert, Umbral Beast, Giant Bird, Giant Crawler, Giant Wolf, Hegemon Husk. Multi-tile, multiple health bars, barriers. Rare monsters in auxiliary battles (marked with a red '!') are reported to drop Umbral Steel.",
+      "trackable": "NO in-game bestiary found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Monster",
+        "GW-REL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Expansion Pass (paid, bundle only, US$24.99)",
+      "detail": "Wave 1 (2019-07-26): Officers Academy outfits. Wave 2 (2019-09-11): five auxiliary battles, a music track, four stat items, outfit, glasses. Wave 3 (2019-11-08): Anna and The Secret Merchant, sauna, animal-feeding quests, maid and butler battalions, outfits, quests. Extra: Sothis Regalia outfit (2019-12-19). Wave 4 (2020-02-13): Cindered Shadows, Abyss, four Ashen Wolves, their paralogues A Cursed Relic and Black Market Scheme, new classes, quests, activities.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-CS",
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc-side-story",
+      "name": "Cindered Shadows",
+      "detail": "PAID. Started from 'Side Story' on the title screen; separate save files; Normal and Hard only. Chapters: 1 The Fourth House, 2 What Lies Beneath, 3 The Rite of Rising, 4 Danger in the Dark, 5 Betrayal, 6 Return to Me, 7 Wolf Pack. Characters: the Ashen Wolves Yuri, Balthus, Constance, Hapi. Clearing Ch 7 grants the Chalice of Beginnings to the main game via DLC supplies. Battle names vary between sources, so use chapter titles only.",
+      "trackable": "Side-story save files show progress; no separate completion counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "W-CS",
+        "https://game8.co/games/fire-emblem-three-houses/archives/291817",
+        "https://www.fe3h.com/chapters/cindered_shadows"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "Online Liaison",
+      "detail": "From Ch 4. Hire other players' travellers as adjutants, buy local specialties, recon missions, send off your own. Asynchronous only. Wiki says it requires Nintendo Switch Online or trial; one guide says only internet is needed.",
+      "trackable": "Not a basis for trophies: depends on a subscription and server availability.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "W-MON"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo Gazebo",
+      "detail": "Any amiibo makes items appear weekly. Fire Emblem amiibo add auxiliary battle music and unlock the Holy Tomb in New Game+. Listed figures: Marth, Tiki, Alm, Celica, Roy, Ike, Chrom, Robin, Lucina, Corrin (both), Byleth. Holy Tomb gives weekly rare items and the Sothis Shield ability.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Amiibo",
+        "https://fireemblemwiki.org/wiki/New_Game%2B"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "free-update",
+      "name": "Versions 1.0.1 to 1.2.0",
+      "detail": "1.0.2 (2019-09-10): Maddening, bigger New Game+ renown bonuses, Goddess Tower in Event Gallery, English male Byleth voice. 1.1.0 (2019-11-08): 25 save slots, monastery outfits in battle, new Part II allies, Korean opening song. 1.2.0 (2020-02-13): change everyone's appearance at once, Bernadetta support partner, Rhea takes lost items and tea, Cindered Shadows support.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NOA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "professor level",
+      "name": "Professor Level E to A+",
+      "detail": "Ten ranks with cumulative professor EXP: E 0, E+ 100, D 1500, D+ 3600, C 6400, C+ 10900, B 16300, B+ 24000, A 32800, A+ 44500. Activity points rise 1 to 10 (one per rank), lecture points 3 to 7, battle points 1 to 3 (2 at C+, 3 at A+). Monthly funds 1000 to 5000G (cap from C). Greenhouse seeds 1 to 5.",
+      "trackable": "Professor Level is shown in-game as a letter rank; exact screen and whether the EXP number is visible were not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Professor_Level"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "professor level",
+      "name": "Professor Level unlocks",
+      "detail": "Adjutant slot 1 at C, 2 at B, 3 at A. Master class exams need C or higher. Forge recipes are rank-gated from E+ to A+ (rusted weapons that become Archanean regalia need A+).",
+      "trackable": "Via the professor rank.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Professor_Level",
+        "https://serenesforest.net/three-houses/miscellaneous/adjutants/",
+        "https://serenesforest.net/three-houses/classes/class-change/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "professor level",
+      "name": "Realistic timing of A+",
+      "detail": "No source found states which chapter A+ is reached. Recollection only: a focused first playthrough reaches A or A+ in Part 2, not early. In New Game+ A+ can be bought outright for 4500 renown (nine steps of 500).",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "recollection",
+        "https://forums.serenesforest.net/topic/88574-new-game-guide/",
+        "https://fireemblemwiki.org/wiki/New_Game_%2B"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class tiers",
+      "name": "Beginner / Intermediate / Advanced / Master",
+      "detail": "Levels 5 / 10 / 20 / 30 with Beginner, Intermediate, Advanced, Master Seals (Dark Seal for Dark Mage). Beginner: Myrmidon, Soldier, Fighter, Monk. Intermediate: Lord (house leaders only), Mercenary, Thief, Armored Knight, Cavalier, Brigand, Archer, Brawler (M), Mage, Dark Mage (M), Priest, Pegasus Knight (F). Advanced: Hero (M), Swordmaster, Assassin, Fortress Knight, Paladin, Wyvern Rider, Warrior, Sniper, Grappler (M), Warlock, Dark Bishop (M), Bishop. Master: Falcon Knight (F), Wyvern Lord, Mortal Savant, Great Knight, Bow Knight, Dark Knight, Holy Knight, War Master (M), Gremory (F). Master also needs Professor Level C.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/three-houses/classes/class-change/",
+        "https://serenesforest.net/three-houses/classes/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class tiers",
+      "name": "Unique and DLC classes",
+      "detail": "Unique: Noble, Commoner, Dancer, Enlightened One, Armored Lord, High Lord, Wyvern Master, Emperor, Great Lord, Barbarossa, Death Knight. DLC Special (level 20, Expansion Pass): Trickster, War Monk/War Cleric, Dark Flier (F), Valkyrie (F). The source labels Death Knight as DLC, which conflicts with recollection (base game, tied to Jeritza/Dark Seal); treat its status as unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/classes/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "certification exam",
+      "name": "Certification exams",
+      "detail": "Success rate is displayed after choosing a class and depends on skill levels versus the recommended ranks. Below 30% the exam cannot be attempted. A passed class never needs retaking. A seal is consumed even on failure (single guide).",
+      "trackable": "Success percentage on the certification screen. No lifetime counter of exams passed or failed was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/classes/class-change/",
+        "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77587/classes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Dancer class (White Heron Cup)",
+      "detail": "Chapter 9 (Ethereal Moon) is the only chance. One student per playthrough; Byleth cannot be a Dancer. The representative must be chosen before the deadline within that month.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://attackofthefanboy.com/guides/fire-emblem-three-houses-guide-how-to-unlock-the-dancer-class/",
+        "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77770/chapter-9-ethereal-moon"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "class mastery",
+      "name": "Mastered classes",
+      "detail": "Class mastery is per unit and per class, is carried into New Game+ only as a purchasable unlock (500 renown per level/mastery; recruited units only). Saint Cethleann statue gives Class Mastery gain +1.",
+      "trackable": "Per-unit mastery is shown on unit screens (recollection, exact screen not confirmed). No account-wide count of mastered classes was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/New_Game_%2B",
+        "https://serenesforest.net/three-houses/monastery/renown-saint-statues/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "skill levels",
+      "name": "Skill levels",
+      "detail": "Skills: Sword, Lance, Axe, Bow, Brawling, Reason, Faith, Authority, Heavy Armor, Riding, Flying. Ranks E to S+ (rank scale is recollection).",
+      "trackable": "Shown per unit on the roster/goals screens.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/monastery/renown-saint-statues/",
+        "recollection for the E to S+ scale"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "budding talent",
+      "name": "Budding talents",
+      "detail": "Unlocked by repeatedly training the hidden skill. Serenes list (may be incomplete, it was condensed by the fetch tool): Faith: Byleth, Dorothea. Reason: Edelgard, Felix, Balthus, Sylvain, Ignatz, Flayn. Riding: Dimitri, Bernadetta, Anna. Axe: Claude, Hapi. Lance: Hubert, Marianne, Ashe. Bow: Mercedes, Yuri. Sword: Lysithea. Heavy Armor: Hilda, Ferdinand. Brawling: Constance. Flying: Jeritza. Balthus, Hapi, Yuri, Constance and Anna require the Expansion Pass.",
+      "trackable": "Stars appear next to the skill category once the talent is discovered and fill as it is trained. No account-wide count found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/characters/budding-talents/",
+        "https://www.rpgsite.net/feature/8769-fire-emblem-three-houses-budding-talents-hidden-talents-and-their-bonuses"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "gambit",
+      "name": "Gambits",
+      "detail": "35 distinct gambits listed, e.g. Stride, Onslaught, Impregnable Wall, Retribution, Dance of the Goddess. The list may include gambits tied to battalions that are not freely obtainable or are DLC.",
+      "trackable": "Shown on the battalion/unit screens. No gambit usage counter or collection screen found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/miscellaneous/gambits/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "battalion",
+      "name": "Battalions",
+      "detail": "Hired from the Knights (guild) at the monastery; they level up with use; each requires a minimum Authority rank (E to A). Battalions and their EXP carry into New Game+ automatically. A Serenes table yields about 186 unique names, but it includes enemy battalions, so it is not a player collection total. Some battalions are quest, paralogue or DLC bound.",
+      "trackable": "Battalion inventory in the Inventory menu. No 'x of y' collection counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/miscellaneous/battalions/",
+        "https://fireemblemwiki.org/wiki/New_Game_%2B"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "adjutant",
+      "name": "Adjutants",
+      "detail": "Unlock at Professor Level C (assign with Y on deployment screen), max 3 slots. Three types: Follow-Up, Guard, Heal, scaling with support rank.",
+      "trackable": "No adjutant counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/three-houses/miscellaneous/adjutants/",
+        "https://fireemblemwiki.org/wiki/Professor_Level"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "combat arts",
+      "name": "Combat arts",
+      "detail": "Learned through skill ranks, budding talents, class mastery and relics; equipped from the Inventory menu. Total count not verified.",
+      "trackable": "Per-unit list only.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://samurai-gamers.com/fire-emblem-three-houses/menu-guide/",
+        "recollection"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "divine pulse",
+      "name": "Divine Pulse",
+      "detail": "Starts with 3 charges; maximum 13 on Normal and Hard, 10 on Maddening. Charges grow with story progress and one from each of the four statues' 3000-renown tier.",
+      "trackable": "Remaining charges shown in battle. No counter of lifetime uses found, so a 'finish without rewinding' condition has no confirmed game-side tracking.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Divine_Pulse"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statues",
+      "name": "Saint Statues: Saint Cichol, Saint Cethleann, Saint Macuil, Saint Indech",
+      "detail": "Cathedral, available after the Chapter 5 quest 'Tending to the Saints'. Tiers at cumulative 200, 500, 1000, 2000, 3000, 4000, 5000, 7500, 10000 renown; 10000 per statue, 40000 total. Tier 3000 = Divine Pulse +1; tier 10000 = stat caps +5. Progress carries into New Game+.",
+      "trackable": "Statue levels visible at the statues in the Cathedral.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/three-houses/monastery/renown-saint-statues/",
+        "https://fireemblemwiki.org/wiki/New_Game_%2B",
+        "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77587/renown-saint-statues-and-ng"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "renown",
+      "name": "Renown",
+      "detail": "Earned: completing a chapter mission with Byleth as MVP (100), skirmishes (100), quests, route clear, Cindered Shadows (10000). Per the wiki, New Game+ clear bonus is 10000 per cleared playthrough on the same save up to 50000, and clearing gives 3000/6000/9000 on Normal/Hard/Maddening. How those two interact was not verified. Cap 999999. Spent on statues, NG+ buybacks and Abyss features.",
+      "trackable": "Current renown total is displayed (spendable balance, not lifetime earned).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/Renown"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "forge and repair",
+      "name": "Blacksmith forging and repair",
+      "detail": "Opens in the marketplace after the Chapter 5 quest 'Forge the Way'. Forging into '+' or higher weapons uses Smithing Stone, Wootz Steel, Black-Sand Steel, Arcane Crystal, Venomstone, Mythril, Agarthium plus gold and a professor rank. Weapons cannot be renamed. Repair costs half the shop value. Rusted weapons can be restored.",
+      "trackable": "No forge/repair counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://serenesforest.net/three-houses/miscellaneous/forge-repair/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "relics",
+      "name": "Hero's Relics",
+      "detail": "Umbral Steel (from monsters) repairs: Thunderbrand, Blutgang, Sword of the Creator, Lance of Ruin, Areadbhar, Luin, Freikugel, Crusher, Failnaught. Sword of the Creator comes in Chapter 4; Aymr, Areadbhar, Failnaught are Part 2 route-specific. Several others come from paralogues that need the relevant characters recruited, so they are missable per route/run.",
+      "trackable": "Only as inventory items; no relic collection screen found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/miscellaneous/forge-repair/",
+        "https://www.shacknews.com/article/113153/how-to-get-all-hero-relic-weapons-in-fire-emblem-three-houses"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "seminar",
+      "name": "Seminars",
+      "detail": "Free-day (Sunday) activity available from the 25th of the 5th month; instructor teaches two skills; attendance depends on study goals and motivation.",
+      "trackable": "No seminar counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://serenesforest.net/three-houses/monastery/seminars/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "goals",
+      "name": "Goals",
+      "detail": "Per-character study goals set in the Goals menu, which also shows motivation and skill levels.",
+      "trackable": "Goals menu; no record of completed goals found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/fire-emblem-three-houses/menu-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "supports",
+      "name": "Support ranks and totals",
+      "detail": "Ranks C to A, with some C+, B+, A+; pairs cap between B and A; only Byleth reaches S. 304 supporting pairs counting male and female Byleth separately, 28 of them DLC. Anna has no supports. A single save cannot see all of them (route and Byleth gender).",
+      "trackable": "Support menu in-game (per file); Support Log under title-screen Extras. No completion percentage found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_supports_in_Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "supports",
+      "name": "S support",
+      "detail": "Chosen once, at a calendar event just before the final battle, among characters at A/A+ with Byleth (which partners qualify at exactly A vs A+ not verified). The scene plays after the endgame if the partner survived. One per playthrough. Sources differ on the chapter number per route.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblem.fandom.com/wiki/Support"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "supports",
+      "name": "Time-locked supports",
+      "detail": "Some C/B conversations must be started before the time skip or the chain is locked until another playthrough. Community examples: Byleth-Leonie C before end of Chapter 9; Byleth-Edelgard C and C+ before Chapter 11; Dimitri-Felix C and Dedue-Shamir C pre-skip. Most A supports are Part 2 only. Do not build anything on individual deadlines without checking.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://forums.serenesforest.net/topic/88696-time-locked-support-conversations-compilation-thread-minor-spoilers/ (seen only through search summary; page returned 403)",
+        "https://gamefaqs.gamespot.com/boards/204445-fire-emblem-three-houses/77959892"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Title screen Extras",
+      "detail": "Contains music library, movie gallery, Support Log, Event Gallery (unlocked after clearing the game; Goddess Tower events added in 1.0.2), voice language and data wipe. Two songs reportedly unlock only with Japanese voice.",
+      "trackable": "Lists unlocked entries; no percentage or total counter found. Cross-file persistence of these galleries is likely but not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/fire-emblem-three-houses/game-modes-4/",
+        "https://fireemblemwiki.org/wiki/List_of_version_differences/Fire_Emblem:_Three_Houses",
+        "https://gamefaqs.gamespot.com/boards/204445-fire-emblem-three-houses/77953714"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "In-game menu (pocket diary)",
+      "detail": "Menu entries: Goals, Roster, Inventory, Support, Quests, Storehouse, Save, Guide, Options, Calendar. No Records, Statistics, Journal-of-stats or Achievements entry. Guide is a set of help articles unlocked by progress.",
+      "trackable": "Quests menu shows completed and pending quests.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/fire-emblem-three-houses/menu-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Per-unit battle and victory counts",
+      "detail": "Recollection only: unit data and/or the ending epilogue show each character's battle count and victory (kill) count. No search result confirmed this.",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "recollection"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "new game plus",
+      "name": "New Game+ carry-over",
+      "detail": "Needs a cleared save. Automatic: renown, hired battalions and their EXP, shop inventories, statue levels, play time, and Abyss improvements (DLC). Not carried: gold. Buyable with renown at Byleth's journal: professor level (500 per step), skill levels and class masteries (500 each, recruited units only), Byleth supports (400 each, only if possible on that route), crest items (1000). Only levels/supports actually unlocked in the source file can be bought.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/New_Game_%2B",
+        "https://www.rpgsite.net/feature/8750-fire-emblem-three-houses-new-game-plus-and-renown-guide",
+        "https://gamewith.net/fire-emblem-three-houses/article/show/10486"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save system",
+      "name": "Save slots",
+      "detail": "25 slots since version 1.1.0 (5 before). Cindered Shadows has its own separate saves (3) and autosave.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_version_differences/Fire_Emblem:_Three_Houses",
+        "https://nintendoeverything.com/fire-emblem-three-houses-update-out-now-version-1-2-0/",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Maddening",
+      "detail": "Free in version 1.0.2; Normal and Hard from launch; Casual and Classic styles (recollection). Cindered Shadows has only Normal and Hard. Clearing Maddening without New Game+ changes the title screen (single wiki claim).",
+      "trackable": "Title-screen change only (unverified).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fireemblemwiki.org/wiki/List_of_version_differences/Fire_Emblem:_Three_Houses",
+        "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "RNG elements",
+      "detail": "Confirmed: certification exam success is a percentage. Recollection: level-up growths, lecture critical results, tournament outcomes, fishing and greenhouse yields, combat hit/crit are random; Divine Pulse rewinds do not reliably reroll the same action.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://serenesforest.net/three-houses/classes/class-change/",
+        "recollection"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Game cleared (at least once)",
+      "where": "Cleared-Game Data save with Sothis mark; Event Gallery appears in Extras; title screen change",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Maddening cleared without previous clear data",
+      "where": "Title screen appearance",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Movies seen (29 total)",
+      "where": "Movie Gallery in title screen Extras; entries unlock as encountered. Whether locked slots are visible is unconfirmed. Some movies are route-specific.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Event Gallery scenes, including Goddess Tower",
+      "where": "Extras after a clear. Completion count or locked slots unconfirmed.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Routes previously cleared",
+      "where": "Only indirectly: free Crest items in NG+ depend on the routes in the clear data. No explicit route-clear list was found.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Chapter, difficulty, mode, playtime on the save slot",
+      "where": "Save/load screen. Recollection; which of these fields appear was not confirmed.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Support levels per unit",
+      "where": "Main menu 'Support' option and Supports tab in battle preparation; a Support Log exists (referenced by New Game+ rules)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Unlocked events (cutscenes, support scenes, Goddess Tower)",
+      "where": "Title screen > Extras > Event Gallery, available after clearing the game. No completion percentage confirmed.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Music tracks",
+      "where": "Extras > Music Library. No count confirmed.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Professor level and Renown",
+      "where": "Monastery/journal; professor level E to A+ sets activity points (2 to 10 per one guide, 1 to 10 per wiki)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Saint statue levels",
+      "where": "Saint Statue Artisan in the Cathedral",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Quests",
+      "where": "In-game quest list; whether completed quests remain listed or are counted is unconfirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Dancer certification, skill levels, class mastery",
+      "where": "Unit screens",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Professor Level rank (E to A+)",
+      "where": "In-game HUD/monastery menus",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Renown balance",
+      "where": "Statue / renown spending screens",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Saint statue levels (4)",
+      "where": "Cathedral statues",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Unit level, skill ranks, class mastery",
+      "where": "Roster / unit screens, per file",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Support ranks per pair",
+      "where": "Support menu (per file); Support Log in Extras",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Completed quests",
+      "where": "Quests menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Unlocked events, movies, music",
+      "where": "Title screen Extras galleries; no percentage found",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Divine Pulse remaining charges",
+      "where": "Battle",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-unit battles / victories",
+      "where": "Unconfirmed (recollection)",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Nintendo Switch exclusive, so no cross-platform differences.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "v1.0.2 added Maddening, a larger NG+ Renown bonus and the Goddess Tower Event Gallery page. v1.1.0 raised save slots from 5 to 25. v1.2.0 added the Side Story Cindered Shadows (DLC, own saves, Normal/Hard only, no Maddening).",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Cindered Shadows is a separate paid Expansion Pass campaign of 7 chapters (The Fourth House; What Lies Beneath; The Rite of Rising; Danger in the Dark; Betrayal; Return to Me; Wolf Pack). Not one of the four routes.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Nothing from Fire Emblem Warriors: Three Hopes was used.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch is the only platform; there is no Three Hopes content in this list. Cindered Shadows, Ashen Wolves, Anna, sauna, A Cursed Relic, Black Market Scheme, The Secret Merchant and the DLC quests require the paid Expansion Pass.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Jeritza's recruitment (CF) and Maddening come from free updates and are absent on an unpatched cartridge.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Nintendo eShop availability of the Expansion Pass for Switch 2 or current purchase status was not checked.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "1.0.1 (26 Jul 2019): free - eShop link on title, outfit change for Byleth in quarters, fixes. Paid wave 1: Officers Academy outfits.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.0.2 (10/11 Sep 2019): free - Maddening, larger NG+ renown bonus, Goddess Tower scenes in Event Gallery, new male Byleth English voice. Paid wave 2: five auxiliary battles, supply items, music track, loungewear and glasses.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.1.0 (8 Nov 2019): free - save slots 5 to 25, Jeritza recruitable from Chapter 13 (Crimson Flower only), more allies in Part 2. Paid wave 3: Anna, sauna, animal feeding, extra quests, outfits, maid/butler battalions.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "1.1.1 (19 Dec 2019): only supports the paid Sothis Regalia outfit.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.0 (13 Feb 2020): free - lost-item delivery and tea with Rhea, new Bernadetta support partner, outfit options, fixes (free status of the non-Rhea items is inferred from not being labeled DLC). Paid wave 4: Cindered Shadows, Abyss, Yuri/Balthus/Constance/Hapi, new classes, paralogues. A 'sauna statistic' is mentioned in the notes; meaning unclear.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Expansion Pass is sold as one bundle only. A platinum-style list should not require it unless the design explicitly allows DLC.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "1.2.0 is reported as the latest version by the wiki; five updates since launch.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Fire Emblem Warriors: Three Hopes content was deliberately excluded.",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Whether any screen lists which routes, difficulties or modes have been cleared. None was found; assume there is no such record unless verified in game.",
+      "scout": "a"
+    },
+    {
+      "gap": "Which fields a save slot shows (difficulty, Classic/Casual, house, playtime).",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the Cleared-Game Data records Hard or Classic clears anywhere visible.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Maddening can be lowered to Hard mid-run.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether a Maddening title change also triggers on a NG+ clear (official wording says only without carried-over clear data).",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact Divine Pulse limits by difficulty.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether Movie Gallery and Event Gallery show locked entries or a total.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact timing of the S support prompt relative to the final battle.",
+      "scout": "a"
+    },
+    {
+      "gap": "Per-chapter month names and deadlines beyond Chapter 9 (Ethereal Moon) and Chapter 11 (Pegasus Moon).",
+      "scout": "a"
+    },
+    {
+      "gap": "Mandatory vs optional status of named bosses map by map; only the Chapter 6 Death Knight and the four final bosses were checked.",
+      "scout": "a"
+    },
+    {
+      "gap": "Route chapter titles come mainly from one Fire Emblem Wiki list page; a second full list could not be fetched (Fandom returned 402). Route final chapters were individually verified.",
+      "scout": "a"
+    },
+    {
+      "gap": "No per-route hour estimates.",
+      "scout": "a"
+    },
+    {
+      "gap": "Recruitment last chance: Ch 11 versus Ch 12 weekend is disputed; confirm against the calendar. Ashen Wolves and Anna recruitment deadlines are also not firmly established (only 'Part I' for the Wolves).",
+      "scout": "b"
+    },
+    {
+      "gap": "Lost items: total count (102 vs 117), whether any expire at chapter end or the time skip, and any counter. No counter was found, so do not assume one.",
+      "scout": "b"
+    },
+    {
+      "gap": "No in-game counter found for: fish caught, meals, tea parties, perfect tea times, choir, gardening, tournament wins, monsters defeated, paralogues cleared, relics owned, students recruited, lost items returned.",
+      "scout": "b"
+    },
+    {
+      "gap": "No bestiary, item compendium, achievement or records screen confirmed. Extras contents beyond Event Gallery and Music Library unverified. Whether the Event Gallery shows locked slots or a percentage is unknown.",
+      "scout": "b"
+    },
+    {
+      "gap": "Support Log: whether it displays totals or locked entries was not confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "Monthly tournament weapon types by month, final prizes, and whether there are special tournaments: not confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "Saint statue numbers: cumulative threshold versus per-tier cost unresolved. Exact total renown to max all four should not be used.",
+      "scout": "b"
+    },
+    {
+      "gap": "Dining, cooking, choir and faculty training details are thin; gardening yields and meal bonuses not researched in depth. Counselling/advice box, group tasks, certification exams and weekly Seminars are not covered (possibly Systems beat).",
+      "scout": "b"
+    },
+    {
+      "gap": "Gatekeeper: beyond greeting and the Goddess Tower selection, nothing on gifts or rare reports was confirmed. No 'rare Anna content' beyond recruitment, her paralogue, the Secret Shop and DLC quests Anna's Heirloom (Ch15/Ch16) was found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Sword of Seiros, Sword of Zoltan and Levin-type sacred weapons: acquisition conflicting or unconfirmed. Full list of relics and sacred weapons is not verified. Aymr's acquisition chapter unconfirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "The Secret Merchant availability on Silver Snow is not stated.",
+      "scout": "b"
+    },
+    {
+      "gap": "Tales of the Red Canyon: possible difficulty or New Game+ condition not confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "White Heron Cup gold reward (300/500/550) and Renown amounts conflict.",
+      "scout": "b"
+    },
+    {
+      "gap": "Quest expiry rules for non chapter-locked quests are not stated in the source.",
+      "scout": "b"
+    },
+    {
+      "gap": "Game8, GameFAQs walkthrough pages and Fandom pages returned 403/402, so some data rests on fireemblemwiki plus fe3h.com only.",
+      "scout": "b"
+    },
+    {
+      "gap": "The game has no confirmed achievement list, Records or statistics menu; absence rests on one menu guide and failed searches, not an official statement.",
+      "scout": "c"
+    },
+    {
+      "gap": "Could not confirm per-unit battle/victory counters or MVP counts anywhere (menus or epilogue). Verify before any kill/battle-count trophy.",
+      "scout": "c"
+    },
+    {
+      "gap": "No confirmed counters for: enemies defeated, gambits used, Divine Pulse uses, exams passed, forges/repairs, fish caught, meals, tea parties, seminars, tournament wins.",
+      "scout": "c"
+    },
+    {
+      "gap": "No confirmed completion percentage or 'x of y' total in Support Log, Event Gallery, music or movie galleries; persistence across save files not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Professor EXP table and activity point values come from one wiki page (Serenes professor page returned 404).",
+      "scout": "c"
+    },
+    {
+      "gap": "No source for the chapter at which A+ is realistically reached.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact per-chapter support deadlines not verified (Serenes thread returned 403; wiki page truncated).",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact A vs A+ requirement for S support per partner and the chapter of the S-support event per route not verified.",
+      "scout": "c"
+    },
+    {
+      "gap": "Budding talent list may be incomplete; Death Knight DLC/base status conflicts.",
+      "scout": "c"
+    },
+    {
+      "gap": "Total combat arts, abilities and player-obtainable battalion counts not established.",
+      "scout": "c"
+    },
+    {
+      "gap": "Interaction between the 10000-per-playthrough NG+ renown bonus and the 3000/6000/9000 difficulty bonus not resolved.",
+      "scout": "c"
+    },
+    {
+      "gap": "Meaning of the 1.2.0 'sauna statistic' unknown.",
+      "scout": "c"
+    },
+    {
+      "gap": "Did not check Nintendo's own patch-note page directly; did not check for any post-2020 or Switch 2-era patch.",
+      "scout": "c"
+    },
+    {
+      "gap": "Difficulty-change rules mid-file (lowering difficulty) and Casual/Classic locks not verified.",
+      "scout": "c"
+    }
+  ]
+}

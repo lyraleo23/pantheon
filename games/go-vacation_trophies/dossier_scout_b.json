@@ -1,0 +1,248 @@
+{
+  "beat": "collectibles and optional content (Beat B)",
+  "game": "Go Vacation",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "treasure chests",
+      "name": "Treasure Chests: 28 total, 7 per resort (Marine, City, Snow, Mountain)",
+      "detail": "Each unlocks an outfit or outfit set. No Villa Grounds chests reported. No keys are needed to open them in any source read. A wiki says a chest collected on one profile unlocks its reward for all profiles.",
+      "trackable": "Switch: the hint entries 'Treasure Map 1-7' per resort read 'Here's one of the 7 treasure chests scattered around this resort. You've found [number]!'. Hints are viewable in the main menu once found (also appear on loading screens). So the count only shows if that hint has been unlocked. No dedicated chest screen confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://govacation.miraheze.org/wiki/Treasure_Chests", "https://govacation.miraheze.org/wiki/Hints", "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GoVacation (search snippet)"]
+    },
+    {
+      "category": "treasure chest contents (outfits)",
+      "name": "Chest outfits by resort",
+      "detail": "Marine: Frond Aloha, Japanese, Pirate, Astronaut, Daring Swimsuit, Day Beach, Ninja. City: Party, Casual, Celebrity, Shop-Keeper, Helper, Wild, Pajama. Snow: T-Shirt, Doggy, Jumpsuit, Snowman, Santa Claus, Penguin, Frumpy. Mountain: Riding, Royal, Hero, Cowboy, Magician, Trekking, River.",
+      "trackable": "Outfit list at the outfit-change NPC presumably; no outfit collection counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Treasure_Chests"]
+    },
+    {
+      "category": "animals",
+      "name": "Animal Photo Book: 52 species (Marine 18, City 9, Snow 11, Mountain 14)",
+      "detail": "Switch-exclusive. Photograph only (no feeding found anywhere). Stop, press Down on the left Joy-Con. One photo per species is kept in the Animal Photo Book, extras go to the Album; the animal must appear large in frame. Some are nocturnal or time/weather dependent. Villa Grounds has 4 (Green Iguana, Toucan, Macaw, Cat) which are repeats counting toward their original resort. The in-game name is 'Animal Photo Book', not 'Wildlife Guide'. Nintendo only says '40+ animal types'.",
+      "trackable": "Animal Photo Book, opened from the menu / Pause Menu (- or +), numbered entries (community refers to 'animal no. 52'), with a 'Hints' section. Whether it prints an x/52 total is NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Animals", "https://govacation.miraheze.org/wiki/Hints", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/GO-VACATION-1381935.html", "https://gamefaqs.gamespot.com/switch/239138-go-vacation/answers/496266-where-can-i-find-the-animal-no-52 (search snippet)"]
+    },
+    {
+      "category": "animal names",
+      "name": "Full species list",
+      "detail": "Marine: Coconut Crab, Green Iguana, Seagull, Hawaiian Monk Seal, Toucan, Macaw, Black-Tailed Gull, Three-Banded Armadillo, Ring-Tailed Lemur, Green Turtle, Bottlenose Dolphin, Starfish, Bat, Aldabra Giant Tortoise, Hippopotamus, Humpback Whale, Resplendent Quetzal, Mermaid. City: Cat, Pekin Duck, Sparrow, Rock Dove, Giant Panda, African Elephant, African Lion, Ghostly Boy, Extraterrestrial Lifeform. Snow: Reindeer, Grey Wolf, Mountain Hare, Red Fox, Japanese Macaque, Pine Grosbeak, Polar Bear, Eurasian Lynx, Emperor Penguin, Gyrfalcon, Yeti. Mountain: Bighorn Sheep, Eurasian Beaver, Sheep, Cow, White Ringneck Dove, Spot-billed Duck, Raccoon, Chicken, European Rabbit, Blue Jay, Condor, Pileated Woodpecker, Indian Peafowl, Lake Monster.",
+      "trackable": "Animal Photo Book",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Animals"]
+    },
+    {
+      "category": "hidden characters / special creatures",
+      "name": "Mermaid (Marine), Ghostly Boy (City), Extraterrestrial Lifeform (City), Yeti (Snow), Lake Monster (Mountain)",
+      "detail": "Mermaid at Rocky Ridge Cove area. Ghostly Boy shows only in the photo. Yeti: ice cave on the east side / Cosmos Area, daytime with cloudy weather (random on load). Lake Monster: Lake Trumelia, seen from far away (easiest with camera); sources conflict on time (morning vs sunset).",
+      "trackable": "Each is an Animal Photo Book entry (included in the 52).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Animals", "https://ladiesgamers.com/go-vacation-animal-photo-book-guides-nintendo-switch/", "https://govacation.fandom.com/wiki/Special_Creatures (search snippet)"]
+    },
+    {
+      "category": "photo spots",
+      "name": "Photo Spots: 56 (7 per time of day x 2 times of day x 4 resorts)",
+      "detail": "Souvenir photo poses. Times: Marine and Mountain Day/Sunset, City and Snow Day/Night. At least one cave spot is reported available only at sunset (Wii-era claim). Villa Grounds may have spots too; count unknown.",
+      "trackable": "Switch hint entries 'Photo Spots (Day)/(Sunset or Night)' per resort read 'You've taken photos at [number] of the 7 Photo Spots available at this time of day!'. A wiki says visited spots are added to a catalogue accessible from the main menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://govacation.miraheze.org/wiki/Hints", "https://govacation.miraheze.org/wiki/Photo_Spots", "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/GoVacation (search snippet)"]
+    },
+    {
+      "category": "camera and album",
+      "name": "Camera and Album",
+      "detail": "Switch added a free camera. Using it makes a camera symbol appear above the player's head. Non-Book photos go to the Album. Album capacity not found.",
+      "trackable": "Album and Animal Photo Book menus.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Hints", "https://en.wikipedia.org/wiki/Go_Vacation"]
+    },
+    {
+      "category": "fish (cross-beat)",
+      "name": "30+ fish species across Marine and Mountain Fishing",
+      "detail": "Official wording is '30+'; exact number not found.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/GO-VACATION-1381935.html"]
+    },
+    {
+      "category": "keys and player level (Switch)",
+      "name": "Keys, earned by Player Level",
+      "detail": "Switch replaces Wii Silver/Gold Keys with one kind of key given on level up; each unlocks a furniture set of choice, used at the Villa Grounds. XP comes from challenges, activity modes, Daily Orienteering, balloons and others. Some wikis still call them 'Silver Keys' on Switch.",
+      "trackable": "Player Level exists and is shown in game; the exact screen is not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://govacation.miraheze.org/wiki/Hints", "https://www.superphillipcentral.com/2018/08/go-vacation-nsw-review.html", "https://ladiesgamers.com/go-vacation-nintendo-switch-review/", "https://govacation.miraheze.org/wiki/Keys"]
+    },
+    {
+      "category": "player level cap",
+      "name": "Max Player Level 99; keys only up to level 73",
+      "detail": "Claimed: 485,100 points reach the cap, points counter maxes at 999,999, each level needs 1,000 more than the previous. Single fan wiki seen only through search snippets. Do not build on these numbers without checking.",
+      "trackable": "Player Level",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://govacation.fandom.com/wiki/Player_level (search snippet)"]
+    },
+    {
+      "category": "stamps",
+      "name": "Stamp Dash / stamp book; Villa Grounds unlocks at 20 stamps",
+      "detail": "One stamp per activity for first participation; stamps unlock City, Snow, Mountain resorts, extra times of day and Villa Grounds. Per-resort totals conflict: one source gives Marine 10, City 14 (Switch; Dancing removed), Snow 11, Mountain 10 (=45); another wiki lists City 15, Snow 12, total 47 activities, apparently including Wii-only content. Unlock thresholds for resorts not confirmed for Switch.",
+      "trackable": "Stamp book tracks resort progress (menu location not confirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Villa_Grounds", "https://govacation.miraheze.org/wiki/Hints", "https://www.superphillipcentral.com/2018/08/go-vacation-nsw-review.html", "https://govacation.fandom.com/wiki/Stamps (search snippet)", "https://govacation.miraheze.org/wiki/Activities"]
+    },
+    {
+      "category": "villa types",
+      "name": "15 villa types",
+      "detail": "Default: Log Cabin, Southern European. Keys: Country, Mediterranean, Northern European, Girly, Half-timbered, Asian, Latin American, Modern. Quests: Eastern (Lost Memories quest, Marine), Royal (Stamp Trade quest, Mountain). Daily Gift on Switch (Gold Keys on Wii): Tree House, Haunted House, UFO. Every player gets a villa lot.",
+      "trackable": "Villa Remodeling NPC at Villa Grounds; no counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Villa", "https://govacation.miraheze.org/wiki/Villa_Grounds"]
+    },
+    {
+      "category": "furniture",
+      "name": "Furniture: 90 sets; 450+ pieces",
+      "detail": "Nintendo says over 450 pieces; Wikipedia says 90 sets, found in the world or unlocked by keys. Nine themed sets come from Daily Gifts: Stuff, Kitchen, Sci-fi, Party, Dining, Animals, Ornaments, Horror, Bathroom. Activity completion can also give 'presents' such as villa trophies.",
+      "trackable": "No furniture completion counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/GO-VACATION-1381935.html", "https://en.wikipedia.org/wiki/Go_Vacation", "https://govacation.miraheze.org/wiki/Daily_Gift", "https://govacation.miraheze.org/wiki/Hints"]
+    },
+    {
+      "category": "daily gifts (Switch only)",
+      "name": "30 Daily Gifts",
+      "detail": "One per day of play (must enter a resort). Contents: 3 dog breed groups; 4 clothing collections (Marine, City, Snow, Mountain); 10 gear packs (Kayak, Snowboard, Off-Road Car, Inline Skates, Snowmobile, Skis, Marine Bikes, Skateboard, Snow Tubes, ATV); 9 furniture sets; Horse of Legend; villas Treehouse, Haunted House, UFO. Order/day numbers undocumented. Requires 30 separate real days (whether consecutive is not stated).",
+      "trackable": "No '/30' counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Daily_Gift", "https://govacation.miraheze.org/wiki/Hints"]
+    },
+    {
+      "category": "outfits, avatars, hair",
+      "name": "Outfits (16 colors each); 284 preset avatars in 8 categories",
+      "detail": "28 outfit unlocks from chests plus Daily Gift collections. Outfits are tied to their resort; only Villa Grounds allows any outfit. Change at the Information Center staff. No hairstyle unlock system or hairstyle count found.",
+      "trackable": "No outfit collection counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Outfits", "https://en.wikipedia.org/wiki/Go_Vacation"]
+    },
+    {
+      "category": "Mii",
+      "name": "Mii as player character",
+      "detail": "Mii can replace a built-in avatar, Mii name becomes the profile name; Miis reportedly cannot wear headwear. Family Miis/characters can appear as Face-Off rivals. No Mii-specific collectible found.",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://miiwiki.org/wiki/Go_Vacation", "https://govacation.miraheze.org/wiki/Hints", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/GO-VACATION-1381935.html"]
+    },
+    {
+      "category": "dogs",
+      "name": "8 base breeds (5 colors each) + 9 Switch-only breeds (3 groups of 3, Daily Gift only)",
+      "detail": "One dog follows at a time; chosen at start or from the Dog Guy / Dog Expert (Villa Grounds plaza; adopting needs a free registration slot). Fixed dogs placed in resorts and Villa Grounds are added to the Dog List but cannot be renamed or customized. Number of fixed dogs and registration slots unknown.",
+      "trackable": "A 'Dog List' exists (main menu); whether it shows totals is unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Dogs", "https://govacation.miraheze.org/wiki/Daily_Gift", "https://govacation.miraheze.org/wiki/Villa_Grounds"]
+    },
+    {
+      "category": "gear and vehicles",
+      "name": "ATV, Marine Bike, Skateboard, Inline Skates, Skis (+ Ski Poles, Ski Shoes), Snowboard, Snowmobile, Snow Tube, Horse, Off-Road Car, Kayak",
+      "detail": "Customized (pattern + 16 colors) at each resort's Information Center. Extra designs on Switch via Daily Gifts, including Horse of Legend. Gear lying in resorts (navy arrow) can be picked up with random look. A wiki's variant icon counts: ATV 6, Marine Bike 3, Skateboard 9, Inline Skates 9, Skis 9, Poles 6, Shoes 6, Snowboard 9, Snowmobile 3, Snow Tube 1, Off-Road Car 3, Horse 1, Kayak 3 (68 total; these are not a verified unlockable total).",
+      "trackable": "No gear collection counter confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://govacation.miraheze.org/wiki/Gear", "https://govacation.miraheze.org/wiki/Daily_Gift"]
+    },
+    {
+      "category": "resident quests",
+      "name": "Special quests, one per resort: includes 'Help a Friend' (Snow), 'Lost Memories' (Marine), 'Stamp Trade' (Mountain)",
+      "detail": "Help a Friend: girl with a marked smiling icon outside the Snow hotels near the Information Center (confirmed for Switch by one user answer). Wii-era description: five stages gathering stew ingredients under a time limit; most quests replayable, the trade chain one-time only. City quest name not found. Lost Memories and Stamp Trade award villa types. Switch parity not fully confirmed.",
+      "trackable": "No quest log confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.chaptercheats.com/qna/switch/414797/go-vacation-answers/256709", "https://govacation.miraheze.org/wiki/Villa", "https://gamefaqs.gamespot.com/wii/632840-go-vacation/faqs/79997 (search snippet)"]
+    },
+    {
+      "category": "optional content",
+      "name": "Daily Orienteering",
+      "detail": "Three different challenges per day, give XP.",
+      "trackable": "Lilly at the Information Center shows daily orienteering progress and recommends activities.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Hints", "https://govacation.miraheze.org/wiki/Information_Center"]
+    },
+    {
+      "category": "optional content",
+      "name": "Balloons, Air Drop presents, Balls, Food Trucks, Buddies, Face-Off rivals, Snow Resort rescues",
+      "detail": "Switch balloons appear after the stamps/Stamp Dash are done and give points (gold give most). A plane sometimes drops a present (random; reports say points or special reward). Large balls are used with a 'mystery contraption' (at the Villa Grounds waterfall a silver ball summons a UFO). Food trucks with resort-specific menus. Buddies: greet people and invite them; limit depends on player count. Stranded people in Snow Resort can be rescued for points.",
+      "trackable": "No counters confirmed for any of these.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://govacation.miraheze.org/wiki/Hints", "https://govacation.miraheze.org/wiki/Balloons", "https://govacation.miraheze.org/wiki/Villa_Grounds", "https://ladiesgamers.com/go-vacation-nintendo-switch-review/"]
+    },
+    {
+      "category": "secret areas",
+      "name": "Hidden areas (Snow Resort crystal/ice cave, Marine Resort secret garden)",
+      "detail": "Marine: keep left by the rocks to a ramp into a secret garden. Snow: cave reached by the right turn past a photo guy; reportedly holds a chest and a sunset photo spot. Total number of secret areas unknown; these descriptions may be Wii-era.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["search snippets: govacation.fandom.com/wiki/Secrets, GameFAQs boards, TV Tropes"]
+    },
+    {
+      "category": "post-game / completion rewards",
+      "name": "Full-completion rewards",
+      "detail": "After the Stamp Dash/credits: online challenges, local ghost data races, balloons. No Switch reward for completing the Animal Photo Book, all chests or all photo spots was found. The Wii reward (credits replay + Kawawii Island diorama for all 78 Silver Keys, resort statues for each resort's Silver Keys) is NOT confirmed for Switch.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.superphillipcentral.com/2018/08/go-vacation-nsw-review.html", "https://ladiesgamers.com/go-vacation-nintendo-switch-review/", "search snippets of Wii-era guides"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Treasure chests found, per resort, out of 7", "where": "Hints list (main menu), 'Treasure Map' entries, only for unlocked hints", "confidence": "high" },
+    { "stat": "Photo Spots photographed, per resort and time of day, out of 7", "where": "Hints list, 'Photo Spots' entries; separate Photo Spot catalogue in main menu (catalogue counter unconfirmed)", "confidence": "high" },
+    { "stat": "Animal Photo Book entries", "where": "Animal Photo Book (main menu / Pause Menu); numbered slots, printed x/total not confirmed", "confidence": "medium" },
+    { "stat": "Stamps", "where": "Stamp book; exact menu path unconfirmed", "confidence": "medium" },
+    { "stat": "Player Level (and points)", "where": "In game; exact screen unconfirmed", "confidence": "medium" },
+    { "stat": "Hints found (204 in Switch version; the hint list includes the chest and photo counters)", "where": "Main menu hints list; whether it shows found/204 is unconfirmed", "confidence": "low" },
+    { "stat": "Daily Orienteering progress (3 per day)", "where": "Information Center, Lilly", "confidence": "medium" },
+    { "stat": "Dogs", "where": "Dog List; totals unconfirmed", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Switch adds the free camera and Animal Photo Book (photo spots existed on Wii).", "confidence": "high" },
+    { "note": "Switch removes Gold Keys; Silver Keys tied to activity goals are replaced by keys from Player Level. Player Level is Switch-only.", "confidence": "high" },
+    { "note": "TV Tropes' '90 keys (78 silver, 12 gold)' and all Gold Key conditions are Wii-only. Do not use on Switch.", "confidence": "high" },
+    { "note": "Switch adds Daily Gifts (30), 9 new dog breeds, extra gear designs and clothing; the Tree House, Haunted House and UFO villas come from Daily Gifts.", "confidence": "medium" },
+    { "note": "Hint/rumor balloons (red rumors, blue hints; '51 hint balloons') are Wii-only. Switch balloons give points.", "confidence": "medium" },
+    { "note": "Switch removes Dance and Sword Fighting (and, per one wiki, Windsurfing and Keep the Flag) and adds fishing.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Official Switch manual not found or read. No official source for chest, photo spot, stamp or 52-animal totals.",
+    "GameFAQs (including Freezair's Switch chest guide and the 'lost and gained' board), Neoseeker, TV Tropes and Fandom refused direct fetches (403/402); data from them is search-snippet only.",
+    "Whether the Animal Photo Book shows a total or percentage, and whether completing it gives any reward.",
+    "No overall completion percentage screen was found anywhere; do not assume one exists.",
+    "Exact Switch stamp total and per-resort counts (45 vs 46/47), and resort unlock thresholds.",
+    "Exact menu screens for stamps, Player Level, keys remaining, Dog List, Photo Spot catalogue.",
+    "Total number of keys on Switch (level 73 claim is single-source) and whether 90 furniture sets all unlock via keys alone.",
+    "Whether any counter exists for furniture, outfits, gear, villas, Daily Gifts, balloons, buddies, rescues, quests, fish.",
+    "Daily Gift order, and whether days must be consecutive or depend on the system clock.",
+    "Hairstyles: nothing found.",
+    "Number of fixed dogs, secret areas, and the City Resort special quest name; whether all four special quests are unchanged on Switch.",
+    "Lake Monster appearance time (morning vs sunset).",
+    "Whether photo spots exist at Villa Grounds and count toward anything.",
+    "No missable content was found, but absence of evidence only; one Wii-era claim says the trade quest chain runs once."
+  ]
+}

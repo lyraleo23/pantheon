@@ -1,0 +1,1343 @@
+{
+  "game": "Game Builder Garage",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Alice's Guide has 36 entries by one itemised list and 35 by other sources, probably because the introductory entry is not always counted. No number is used.",
+    "Total Nodon: 85 in the official reference, 84 that the player can place (Puzzle-Clear is only for puzzles).",
+    "Save slots: 64 (Nintendo), 66 or 71 in fan guides. Nintendo's number is preferred.",
+    "Certificate: one source describes one per lesson, others one for the whole course. Not used."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Interactive Lessons order",
+      "detail": "Intro ('Programming 101') -> 'Checkpoints - An Introduction' -> Lesson 1 -> Checkpoint 1 -> Lesson 2 -> Checkpoint 2 -> ... -> Lesson 6 -> Checkpoint 6 -> Lesson 7 -> Extra Checkpoint. Strictly linear: a later lesson cannot be picked early, and each checkpoint must be fully cleared to open the next lesson. English titles of the intro segments come from a fan wiki seen only in search snippets.",
+      "trackable": "Lesson selection screen lists the lessons and checkpoints.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/",
+        "https://arschool.co.jp/blog/archives/7211",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "Tag Showdown",
+      "detail": "Lesson 1. Two-player tag action game. 7 steps. Unlocked by clearing 'Checkpoints - An Introduction'. Japanese: 二人対戦！おにごっこバトル.",
+      "trackable": "Step list on the lesson screen; progress resumes from the last cleared step.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/game-builder-garage-switch/",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/",
+        "https://arschool.co.jp/blog/archives/7211"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "On a Roll",
+      "detail": "Lesson 2. Motion-controlled (tilt) top-down ball maze. 8 steps (step count from one source). Unlocked by clearing Checkpoint 1.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/game-builder-garage-switch/",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "Alien Blaster",
+      "detail": "Lesson 3. Scrolling shooter (UFO firing shots). 10 steps (one source). Unlocked by clearing Checkpoint 2.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game-builder-garage.fandom.com/wiki/Programming_101 (search snippet)",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "Risky Run",
+      "detail": "Lesson 4. Side-view action platformer with a boss (genre label inferred from step names: camera follows person, seesaw, moving platforms, punch item, boss, goal). 10 steps (one source). Unlocked by clearing Checkpoint 3.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "Mystery Room",
+      "detail": "Lesson 5. 3D puzzle / escape-room game. 9 steps (one source). Unlocked by clearing Checkpoint 4.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "Thrill Racer",
+      "detail": "Lesson 6. Racing game against a computer driver. 8 steps (one source). Unlocked by clearing Checkpoint 5.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/game-builder-garage-switch/",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "lesson",
+      "name": "Super Person World",
+      "detail": "Lesson 7. 3D platformer. 7 steps (one source). Unlocked by clearing Checkpoint 6. Final step (Japanese: はじめてプログラマーの第一歩) has no guided instructions; the player customizes freely. An iMore article calls the seventh 'My Game'; treat that as an outlier.",
+      "trackable": "Step list on the lesson screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/super-person-world.html",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints6.html",
+        "https://puromin.com/navi-04/",
+        "https://game-builder-garage.fandom.com/wiki/Programming_101 (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "count",
+      "name": "Lesson steps total",
+      "detail": "59 steps across the 7 lessons (7+8+10+10+9+8+7). Only one source gives the per-lesson breakdown; another confirms the 7-to-10 range. Do not build on the exact total without a second check.",
+      "trackable": "Per-lesson step list. No confirmed game-wide step total.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "checkpoint",
+      "name": "Checkpoints - An Introduction",
+      "detail": "1 puzzle (make the Person jump to get the apple), run by Alice, before Lesson 1.",
+      "trackable": "Cleared state gates Lesson 1.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints-an-introduction.html",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1328694.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "checkpoint",
+      "name": "Checkpoint 1 to Checkpoint 6",
+      "detail": "Six checkpoints of 5 puzzles each (30), numbered 1-1 to 6-5. Checkpoint N follows Lesson N and unlocks Lesson N+1. All puzzles are mandatory. Typical goal: change the program so the Person reaches an Apple. Hint bubbles and locked functions make them hard to fail.",
+      "trackable": "Puzzle selection screen per checkpoint; a 'Checkpoint 1 - All Clear!' banner is reported.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html",
+        "https://geekdad.com/2021/06/game-builder-garage-review/",
+        "https://www.gamespot.com/reviews/game-builder-garage-review-building-blocks/1900-6417690/",
+        "https://www.engadget.com/nintendo-switch-game-builder-garage-review-140010567.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "checkpoint",
+      "name": "Extra Checkpoint",
+      "detail": "50 optional puzzles (numbered 1-50), unlocked after all 7 lessons are completed. No help videos (one review). Some use Nodon never taught in the lessons. Mandatory lesson-path puzzles are 31; with the Extra set the game has 81.",
+      "trackable": "Numbered puzzle list. Whether it shows a cleared mark per puzzle or an X/50 counter is unconfirmed; an all-clear state is not confirmed for this set.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/ナビつき!_つくってわかる_はじめてゲームプログラミング",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html",
+        "https://studio.beatnix.co.jp/category/kids-it/kids-programming/hajimete-game-programming/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Free Programming",
+      "detail": "Opens after completing Lesson 1 (Tag Showdown). Each completed lesson game is added to Free Programming, where it can be played and edited. Lesson games use save slots (64 slots total).",
+      "trackable": "Main menu mode; completed lesson games appear in the game list.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq",
+        "https://ja.wikipedia.org/wiki/ナビつき!_つくってわかる_はじめてゲームプログラミング",
+        "https://geekdad.com/2021/06/game-builder-garage-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "End of Lesson 7: thank-you message and Nodon farewells",
+      "detail": "A player blog reports a 'Thank you for playing' message and individual closing lines from the Nodon after the final lesson.",
+      "trackable": "One-time scene; rewatch option unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mo3ore.com/hajimete-game-programing-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Completion certificate",
+      "detail": "Received for finishing all lessons, per one player blog; one Japanese guide shows an image captioned as an all-lessons certificate. A UK review instead describes a certificate per finished lesson game. Scope (per lesson vs. whole course) and where it can be viewed again are unresolved.",
+      "trackable": "Unknown whether it is stored and viewable in a menu.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.mo3ore.com/hajimete-game-programing-2/",
+        "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html",
+        "https://www.familyonthego.co.uk/reviews/video-game-review/review-of-nintendo-s-game-builder-garage/ (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Credits",
+      "detail": "Reviews quote the game's credits as listing untaught Nodon as 'the Nodon you didn't meet', so a credits sequence exists. When it plays is not confirmed (presumably after Lesson 7).",
+      "trackable": "No known counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendolife.com/reviews/nintendo-switch/game_builder_garage (search snippet)",
+        "https://inversezone.com/2021/06/10/game-builder-garage-review-switch/ (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Bob",
+      "detail": "Blue-dot guide who leads the lesson steps. The Nodon call him Dr. Bob in Japanese (ボブ博士, single source).",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2021/06/12/explay-game-builder-garage/",
+        "https://www.superparent.com/game-builder-garage-review/",
+        "https://gamingtrend.com/reviews/unity-for-youngsters-game-builder-garage-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Alice",
+      "detail": "Pink-dot guide who runs the Checkpoints and Alice's Guide (Nodon reference tutorials). Guide entries are added as lesson steps are cleared (one source); the systems scout should verify.",
+      "trackable": "Alice's Guide menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2021/06/12/explay-game-builder-garage/",
+        "https://www.superparent.com/game-builder-garage-review/",
+        "https://dswiipspwikips3.jp/game-builder-garage/contents/game-system.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "character",
+      "name": "Nodon",
+      "detail": "Creature-like programming blocks with faces and personalities (e.g. Person Nodon). Not all of them appear in the lessons.",
+      "trackable": "Nodon reference is the systems beat.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Game_Builder_Garage",
+        "https://ja.wikipedia.org/wiki/ナビつき!_つくってわかる_はじめてゲームプログラミング"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Lesson length",
+      "detail": "About 8 hours for all lessons, excluding checkpoints (Engadget); 40 to 90 minutes per lesson. Each lesson displays an estimated duration.",
+      "trackable": "Estimated time shown per lesson.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.engadget.com/nintendo-switch-game-builder-garage-review-140010567.html",
+        "https://www.superparent.com/game-builder-garage-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "demo",
+      "name": "Free demo",
+      "detail": "eShop demo containing the first lesson, Tag Showdown. Whether it is still listed and whether its save carries to the full game are unconfirmed.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/au/games/nintendo-switch/game-builder-garage/ (search snippet)",
+        "https://nintendowire.com/news/2021/06/11/game-builder-garage-demo-lets-you-test-drive-through-its-first-lesson/ (search snippet)",
+        "https://www.gamespot.com/articles/game-builder-garage-is-available-now-with-a-free-demo/1100-6492959/ (search result title)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo Switch exclusive",
+      "detail": "Released June 11, 2021 by Nintendo, on Switch only. Runs on Switch 2.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Game_Builder_Garage",
+        "https://www.nintendo.com/us/store/products/game-builder-garage-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No native achievements",
+      "detail": "Nintendo Switch has no system-level achievement system, and no source mentions in-game achievements. Not specifically searched; rests on general platform knowledge.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "general platform knowledge"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "nodon_total",
+      "name": "85 Nodon total, 84 placeable in Free Programming",
+      "detail": "Split: Input 12, Middle 21, Output 13 (including Puzzle-Clear), Object 39. Puzzle-Clear (パズルクリアノードン) cannot be called by the player and exists only in Checkpoint puzzles. Sources that say 84 leave it out. A trophy about using every Nodon must say 84, not 85.",
+      "trackable": "No met/unmet or used/unused counter found anywhere.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/awuxa/reference/contents/index.html",
+        "https://www.shacknews.com/article/125245/all-nodons-game-builder-garage",
+        "https://zenn.dev/bricklife/articles/game-builder-garage-nodon-list",
+        "https://puromin.com/navi-01/",
+        "https://gamerch.com/hajipro/257529"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "nodon_list_input",
+      "name": "Input (12, red)",
+      "detail": "Constant, Button, Stick, If-Touched, Touch-Position, Shake, Tilt, If-Face-Up, Rotation-Speed, IR Motion Camera, Object-Break, On-Start. JP: 定数, ボタン, スティック, タッチしたら, タッチ位置, ふり, かたむき, オモテ面が上を向いたら, 回転速度, モーションIRカメラ, モノがこわれたしゅんかん, スタートしたしゅんかん.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "high for the set and count; medium for exact English spelling and hyphenation (one English source)",
+      "sources": [
+        "https://www.shacknews.com/article/125245/all-nodons-game-builder-garage",
+        "https://www.nintendo.com/jp/switch/awuxa/reference/contents/index.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "nodon_list_middle",
+      "name": "Middle (21, green)",
+      "detail": "Calculator, Map, Digitize, Square-Root, Absolute-Value, + - Inversion, Trigger-from-0, Position to Angle, Angle to Position, Angle-Difference, Comparison, AND, NOT, Flag, Counter, Random, Timer, 'Bull's-Eye' (position 18, matching JP スポイトノードン; verify this English name), Wormhole-Entrance, Wormhole-Exit, Comment. JP: けいさん, マッピング, デジタル化, ルート, 絶対値, +-反転, 0から変わったしゅんかん, 位置を角度に, 角度を位置に, 角度の差, くらべる, AND, NOT, フラグ, カウンター, ランダム, タイマー, スポイト, ワイヤーワープ入口, ワイヤーワープ出口, 自分メモ.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "high for set and count; medium for English spelling",
+      "sources": [
+        "https://www.shacknews.com/article/125245/all-nodons-game-builder-garage",
+        "https://www.nintendo.com/jp/switch/awuxa/reference/contents/index.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "nodon_list_output",
+      "name": "Output (13, blue)",
+      "detail": "Play-Sound, Background-Music, Vibration, Reduce-Gravity, Slow-Time, Retry, End-Game, Swap-Game, Marker-Display, 2D-Marker-Display, Continuous-Marker-Display, IR-Light, Puzzle-Clear (puzzle-only).",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "high for set and count; medium for English spelling",
+      "sources": [
+        "https://www.shacknews.com/article/125245/all-nodons-game-builder-garage",
+        "https://www.nintendo.com/jp/switch/awuxa/reference/contents/index.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "nodon_list_object",
+      "name": "Object (39, orange)",
+      "detail": "Person, Car, UFO, Object, Fancy-Object, Moving-Object, Rotating-Object, Extending-Object, Effect, Text-Object, Number-Object, Texture, Touch-Sensor, Destroying-Sensor, Destroyed-Sensor, Grabbed-Sensor, Location-Sensor, Speed-Sensor, Acceleration-Sensor, Angle-Sensor, Rotation-Speed-Sensor, Slide-Connector, Free-Slide-Connector, Hinge-Connector, String-Connector, Launch-Object, Destroy-Object, Teleport-Object-Entrance, Teleport-Object-Exit, Attract-Object, World, Game-Screen, Camera, Camera-Position, Camera-Target, Camera-Direction, Camera-Angle, Head, Hand.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "high for set and count; medium for English spelling",
+      "sources": [
+        "https://www.shacknews.com/article/125245/all-nodons-game-builder-garage",
+        "https://www.nintendo.com/jp/switch/awuxa/reference/contents/index.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reference",
+      "name": "Nodopedia (リファレンス)",
+      "detail": "In-game reference with inputs, outputs, connections and settings for every Nodon, including ones the lessons never use. Opened from the menu (- button) or from the icon at the top right of a Nodon's settings screen.",
+      "trackable": "No read/unread mark or completion counter found. Do not assume one exists.",
+      "missable": false,
+      "confidence": "high for existence and access; low for absence of tracking",
+      "sources": [
+        "https://puromin.com/navi-01/",
+        "https://play.nintendo.com/news-tips/tips-tricks/tips-game-builder-garage-game/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "lessons",
+      "name": "7 Interactive Lessons: Tag Showdown, On a Roll, Alien Blaster, Risky Run, Mystery Room, Thrill Racer, Super Person World",
+      "detail": "Hosted by Bob. Played in order; each has 7 to 10 steps; about 40 to 90 minutes each; progress saves after each step. JP names confirmed for 1 to 6: おにごっこバトル, コロコロボール, エイリアンシューティング, GO！GO！アスレチック, 謎解きの部屋, エキサイトレーシング.",
+      "trackable": "Lesson progress is saved and shown by the lesson menu; the exact completion mark was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/au/games/nintendo-switch/game-builder-garage/",
+        "https://dswiipspwikips3.jp/game-builder-garage/alices-guide/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock",
+      "name": "Free Programming",
+      "detail": "Unlocked by completing Lesson 1 (Tag Showdown). Also reachable from the free demo, which contains Lesson 1 only.",
+      "trackable": "Menu mode becomes available.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq",
+        "https://www.nintendo.com/au/games/nintendo-switch/game-builder-garage/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "alices_guide",
+      "name": "Alice's Guide (ノードンガイド): 36 entries",
+      "detail": "Short replayable exercises, opened with Y from lesson or Free Programming menus. Entries appear as lessons progress, by lesson: Tag Showdown 6, On a Roll 7, Alien Blaster 8, Risky Run 6, Mystery Room 3, Thrill Racer 6 (none listed for Lesson 7). Completing them is optional. One Japanese review says 35; the itemised list has 36.",
+      "trackable": "A green check mark is added to each completed entry. No total counter or percentage confirmed.",
+      "missable": false,
+      "confidence": "medium (36 count: two fan sources; green check: one source)",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/alices-guide/",
+        "https://game-builder-garage.fandom.com/wiki/Alice's_Guide (search snippet only)",
+        "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "alices_guide_entries",
+      "name": "36 entry titles (Japanese)",
+      "detail": "Tag Showdown: ノードンガレージのきほん; スティックでヒトを動かすしくみ; ゲーム画面ノードンのおシゴト; モノのふるまいのきほん; 大暴れ！モノを発射ノードン; モノがこわれたら自動でリトライするしくみ. On a Roll: 視点切り替えとゲーム空間の方向; 走れ！うごかせるモノノードン; ぐらぐらかたむきノードン; モノがこわれた数をカウントするしくみ; 高性能？けいさんノードン; くらべるノードンで条件判定！; イリュージョン！？モノワープ. Alien Blaster: 未確認飛行ノードン：UFOノードン; れんけつのきほん; ゲーム画面をスクロールさせるしくみ; こわす・こわれるの詳細設定; あまのじゃくNOTノードン; くるくるまわれ♪まわせるモノノードン; オシャレなモノノードンが教える！最新着こなし術; ヨシヨシ！ANDノードン. Risky Run: ゲーム画面がついてくるしくみ; 落ちたらこわれるしくみ; レッツダンス！ヒンジれんけつノードン; ずらせ！スライドれんけつノードン; オン？オフ？フラグノードン; パンチでモノをこわすしくみ. Mystery Room: カメラノードンの仕事術; 自由なアイツはフリースライドれんけつノードン; 3回パンチしたらこわれるしくみ. Thrill Racer: ブルルン ブルルン クルマノードン; モノの区別をつけるしくみ; 勝敗判定プログラムのしくみ; 自動運転プログラムのしくみ; 数つきモノノードンでデバッグ！？; カウントダウンプログラムのしくみ. English titles not collected.",
+      "trackable": "Green check per completed entry (single source).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/alices-guide/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checkpoints",
+      "name": "6 Checkpoints of 5 puzzles each (30 puzzles)",
+      "detail": "Set by Alice between lessons; a checkpoint must be passed before the next lesson. A puzzle is cleared when the Person touches the apple (some use other goals such as the Puzzle-Clear Nodon). A puzzle can be skipped: skipping meets the unlock requirement but does NOT give the clear mark. After 3 minutes on a puzzle, Alice suggests reading the Nodon Guide.",
+      "trackable": "A per-puzzle clear mark exists (absent on skipped puzzles). No overall counter confirmed.",
+      "missable": false,
+      "confidence": "high for 6x5; medium for skip and clear mark",
+      "sources": [
+        "https://puromin.com/check-matome/",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html",
+        "https://majipon.jp/blog/?p=2375"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checkpoint_names",
+      "name": "30 regular puzzle names (Japanese)",
+      "detail": "1-1 スティックでヒトを動かせ; 1-2 ゲーム画面ノードンが映す場所; 1-3 モノのふるまい; 1-4 見えないモノ; 1-5 荒ぶるモノを発射ノードン; 2-1 うごかせるモノをうごかせ; 2-2 けいさんで導き出せ; 2-3 カウンターの数; 2-4 くらべた結果; 2-5 ワープの作法; 3-1 UFOさん！おねがい！; 3-2 形作るれんけつ; 3-3 ヒトをこわさないために; 3-4 NOTでストップ！; 3-5 ANDの意味; 4-1 坂道をつくれ; 4-2 ちょうどいいはんい; 4-3 起きろフラグノードン; 4-4 パンチに力を; 4-5 あなたの位置; 5-1 カメラノードンが映す場所; 5-2 自由にモノをあやつる; 5-3 重力を受ける自由; 5-4 3回パンチでこわせ; 5-5 ユカの耐久度; 6-1 アクセル＆バック; 6-2 見分けをつけるには; 6-3 勝敗判定; 6-4 フライング禁止; 6-5 自動運転をつくれ.",
+      "trackable": "Clear mark per puzzle (see checkpoints).",
+      "missable": false,
+      "confidence": "medium (one source; JP names; English in-game names not collected)",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "postgame",
+      "name": "Extra Checkpoint: 50 puzzles",
+      "detail": "Appears after all 7 lessons and the regular checkpoints are done. Lives in the Interactive Lessons mode. Harder; uses some ideas and Nodon the lessons did not teach.",
+      "trackable": "Numbered 1 to 50. Whether it shows clear marks or an N/50 counter is NOT confirmed (marks are likely by analogy with regular checkpoints, but unverified).",
+      "missable": false,
+      "confidence": "high for 50 and unlock after lessons",
+      "sources": [
+        "https://puromin.com/check-extra/",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/extra-checkpoints.html",
+        "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "postgame_names",
+      "name": "50 Extra Checkpoint names (Japanese)",
+      "detail": "1 綱渡り; 2 宙づりのリンゴ; 3 くらやみに光を; 4 ヒミツのかくしコマンド; 5 ピンボールをつくろう; 6 どっちもよけて！; 7 NOTの意味; 8 ANDの意味; 9 人気のポート; 10 ＋か－か; 11 ひらけドア！; 12 そざいを決め手; 13 つっついて！; 14 右手はどっち？; 15 確率0.1％; 16 リンゴを落とせ; 17 斥力; 18 どう回す？; 19 チームキャメラ; 20 亜空間反転シールドを完成させよ！; 21 タッチ位置へGO！; 22 はめ込め！; 23 パスコードを解析せよ; 24 大胆に、慎重に; 25 ？のブロック; 26 UFOさん！運んで！; 27 タイミングをずらせ; 28 右も左もクルクル; 29 3時のおやつ; 30 リンゴをお届け; 31 高い壁の向こう; 32 狙い撃て！; 33 画面端の亜空間; 34 リンゴを発掘せよ; 35 おいで！けだまる！; 36 シュートを決めろ！; 37 ボクが右ならキミは下; 38 小さく変身！; 39 はなて！ためパンチ！; 40 花火大会; 41 10秒間の試練; 42 幻影のリンゴ; 43 オバケの館; 44 ANDとNOTの迷宮; 45 クリアを阻むのは思い込みの壁; 46 しかけだらけ; 47 橋渡し; 48 橋渡し：ハード; 49 リンゴをとれ！; 50 パズルの真実. English names seen in search snippets only: 1 High-Wire Act, 10 '+ or -', 35 Fluffy Friend, 41 Ten-Second Challenge, 42 Phantom Apple, 50 Perplexing Paradox.",
+      "trackable": "See postgame.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/extra-checkpoints.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hidden_solution",
+      "name": "Extra Checkpoint 15 (確率0.1％) no-programming solution",
+      "detail": "Punch the treasure chest open and charge the alien that comes out; it rolls right and breaks the apple. An easter-egg style alternate clear. Other puzzles also allow alternate solutions (e.g. Extra 30).",
+      "trackable": "Only the normal puzzle clear; the method used is not recorded as far as found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://majipon.jp/blog/?p=2375",
+        "https://dengekionline.com/articles/111540/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "sharing",
+      "name": "Local wireless and online sharing",
+      "detail": "Online upload and download need paid Nintendo Switch Online and use a Game ID (starts G) or Programmer ID (starts P). No in-game browsing and no comments or ratings. Downloaded games' programs can be viewed. Local sharing needs no subscription; each console needs its own copy of the game (the last point from one fan source). Published games nobody receives for a long time are auto-deleted (one fan source).",
+      "trackable": "No download, play or upload count shown to the creator was found. A published listing shows title, thumbnail, IDs, last update date, Nodon count and connection count.",
+      "missable": false,
+      "confidence": "high for NSO requirement and ID system",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq",
+        "https://puromin.com/navi-03/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "sharing_status_2026",
+      "name": "Online sharing apparently still live as of December 2026",
+      "detail": "A Japanese community ID ranking lists new Game IDs dated through 27 December 2026. No shutdown announcement found. Actual download was not tested.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://higepine.com/2026/01/",
+        "https://higepine.com/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "limits",
+      "name": "64 save slots",
+      "detail": "Official: 64 slots for created and downloaded games. A Japanese guide says 71 total; my unverified inference is 64 plus the 7 lesson games.",
+      "trackable": "Saved game list. Whether it shows a used/total counter is unconfirmed.",
+      "missable": false,
+      "confidence": "high for 64",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq",
+        "https://www.nintendo.com/au/games/nintendo-switch/game-builder-garage/",
+        "https://puromin.com/navi-03/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "limits",
+      "name": "Per game: 512 Nodon, 1,024 connections",
+      "detail": "Helper Nodon such as Comment and Wormhole count against the 512. Some individual Nodon have their own caps. Swap-Game can chain saved games to get past the limit.",
+      "trackable": "Nodon and connection counts are shown in a published game's information; whether the editor shows a live gauge was not confirmed here.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://switchplayer.net/2021/07/03/game-builder-garage-review/",
+        "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html",
+        "https://game-builder-garage.fandom.com/wiki/Nodon (search snippet only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "peripherals",
+      "name": "Controls and peripherals",
+      "detail": "Joy-Con, Pro Controller, touch screen, or USB mouse in TV mode on Switch (optional). Switch Lite: no mouse, and a paired Joy-Con is needed for some functions. Switch 2: Joy-Con 2 mouse mode. Games support up to 8 players, one controller each. IR Motion Camera and IR-Light Nodon depend on the original right Joy-Con. A USB keyboard works for text entry (one fan source).",
+      "trackable": "None.",
+      "missable": false,
+      "confidence": "high for mouse and controllers; low for USB keyboard",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/55524/~/game-builder-garage-faq",
+        "https://en.wikipedia.org/wiki/Game_Builder_Garage",
+        "https://majipon.jp/blog/?p=2375"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "updates",
+      "name": "Update history: no new content",
+      "detail": "1.0.1 (June 2021, general fixes); 1.0.2 (July 2023, general fixes); 1.1.0 (June 2025, Switch 2 support: visuals, Joy-Con 2 mouse, up to 8 Joy-Con 2; faster processing may change behaviour of games made on Switch); 1.1.1 (August 2025, Switch 2 fixes). None added Nodon, lessons or puzzles.",
+      "trackable": "Version number shown below the game title on the Options page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.perfectly-nintendo.com/game-builder-garage-switch-software-updates/",
+        "https://nintendoeverything.com/game-builder-garage-1-1-1-update-out-now-patch-notes/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No DLC",
+      "detail": "No paid or free DLC turned up in any source. There is a free eShop demo (Lesson 1). Nintendo also publishes example game IDs (Programmer ID P 007 2K0 D57) as optional online samples.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Game_Builder_Garage",
+        "https://www.nintendo.com/en-gb/News/2021/September/Power-up-your-programming-prowess-with-these-Game-Builder-Garage-tips--2038453.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "free-programming",
+      "name": "Unlock",
+      "detail": "The official US FAQ says Free Programming unlocks after the first lesson, and there are 7 lessons. A Japanese wiki and a Japanese play diary say it unlocks only after finishing step 7 (the last step) of the first lesson, Tag Showdown. These are compatible: 'step 7' is the final step of lesson 1.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "US-FAQ",
+        "https://dswiipspwikips3.jp/game-builder-garage/free-programming/",
+        "https://corocoro-news.jp/special/291543/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "free-programming",
+      "name": "Lesson games copied into Free Programming",
+      "detail": "Games built in lessons are saved in Free Programming as the player's own games and can be copied and modified.",
+      "confidence": "high",
+      "sources": [
+        "ASKDEV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "free-programming",
+      "name": "Programming screen and game screen",
+      "detail": "Two views: the programming screen (place Nodon, draw wires) and the game screen (play and test). One button switches between them (+ according to DSWIKI). Changes are testable immediately. Holding a button on the game screen retries the game (the button icon did not come through in the fetch).",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_873705541",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/programming-101.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "controls",
+      "name": "Control methods",
+      "detail": "Touch (tap, drag, pinch zoom), stick pointer (left stick moves, right stick pans and zooms), gyro pointer (tilt a Joy-Con), and USB mouse (TV mode; wheel zoom; back and forward buttons undo and redo). Multi-select by dragging while holding a modifier. A USB keyboard reportedly works for text entry (single source). The pause menu sets separate controls for TV and handheld/tabletop.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_873705541",
+        "JP-FAQ",
+        "US-FAQ",
+        "https://majipon.jp/blog/?p=2375"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "controls",
+      "name": "Undo and redo shortcuts",
+      "detail": "L+ZL undo, R+ZR redo on the programming screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.digitaltrends.com/gaming/game-builder-garage-essential-tips-tricks/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "controls",
+      "name": "Switch Lite and hardware-dependent features",
+      "detail": "On Switch Lite, SL/SR on the Button Nodon, Vibration, IR Motion Camera and IR-Light need a separately connected Joy-Con set.",
+      "confidence": "high",
+      "sources": [
+        "JP-FAQ / Nintendo JP pages"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "limit",
+      "name": "Nodon per game: 512",
+      "detail": "Also a 512 'cost' budget for object-type Nodon. Launch Object costs more than 1 (see below), so fewer physical Nodon may fit.",
+      "trackable": "Number of Nodon in use is shown in the pause menu.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_953612994",
+        "ASKDEV",
+        "JP-REF Page_830288757"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "limit",
+      "name": "Connections (wires) per game: 1024",
+      "trackable": "Number of wires in use is shown in the pause menu.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_953612994",
+        "ASKDEV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "limit",
+      "name": "Port and link limits",
+      "detail": "16 wires per input/output port. Upper link port 8 (only 1 for String-Connector, Head, Hand). Lower link port 1 (Texture: 8). Max 32 Nodon in one linked group, max 17 in the longest series chain (Texture not counted).",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_953612994"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "limit",
+      "name": "Per-Nodon caps (checked pages only)",
+      "detail": "Texture 128 per game. BGM 4. Swap Game 8. Text-Object 8 (up to 64 characters, 2 lines). World 1. Game-Screen 1 and not usable together with camera Nodon. Launch Object: 1-shot version 64 (cost 3), 10-shot 16 (cost 12), 100-shot 2 (cost 102). Other Nodon pages were not checked.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_830286875",
+        "Page_812554315",
+        "Page_1020313462",
+        "Page_830286831",
+        "Page_801408302",
+        "Page_830300103",
+        "Page_830288757"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save-slots",
+      "name": "64 saved games",
+      "detail": "Total of 64, counting both games you made and games received from others. One Japanese fan wiki says 66; Nintendo says 64, so use 64.",
+      "trackable": "The list of saved games is visible in Free Programming; whether a used/total counter is printed was not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "US-FAQ",
+        "JP-FAQ"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save-slots",
+      "name": "Saving behaviour",
+      "detail": "Games can be saved and edited at any time. A fan wiki says the save happens automatically on returning to the Free Programming screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/jp/switch/awuxa/free-programming/index.html",
+        "https://dswiipspwikips3.jp/game-builder-garage/free-programming/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-input",
+      "name": "Input Nodon (12)",
+      "detail": "Constant (outputs a fixed value); Button (detects a button press); Stick (control stick tilt); If-Touched (screen touch); Touch-Position (X/Y of touch); Shake (acceleration of Joy-Con or console); Tilt (tilt angle); If-Face-Up (how much a chosen face points up); Rotation-Speed (Joy-Con or console rotation speed); IR Motion Camera (number of bright areas seen); Object-Break (pulses with the number of objects that break at that moment); On-Start (brief 1 at start or retry).",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index",
+        "https://zenn.dev/bricklife/articles/game-builder-garage-nodon-list"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-middle",
+      "name": "Middle Nodon: calculation (10)",
+      "detail": "Calculator (four arithmetic operations); Map (rescales a range to another); Digitize (rounds into steps); Square-Root; Absolute-Value; + - Inversion (flips sign); Trigger-from-0 (pulse when value leaves 0); Position to Angle; Angle to Position; Angle-Difference.",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-middle",
+      "name": "Middle Nodon: logic, variables, timing and utility (11)",
+      "detail": "Comparison; AND (1 when both inputs are non-zero); NOT (1 when input is 0); Flag (on/off latch); Counter (count up, down, reset); Random; Timer; Bull's-Eye (overlap of its marker with other markers); Wormhole-Entrance and Wormhole-Exit (wireless signal pair); Comment (note on the programming screen).",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index",
+        "ASKDEV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-output",
+      "name": "Output Nodon (13 entries, 12 callable)",
+      "detail": "Play-Sound; Background-Music; Vibration; Reduce-Gravity; Slow-Time; Retry; End-Game; Swap-Game; Marker-Display; 2D-Marker-Display; Continuous-Marker-Display; IR-Light; Puzzle-Clear. Puzzle-Clear is listed in the official reference as not callable by the player (it appears in puzzle content such as Extra Checkpoint 50).",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF Page_916331134",
+        "https://apicodes.hatenablog.com/entry/hajimete-game-extra"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-output",
+      "name": "Play-Sound",
+      "detail": "Plays a chosen sound; inputs Play, Volume (0 to 2), Pitch (-2 to 2). Categories include percussion, whistles, machines, impacts, comical, system, nature, animals, voices, FX, jingles, instruments. Can be linked to an object so the sound comes from its position.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_812554413"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-output",
+      "name": "Retry",
+      "detail": "Any non-zero input restarts the game. Three transition styles (normal, blink, round).",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_824214490"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-output",
+      "name": "Swap-Game",
+      "detail": "Switches to another saved game by keyword (max 32 characters; the target game also needs a Swap Game Nodon with its own keyword; if several match, the same programmer's older game is preferred; no match does nothing). Can also return to the previous game (history of 64). The value fed into the source's switch port comes out of the destination's 'from previous' port, so only that one value carries over; all Swap Game Nodon in one program share the keyword. Transition can show or hide the target title. This is how multi-stage games and save-like behaviour are built.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_1020313462"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-object",
+      "name": "Objects: characters and bodies (12)",
+      "detail": "Person (walk, jump, actions); Car; UFO (flies, ignores gravity); Object (shape, material, colour); Fancy-Object (premade decorations); Moving-Object; Rotating-Object; Extending-Object; Effect; Text-Object; Number-Object; Texture.",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-object",
+      "name": "Objects: sensors (9)",
+      "detail": "Touch-Sensor; Destroying-Sensor (how many it broke); Destroyed-Sensor; Grabbed-Sensor; Location-Sensor; Speed-Sensor; Acceleration-Sensor; Angle-Sensor; Rotation-Speed-Sensor.",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-object",
+      "name": "Objects: connectors and world actions (10 connectors/actions plus World)",
+      "detail": "Slide-Connector; Free-Slide-Connector; Hinge-Connector; String-Connector; Launch-Object (fires objects on non-zero input, repeats at a set interval); Destroy-Object; Teleport-Object-Entrance; Teleport-Object-Exit; Attract-Object (pulls or pushes); World (world shape, surface, lighting, material, size, break rules).",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-object",
+      "name": "Screen, camera and body-part Nodon (8)",
+      "detail": "Game-Screen (frames what the player sees; can follow an object; side or top view); Camera; Camera-Position; Camera-Target; Camera-Direction; Camera-Angle; Head (attaches to camera); Hand (follows Joy-Con tilt).",
+      "confidence": "high",
+      "sources": [
+        "SHACK",
+        "JP-REF index",
+        "JP-REF Page_830300103"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "nodon-count",
+      "name": "Total Nodon",
+      "detail": "Official JP reference lists 85 Nodon (12 input, 21 middle, 13 output, 39 object), one of which (Puzzle-Clear) cannot be called. Launch-era material says 84 or 'over 80' (the packaged review cards number 84). English names above follow SHACK; hyphenation in the English game was not verified against a second source.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF index",
+        "SHACK",
+        "ASKDEV",
+        "https://corocoro-news.jp/290302/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "texture",
+      "name": "Texture drawing",
+      "detail": "64x64 pixel canvas with pen, bucket, eraser (transparent) and a palette expandable through a gear button. Texture Nodon attaches the drawing to objects or the world; scaled 0.10 to 10.00; up to 128 Texture Nodon per game.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_830286875"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "music",
+      "name": "Background-Music (no free composing)",
+      "detail": "No note-by-note composer. The player picks one of four options (or silence) for each of four parts: melody, main accompaniment, sub accompaniment, rhythm. About 12 style presets. Inputs: Play, Volume, Speed. Up to 4 BGM Nodon per game. Free composition is only possible by building it from Play-Sound Nodon.",
+      "confidence": "high",
+      "sources": [
+        "JP-REF Page_812554315",
+        "ASKDEV"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "sharing",
+      "name": "Publish and receive",
+      "detail": "By local wireless or internet. Internet upload and download need Nintendo Switch Online and a Nintendo Account. Lookup by Game ID (starts with G) or Programmer ID only; no in-game browser, ratings or comments. Received games can be opened, inspected, edited and republished. Published games are removed after 365 days without a download; the local save is not deleted. Inappropriate games can be reported.",
+      "trackable": "No confirmed in-game counter of uploads, downloads or plays.",
+      "confidence": "high",
+      "sources": [
+        "US-FAQ",
+        "JP-REF Page_1020315004",
+        "https://en.wikipedia.org/wiki/Game_Builder_Garage"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "multiplayer",
+      "name": "Up to 8 players in a game",
+      "detail": "Each player uses their own controller.",
+      "confidence": "high",
+      "sources": [
+        "US-FAQ"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Alice's Guide (Nodon guide lessons)",
+      "detail": "Short refresher lessons unlocked by progress in the 7 main lessons. A Japanese wiki counts 36 entries (35 numbered plus one introductory 'Nodon Garage basics'); another page says 35. Optional and replayable.",
+      "trackable": "A green check mark is added to each cleared guide (single source).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dswiipspwikips3.jp/game-builder-garage/alices-guide/",
+        "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Checkpoints",
+      "detail": "6 checkpoint sets of 5 puzzles (30), each solved by getting the apple. Required to unlock the next lesson. After hints, Alice offers to skip; a skip counts for unlocking but gives no clear mark, and the puzzle can be retried any time. There is also an introductory jump checkpoint in the opening tutorial.",
+      "trackable": "Clear mark per solved puzzle.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "PUROMIN",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/checkpoints.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Extra Checkpoint",
+      "detail": "50 harder puzzles, available after all lessons (PUROMIN says all lessons and all checkpoints).",
+      "trackable": "Presumably the same clear marks; not explicitly confirmed for the extra set.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "PUROMIN",
+        "https://dswiipspwikips3.jp/game-builder-garage/guided-lessons/extra-checkpoints.html",
+        "https://apicodes.hatenablog.com/entry/hajimete-game-extra"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Lesson completion certificate",
+      "detail": "Sources mention a certificate tied to finishing lessons. It is unclear whether there is one per lesson or one for all seven, and where it can be viewed again.",
+      "confidence": "low",
+      "sources": [
+        "https://www.familyonthego.co.uk/reviews/video-game-review/review-of-nintendo-s-game-builder-garage/",
+        "https://dswiipspwikips3.jp/game-builder-garage/information/programming-review.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "replay",
+      "name": "Replaying lessons and checkpoints",
+      "detail": "Lessons can be revisited, progress saves after each step, and Alice's Guide offers refreshers plus a text log of completed lessons. Checkpoints and guides can be replayed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://play.nintendo.com/news-tips/tips-tricks/tips-game-builder-garage-game/",
+        "PUROMIN"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "reference",
+      "name": "Nodopedia",
+      "detail": "In-game reference for every Nodon, opened from the menu, Alice's Guide or a Nodon's settings. No evidence it is an unlockable collection with a counter.",
+      "confidence": "medium",
+      "sources": [
+        "ASKDEV",
+        "https://www.digitaltrends.com/gaming/game-builder-garage-essential-tips-tricks/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "user",
+      "name": "Progress per Switch user",
+      "detail": "Standard Switch per-user-account save data is assumed; no source confirms it for this game. Cloud save backup is supported (confirmed).",
+      "confidence": "low",
+      "sources": [
+        "model recollection",
+        "JP-FAQ (cloud save only)"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Lessons completed (7)",
+      "where": "Interactive Lessons selection screen (sequential unlock); a 'Lesson N - Game Complete' banner on finishing; completed game added to Free Programming",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Steps cleared within a lesson (7 to 10 per lesson)",
+      "where": "Lesson step list; resume from last cleared step",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Checkpoint puzzles cleared (1 + 6x5)",
+      "where": "Checkpoint puzzle selection screen; 'All Clear!' banner",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Extra Checkpoint puzzles cleared (50)",
+      "where": "Extra Checkpoint puzzle list; the form of the cleared mark is not confirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Game-wide completion percentage, stamps or stars",
+      "where": "None found in any source. Absence is not proven; do not assume one exists.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Checkpoint puzzle clear mark (30 regular puzzles); skipped puzzles get no mark",
+      "where": "Checkpoint puzzle selection screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Alice's Guide green check per entry (36 entries)",
+      "where": "Nodon Guide list",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Extra Checkpoint progress (50 puzzles)",
+      "where": "Presumably the Extra Checkpoint selection screen; not confirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Lesson progress (7 lessons, saved per step)",
+      "where": "Interactive Lesson menu; exact completion indicator not confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Nodon count and connection count of a game",
+      "where": "Published game information",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Overall completion percentage, Nodon-used counter, Nodopedia read counter, play/download counts, achievements",
+      "where": "None found in any source; treat as not existing until checked in game",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Nodon count and wire count in the current game",
+      "where": "Pause menu in Free Programming",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Green check mark per cleared Alice's Guide lesson (no total or percentage confirmed)",
+      "where": "Alice's Guide list",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Clear mark per solved Checkpoint puzzle (30 regular, 50 extra; no total counter confirmed)",
+      "where": "Checkpoint selection screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Saved games (max 64); numeric counter not confirmed",
+      "where": "Free Programming game list",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Lesson completion certificate",
+      "where": "Unknown; shown around lesson completion",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Only one platform release. On Switch 2 it runs via compatibility, and a free update adds display optimizations and Joy-Con 2 mouse controls.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Joy-Con 2 has no IR Motion Camera, so IR-related Nodon are unavailable with those controllers. No source says this affects lessons or checkpoints.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "'Game Builder Garage 2' and 'NSO Edition' pages on fantendo are fan fiction wiki content; ignore them.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch 2 (ver. 1.1.0+, backward compatibility): Joy-Con 2 has no IR Motion Camera, so IR Motion Camera and IR-Light features need original Joy-Con. Joy-Con 2 mouse mode supported.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Switch Lite: no USB mouse; separate Joy-Con needed for motion, vibration and IR features.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Online sharing requires Nintendo Switch Online; all lessons, puzzles and guide content are offline.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Fandom/Fantendo pages for 'Game Builder Garage 2' and 'NSO Edition' are fan fiction and must not be used (different lesson names and limits).",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.0.1 (10 June 2021): general fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.2 (11 July 2023): general fixes (UK page reportedly gives 12 July). No content additions documented.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.0 (3 June 2025): Switch 2 update with improved visuals and Joy-Con 2 mouse support (up to 8). Some existing user games may behave differently on Switch 2 because of faster processing.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.1 (5 August 2025): fixes a Switch 2 system functionality issue.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "On Switch 2, Joy-Con 2 has no IR camera: IR Motion Camera and IR-Light Nodon work only in Free Programming with an original Joy-Con (R) paired wirelessly.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "A free demo exists and received matching updates.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No platform variants: Switch only (playable on Switch 2 by backward compatibility).",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "No missable content was identified in the lessons or checkpoints, but no source states outright that nothing is missable.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether completed lessons and checkpoint puzzles can be replayed, and whether lesson progress can be reset, was not confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether deleting a saved lesson game affects lesson completion status was not confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "No source describes the visual completion mark (check, stamp, star) on the lesson or checkpoint selection screens. A video or in-game screenshot would settle this.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the Extra Checkpoint shows a cleared count or mark per puzzle, or any reward or message for clearing all 50, was not found.",
+      "scout": "a"
+    },
+    {
+      "gap": "Certificate: per lesson or for the whole course, whether it is stored, and whether it carries a player name are unresolved.",
+      "scout": "a"
+    },
+    {
+      "gap": "Credits timing and the end-of-Lesson-7 sequence are weakly sourced.",
+      "scout": "a"
+    },
+    {
+      "gap": "Per-lesson step counts (total 59) rest mainly on one Japanese guide.",
+      "scout": "a"
+    },
+    {
+      "gap": "English puzzle names inside Checkpoints 1-6 and the Extra Checkpoint were not confirmed (only 'Moving a Movable Object' and 'Just the Right Range' from GeekDad). The Japanese names are at dswiipspwikips3.jp; do not use translations of them as in-game English names.",
+      "scout": "a"
+    },
+    {
+      "gap": "English step names were not collected.",
+      "scout": "a"
+    },
+    {
+      "gap": "Demo: current availability and save carry-over unconfirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "The official manual was not found; fandom wiki pages could not be opened (HTTP 402) and are cited only from search snippets.",
+      "scout": "a"
+    },
+    {
+      "gap": "No source shows whether the Extra Checkpoint has clear marks or an N/50 counter.",
+      "scout": "b"
+    },
+    {
+      "gap": "No source shows an overall counter (x/30, x/36, x/50) or completion percentage anywhere. Only per-item marks were reported. Needs in-game screenshots or video.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact look of lesson and checkpoint clear marks, and whether a skipped puzzle can be replayed later to earn its mark (likely, not confirmed). If it cannot, clear marks would be missable.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether all 84 Nodon are available in Free Programming as soon as it unlocks, or become available as lessons progress. Nothing confirmed either way.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the Nodopedia distinguishes seen from unseen Nodon. No such feature was found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether Alice's Guide has 36 or 35 entries (36 itemised), and whether the game displays a total.",
+      "scout": "b"
+    },
+    {
+      "gap": "No reward, ending or unlock for clearing all 50 Extra Checkpoints or all guide entries was found. Absence is not proof.",
+      "scout": "b"
+    },
+    {
+      "gap": "A search snippet from a TCRF page (not opened, per instructions) mentions a hidden command that unlocks Free Programming before Lesson 1. Unverified; do not build on it.",
+      "scout": "b"
+    },
+    {
+      "gap": "Other easter eggs (a title-screen 'gaze' trick is listed in a Japanese YouTube tips video; details not retrieved). The fandom wiki also could not be fetched (HTTP 402).",
+      "scout": "b"
+    },
+    {
+      "gap": "Official English names of the 30 checkpoint puzzles, 36 guide entries and most Extra Checkpoint puzzles were not collected.",
+      "scout": "b"
+    },
+    {
+      "gap": "Japanese name of Lesson 7 (Super Person World) not confirmed.",
+      "scout": "b"
+    },
+    {
+      "gap": "Official English name of スポイトノードン (the one English list says 'Bull's-Eye').",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether demo progress carries over to the full game.",
+      "scout": "b"
+    },
+    {
+      "gap": "No completion percentage, play-time statistic, medal or in-game achievement system was found. Absence was not positively confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether any screen shows aggregate counts (e.g. X/30 checkpoints, X/50 extra, X/36 guides, X/7 lessons) is unconfirmed. Only per-item marks were reported.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether clearing all checkpoints, extra checkpoints or guides gives a reward, stamp or special mark is unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "The certificate: trigger, count and whether it can be re-viewed are unconfirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the game records anything for Free Programming (games created, games published, downloads, plays, playtime) is unconfirmed; none found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Programmer ID and publishing: maximum number of simultaneously published games, and whether a list of your published games or download counts is shown, not found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Per-user save behaviour and demo-to-full-game save carry-over not confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Full per-Nodon caps were checked only for the Nodon listed; others not checked.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact button names for retry-hold, pause and multi-select did not survive the official page fetch (icons).",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact total of texture palette colours unconfirmed (one palette site says 10 slots, including transparency; not used as a finding).",
+      "scout": "c"
+    },
+    {
+      "gap": "English in-game names of the menu items (Nodon guide, Extra Checkpoint, certificate) were not verified against the official English manual; the Fandom wiki was blocked (HTTP 402).",
+      "scout": "c"
+    },
+    {
+      "gap": "Alice's Guide count: 35 vs 36 depends on whether the introductory entry is counted.",
+      "scout": "c"
+    }
+  ]
+}

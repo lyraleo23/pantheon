@@ -1,0 +1,190 @@
+{
+  "beat": "main structure",
+  "game": "Flip Wars",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "identity",
+      "name": "Flip Wars / バトルスポーツ めく〜る (Battle Sports Mekuru)",
+      "detail": "Digital-only eShop game by Over Fence; published by Over Fence in Japan and by Nintendo internationally. Revealed as Project Mekuru. The Japanese title is not フリップウォーズ. Japan release 2017-05-18, Europe/PAL 2017-07-06.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Flip_Wars", "https://store-jp.nintendo.com/item/software/D70010000000210"]
+    },
+    {
+      "category": "core rule",
+      "name": "Hip Drop",
+      "detail": "Jump and stomp to flip panels to your color. Flipping a panel an opponent stands on knocks them out. Your own color speeds you up; other colors slow you. Items are found by flipping panels and are lost when knocked out. The first free update added Slide (shift the landing by one panel) and Cancel (abort a jump).",
+      "trackable": "No separate counter found for hip drops, slides or cancels.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html", "https://www.famitsu.com/news/201707/06137024.html"]
+    },
+    {
+      "category": "battle rule",
+      "name": "Panel Battle (JP: たくさんめく〜る)",
+      "detail": "Timed. Most panels in your color when time runs out wins.",
+      "trackable": "My Room counts how many times each mode was played (see trackableStats).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html", "https://nontaro19711021.hatenablog.com/entry/2017/06/28/112002 (Japanese name, single source: medium)"]
+    },
+    {
+      "category": "battle rule",
+      "name": "Knock Out Battle (also listed as 'Time Battle') (JP: とばしまく〜る)",
+      "detail": "Timed. Winner is decided by knockouts; the UK Nintendo page says most knockouts with fewest times knocked out. UK page, Wikipedia and two reviews call it Knock Out / Knock Out Battle; the US store page and Pure Nintendo call it Time Battle. Which label the English in-game menu uses is NOT confirmed.",
+      "trackable": "Per-mode play count in My Room.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html", "https://www.nintendo.com/us/store/products/flip-wars-switch/", "https://purenintendo.com/review-flip-wars-nintendo-switch/"]
+    },
+    {
+      "category": "battle rule",
+      "name": "Life Battle (JP: かちのこ〜る)",
+      "detail": "Elimination; last player standing wins. Three lives per player by default, and the life count can be changed. UK page: ties are broken by most panels.",
+      "trackable": "Per-mode play count in My Room.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html", "https://switchplayer.net/2017/08/09/flip-wars-review/", "https://www.nintendo-insider.com/flip-wars-review/"]
+    },
+    {
+      "category": "match options",
+      "name": "Time limit and life count",
+      "detail": "Match length adjustable from 30 seconds to 5 minutes; a Japanese review says in 30-second steps. Life Battle life count adjustable (range unknown). Stage is selectable. Default time limit and any best-of / rounds-to-win setting are NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo-insider.com/flip-wars-review/", "https://switchplayer.net/2017/08/09/flip-wars-review/", "https://kentworld-blog.com/archives/meku-ru-review.html"]
+    },
+    {
+      "category": "players",
+      "name": "Player counts",
+      "detail": "1-4 on one system, 2-4 local wireless (added by update), 2-4 online (ONLINE). CPU opponents can fill empty slots; a solo player can play a full match against CPUs offline.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/flip-wars-switch/", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html"]
+    },
+    {
+      "category": "cpu",
+      "name": "CPU opponents: 3 difficulty levels",
+      "detail": "Three levels. One review refers to 'Level 1'. Exact in-game labels are not confirmed. Reviewers disagree on how hard the top level is.",
+      "trackable": "No record of wins per CPU level found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://switchplayer.net/2017/08/09/flip-wars-review/", "https://kentworld-blog.com/archives/meku-ru-review.html", "https://www.nintendolife.com/reviews/switch-eshop/flip_wars (search snippet only)"]
+    },
+    {
+      "category": "single player",
+      "name": "No campaign, story, unlocks or ending",
+      "detail": "No story mode, no dedicated solo mode, no unlockable content or rewards. Solo play is a versus match against CPUs, plus an optional tutorial and a How to Play section. No update found adds a challenge or solo mode. Character customization is absent and player colors are fixed by slot (P1 red), apart from colorblind color options.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.digitallydownloaded.net/2017/07/review-flip-wars-nintendo-switch.html", "https://gertlushgaming.co.uk/review-flip-wars-nintendo-switch/", "https://purenintendo.com/review-flip-wars-nintendo-switch/", "https://apptrigger.com/2017/08/17/flip-wars-review-flippant-lack-content/"]
+    },
+    {
+      "category": "arenas",
+      "name": "Themed areas: blue, green, yellow, plus Red Colosseum",
+      "detail": "Before 1.2.0: 12 stages, being 3 color themes x 4 layouts (described as Normal, Electric Shock, Beam Cannon, Expert; these are a reviewer's labels, not verified in-game names). Ver. 1.2.0 added Red Colosseum (overheating panels) and the Spinner gimmick. Known area names: Blue Arena (JP ブルーアリーナ), Yellow Square (JP イエロースクエア), Red Colosseum (レッドコロシアム). Number of Red Colosseum layouts and current total stage count are NOT confirmed.",
+      "trackable": "My Room records how often arenas were visited/played (per area or per layout unclear).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://switchplayer.net/2017/08/09/flip-wars-review/", "https://www.famitsu.com/news/201707/06137024.html", "https://www.famitsu.com/news/201709/20141688.html", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/27483/~/how-to-update-flip-wars"]
+    },
+    {
+      "category": "items",
+      "name": "In-match power-ups",
+      "detail": "Speed up, temporary invincibility (does not appear in the last 20 seconds), diagonal flip, larger flip range. A double jump item was removed by the first update. Exact English item names not confirmed.",
+      "trackable": "No item counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.famitsu.com/news/201707/06137024.html", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html"]
+    },
+    {
+      "category": "menu",
+      "name": "My Room (added in Ver. 1.1.0, replacing the greyed-out 'Achievement' menu entry)",
+      "detail": "A statistics screen, not a decorable room. Holds play records, rankings and the in-game achievements.",
+      "trackable": "Main menu > My Room.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://switchplayer.net/2017/08/09/flip-wars-review/", "https://www.perfectly-nintendo.com/flip-wars-software-updates/", "https://www.destructoid.com/reviews/review-flip-wars/ (search snippet only)"]
+    },
+    {
+      "category": "achievements",
+      "name": "In-game achievements exist (no system-level achievements)",
+      "detail": "Ver. 1.1.0 added Achievements. Reported to track things such as panels flipped, first-place finishes and how often stages are played. The list, names, count and thresholds were not found anywhere. Nintendo Switch itself has no native achievement system.",
+      "trackable": "In My Room.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.perfectly-nintendo.com/flip-wars-software-updates/", "http://switchplayer.net/2017/08/09/flip-wars-update-version-1-1-0-brings-new-online-option/", "https://www.nintendo-insider.com/flip-wars-review/"]
+    },
+    {
+      "category": "online only",
+      "name": "Online Battle: Random Match and Friend Match",
+      "detail": "ONLINE. Friend matching added in 1.1.0. Rooms can use chosen rules. Matchmaking range can be Japan-priority or worldwide (added 1.2.0). Requires a paid Nintendo Switch Online membership. Players reported near-empty lobbies even in 2017, mostly only Panel Battle populated.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo-insider.com/flip-wars-review/", "https://www.famitsu.com/news/201709/20141688.html", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Flip-Wars-1241038.html", "https://kentworld-blog.com/archives/meku-ru-review.html"]
+    },
+    {
+      "category": "online only",
+      "name": "Class Matches and class ranking; online ranking",
+      "detail": "ONLINE. 1.1.0 added an online ranking (with an A-Rank to earn). 1.2.0 added Class Matches: points move a player from BRONZE D up to GOLD A, 12 classes in total, with rankings and in-battle bonus points (e.g. consecutive knockouts). Do not base anything on these without verifying the service still works.",
+      "trackable": "Class and ranking are shown in game.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.famitsu.com/news/201709/20141688.html", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/27483/~/how-to-update-flip-wars", "http://switchplayer.net/2017/08/09/flip-wars-update-version-1-1-0-brings-new-online-option/"]
+    },
+    {
+      "category": "availability",
+      "name": "Still listed for sale",
+      "detail": "US Nintendo store page shows a purchase link at $9.99 and notes Nintendo Switch 2 compatibility. Fetched 2026-12-28; an actual purchase flow was not tested and regional availability was not checked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/us/store/products/flip-wars-switch/"]
+    },
+    {
+      "category": "availability",
+      "name": "Playable offline and alone",
+      "detail": "Yes: local battle against CPU opponents needs one console and no internet.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://gertlushgaming.co.uk/review-flip-wars-nintendo-switch/", "https://www.nintendo.com/us/store/products/flip-wars-switch/"]
+    },
+    {
+      "category": "platforms",
+      "name": "Nintendo Switch only",
+      "detail": "No port to another platform found. Over Fence filed for bankruptcy in March 2018.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/Flip_Wars"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Total panels flipped (reportedly reaches thousands quickly)", "where": "My Room", "confidence": "high" },
+    { "stat": "Number of times each mode was played", "where": "My Room", "confidence": "medium" },
+    { "stat": "How often each arena was visited/played", "where": "My Room", "confidence": "high" },
+    { "stat": "First-place finishes", "where": "My Room (reported as tracked by achievements)", "confidence": "medium" },
+    { "stat": "Battle records and rankings, local and online", "where": "My Room", "confidence": "medium" },
+    { "stat": "Online class (BRONZE D to GOLD A) and class ranking - ONLINE ONLY", "where": "Online Battle / rankings", "confidence": "high" }
+  ],
+  "versionNotes": [
+    { "note": "First free update, 2017-07-06 (Japan): added Yellow Square area, Expert layouts for each area, Slide and Cancel moves; removed the double jump item. It coincides with the western launch, so western copies likely shipped with it (inference).", "confidence": "high" },
+    { "note": "Ver. 1.1.0, 2017-08-03: My Room and Achievements, friend matching, online ranking, colorblind color options.", "confidence": "high" },
+    { "note": "Ver. 1.2.0, September 2017 (sources say 15th, 19th or 20th): local wireless battles (up to 4 consoles, password rooms, CPU fill), Class Matches and class ranking, Red Colosseum, Spinner gimmick. Latest version found.", "confidence": "high" },
+    { "note": "Store pages still say 3 rules and 12 arenas; they appear not to have been updated for Red Colosseum (inference).", "confidence": "low" },
+    { "note": "Mii character support was planned and cut before release.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "The in-game achievement list: names, count, thresholds, and how progress toward each is displayed. Not found in English or Japanese.",
+    "Whether matches against CPU opponents count toward My Room stats and achievements, or only multiplayer/online ones. One review describes My Room as tallying 'local and online multiplayer' records.",
+    "Whether any achievement requires online play.",
+    "Whether there is any best-of / rounds-to-win option; a match appears to be a single round but this was not confirmed.",
+    "Default time limit, default and maximum life count, and whether Knock Out Battle has its own separate options.",
+    "English in-game labels of the 3 CPU levels, and whether CPU level can be set per CPU slot.",
+    "Whether the English menu says 'Knock Out Battle' or 'Time Battle'.",
+    "Total current stage count after 1.2.0, and official in-game names of the green area and of the layout variants.",
+    "Whether the menu's 'coming soon' tournament feature was ever added (no patch note found that adds it).",
+    "Whether online servers, class matches and rankings still work in 2026. Nothing found either way.",
+    "Number of selectable characters and whether they differ in anything besides color.",
+    "Sources that returned errors and were not read in full: Nintendo Life review and news (403), Destructoid (403), Digital Chumps (connection refused; My Room details taken from search snippets), switchsoft wiki (403)."
+  ]
+}

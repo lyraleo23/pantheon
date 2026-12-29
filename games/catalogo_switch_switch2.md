@@ -2602,7 +2602,7 @@
 | Fire Emblem Engage | true | false | true | alta | true | 329,90 |
 | Fire Emblem: Fortune's Weave | false | true | false | alta | true | 389,90 |
 | Fire Emblem: Shadow Dragon and the Blade of Light | true | false | false | alta | true | - |
-| Fire Emblem: Three Houses | true | false | false | alta | true | 329,90 |
+| Fire Emblem: Three Houses | true | false | true | alta | true | 329,90 |
 | Fire Emblem Warriors | true | false | true | alta | true | 329,90 |
 | Fire Emblem Warriors: Three Hopes | true | false | true | alta | true | 329,90 |
 | Firefighting Rescue Simulator | true | false | false | baixa | ? | 69,99 |
@@ -2613,8 +2613,8 @@
 | Fishing: Barents Sea Complete Edition | true | false | false | baixa | ? | - |
 | Fishing Star World Tour | true | false | false | baixa | ? | - |
 | F.I.S.T.: Forged In Shadow Torch | true | false | false | média | false | 79,99 |
-| Fitness Boxing | true | false | false | alta | true | - |
-| Fitness Boxing 2: Rhythm & Exercise | true | false | false | alta | true | - |
+| Fitness Boxing | true | false | true | alta | true | - |
+| Fitness Boxing 2: Rhythm & Exercise | true | false | true | alta | true | - |
 | Fitness Boxing 3: Your Personal Trainer | true | true | false | alta | true | 279,90 |
 | Fitness Boxing feat. Hatsune Miku: Isshoni Exercise | true | false | false | baixa | ? | ? |
 | Fitness Boxing Fist of the North Star | true | false | false | baixa | ? | 249,00 |
@@ -2791,7 +2791,7 @@
 | Gonner 2 | true | false | false | média | false | 59,99 |
 | Goodboy Galaxy | true | false | false | média | false | 230,00 |
 | Goodbye Deponia | true | false | false | média | false | 45,00 |
-| Good Job! | true | false | false | alta | true | 109,90 |
+| Good Job! | true | false | true | alta | true | 109,90 |
 | Goodnight Universe | true | true | false | média | false | 106,00 |
 | Good Pizza, Great Pizza | true | false | false | média | false | - |
 | Goosebumps: The Game | true | false | false | baixa | ? | - |
@@ -2922,7 +2922,7 @@
 | Hellblade: Senua’s Sacrifice | true | false | false | alta | false | 112,50 |
 | Hellboy Web of Wyrd | true | false | false | média | false | 73,99 |
 | Hell Is Us | false | true | false | média | false | 339,00 |
-| Hello Kitty and Friends: Freeze Tag Party | false | true | false | alta | true | - |
+| Hello Kitty and Friends: Freeze Tag Party | false | true | true | alta | true | - |
 | Hello Kitty and Friends: Happiness Parade | true | false | false | alta | ? | 105,20 |
 | Hello Kitty Island Adventure | true | true | false | média | false | 147,45 |
 | Hello Kitty Kruisers | true | false | false | alta | ? | - |

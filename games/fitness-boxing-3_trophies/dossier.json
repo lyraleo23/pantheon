@@ -1,0 +1,1647 @@
+{
+  "game": "Fitness Boxing 3: Your Personal Trainer (JP: Fit Boxing 3 -Your パーソナルトレーナー-)",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Number of achievements: over 130 (a launch review) or 246 (title of a forum thread). No total is used.",
+    "Monthly Rank tiers: Rookie, Bronze, Silver, Gold, Champion; another source adds Platinum before Champion.",
+    "The day count in the Lounge may be cumulative or consecutive. No trophy uses it.",
+    "English names of the timing judgments differ between reviews.",
+    "Whether punches from earlier games are added to the totals: the official text lists them separately."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Nintendo Switch and Nintendo Switch 2 Edition only",
+      "detail": "Switch release 2024-12-05. Separate 'Nintendo Switch 2 Edition' released 2026-07-16 (developer Imagineer; Nintendo publishes outside Japan), sold standalone or as an upgrade pack for Switch owners (1,100 yen / USD 9.99). No release on any other platform was found in any search.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/",
+        "https://www.famitsu.com/article/202605/73977",
+        "https://www.impulsegamer.com/fitness-boxing-3-your-personal-trainer-review-switch-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievements-system",
+      "name": "No platform-level achievements; the game has its own in-game 'Achievements' list",
+      "detail": "Switch and Switch 2 have no native system trophies (platform knowledge, not separately searched). The in-game list is under My Data (マイデータ > アチーブメント) and pays in-game currency. EX Achievements unlock after completing all regular ones.",
+      "trackable": "In-game achievement screen under My Data.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/",
+        "https://note.com/fitboxer/n/n427a88694cd4"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievements-count",
+      "name": "246 achievements (UNVERIFIED)",
+      "detail": "Only source is the title of one GameFAQs thread (238/246, later 240/246), seen as a search snippet; the page returned 403. Date and game version unknown, and it is unknown whether this includes EX achievements. Do not build on this number without checking in game.",
+      "trackable": "In-game achievement screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/189706-nintendo-switch/80926573"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievement-names",
+      "name": "Program Superstar, Aggressive Fighter, Defensive Fighter, Body-Blow Fighter, Tactical Fighter, Shape Fighter, Daily Challenger, Achievement Collector",
+      "detail": "English names listed in the Ver. 2.0.1 patch notes (2026-07-09), which fixed progress not being recorded for these eight. Unlock thresholds not found.",
+      "trackable": "In-game achievement screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.perfectly-nintendo.com/fitness-boxing-3-your-personal-trainer-switch-all-the-updates/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievement-examples",
+      "name": "Tiered achievements and known thresholds",
+      "detail": "Player reports: a stamp collector tier at 100 stamps (スタンプコレクターLv12), an achievement for 60 stretches, a tiered 'Just Hitter' (JUSTヒッター, level 17 near 100,000), tiered cumulative punches, and 'World Tour' (ワールドツアー, exercise on every stage). Others cover tutorial completion, training with instructors, Great Combos, total stars and weight updates.",
+      "trackable": "In-game achievement screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxer/n/n427a88694cd4",
+        "https://note.com/fitboxer/n/nf3a3f2eef722",
+        "https://berceaudesroses.com/?p=1127",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion-reward",
+      "name": "100% achievements reward and EX Achievements",
+      "detail": "After all regular achievements: a special instructor line, instructors shown in gold outfits, and EX Achievements unlock. Two to three player blogs, all from the early-2025 to 2026 period. One player took about 100 days.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ameblo.jp/kisara-00/entry-12957640779.html",
+        "https://note.com/fitboxer/n/n427a88694cd4",
+        "https://note.com/xecksiar/n/n1f67acd13b2e"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "story",
+      "name": "No campaign, story mode or ending",
+      "detail": "No source describes a campaign or credits. The only narrative content is Box and Bond. This is an absence of evidence, not an official statement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Daily Workout (デイリー)",
+      "detail": "Main mode. Personalized program built from goal, target areas, duration and intensity. Awards a daily stamp and a Fitness Age at the end. May suggest switching to a harder or easier variant mid-session and may offer an extra EX exercise at the end.",
+      "trackable": "Calendar stamps, results screen, monthly report.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://store-jp.nintendo.com/item/software/D70010000069269/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Quick Workout (即トレ)",
+      "detail": "Starts the Daily Workout straight from the title/launch screen (hold A, per one review).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://nintendo.com/au/news-and-articles/get-active-with-fitness-boxing-3-your-personal-trainer",
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Free Training (フリー)",
+      "detail": "Submenus: Exercise, Sit Fit Boxing, Mitt Drills, Stretch, My Programs. Official JP site says 126 or more exercises (includes seated, tai chi and stretching). Opens after the first play.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/",
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Mitt Drills (ミット打ち)",
+      "detail": "Punch the instructor's mitts at your own pace, not to music. One guide lists 6 courses: Light (かるい) and Normal (ふつう), each Beginner/Intermediate/Advanced, about 4/4/5 min and 6/7/8 min. The course count and times are single-source (and Ver.1.2.0 changed Mitt content).",
+      "trackable": "Result screen shows time, punches, estimated calories, score and stars.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://kouen-to-otya.com/fitboxing3-mitto-uchi/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Sit Fit Boxing (チェアフィット)",
+      "detail": "Seated upper-body workouts.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://fitboxing.net/3/exercise/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Stretch (ストレッチ, includes Dynamic Stretch) and Tai Chi (太極拳)",
+      "detail": "Stretch intensities described as light, thorough or dynamic. Tai Chi was added free on 2025-12-18 and can only be done with Kurogane.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/dlc/",
+        "https://nintendo.com/au/news-and-articles/get-active-with-fitness-boxing-3-your-personal-trainer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Easy Workouts (おてがるエクササイズ)",
+      "detail": "Menu for quickly picking an exercise program. Added in Ver.1.3.0.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/nda042423ef0f",
+        "https://www.perfectly-nintendo.com/fitness-boxing-3-your-personal-trainer-switch-all-the-updates/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Two-player mode / Move Together",
+      "detail": "Local 2-player on the Switch version (one Joy-Con each or two pairs).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://nintendo.com/au/news-and-articles/get-active-with-fitness-boxing-3-your-personal-trainer"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Basic Training, Lounge, My Data",
+      "detail": "Basic Training teaches the moves. Lounge is the hub for progress and missions. My Data holds personal info, graphs, achievements, Workout History and an alarm.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.impulsegamer.com/fitness-boxing-3-your-personal-trainer-review-switch-2/",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode-switch2",
+      "name": "Switch 2 Edition only: Boost Up, Advanced Judgment, CameraPlay, GameShare multiplayer",
+      "detail": "Boost Up (ブーストアップ): in Free Training, tempo keeps rising up to 200 BPM; two misses allowed before it ends (single source for the miss rule). Advanced Judgment (アドバンス判定): finer timing/speed scoring with a higher rating (JUST+ / 'Perfect+'); not available in Boost Up (single source). CameraPlay: needs a compatible USB camera sold separately. Up to 4 players, score battle or sudden death.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.famitsu.com/article/202605/73977",
+        "https://fitboxing.net/3/",
+        "https://asobulo.com/switch2-fit-boxing-3-upgrade-review",
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "workout-goals",
+      "name": "Daily goals: 健康維持 (stay healthy), ダイエット (diet), 体力強化 (stamina), エンジョイ (enjoy)",
+      "detail": "English in-game wording of the four goals was not confirmed. Separate 'target area' setting (e.g. full body, waist). Other settings: warm-up and cool-down stretch on/off, speed, excluded actions (e.g. steps). Goals can be changed; none is locked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://memo-note.jp/fitboxing3/",
+        "https://note.com/tentowa211026/n/nb70fd6bfab3e",
+        "https://note.com/medaka_life2027/n/n04d732e1a9bf",
+        "https://nakadalog.com/fitboxing3-2026-08/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "workout-length",
+      "name": "Daily duration is user-set; 20, 30 and 40 minute settings observed",
+      "detail": "Full option list not confirmed. Sources conflict: one gives Light ~11 / Regular ~16 / Heavy ~26 minute courses; players report 20, 30, 40 minute time settings. A '20 min' setting runs about 19 minutes.",
+      "trackable": "Exercise time on results and monthly report.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://memo-note.jp/fitboxing3/",
+        "https://kouen-to-otya.com/fitboxing3-oikomi/",
+        "https://nakadalog.com/fitboxing3-2026-08/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "intensity",
+      "name": "Daily: Light / Regular / Heavy (軽め / いつも通り / 重め)",
+      "detail": "No unlock condition found; all appear selectable. Individual exercises also carry intensity tags such as かるい, ふつう, しっかり. A player reports normal courses use speeds 1-3 and EX exercises speed 4 (single source).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3",
+        "https://note.com/fitboxer/n/nf3a3f2eef722"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "exercise-unlock",
+      "name": "Locked exercises unlock by clearing prerequisite exercises",
+      "detail": "Conditions are shown in game: Main menu > Free > Exercise, select the exercise and confirm; ZR sorts by difficulty. Some exercises have several conditions and they chain. Confirmed example: 高難度チャレンジコンビ2 needs 高難度チャレンジコンビ1 cleared with 2 stars.",
+      "trackable": "In-game exercise list shows each exercise's unlock condition.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13309856383"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "exercise-names",
+      "name": "Partial exercise list (Japanese)",
+      "detail": "ストレートコンビ１・２, フックコンビ１・２, アッパーコンビ１・２, 初級コンビネーション１・２, 中級コンビネーション１・２, 上級コンビネーション１・２, 二の腕シェイプ集中コンビ, ウエストシェイプ集中コンビ, くびれ強化コンビ, ブロックコンビ, ボディフックコンビ, ウィービングコンビ2, 高難度チャレンジコンビ, SPコンビネーション, SPダッキング＆ウィービングコンビ, SPダブルウエストシェイプコンビ, 初級チェアフィット (かるい/ふつう). English names not confirmed. Not a complete list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/xecksiar/n/n641f82888c3a",
+        "https://note.com/fitboxing_img/n/nda042423ef0f",
+        "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13309856383"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ex-exercise",
+      "name": "EX exercises: 11 listed",
+      "detail": "EXストレートコンビ２, EXフックコンビ２, EXアッパーコンビ２, EX初級コンビネーション１, EX初級コンビネーション２, EX中級コンビネーション１, EX中級コンビネーション２, EX上級コンビネーション１, EX上級コンビネーション２, EX二の腕シェイプ集中コンビ, EXウエストシェイプ集中コンビ. Unlocked when the instructor offers one after a good Daily Workout containing the base exercise; once cleared, selectable in Free. The list comes from one player and may be incomplete.",
+      "trackable": "Appear in the Free exercise list; EX achievement/clear status exists. No 'x of y' counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/xecksiar/n/n641f82888c3a"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ex-trigger",
+      "name": "EX offer (追いトレ) conditions are not officially defined",
+      "detail": "In-game tutorial (quoted by a player): a good result on a Daily in good condition may get an EX proposal, not for every program. Player theories conflict: (a) 20+ minutes (30 safer) and 2+ courses; (b) 3+ exercises excluding stretch with 3 stars, length irrelevant. The EX offered is tied to the eligible exercise in that session. Random element likely.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-oikomi/",
+        "https://note.com/tentowa211026/n/nb70fd6bfab3e",
+        "https://note.com/xecksiar/n/n641f82888c3a"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "menu-unlock",
+      "name": "First play unlocks menus",
+      "detail": "After the first session: Free, Instructors, Achievements (in My Data) and Change instructor.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "stages",
+      "name": "Stages: Bricks, Aqua, City, Cyber Neon, Neo Green",
+      "detail": "Switch with L/R on the exercise select or Daily pre-start screen. No unlock conditions found. Possibly added to by DLC or updates.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://berceaudesroses.com/?p=1127"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "instructor",
+      "name": "Lin, Evan, Guy, Bernardo, Stella, Monica",
+      "detail": "The six launch instructors (JP: リン, エヴァン, ガイ, ベルナルド, ステラ, モニカ). No unlock condition found; one choice is assigned at a time.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "instructor",
+      "name": "Hiro, Janice, Kurogane",
+      "detail": "Free update additions, 9 total: Hiro 2025-03-19 (Ver.1.1.0), Janice 2025-07-17 (Ver.1.2.0), Kurogane 2025-12-18 (Ver.1.3.0). Requires the updated game.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/dlc/",
+        "https://note.com/fitboxing_img/n/nda042423ef0f"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "box-and-bond",
+      "name": "Box and Bond (エピソードチャレンジ)",
+      "detail": "5 sessions per instructor, unlocked by repeatedly training with that instructor (required session count not published). Each is a chat plus a challenge lesson; a JP guide says clearing needs 2 stars or more and settings are fixed. 9 instructors x 5 = 45 only if the three added instructors also have five; the US store page shows 9 trainers and says five each. Rewards: hairstyles, exclusive outfits, and some combos that can then be chosen normally. One player needed 90-odd workouts to clear the fifth.",
+      "trackable": "A gauge fills toward the next chapter (review). No overall x/45 counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://www.nintendolife.com/reviews/nintendo-switch/fitness-boxing-3-your-personal-trainer",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://kouen-to-otya.com/fitboxing3-costume/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "cosmetics",
+      "name": "Outfits, hair/skin/eye colour and songs bought with in-game points",
+      "detail": "Currency (Fitメント/Fitポイント; English sources say coins, gold or Fitness Points, exact English term unconfirmed) comes from achievements and Daily/Weekly Missions. Hairstyles come from Box and Bond and seasonal items instead. Base soundtrack is 30 songs.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-costume/",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "date-dependent",
+      "name": "Seasonal items (e.g. Halloween, Christmas, New Year)",
+      "detail": "Obtained by playing on the special date, and tied to whichever instructor is assigned at that moment. Whether they recur each year or can be obtained by changing the console clock was not confirmed. Instructor birthdays are marked on the calendar (Evan: December 10).",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-costume/",
+        "https://note.com/fitboxer/n/n705f3fa1e5fa"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "date-dependent",
+      "name": "Daily and Weekly Missions",
+      "detail": "Rotate daily and weekly; a given day's or week's mission expires. A guide says each pays 400-600 points.",
+      "trackable": "Lounge.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://store-jp.nintendo.com/item/software/D70010000069269/",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "date-dependent",
+      "name": "Monthly Rank",
+      "detail": "Rates consistency over the calendar month and resets monthly. A top-level rank name seen is チャンピオン (Champion). Requirements and full rank list not found.",
+      "trackable": "Lounge and calendar.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://store-jp.nintendo.com/item/software/D70010000069269/",
+        "https://nakadalog.com/fitboxing3-2026-08/",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "demo",
+      "name": "Free demo",
+      "detail": "4 days; tutorial, Daily, and Free (Exercise, Sit Fit Boxing, Mitt, Stretch) with limited content and plays; no My Programs; Lin only. Save data carries to the full game, and demo stamps count (player report). One Box and Bond session can be unlocked.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n5f26b81db8d1",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "data-transfer",
+      "name": "Transfer from Fitness Boxing and Fitness Boxing 2 only",
+      "detail": "Carries calendar stamps (FB2 stamp shown when both share a date) and height/weight. Lounge shows a cumulative streak-day total including FB1 and FB2 plus a separate FB3-only count. Play report shows punches, calories, time and body/weight records for each earlier game separately, NOT added into FB3 totals. Graphs merge days with priority FB3 > FB2 > FB1. Passcode does not carry. No spin-offs (feat. Hatsune Miku, Fist of the North Star) transfer. Effect on achievement progress (e.g. stamps) not stated.",
+      "trackable": "Lounge and play report.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n907b3f30ebb9",
+        "https://store-jp.nintendo.com/item/software/D70010000069269/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "dlc",
+      "name": "Paid DLC (optional)",
+      "detail": "追いトレ BGM pack (2025-03-19), J-POP Pack Vol.1, Anime Song Pack Vol.1, Target Type 'Neko Punch', Persona 5 The Royal Pack (2026-01-08; 5 songs, 3 costumes), Medabots Greatest Hits Pack (2026-06-25), Ensemble Stars!! Pack (2026-07-16), Anime Song Pack Vol.2 Encore Mix (2026-11-25). JP page; availability outside Japan not checked. None adds instructors or exercises.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/dlc/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievements",
+      "name": "Achievements (アチーブメント)",
+      "detail": "The list exists and is viewed under My Data (マイデータ). It is separate from Daily and Weekly Missions. Unlocking an achievement pays Fit Points (called coins or credits in English reviews). Categories reported: tutorial, training with each instructor, punch totals, Perfects/JUST and Great Combos, scores per combination, total stars, routines and intensity levels, stamps, stretching, stages, outfit coordination, updating weight.",
+      "trackable": "In-game list under My Data.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://kouen-to-otya.com/fitboxing3-all-just/",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements",
+      "name": "Total number of achievements",
+      "detail": "A GameFAQs post reports 238, later 240, of 246 achievements. Only the search snippet was seen (the page returned 403), so the date, game version and whether EX entries are counted are unknown. One review says 'over 130'. Do NOT build a trophy on an exact total.",
+      "trackable": "Unknown whether a total or percentage is printed on screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://gamefaqs.gamespot.com/boards/189706-nintendo-switch/80926573 (search snippet only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement-name",
+      "name": "○○のベストコーディネーター (○○'s Best Coordinator)",
+      "detail": "One per instructor. Dress the instructor in a top and bottom combination they approve; accessories and shoes do not count. For Bernardo, Hiro and Janice, per one guide: change away from the default outfit, hear the comment, switch back to default. Combos for the others appear only as images on the source page.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ikura-life.com/fitboxing3-bestcoordinator/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement-name",
+      "name": "○○の親友 (○○'s Best Friend)",
+      "detail": "Per instructor. Players report earning it by clearing that instructor's 5th Episode Challenge (Box and Bond). Names seen: ステラの親友, ガイの親友; a player also reports reaching best-friend status with Monica.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxer/n/n6c5f9c46d8fb",
+        "https://berceaudesroses.com/?p=1077",
+        "https://note.com/fitboxer/n/nac45d9b1e232",
+        "https://ameblo.jp/kisara-00/entry-12879577782.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement-name",
+      "name": "ワールドツアー (World Tour)",
+      "detail": "Exercise on every stage (5 stages).",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://berceaudesroses.com/?p=1127"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement-name",
+      "name": "スタンプコレクター (tiered; Lv12 reportedly the 100-stamp tier)",
+      "detail": "Tiered stamp achievement. One player expected the 100-stamp tier to be the last to unlock. The level-to-count mapping is from a search summary of that post.",
+      "trackable": "Stamp calendar in the Lounge.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxer/n/n427a88694cd4"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement-name",
+      "name": "Justヒッター (tiered) and cumulative punch tiers",
+      "detail": "Tiered; a player reported Lv17, close to the 100,000 mark, and passed 100,000 cumulative punches, which also had an achievement. Full tier thresholds and top tier unknown.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxer/n/nf3a3f2eef722"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement",
+      "name": "Stretch count achievement (60 times)",
+      "detail": "A player's last remaining base achievement; exact name unknown.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxer/n/n427a88694cd4"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement",
+      "name": "All base achievements reward: 輝きのアチーブコレクター",
+      "detail": "Completing the base set gives this title or achievement, a special instructor line, and (one player) gold costumes for all instructors. It then unlocks a second set, EX achievements.",
+      "trackable": "Achievement list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxer/n/n427a88694cd4",
+        "https://ameblo.jp/kisara-00/entry-12957640779.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement-hidden-set",
+      "name": "EX achievements (EXアチーブメント)",
+      "detail": "Hidden second set that appears only after all base achievements are done. Players describe the FB3 entries as instructor affinity goals, including at least one for a free-update instructor. Names, count and thresholds not found. The '50 hours per instructor' and '365 consecutive days' figures belong to Fit Boxing 2 and must not be used; one player says the 365-day item is not in FB3.",
+      "trackable": "Visible after base completion. A patch fixed EX achievement clear-status display, so status is shown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/xecksiar/n/n1f67acd13b2e",
+        "https://ameblo.jp/kumata-1/entry-12931209946.html",
+        "https://note.com/fitboxing_img/n/nda042423ef0f",
+        "https://note.com/soraichigo1023/n/n01442cef6026"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "songs",
+      "name": "20 licensed instrumental arrangements",
+      "detail": "The fox (What does the fox say?) - Ylvis; Ghostbusters - Ray Parker Jr.; I Was Made for Lovin' You - KISS; I'm Still Standing - Elton John; Sugar, We're Goin Down - Fall Out Boy; Bad Guy - Billie Eilish; Danger Zone - Kenny Loggins; I'm a Believer - The Monkees; Material Girl - Madonna; Miss You - Oliver Tree & Robin Schulz; Take On Me - a-ha; Don't Sweat the Technique - Eric B. & Rakim; ...Baby One More Time - Britney Spears; Stay - The Kid LAROI & Justin Bieber; Super Freak - Rick James; Viva la Vida - Coldplay; The Spectre - Alan Walker; I Should Be So Lucky - Kylie Minogue; Counting Stars - OneRepublic; She's All I Wanna Be - Tate McRae.",
+      "trackable": "Music list with locked and bought state. No counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/",
+        "https://gamepedia.jp/archives/109043"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "songs",
+      "name": "Licensed song unlock price",
+      "detail": "4,000 Fit Points each (80,000 for all 20). The 10 original tracks are unlocked from the start.",
+      "trackable": "Point balance and price shown when buying.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/",
+        "https://kouen-to-otya.com/fitboxing3-music/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "songs",
+      "name": "10 original tracks (30 base songs total)",
+      "detail": "Excite Disco City; Moonlight Sonic Session; World Boogie Show; Big Bright Soul; Fighting Warrior's Anthem; Electric Twilight Serenade; Super Sky Walk; Urban Passion Night; Aqua Drop House; Tropical Summer Sunset. Extra track Breaking The Limit is for additional/EX training only (Japanese Wikipedia counts it as an 11th original).",
+      "trackable": "Music list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n99a5167bcbe7",
+        "https://ja.wikipedia.org/wiki/Fit_Boxing",
+        "https://store-jp.nintendo.com/item/software/D70010000069269/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "currency",
+      "name": "Fit Points (Fitポイント; 'coins' in English reviews)",
+      "detail": "Earned from achievements and Daily/Weekly Missions (missions about 400-600 each). Spent on outfits, hair/eye/skin colors and licensed songs. No separate ticket currency found for FB3 (tickets appear in Fitness Boxing 2).",
+      "trackable": "Balance assumed visible at purchase; lifetime earned total not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://kouen-to-otya.com/fitboxing3-costume/",
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missions",
+      "name": "Daily and Weekly Missions",
+      "detail": "Found in the Lounge. Daily refresh every day, weekly every week. Examples: 200 punches; play Straight Combo 2 six times. Weekly missions also add some exercises per one guide.",
+      "trackable": "Mission list in Lounge. No lifetime completed-mission counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://ikura-life.com/fitboxing3-play17/",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "instructors",
+      "name": "Lin, Evan, Guy, Bernardo, Stella, Monica, Hiro, Janice, Kurogane",
+      "detail": "Launch six: Lin (JP Rin), Evan, Guy, Bernardo, Stella, Monica. Free updates: Hiro (2025-03), Janice (2025-07), Kurogane (2025-12). The official JP top page lists the added three near its DLC section, but the DLC page lists them as free updates.",
+      "trackable": "Instructor select.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/dlc/",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "box-and-bond",
+      "name": "Box and Bond sessions (エピソードチャレンジ)",
+      "detail": "5 per instructor. Each opens after enough training with that instructor, has a story conversation with choices, then a fixed workout (difficulty and length cannot be changed). Clear requires 2 or more stars. Rewards: hairstyles, outfit items, SP exercises, and progress on achievements.",
+      "trackable": "Reviews describe a bond gauge that fills; 5 chapters per instructor. No source mentions a numeric bond value or threshold. How cleared episodes are listed was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://ja.wikipedia.org/wiki/Fit_Boxing",
+        "https://ikura-life.com/fitboxing3-play18/",
+        "https://www.4gamer.net/games/832/G083254/20241119056/",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "box-and-bond",
+      "name": "Bond pacing",
+      "detail": "Player observations only: under 100 exercises (90s) with one instructor to clear episode 5; another needed about two 20-minute sessions per episode for 1-3 and more for 4 and 5. Whether the gauge fills by score, time or count is unknown. No daily cap is mentioned by any source seen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxer/n/nac45d9b1e232",
+        "https://note.com/yoidorennu/n/ne2287f3f0668"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfits",
+      "name": "Instructor customization",
+      "detail": "Tops, bottoms, accessories (e.g. gloves), shoes (can be none), glasses, hairstyle, hair color (7), skin tone (6), eye color (6). Up to 3 favorite outfits saved per instructor. Items come from Fit Points, achievements, Episode Challenges, private-clothes events (bond increase, on game launch) and seasonal events. No total item count found.",
+      "trackable": "Customization screen. No collection counter confirmed. A GameFAQs reply (snippet only) doubts the game announces when a trainer has everything.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-costume/",
+        "https://note.com/fitboxer/n/nac45d9b1e232",
+        "https://note.com/yoidorennu/n/ne2287f3f0668"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "date-dependent",
+      "name": "Seasonal hats/accessories",
+      "detail": "Given on launching the game in a season, only to the currently selected instructor: Christmas (reported obtainable from 2024-12-10), New Year hat (January 1), Halloween item; one player report of a possible spring/Easter costume. To get all, switch instructor during each window. Whether they return every year or can be bought later is unknown. Treat as date-gated.",
+      "trackable": "Appears in that instructor's customization.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://berceaudesroses.com/?p=1077",
+        "https://kouen-to-otya.com/fitboxing3-costume/",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mitt-drills",
+      "name": "Mitt Drills (ミット打ち)",
+      "detail": "6 courses: Beginner 4 min (light) / 6 min (normal); Intermediate 4 / 7; Advanced 5 / 8. Self-paced; punch the mitts and dodge; block performance raises next block difficulty; ends with a Rush and finisher. Result shows score and stars.",
+      "trackable": "Result screen; per-course best display not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-mitto-uchi/",
+        "https://www.4gamer.net/games/832/G083254/20241119056/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "exercises",
+      "name": "Free exercise catalogue",
+      "detail": "126+ exercises in Free mode including Sit Fit (Chair Fit), Tai Chi and stretching (current version). Many are locked and unlock by clearing other exercises; sorting by difficulty with ZR reportedly shows the condition. Sit Fit: clearing beginner unlocks the next level (beginner 3/6 min, intermediate 6/9, advanced 9/12).",
+      "trackable": "Padlocks in exercise list. No unlocked-count confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/3/exercise/",
+        "https://kouen-to-otya.com/fitboxing3-chairfit-review/",
+        "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q13309856383"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "exercises",
+      "name": "EX exercises (追いトレ)",
+      "detail": "Sometimes offered after a Daily Workout done well. Player-observed conditions (unverified): daily of 20+ minutes, at least 2 programs, good performance. Not every course has an EX version.",
+      "trackable": "Exercise list.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxer/n/n705f3fa1e5fa",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "stages",
+      "name": "5 stages",
+      "detail": "Brick, Aqua, City, Cyber Neon, Neo Green (from a Japanese guide; exact English in-game names unverified). Switch with L/R on the exercise selection or daily start screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://berceaudesroses.com/?p=1127"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "tai-chi",
+      "name": "Tai Chi (太極拳), added Ver. 1.3.0",
+      "detail": "Free update; only Kurogane can be selected. One guide says it has no results screen, records no score or calories, but a daily stamp can still be pressed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/3/dlc/",
+        "https://kouen-to-otya.com/fitboxing3-taikyokuken/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "two-player",
+      "name": "2-Player Mode",
+      "detail": "Two players on one system, scores compared. Available for Exercise, Sit Fit, Stretch and My Program. NOT for Mitt Drills or Daily. May need extra accessories. One review says data and coins are tracked for both.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/nf3c0444ca352",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/",
+        "https://www.whatsitlike.com.au/fitness-boxing-3-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "monthly-rank",
+      "name": "Monthly Rank",
+      "detail": "Points from exercising, resets monthly, previous month's result shown. Tiers reported: Rookie, Bronze, Silver, Gold, Champion (tier list from a search summary). Point thresholds unknown.",
+      "trackable": "Rank shown in-game.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://store-jp.nintendo.com/item/software/D70010000069269/",
+        "https://note.com/fitboxer/n/n705f3fa1e5fa"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "Online features",
+      "detail": "No online multiplayer. Reviews mention an online ranking comparing results with players in your age range. eShop button under Network (added 1.1.0). Ranking not verified against an official page; avoid as a trophy basis.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://miketendo64.com/2026/07/20/review-fitness-boxing-3-ypt-ns2e-ns2/",
+        "https://miketendo64.com/2024/12/12/fitness-boxing-3-ypt-update-history/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc-paid",
+      "name": "Paid DLC",
+      "detail": "Extra training BGM pack (3 tracks, 110 yen; US 'Encore Tunes EX' $0.99); J-POP Pack Vol.1 (3 songs); Anime Pack Vol.1 (3 songs); Nekopunch/Purrfect Punch target design (110 yen / $0.99); Persona 5 The Royal pack (5 songs + 3 T-shirts; US 'Phantom Thieves Pack'); Medarot Greatest Hits (5 songs + 3 T-shirts); Ensemble Stars!! (7 songs + 6 T-shirts); Anime Pack Vol.2 Encore Mix (3 songs, 2026-11-25). Whether any DLC adds or counts for achievements is unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/3/dlc/",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "scoring",
+      "name": "Timing judgments",
+      "detail": "Japanese UI: JUST / GOOD / MISS. English reviewers disagree on the labels: one says Perfect / OK / Miss, another Perfect / Great. Do not quote English labels without checking in game. Timing is reported as very lenient.",
+      "trackable": "Counts appear on the exercise result screen (JUST/MISS counts seen by a player). A lifetime JUST count is implied by the Just Hitter achievement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-all-just/",
+        "https://dengekionline.com/article/202412/25912",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "GREAT COMBO",
+      "detail": "Mark awarded when every action in a combination set gets the top judgment. English spelling 'Great Combo' and JP 'GREAT COMBO' both appear. 'GREAT COMBO+' is Switch 2 Edition only.",
+      "trackable": "Shown on screen / result. No lifetime counter confirmed, although one reviewer says achievements exist for Great Combos.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3",
+        "https://note.com/fitboxing_img/n/nda042423ef0f",
+        "https://kouen-to-otya.com/fitboxing3-advance-judgment/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Stars (1 to 3 per exercise)",
+      "detail": "Each exercise result awards one to three stars. Box and Bond (episode challenge) clear condition is reported as 2 stars or more. No score thresholds per star were found.",
+      "trackable": "Result screen. Some achievements require a total number of stars, so a total is tracked somewhere. Whether best stars are shown per exercise in the list is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dengekionline.com/article/202412/25912",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Numeric score per exercise",
+      "detail": "Exercises give a score; achievements exist of the form 'get X points or more' on specific combinations. All-JUST alone grants no achievement. Thresholds unknown.",
+      "trackable": "Result screen. Persisted best score display not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-all-just/",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Zone",
+      "detail": "No source for Fitness Boxing 3 mentions a Zone mechanic. Do not build anything on it.",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "absence in searches"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "fit_age",
+      "name": "Fitness Age (JP カラダ年齢)",
+      "detail": "Given at the end of a workout (Daily results; a journalist also saw it after other exercises). Best reported value is 18. Calculation is not published; it improves with judgment accuracy. One player got a bad value (44) after interrupting a Daily.",
+      "trackable": "Daily result screen, My Data graph (daily values), monthly play-status screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://dengekionline.com/article/202412/25912",
+        "https://www.qualbert.com/reviews/fitness-boxing-3-your-personal-trainer-review-nintendo-switch/",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/",
+        "https://nakadalog.com/fitboxing3-2026-06/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "moves",
+      "name": "Move types",
+      "detail": "Confirmed from sources: jab, straight, hook, uppercut, body blows, ducking, weaving, step, sway back, block. A wiki summary says the side step of the previous game was removed, while step is still listed as excludable; which steps exist is unclear. The complete official list was not found.",
+      "trackable": "No per-move-type lifetime counter confirmed. Daily/weekly missions count uppercuts etc.; achievements named Aggressive, Defensive, Body-Blow, Tactical and Shape Fighter track some progress.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing-ducking/",
+        "https://note.com/medaka_life2027/n/n04d732e1a9bf",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/",
+        "https://www.perfectly-nintendo.com/fitness-boxing-3-your-personal-trainer-switch-all-the-updates/",
+        "https://w.atwiki.jp/gcmatome/pages/9903.html (search snippet only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "punches",
+      "name": "What counts as a punch",
+      "detail": "One player reports that in game 3 defensive actions (duck, weave, block) are counted in the punch total, unlike Fitness Boxing 2.",
+      "trackable": "Total punches in My Data.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxer/n/nf3a3f2eef722"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "punches",
+      "name": "Punch rate (derived, not an official figure)",
+      "detail": "Computed from player data: 81,850 punches in 24h10m36s = about 3,390 per hour of exercise time; one 35m37s day with 2,300 punches = about 3,870/h; one light 8m36s Quick Workout with 436 = about 3,040/h. Daily average 2,339 punches / 41 min for a 40-min Daily setting; best single day in that log 2,924. Other players report days of 3,000 to 6,500 punches and monthly totals of 46,000 to 115,000. Early-game anchor: cumulative 100,000 reached on day 16 by a heavy player.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://nakadalog.com/fitboxing3-2026-06/",
+        "https://youkan-labo.com/fitboxing3-40s-complete-guide/",
+        "https://youkan-labo.com/fitboxing3-365days-jissoku/",
+        "https://note.com/fitboxer/n/n6d6e23e1f886",
+        "https://note.com/fitboxer/n/nf3a3f2eef722"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "calories",
+      "name": "Estimated calories burned",
+      "detail": "Shown per exercise/session and accumulated. Player data: about 10 kcal per minute of exercise (624.65 kcal best day in 48 min). Also a 'designated/target calories' line on the monthly play-status screen.",
+      "trackable": "Result screen, My Data graph, monthly report (daily max/avg, weekly max, monthly max, all-time total).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n907b3f30ebb9",
+        "https://nakadalog.com/fitboxing3-2026-06/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "stamps",
+      "name": "Daily stamp and Lounge calendar",
+      "detail": "Completing exercise earns that day's stamp, collected with a final punch. Stretch, tai chi or move review also earns a stamp. One stamp per day is the unit for the calendar. A 2P stamp bug across a date change was patched in 1.1.1.",
+      "trackable": "Calendar on the Lounge screen (right side). Achievement 'Stamp Collector' has levels (Lv12 seen; a 100-stamp tier mentioned).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://store-jp.nintendo.com/item/software/D70010000069269/",
+        "https://www.4gamer.net/games/004/G100417/20260721037/",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/",
+        "https://note.com/fitboxer/n/n427a88694cd4"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "streak",
+      "name": "Continuing days (継続日数)",
+      "detail": "Lounge shows a day count labelled 継続中. Official wording is 累計継続日数 (cumulative continuing days), shown both combined with Fitness Boxing 1/2 and for game 3 alone. It is NOT established whether a missed day resets it: players call it 'continuing days' and also 'login days' (one had 286 in a year with 78% rate, on the calendar), and the official term is 'cumulative'. Treat as total days played, not a consecutive streak, until verified in game. One secondary source (4gamer column) calls it consecutive days.",
+      "trackable": "Lounge screen.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n907b3f30ebb9",
+        "https://store-jp.nintendo.com/item/software/D70010000069269/",
+        "https://www.4gamer.net/games/004/G100417/20260721037/",
+        "https://note.com/bundesignoffice/n/n59665e14b1cc",
+        "https://junchan.jp/archives/21647"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "date",
+      "name": "Day change time setting",
+      "detail": "Player can choose whether the day rolls over at 0:00 or 3:00.",
+      "trackable": "Setting.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/004/G100417/20260721037/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "date",
+      "name": "Real-date dependence",
+      "detail": "Calendar stamps, day counts, daily and weekly missions, monthly rank (resets each month), instructor birthdays, and seasonal costume items given at login depend on the console date. Weekly missions also unlock new exercises (e.g. Hook Combo 2 and Weaving Combo 2 by their JP names フックコンビ2 / ウィービングコンビ2).",
+      "trackable": "Calendar, missions, Lounge rank.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://sushi-blog.com/feast/fitboxing3/",
+        "https://note.com/fitboxing_img/n/nda042423ef0f"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rank",
+      "name": "Monthly Rank",
+      "detail": "Points earned by exercising; resets monthly. Tiers reported: Rookie, Bronze, Silver, Gold, Platinum, Champion (one summary omits Platinum). Champion reached by one player on their 12th play day of the month. Point thresholds unknown. Missed month cannot be redone.",
+      "trackable": "Upper left of the Lounge, updates after each exercise; past ranks on the calendar; monthly play-status screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3",
+        "https://www.4gamer.net/games/004/G100417/20260721021/",
+        "https://nakadalog.com/fitboxing3-2026-06/",
+        "https://ameblo.jp/arrabi/entry-12950221019.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missions",
+      "name": "Daily and Weekly Missions",
+      "detail": "Examples: Mitt Drills, punch counts, calories burned, uppercut totals. Reward Fit points / coins (400 to 600 reported per mission) spent on costumes (and songs).",
+      "trackable": "Lounge. Achievement 'Weekly Challenger' with levels (Lv4 reported as last).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/",
+        "https://kouen-to-otya.com/fitboxing3-kouryaku/",
+        "https://x.com/syuranui3/status/1878752980859789433"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "In-game Achievements and EX Achievements",
+      "detail": "Listed under My Data. Examples of names: Just Hitter (levelled), Stamp Collector, Weekly Challenger, stretch 60 times, Program Superstar, Aggressive Fighter, Defensive Fighter, Body-Blow Fighter, Tactical Fighter, Shape Fighter, Daily Challenger, Achievement Collector. EX Achievements unlock after 100% of the standard set. Instructor voice lines at 50% and 90% completion. Full completion was reached by players in about 100 days. Total count conflicts: 'over 130' (launch review) vs 246 (GameFAQs thread title, page not opened).",
+      "trackable": "My Data achievement list; completion percentage is implied by the 50%/90% voice lines.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.perfectly-nintendo.com/fitness-boxing-3-your-personal-trainer-switch-all-the-updates/",
+        "https://note.com/fitboxer/n/n427a88694cd4",
+        "https://note.com/xecksiar/n/n1f67acd13b2e",
+        "https://mynintendonews.com/2024/12/04/review-fitness-boxing-3-your-personal-trainer/",
+        "https://gamefaqs.gamespot.com/boards/189706-nintendo-switch/80926573 (title only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "body_data",
+      "name": "Height, weight, age/birthday, goals",
+      "detail": "Entered at setup (height, weight, age, preferences). Weight can be updated in My Data; some achievements reward updating weight. BMI is derived. A weight target line appears on a daily view.",
+      "trackable": "My Data graphs: punches, estimated calories, body age, weight, BMI. Daily view reported to show two weeks. Lowest weight and lowest BMI records appear in the play report described for carried-over titles.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n907b3f30ebb9",
+        "https://www.sorarabbit.com/video-game-blog/video-game-blog-046-fitness-boxing-3",
+        "https://youkan-labo.com/fitboxing3-40s-complete-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "daily",
+      "name": "Daily Workout adjustment",
+      "detail": "Settings: purpose (diet, stamina etc.), target area, warm-up, cool-down (stretch), duration, speed, excluded actions, intensity Light / Regular / Heavy. Instructor may propose a harder variant after good play, and an extra high-speed EX exercise (追いトレ) after the Daily. One player reports EX requires Daily of 20+ actual minutes, 2+ courses and good results (single source). Suggestions can be switched off (1.2.0).",
+      "trackable": "No counter for EX/extra training confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/medaka_life2027/n/n04d732e1a9bf",
+        "https://kouen-to-otya.com/fitboxing3-oikomi/",
+        "https://note.com/fitboxing_img/n/nda042423ef0f"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Excluded actions (除外アクション)",
+      "detail": "In Daily purpose settings; keeps exercises containing e.g. steps, ducking, weaving, body blows, sway out of the Daily.",
+      "trackable": "Setting.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing-ducking/",
+        "https://note.com/medaka_life2027/n/n04d732e1a9bf"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Action assist / auto judgment",
+      "detail": "Chosen actions (e.g. ducking, stepping) are automatically judged as top rank. Trophies based on perfect play can be bypassed partly by this.",
+      "trackable": "Setting.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.4gamer.net/games/004/G100417/20260721037/",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "assist",
+      "name": "Judgment timing adjustment and Chair Fit",
+      "detail": "Timing offset -10 to +10. Chair Fit (チェアフィット, English store name Sit Fit Boxing) is a seated mode. Exercise speed selectable 1 to 3, faster in EX.",
+      "trackable": "Setting.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kouen-to-otya.com/fitboxing-ducking/",
+        "https://fitboxing.net/3/",
+        "https://note.com/fitboxer/n/nf3a3f2eef722"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "alarm",
+      "name": "Alarm",
+      "detail": "Rings at a chosen time on chosen weekdays. Behaviour when the software is closed or console asleep is not confirmed.",
+      "trackable": "Setting only; no statistic.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/3/",
+        "https://www.4gamer.net/games/004/G100417/20260721037/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "profile_save",
+      "name": "Passcode, players, saves",
+      "detail": "A passcode setting exists (not carried from earlier games; what it protects is not confirmed). 1-2 players on one system; 2P mode compares scores. Save Data Cloud supported. Demo save data transfers to the full game. Records from Fitness Boxing and Fitness Boxing 2 only can be imported (stamps, day counts, height/weight; old totals shown separately).",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n907b3f30ebb9",
+        "https://www.nintendo.com/us/store/products/fitness-boxing-3-your-personal-trainer-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online",
+      "name": "Everyone's records (みんなの記録)",
+      "detail": "Network menu shows other players' averages by age group. No leaderboard. Requires online.",
+      "trackable": "Network menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.4gamer.net/games/004/G100417/20260721037/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-3-Your-Personal-Trainer-2682458.html",
+        "https://miketendo64.com/2024/12/14/review-fitness-boxing-3-your-personal-trainer-nsw/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "version_history",
+      "name": "Version history",
+      "detail": "1.0.2 (2024-12-05); 1.0.3 (2024-12-26); 1.1.0 (2025-03-19, Hiro, Exercise History of last 100 sessions); 1.1.1 (2025-06-19); 1.2.0 (2025-07-17, Janice, option to stop extra suggestions); 1.2.1 (2025-10-16); 1.3.0 (2025-12-18, Kurogane, Easy Workouts, tai chi); 2.0.0 (2026-06-25, system update); 2.0.1 (2026-07-09, fixes achievement progress not recording for 8 achievements); 2.0.2 (2026-08-05, crash and menu fixes). Dates vary by one day by region.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Fitness-Boxing-3-Your-Personal-Trainer-2716492.html",
+        "https://note.com/fitboxing_img/n/nda042423ef0f",
+        "https://www.perfectly-nintendo.com/fitness-boxing-3-your-personal-trainer-switch-all-the-updates/"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Achievement list and progress (tiered; cumulative punches visible)",
+      "where": "My Data > Achievements",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Stamp calendar",
+      "where": "Lounge / calendar",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Continued/cumulative days (combined with FB1/FB2 if transferred, plus FB3-only count)",
+      "where": "Lounge",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Punches, estimated calories, exercise time: daily max, daily average, weekly max, monthly max, all-time total",
+      "where": "Play report / monthly report",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Fitness/body age, weight, BMI and graphs",
+      "where": "Result screen, My Data graphs, play report",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-exercise result: score, stars, punches, calories, time",
+      "where": "Result screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Workout history (latest 100 entries only)",
+      "where": "My Data > Exercise History (added Ver.1.1.0)",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Exercise unlock conditions",
+      "where": "Free > Exercise > select exercise",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Monthly Rank",
+      "where": "Lounge and calendar",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Daily and Weekly Missions",
+      "where": "Lounge",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Box and Bond progress gauge per instructor",
+      "where": "Instructor / Box and Bond screen (exact location unconfirmed)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Achievement list with unlocked status (base, then EX)",
+      "where": "My Data > Achievements",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Stamp calendar",
+      "where": "Lounge",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Continued days (FB3-only plus combined with FB1/FB2 carryover)",
+      "where": "Lounge",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Daily graphs: punches, estimated calories, body age, weight, BMI",
+      "where": "My Data graphs",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Cumulative punches, calories, exercise time, best body age/weight/BMI (the official article describes this Play Report for carried-over FB1/FB2 data; an FB3 equivalent is assumed, not seen)",
+      "where": "My Data play report",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Exercise history, last 100 sessions",
+      "where": "My Data > Exercise History (Ver. 1.1.0+)",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Monthly rank (current and previous month)",
+      "where": "In-game rank display",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Daily/Weekly mission progress",
+      "where": "Lounge",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Fit Point balance",
+      "where": "Lounge / purchase screens",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Bond gauge toward next Box and Bond session",
+      "where": "Exact screen unverified",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Achievement completion percentage",
+      "where": "One player writes 'achievement rate over 50%' (https://note.com/tetsu_1840/n/n0cf2d822a5a5); unclear if the game prints it",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Total punches (累計パンチ数), with daily max, daily average, weekly max, monthly max",
+      "where": "Monthly report screens and My Data play report",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total estimated calories, with daily max/average, weekly max, monthly max",
+      "where": "Monthly report screens and My Data play report",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total exercise time, with daily max/average, weekly max, monthly max",
+      "where": "Monthly report screens and My Data play report",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Monthly play status: rank, number of days played, punches, target calories, body age, weight",
+      "where": "Monthly play-status (プレイ状況) screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Continuing days (game 3 only, and combined with imported titles)",
+      "where": "Lounge screen, lower right",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Stamps per day",
+      "where": "Lounge calendar",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Monthly Rank",
+      "where": "Lounge upper left; calendar",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Daily punches, estimated calories, body age, weight, BMI (graphs)",
+      "where": "My Data graphs",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Achievement list and levels (Just Hitter, Stamp Collector, etc.)",
+      "where": "My Data > Achievements",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Exercise history, last 100 sessions",
+      "where": "My Data > Exercise History (エクササイズ履歴), added in 1.1.0",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-exercise result: score, stars, JUST/MISS counts, calories, play time",
+      "where": "Result screen",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch 2 Edition adds Boost Up, Advanced Judgment, CameraPlay (optional camera), GameShare up to 4 players, higher resolution and frame rate, faster loading. The base content is the same.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch save data, including play records and achievement status, carries to the Switch 2 Edition via the upgrade pack. Single blog report, no official statement found.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Whether the Switch 2 Edition adds any new achievements (for Boost Up, Advanced Judgment, etc.) is unknown.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Update history: 1.0.2 (2024-12-05), 1.0.3 (2024-12-26), 1.1.0 (2025-03-19, Hiro, Workout History), 1.1.1 (2025-06-19), 1.2.0 (2025-07-17, Janice, toggle for instructor exercise suggestions), 1.2.1 (2025-10), 1.3.0 (2025-12-18, Kurogane, Tai Chi, Easy Workouts), 2.0.0 (2026-06-25, system update for Switch 2 Edition era), 2.0.1 (2026-07-09, fixes eight non-recording achievements and a Daily Mission), 2.0.2 (2026-08, GameShare crash and exercise menu fixes).",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Some guides and reviews predate updates and say 6 instructors. Current total is 9.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Excluded as other games: the Fit Boxing 2 transfer/Ver.1.0.3 article (note.com/fitboxing_img/n/n7fa7b679047d), Fit Boxing feat. Hatsune Miku and Fist of the North Star achievement lists, and the FB2-only 18/28/38/48-minute and lighter/heavier options.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch 2 Edition (2026-07-16, or paid upgrade pack) only: camera play, up to 4-player sharing, Boost-Up, Advanced Judgment / Perfect+. Not available on the original Switch version, so no trophy should use them.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.0 (2025-03) Hiro, workout history, classic targets; 1.2.0 (2025-07) Janice, adjusted missions and mitts; 1.3.0 (2025-12) Kurogane, Easy Workouts, Tai Chi. No patch note seen states achievements were added, though instructor-specific entries for new instructors are likely.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "A free demo exists and its save, including achievement progress, carries to the full game.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Play data from Fitness Boxing 1 and 2 can be imported (stamps, days, play report). Sources disagree on whether cumulative punches/time merge into FB3 totals.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Advanced Judgment (JUST+, MID/FAST/MAX speed, GREAT COMBO+, advance bonus), Boost Up, Camera Play and GameShare matches up to 4 players are Switch 2 Edition only. Exclude them for a Switch list.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "The Switch 2 Edition (2026-07-16) keeps Switch save data and achievements. Recent sources may describe Switch 2 features without saying so.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Instructors Hiro, Janice and Kurogane arrived by update; tai chi and Easy Workouts in 1.3.0. Whether the added instructors require purchase was described as DLC by the official site.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Paid BGM/cosmetic DLC exists (other scouts). Do not assume DLC has no effect on achievement counts.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Total number of achievements and EX achievements (246 is a single unverified forum figure); full achievement list, thresholds, and English names beyond the eight in patch notes.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the achievement screen shows an 'x of y' counter or completion percentage. No in-game completion percentage was found.",
+      "scout": "a"
+    },
+    {
+      "gap": "Complete exercise list with English names, exact count (only '126 or more' from the JP official site), and the full unlock chain.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the game shows a count of unlocked exercises, EX exercises, outfits, hairstyles or cleared Box and Bond sessions.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact Daily duration options, and how Light/Regular/Heavy relate to the minute setting.",
+      "scout": "a"
+    },
+    {
+      "gap": "English in-game wording of the four goals and the target-area options.",
+      "scout": "a"
+    },
+    {
+      "gap": "Session counts needed to unlock each Box and Bond chapter; whether chapters form a story with a finale; whether the three added instructors each have five.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact EX offer conditions.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether tai chi, stretch, Mitt courses or Boost Up have their own unlock conditions.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether transferred FB1/FB2 data or demo data advances achievements (demo stamps appear to count; earlier-game totals are displayed separately).",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether date-based rewards can be re-earned in later years.",
+      "scout": "a"
+    },
+    {
+      "gap": "Official English manual not found; Nintendo Life review, GameFAQs and atwiki returned 403 (Nintendo Life content is from search snippets only). tcrf.net was not accessed.",
+      "scout": "a"
+    },
+    {
+      "gap": "No complete list of achievement names, tiers or conditions was found (Japanese or English). Only the few names above.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact English (localized) achievement names are unknown; achievement names here are Japanese.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact total of achievements unverified (246 is a single unfetched forum snippet; 'over 130' from a review). Unknown whether it includes EX or how updates changed it.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the achievement screen shows per-entry progress (x/y) or an overall counter or percentage.",
+      "scout": "b"
+    },
+    {
+      "gap": "Fit Points paid per achievement.",
+      "scout": "b"
+    },
+    {
+      "gap": "EX achievement names, count, conditions, rewards.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether any achievement needs DLC, 2-player, online, a date, or a seasonal item.",
+      "scout": "b"
+    },
+    {
+      "gap": "Bond gauge mechanics, thresholds, any daily limit, and whether episode progress is shown numerically.",
+      "scout": "b"
+    },
+    {
+      "gap": "Total outfit/hairstyle/accessory counts and prices; whether a collection counter exists.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether seasonal items return yearly.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether instructor birthdays grant items (only known from a patch note mentioning a birthday bug).",
+      "scout": "b"
+    },
+    {
+      "gap": "Official manual not found. atwiki, GameFAQs, Nintendo Life and Checkpoint pages returned 403.",
+      "scout": "b"
+    },
+    {
+      "gap": "Official in-game English names of the currency and menus.",
+      "scout": "b"
+    },
+    {
+      "gap": "Score formula, score maximum and thresholds for 1/2/3 stars.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the exercise list shows best score / best stars / GREAT COMBO per exercise, and whether a total star count is displayed outside achievements.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the continuing-day count resets after a missed day, and whether a longest streak record exists.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact condition for a day to count (minimum exercise), and effect of changing the console clock.",
+      "scout": "c"
+    },
+    {
+      "gap": "Monthly Rank point values and thresholds, and confirmation of the Platinum tier order.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact total number of standard and EX achievements on the current version (130+ vs 246), and the full list with thresholds.",
+      "scout": "c"
+    },
+    {
+      "gap": "Highest Just Hitter / cumulative punch achievement thresholds for game 3 (Fitness Boxing 2 figures such as 540,000 were not used).",
+      "scout": "c"
+    },
+    {
+      "gap": "Official English names of judgments and menu screens (Lounge and Data confirmed; 'Play Report' appears in one review).",
+      "scout": "c"
+    },
+    {
+      "gap": "Complete official move list, especially which step and sway actions exist.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether achievements exist for body age (e.g. reaching 18), and how body age is calculated.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the play report for game 3 itself lists lowest body age / weight / BMI records (official note describes these for imported titles).",
+      "scout": "c"
+    },
+    {
+      "gap": "Profile handling: one save per Switch user or not, what the passcode locks, whether 2P results count toward 1P statistics.",
+      "scout": "c"
+    },
+    {
+      "gap": "Nintendo support and official pages give no manual; Nintendo Life review, atwiki, gamer.ne.jp and GameFAQs returned HTTP 403, so anything from them is from search snippets only.",
+      "scout": "c"
+    },
+    {
+      "gap": "No Zone mechanic was found.",
+      "scout": "c"
+    }
+  ]
+}

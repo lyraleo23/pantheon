@@ -1,0 +1,1376 @@
+{
+  "game": "Good Job!",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "How the overall grade is calculated: best of the three grades, mostly time, or an average, depending on the source. No trophy depends on the formula.",
+    "Total of clothing items: 'over 100' (Nintendo), 135 in a video title, 128 by multiplication. No total is used.",
+    "Whether the best overall grade is shown after the result screen: one scout found it at the entrance of the level (medium confidence), another found no source.",
+    "Carrying items between levels: after finishing the game by most sources, but Nintendo Japan does not state that condition."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Total levels: 32",
+      "detail": "Floors 1-7 have 4 levels each (3 regular rooms plus 1 locked fourth room) = 28; Floor 8 has 3; Floor 9 has 1. Reception (Floor 0) is a hub area, not counted as a level.",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "SRRULES",
+        "NWR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "floor",
+      "name": "Floor 0: Reception",
+      "detail": "No task and no grade. Contains clothing items (speedrun 100% rules: 'That includes the items in reception').",
+      "confidence": "high",
+      "sources": [
+        "SRRULES",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "floor",
+      "name": "Floor order and English themes: 1 Finance, 2 Logistics, 3 Recreation, 4 Research, 5 Marketing, 6 Manufacturing, 7 Robotics, 8 Executive, 9 Penthouse",
+      "detail": "Japanese names differ in meaning: 2F is Product Management, 5F is Sales, 7F is Advanced Robot Development.",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "NOJ",
+        "https://giantbomb.com/wiki/Games/Good_Job (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "101 Legal",
+      "detail": "Bring a new projector (Medium title: 'Replace the Projector').",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG1",
+        "MEDIUM",
+        "NOJ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "102 Accounting",
+      "detail": "Connect the LAN cable to the server.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG1"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "103 Taxes",
+      "detail": "Bring the meeting members back.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG1"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Auditorium (Finance Bonus, fourth room, referred to as 104)",
+      "detail": "Set up a projector on the stage for the company presentation.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG1",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "201 Container Storage",
+      "detail": "Objective subtitle 'Misplaced Cargo'. Exact in-game task text not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "202 Waste Management",
+      "detail": "Objective subtitle 'Defective Package'. Exact in-game task text not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "203 Distribution",
+      "detail": "Objective subtitle 'End the Lunch Break'.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Loading Dock (Logistics Bonus, 204)",
+      "detail": "Objective subtitle 'Lost Packages'. Japanese name translates as Truck Yard.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "301 Flower Garden",
+      "detail": "Water the flowers ('Tend to the Garden').",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "NOJ",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "302 Cinema",
+      "detail": "'Start the Movie'.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "303 Swimming Pool",
+      "detail": "'Clean the Pool' (Nintendo JP mentions collecting toys from a pool).",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM",
+        "NOJ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Zen Garden (Recreation Bonus, 304)",
+      "detail": "'Restore Balance' (involves rolling boulders). The number 304 is inferred from the pattern.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "401 Goo Production",
+      "detail": "Clean the dirty floor.",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG4",
+        "NOJ",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "402 Cryogenics",
+      "detail": "Warm up all the rooms ('Raise the Temperature').",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG4",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "403 Goo Testing",
+      "detail": "Make the cube as large as possible.",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG4",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Biome (Research Bonus, 404)",
+      "detail": "Water the plants inside the dome ('Bring the Biome to Life').",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG4",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "501 Customer Support",
+      "detail": "Get everyone connected to wireless LAN (with signal boosters).",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG5",
+        "NWR"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "502 Mail Room",
+      "detail": "Deliver packages to everyone.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG5"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "503 Design Department",
+      "detail": "Help rearrange the office.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG5"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Security (Marketing Bonus, 504)",
+      "detail": "Connect all the computer parts. Japanese name is Computer Room.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG5"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "601 Cold Storage",
+      "detail": "Take packages to the correct places.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG6"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "602 Fulfillment Center",
+      "detail": "Ship everything using the conveyor belts ('Large Order').",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG6",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "603 Depot",
+      "detail": "Store the packages properly.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG6"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Warehouse (Manufacturing Bonus, 604)",
+      "detail": "Take the inspector to the tank. Japanese name is Giant Refrigerator/Freezer.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG6"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "701 Assembly Line",
+      "detail": "Help assemble small robots.",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG7",
+        "ASHITA7"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "702 Laser Lab",
+      "detail": "Charge the batteries with lasers.",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG7",
+        "ASHITA7"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "703 Machine Learning",
+      "detail": "Guide the robot to the charging spot (it follows red lines).",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG7",
+        "ASHITA7"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Reactor Core (Robotics Bonus, 704)",
+      "detail": "Charge the giant battery ('Green Energy').",
+      "confidence": "high",
+      "sources": [
+        "SRAPI",
+        "KG7",
+        "ASHITA7"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "801 Executive Suites",
+      "detail": "Carry the belongings/packages to the executives' desks.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG8"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "802 The Archives",
+      "detail": "Display/rearrange the objects ('Rearrange the Statues').",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG8",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "803 Art Gallery",
+      "detail": "Hang all the paintings neatly.",
+      "confidence": "medium",
+      "sources": [
+        "SRAPI",
+        "KG8"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "901 Penthouse",
+      "detail": "Bring the 25 executives to their seats at the boardroom table, then sit in the head chair. Gives no final score/grade (Medium).",
+      "trackable": "A counter of executives that stays at 0 until they reach the correct table (one blog).",
+      "confidence": "high",
+      "sources": [
+        "SRRULES",
+        "ASHITA9",
+        "GK",
+        "KG8",
+        "MEDIUM"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Fourth room on floors 1-7",
+      "detail": "Locked until the floor's 3 regular rooms are cleared.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.cubed3.com/games/reviews/nintendo-switch/good-job",
+        "NOTE",
+        "GK"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Next floor",
+      "detail": "Floors 1-7: clear all 4 rooms (the fourth is a promotion test) to be promoted. Floor 8: 3 rooms, then Floor 9. Grade does not matter; any clear counts.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NWR",
+        "SRRULES",
+        "https://www.cubed3.com/games/reviews/nintendo-switch/good-job"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "hub",
+      "name": "Building is the hub; central elevator moves between floors; levels entered through rooms",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://gertlushgaming.co.uk/review-good-job-nintendo-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Succession ending",
+      "detail": "After 901: the player takes the head seat, the current president hands over a hat, executives cheer, the player pulls a red lever, confetti falls, handshake with the former president. One blog also describes fireworks on the rooftop with a father and child.",
+      "confidence": "medium",
+      "sources": [
+        "ASHITA9",
+        "GK"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Staff roll (credits)",
+      "detail": "Exists after finishing. Whether it can be skipped or rewatched is unknown.",
+      "confidence": "medium",
+      "sources": [
+        "NOTE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Carrying items between levels (NG+)",
+      "detail": "After the game is beaten, items can be carried from one level into another; levels can be played in any order. Note a conflict: Nintendo JP says tools from cleared jobs can be taken to other rooms, without stating that the game must be beaten first; speedrun rules also give an example of bringing the 101 projector to the Auditorium in a non-NG+ context.",
+      "confidence": "medium",
+      "sources": [
+        "SRRULES",
+        "NOJ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "postgame",
+      "name": "Other post-ending content",
+      "detail": "No new floors, modes or unlockables found in any source. One Japanese blog praises a post-clear 'DEVELOPMENT' feature (possibly a development extras area or credits); meaning unverified. No added floors via update found.",
+      "confidence": "low",
+      "sources": [
+        "KG8",
+        "ASHITA9",
+        "GK"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "replay",
+      "name": "Levels are replayable; a level can be reset",
+      "detail": "The menu allows returning to the room entrance or resetting the room to try again. Reviewers and guides describe replaying for better grades. No missable content found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NOTE",
+        "https://www.vdgms.com/reviews/2020/3/30/21-q-review-good-job-nintendo-switch",
+        "SRRULES"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible (overlap with side-content beat)",
+      "name": "Clothing items (hats, outfits and similar)",
+      "detail": "'Over 100' outfits in total; NWR and Nintendo Insider say up to 4 per room (2 hats, 2 shirts). Cubed3 mentions head items, bags and scarves. Exact total not confirmed. Worn via a customisation menu. Do not affect the score.",
+      "trackable": "Collected items appear in the customisation menu; no per-level or total counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "NWR",
+        "NOTE",
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://gertlushgaming.co.uk/review-good-job-nintendo-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "grading",
+      "name": "End-of-level grade",
+      "detail": "Time, damage cost and number of objects destroyed. S is the top grade; A, B and C mentioned. Sources disagree on overall grade: NWR and Nintendo Insider say it equals the best of the individual grades; Wikipedia says it is mostly driven by time.",
+      "trackable": "Results screen at the end of each level. Whether the best grade is shown later is unconfirmed.",
+      "confidence": "medium",
+      "sources": [
+        "NWR",
+        "WIKI",
+        "https://www.inside-games.jp/article/2020/05/04/128452.html",
+        "https://gamingboulevard.com/2020/04/review-good-job/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "coop",
+      "name": "Solo or 2-player local co-op",
+      "detail": "1-2 players on one system, one compatible controller per player (a single Joy-Con each). Selected from the title screen ('work as two people'). Screen splits when players move apart. Same levels and objectives as solo. No online co-op. Nothing is co-op exclusive as far as found.",
+      "confidence": "high",
+      "sources": [
+        "NOA",
+        "NOE",
+        "WIKI",
+        "https://j1gamers.com/good-job/",
+        "https://co-optimus.com/game/7266/nintendo-switch/good-job.html (search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "length",
+      "name": "Roughly 5 to 15 hours to finish",
+      "detail": "VDGMS 4-5 h; Medium author about 5 h of in-game time; one blog under 10 h including credits; another about 15 h. Speedrun full-game record about 1h09m. No HowLongToBeat figure retrieved.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.vdgms.com/reviews/2020/3/30/21-q-review-good-job-nintendo-switch",
+        "MEDIUM",
+        "NOTE",
+        "GK"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "release",
+      "name": "Released 26 March 2020, developer Paladin Studios, publisher Nintendo",
+      "confidence": "high",
+      "sources": [
+        "WIKI",
+        "NOA",
+        "NOE"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "Nintendo Switch only; also playable on Nintendo Switch 2 through backward compatibility",
+      "detail": "No PC or other console version found. No Switch 2 Edition found.",
+      "confidence": "high",
+      "sources": [
+        "WIKI",
+        "NOA"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "availability",
+      "name": "Still sold digitally",
+      "detail": "US Nintendo store page has a purchase link (US$19.99) at research time.",
+      "confidence": "high",
+      "sources": [
+        "NOA"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievements",
+      "name": "No system achievements",
+      "detail": "The Switch has no system-level achievement or trophy feature. No in-game achievement or medal list found in any source (one Japanese write-up wishes damage stats were achievements).",
+      "confidence": "high",
+      "sources": [
+        "platform knowledge",
+        "Japanese search result summary, source article not identified"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible",
+      "name": "Wearable outfit items (costumes / 衣装, コスチューム)",
+      "detail": "Head items and body items hidden in the stages, separate from the job objective. Collecting them unlocks them for dress-up (きがえる). Cosmetic only; they do not affect the score. Japanese wiki summary calls them the game's only collectible.",
+      "trackable": "Yes, see trackableStats.",
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Good_Job!_(%E3%82%B2%E3%83%BC%E3%83%A0)",
+        "https://www.nintendo.com/jp/switch/av99a/pc/index.html",
+        "https://gamelovebirds-minatomo.link/good-job-tomo/",
+        "https://note.com/hakoneko2020/n/n3b138d1e6f16"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible total",
+      "name": "Official total: \"over 100\" outfits",
+      "detail": "Nintendo's US store page says 'over 100 in-game outfits hidden throughout'. No exact official number was found.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/good-job-switch/",
+        "https://selectbutton.com/reviews/good-job-review"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible per stage",
+      "name": "4 items per regular stage (2 head, 2 body)",
+      "detail": "Several independent sources say up to 4 per room, 2 hats and 2 shirts/outfits. Confirmation that the 8 large floor-end rooms and the Penthouse also hold exactly 4 was not found. Nintendo World Report words it as 'up to four'.",
+      "confidence": "medium",
+      "sources": [
+        "http://www.nintendoworldreport.com/review/53370/good-job-switch-review",
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000",
+        "https://w.atwiki.jp/gcmatome/pages/7933.html (seen only as search summary; page returned 403)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible total (inference)",
+      "name": "128 = 32 stages x 4",
+      "detail": "ARITHMETIC ONLY. No source states 128. It assumes every stage, including large rooms and the Penthouse, holds exactly 4. Do not put this number in a trophy without checking it on the console.",
+      "confidence": "low",
+      "sources": [
+        "derived"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "structure",
+      "name": "32 stages over 9 floors",
+      "detail": "Floors 1-7: 3 regular rooms plus 1 large room each (28). Floor 8: 3 rooms (801-803), no large room. Floor 9: 1 room, 901 Penthouse (final stage). Total 32.",
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Good_Job!_(%E3%82%B2%E3%83%BC%E3%83%A0)",
+        "https://www.gk-gk21.com/entry/2020/05/13/000000",
+        "http://www.nintendoworldreport.com/review/53370/good-job-switch-review"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible appearance",
+      "name": "Sparkling items and hanger-marked boxes",
+      "detail": "Uncollected costumes sparkle (キラキラ) or sit inside boxes with a hanger mark (ハンガーの箱). Some are hidden behind objects or in hard-to-reach places; some need destruction; some are easier with 2 players.",
+      "confidence": "high",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/",
+        "https://kategame.com/2020/04/08/post-8060/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "item names (partial, descriptive, NOT in-game names)",
+      "name": "Viking helmet, butterfly wings, crown, scuba gear, snorkel, pink hard hat, caps, high-vis jacket, bags, scarves, Thor helmet",
+      "detail": "Reviewers' descriptions only. No full list and no official item names were found. Whether the game names items at all is unknown.",
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html",
+        "https://selectbutton.com/reviews/good-job-review",
+        "https://www.cubed3.com/review/5908/1/good-job-nintendo-switch.html",
+        "https://www.nintendolife.com/reviews/switch-eshop/good_job (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "story reward item",
+      "name": "Hat given by the current president at the ending",
+      "detail": "Part of the ending scene after room 901: the player sits in the far chair and receives a hat. Unknown whether it is added to the wardrobe or counts toward any total.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ashitaenta.jp/2020/11/09/good-job-9/",
+        "https://www.gk-gk21.com/entry/2020/05/13/000000"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Stages can be replayed",
+      "detail": "Cleared rooms can be replayed and reset, so nothing appears permanently missable. No source explicitly discusses whether an item collected in a stage is saved if the player quits before clearing. The explanation movie plays even when entering only for costumes.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Good_Job!_(%E3%82%B2%E3%83%BC%E3%83%A0)",
+        "https://www.nintendo.com/us/store/products/good-job-switch/",
+        "https://gamelovebirds-minatomo.link/good-job-tomo/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "optional objective",
+      "name": "Per-stage grades S/A/B/C/D",
+      "detail": "Three graded criteria: clear time, total damage cost, number of objects broken. Optional for progression. Another scout may own this; noted because it is the other optional goal. One review says the best category sets the overall grade, and one blog gives an example of time S with low destruction grades yielding an overall S (not verified).",
+      "trackable": "Shown on the results screen; where best grades are listed afterwards was not confirmed by this scout.",
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Good_Job!_(%E3%82%B2%E3%83%BC%E3%83%A0)",
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "replay interaction",
+      "name": "Carrying items from other rooms",
+      "detail": "When replaying a cleared room, items used in other rooms can be brought in.",
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Good_Job!_(%E3%82%B2%E3%83%BC%E3%83%A0)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "alternative routes",
+      "name": "Breaking walls or doors as shortcuts",
+      "detail": "Destructible walls and doors allow routes that bypass the intended solution. These are emergent, not a counted or tracked set.",
+      "trackable": "Not tracked as far as found.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.inside-games.jp/article/2020/05/04/128452.html",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "customisation",
+      "name": "Dress-up through head and body items",
+      "detail": "Costumes can be changed at any time via きがえる once obtained. No source describes a separate character colour or body customisation option. Absence of evidence, not confirmed absence.",
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/",
+        "https://www.cubed3.com/review/5908/1/good-job-nintendo-switch.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "full completion reward",
+      "name": "None found",
+      "detail": "No source describes anything unlocked by collecting all outfits or all S ranks. One blog shows an 'all costumes obtained' (全コスチューム入手) heading/badge, which may be the blogger's own graphic. Unknown whether any in-game mark, message or unlock exists.",
+      "confidence": "low",
+      "sources": [
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "secrets / easter eggs",
+      "name": "No documented secret rooms or easter eggs",
+      "detail": "Searches in English and Japanese found no documented secret room, hidden stage, secret ending or named easter egg. Do not treat this as proof none exist.",
+      "confidence": "low",
+      "sources": [
+        "search results"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "DLC / updates",
+      "name": "No DLC or content update found",
+      "detail": "No DLC or content patch found on Nintendo pages, Wikipedia or news searches. Latest version number not checked against an official source. US store lists Switch 2 compatibility as 'Supported', behaviour consistent with Switch.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/good-job-switch/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html",
+        "https://en.wikipedia.org/wiki/Good_Job!"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "grading",
+      "name": "Three per-level metrics",
+      "detail": "Each level is graded on completion time, cost of damage caused (money) and number of objects destroyed. Each metric gets its own letter, and there is one overall rank.",
+      "trackable": "Result screen at the end of the level shows all three and the overall rank.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html",
+        "https://www.thesixthaxis.com/2020/04/08/good-job-switch-review/",
+        "https://www.cubed3.com/games/reviews/nintendo-switch/good-job",
+        "https://gamelovebirds-minatomo.link/good-job-tomo/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "grading",
+      "name": "Letter scale D to S",
+      "detail": "Grades run from D up to S, with S the highest.",
+      "trackable": "Result screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://harumaruichi.hatenablog.com/entry/2020/08/15/230110",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000",
+        "https://gamingboulevard.com/2020/04/review-good-job/",
+        "https://www.mo3ore.com/good-job/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "grading",
+      "name": "Time S alone is enough for overall S",
+      "detail": "A fast enough time gives overall S even with heavy destruction (one player reports Time S + D + D = overall S). An S overall therefore does NOT imply a clean or damage-free clear.",
+      "trackable": "Overall rank only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000",
+        "https://www.gk-gk21.com/entry/2020/05/13/000000",
+        "https://gamelovebirds-minatomo.link/good-job-tomo/",
+        "https://en.wikipedia.org/wiki/Good_Job!"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "grading",
+      "name": "Exact formula for the overall rank (CONFLICTING)",
+      "detail": "Sources disagree: (a) overall = best of the three grades (Nintendo World Report, Nintendo Insider); (b) time is essentially the only thing that counts (TheSixthAxis, Japanese blogs, Wikipedia says 'generally' time); (c) an average (kimanoro, whose own example Time S/D/D = S contradicts a plain average). The same author reports Time B + S + S = A, which would contradict (a). Do not write a trophy that depends on the formula.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.nintendoworldreport.com/review/53370/good-job-switch-review",
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000",
+        "https://www.thesixthaxis.com/2020/04/08/good-job-switch-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "grading",
+      "name": "Numeric thresholds per level",
+      "detail": "No documented time, cost or object-count cutoffs found for any level. One review excerpt says the acceptable damage scale is not shown to the player.",
+      "trackable": "No evidence the thresholds are shown in-game.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://www.bonusstage.co.uk/archives/163129 (search excerpt only; page returned 403)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Only the overall rank is kept per level",
+      "detail": "Saved per level and viewable at the level entrance. The individual time / cost / object-count grades and values are reported NOT to be saved, so a perfect S/S/S leaves no lasting record beyond overall S.",
+      "trackable": "Overall rank at each level's entrance / level selection.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000",
+        "https://w.atwiki.jp/gcmatome/pages/7933.html (search excerpt only; page returned 403)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Two-player results recorded separately from solo",
+      "detail": "Playing with two does not change the grading, but co-op clears are logged separately from 1-player clears.",
+      "trackable": "Presumably next to the solo rank; exact layout unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Costume collection status",
+      "detail": "Per-level status shown at the bottom right of the level selection screen; per-floor status at the top left of the floor selection (elevator) screen. Each level hides up to 2 head items and 2 body items; Nintendo says over 100 outfits (a Japanese video title says 135 total, unverified).",
+      "trackable": "Level selection (bottom right) and floor selection (top left).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/",
+        "https://www.nintendo.com/us/store/products/good-job-switch/",
+        "https://www.nintendoworldreport.com/review/53370/good-job-switch-review",
+        "https://www.youtube.com/watch?v=IBOaxTnwzE8 (title only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Building structure and level count",
+      "detail": "Floors 1-7 have 4 levels each (3 open plus a locked 4th that opens after those 3); floor 8 has 3 (801-803); floor 9 is the Penthouse (901). Floor 0 is Reception with no task. That is 31 task levels plus the Penthouse = 32. Floors are selected via the elevator. Clearing a floor promotes you and unlocks the next; rank is not required.",
+      "trackable": "Elevator / floor selection and level entrances. No numeric completion percentage confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/good_job?embed=categories,levels,variables",
+        "https://www.nintendoworldreport.com/review/53370/good-job-switch-review",
+        "https://gamingboulevard.com/2020/04/review-good-job/",
+        "https://smartphoneapp.hatenablog.com/entry/2020/03/28/170239"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "level list",
+      "name": "English level names (speedrun.com)",
+      "detail": "101 Legal, 102 Accounting, 103 Taxes, Finance bonus Auditorium; 201 Container Storage, 202 Waste Management, 203 Distribution, Loading Dock; 301 Flower Garden, 302 Cinema, 303 Swimming Pool, Zen Garden; 401 Goo Production, 402 Cryogenics, 403 Goo Testing, Biome; 501 Customer Support, 502 Mail Room, 503 Design Department, Security; 601 Cold Storage, 602 Fulfillment Center, 603 Depot, Warehouse; 701 Assembly Line, 702 Laser Lab, 703 Machine Learning, Reactor Core; 801 Executive Suites, 802 The Archives, 803 Art Gallery; Penthouse. Whether these strings match the on-screen English UI exactly is unconfirmed.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/good_job?embed=categories,levels,variables"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Power cables as slingshots",
+      "detail": "Stretched electrical cords launch large objects (e.g. the projector) through walls. Seen from floor 1 onward.",
+      "trackable": "Not counted by the game as far as found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.thesixthaxis.com/2020/04/08/good-job-switch-review/",
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Level objectives and gimmicks by floor",
+      "detail": "1F: 101 bring new projector; 102 connect LAN cable to server; 103 bring back meeting members; conference room set up projector. 2F: 201 arrange containers (crane); 202 dispose of unwanted cargo (forklift); 203 herd staff back (office chairs); truck yard load cargo. 3F: 301 make all flowers bloom; 302 gather people for a screening; 303 collect scattered pool toys; Zen garden arrange round rocks. 4F: 401 clean the dirty floor (goo); 402 warm all rooms; 403 grow the goo cube as large as possible; Biome water dome plants. 5F: 501 give everyone wireless LAN (signal boosters); 502 deliver packages to staff; 503 rearrange the office; computer room connect all parts. 6F: 601 frozen cargo, slippery ice, forklifts (target 22); 602 conveyor shipping with coworkers (target 135); 603 cranes, iron wrecking ball; freezer escort inspector to tank (target 3), with bridge building. 7F: 701 assemble small robots with conveyor and crane; 702 lasers and mirrors charging batteries; 703 guide robots along red ink lines; final combines laser, crane and ink (3 robots). 8F: vacuum cleaner in 802, hanging pictures in 803.",
+      "trackable": "Some levels show a target count (e.g. 602 = 135); exact HUD presentation unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kategame.com/2020/03/27/post-7959/",
+        "https://kategame.com/2020/03/28/post-7970/",
+        "https://kategame.com/2020/03/29/post-7982/",
+        "https://kategame.com/2020/03/31/post-8008/",
+        "https://kategame.com/2020/04/01/post-8013/",
+        "https://capturesite.gamelifeofme.com/?p=760",
+        "https://ashitaenta.jp/2020/10/10/good-job-6/",
+        "https://ashitaenta.jp/2020/10/22/good-job-7/",
+        "https://kategame.com/2020/04/05/post-8044/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "damage",
+      "name": "Destructible environment",
+      "detail": "Walls, windows, furniture, shelves, vases and most objects break; broken items add to a count and a money cost. High-value gold items are placed in some levels (single source).",
+      "trackable": "Count and cost on the level result screen. No cumulative lifetime total found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendoworldreport.com/review/53370/good-job-switch-review",
+        "https://gertlushgaming.co.uk/review-good-job-nintendo-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "damage",
+      "name": "Damage-free clears are possible",
+      "detail": "speedrun.com runs a per-level 'Any% Damageless' category and a full-game 'New Game Any% Damageless'; a player guide describes every room with no damage, noting at least one route that only works in New Game+. The Flower Garden is cited there as the hardest.",
+      "trackable": "Result screen for that attempt only; a zero-damage clear is not known to leave a permanent mark.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/good_job?embed=categories,levels,variables",
+        "https://medium.com/@ddamato/doing-a-really-good-job-44aa3859bd25 (search excerpt only; page returned 403)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "replay",
+      "name": "Level replay and free roam after clearing",
+      "detail": "Levels can be replayed to improve the rank. After clearing, a room can be explored with no time limit and no penalty for destruction.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/good-job-switch/",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "new game plus",
+      "name": "Item carry-over between levels after beating the game",
+      "detail": "After finishing the main game, items can be dragged from one level into another, levels in any order with the Penthouse last (speedrun community calls this NG+).",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.speedrun.com/api/v1/games/good_job?embed=categories,levels,variables"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "co-op",
+      "name": "Local 2-player drop-in/drop-out",
+      "detail": "Single system, 1-2 players, one Joy-Con each, join at any time. Same missions and same grading; split screen when players move far apart. No online mode found. Some items/costumes are easier with two. Switch Lite needs extra controllers.",
+      "trackable": "Co-op clears recorded separately (see records).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html",
+        "https://www.nintendo-insider.com/good-job-review/",
+        "https://gamelovebirds-minatomo.link/good-job-tomo/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Reset / retry",
+      "detail": "Pause menu can return the character to the start point without losing level progress; a separate 'redo the job' option restarts the level. Leaving a level discards its progress. No difficulty or assist options found.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://switchplayer.net/2020/04/18/good-job-review/",
+        "https://www.cubed3.com/games/reviews/nintendo-switch/good-job",
+        "https://kimanoro.hatenablog.com/entry/2024/06/02/232000"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save",
+      "name": "Save Data Cloud supported",
+      "detail": "Nintendo store pages list Save Data Cloud. Number of save slots / new-file handling not documented; speedrun rules refer to starting a 'brand-new file' from the main menu.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/good-job-switch/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Good-Job--1748054.html"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Level time",
+      "where": "End-of-level results screen",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Damage cost in money",
+      "where": "End-of-level results screen",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Number of objects destroyed",
+      "where": "End-of-level results screen",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Level grade (S/A/B/C)",
+      "where": "End-of-level results screen; persistence on a level-select, door or elevator screen NOT confirmed",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Floor progress (rooms cleared, promotion)",
+      "where": "In the building hub: fourth room and next floor unlock. Exact on-screen indicator not confirmed",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Executives seated in the final level",
+      "where": "Counter during 901",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Clothing owned",
+      "where": "Customisation screen in the pause menu shows items picked up; no 'x of y' count confirmed",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Costumes found / missing for the selected stage",
+      "where": "Stage selection, shown at bottom right (ステージ選択の際に確認できます。右下に表示されます)",
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/",
+        "https://w.atwiki.jp/gcmatome/pages/7933.html (search summary)"
+      ],
+      "scout": "b"
+    },
+    {
+      "stat": "Costume acquisition status per floor",
+      "where": "Floor selection, top left (階層ごとの獲得状況は、階層選択の時に左上でも確認できます)",
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/"
+      ],
+      "scout": "b"
+    },
+    {
+      "stat": "Game-wide costume total or completion percentage",
+      "where": "NOT CONFIRMED. No source shows a game-wide counter (e.g. X/128) or completion percentage.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Clear records kept separately for 1-player and 2-player",
+      "where": "Stage records (ratings). Unknown whether costume collection is also separated.",
+      "confidence": "medium",
+      "sources": [
+        "https://gamelovebirds-minatomo.link/good-job-tomo/"
+      ],
+      "scout": "b"
+    },
+    {
+      "stat": "Level completion time, damage cost, objects destroyed, each with a letter grade (current attempt only)",
+      "where": "Level result screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Overall rank (D-S) per level",
+      "where": "Level result screen; saved and shown at the level entrance / level selection",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Separate solo and 2-player records",
+      "where": "Level records; exact screen layout unconfirmed",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Costumes collected per level",
+      "where": "Bottom right of level selection screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Costumes collected per floor",
+      "where": "Top left of floor selection screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Floor / level unlock progress (promotions)",
+      "where": "Elevator / floor lobby",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "In-level objective target (e.g. items to ship)",
+      "where": "During the level / job board; exact presentation unconfirmed",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Single version (Nintendo Switch). Runs on Switch 2 with behaviour consistent with Switch per Nintendo.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "English and Japanese floor/room names differ (e.g. 504 Security is 'Computer Room', 604 Warehouse is 'Giant Freezer/Refrigerator', Reactor Core is 'Giant Battery Development Room'). Use the English names from speedrun.com.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive, digital release 26 March 2020 (27 March in Australia). Playable on Switch 2 with consistent behaviour per the US store page.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "completionism.ca/games/37 lists 17 'achievements' for this game. The Switch has no achievement system, so these are not in-game data and should not be used as evidence of any tracking.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Switch exclusive, published by Nintendo, released 26 March 2020 (digital). No other platform versions found. Listed as compatible with Nintendo Switch 2.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "No official update or patch notes found. Version numbers on ROM sites conflict and are not reliable.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Whether any screen (elevator, floor map, room door, pause menu) shows the best grade per level after you leave the results screen. No source found either way.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the game shows clothing counts per level, per floor or in total, and the exact total number of items.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether there is a game-completion percentage or save-file summary. None was mentioned by any source.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether cumulative statistics (total damage, total objects destroyed, total time) are shown anywhere.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact official English in-game task strings. The English subtitles come from search summaries of one Medium guide (page itself returned 403); several objectives are translated from Japanese blogs.",
+      "scout": "a"
+    },
+    {
+      "gap": "English subtitles for 102, 103, 501-503, 601, 603, 701-703, 801, 803 were not retrieved (objectives given from Japanese guides).",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact post-ending state: where the player spawns, whether credits or ending can be replayed, what the 'DEVELOPMENT' post-clear item is, and whether item carry-over truly requires finishing the game.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether clothing can be permanently missed. No source says so, and levels appear replayable, but this was not explicitly confirmed.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether 901 has its own clothing items or a timer (a YouTube title 'Penthouse - All Items Walkthrough' suggests it has items; not opened).",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether save data supports multiple files and whether progress made in co-op is identical to solo progress.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact total number of outfit items. Only 'over 100' is official; 128 is arithmetic.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether each of the 7 large floor-end rooms, the 3 rooms of floor 8 and the Penthouse (901) holds exactly 4 items. Guides show 901 and large rooms contain at least some.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether there are costumes outside stages (lobby, default outfits, ending hat) and whether they count.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact per-floor numbers as displayed by the game, and the display format (icons versus a number).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether any game-wide total, percentage or 'all collected' indicator exists anywhere.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether anything unlocks on collecting everything or on all S ranks.",
+      "scout": "b"
+    },
+    {
+      "gap": "Official or in-game item names; no room-by-room item list was readable (the YouTube 'Good Job! All Items Walkthroughs' playlist, https://www.youtube.com/playlist?list=PLvJsWp4hHEJDVBX7rLrr5ur63RjmPh7Tf, covers this by video and should be checked by a human).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether a picked-up item is saved if the stage is abandoned before clearing, and whether pickup by player 2 counts for the save file.",
+      "scout": "b"
+    },
+    {
+      "gap": "Where the dress-up menu is accessed and whether it lists missing items.",
+      "scout": "b"
+    },
+    {
+      "gap": "Character colour options, including player 2's colour.",
+      "scout": "b"
+    },
+    {
+      "gap": "Secret rooms, easter eggs, hidden interactions: nothing documented found.",
+      "scout": "b"
+    },
+    {
+      "gap": "Latest software version number and any patch history.",
+      "scout": "b"
+    },
+    {
+      "gap": "Pages that returned 403 and were not read directly: atwiki, GameFAQs (Q&A and the Cryogenics outfit thread), Nintendo Life, Medium, godisageek.",
+      "scout": "b"
+    },
+    {
+      "gap": "No numeric S thresholds (time, cost, object count) for any level, and no confirmation the game ever displays them.",
+      "scout": "c"
+    },
+    {
+      "gap": "The formula combining the three grades into the overall rank is contradictory between sources.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the saved record includes only the letter or also best time / best cost / fewest broken objects: two sources say letter only, not verified on screen.",
+      "scout": "c"
+    },
+    {
+      "gap": "No evidence of a floor-wide or game-wide total grade, completion percentage, or lifetime statistics (total objects broken, total damage cost, play time, clears). Treat as not existing until a screenshot or video shows otherwise. Whether promotion scenes summarise damage was not determined.",
+      "scout": "c"
+    },
+    {
+      "gap": "No evidence of any in-game medals, achievements or awards; also no explicit source stating there are none.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the Penthouse (901) receives a grade, and therefore whether there are 31 or 32 rankable levels.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether there is any reward for all-S or all costumes (kategame's title suggests something happens or is seen on full collection, not documented).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether zero damage / zero broken objects gets any special mark or message.",
+      "scout": "c"
+    },
+    {
+      "gap": "How New Game+ is entered, and whether it preserves previous ranks and costumes.",
+      "scout": "c"
+    },
+    {
+      "gap": "Number of save files / user-profile handling and whether data can be reset in-game.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether retrying or a worse later result can overwrite a better saved rank.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether there are difficulty or assist options in the settings menu (none mentioned anywhere).",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact on-screen English wording of level titles and UI labels (English level names come from speedrun.com; objective titles were translated from Japanese).",
+      "scout": "c"
+    },
+    {
+      "gap": "Per-level mechanic list for floor 8 and the Penthouse is thin; vehicle and crane appearances per level are not exhaustively confirmed.",
+      "scout": "c"
+    },
+    {
+      "gap": "tcrf.net was not fetched, as instructed. Pages that returned 403/404 (Medium guide, atwiki, Nintendo Life, Siliconera, Bonus Stage, Destructoid, God is a Geek, speedrun.com forum) were not read; any use of them is from search excerpts and marked.",
+      "scout": "c"
+    }
+  ]
+}
