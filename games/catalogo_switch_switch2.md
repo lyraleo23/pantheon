@@ -2791,7 +2791,7 @@
 | Gonner 2 | true | false | false | média | false | 59,99 |
 | Goodboy Galaxy | true | false | false | média | false | 230,00 |
 | Goodbye Deponia | true | false | false | média | false | 45,00 |
-| Good Job! | true | false | false | alta | true | 109,90 |
+| Good Job! | true | false | true | alta | true | 109,90 |
 | Goodnight Universe | true | true | false | média | false | 106,00 |
 | Good Pizza, Great Pizza | true | false | false | média | false | - |
 | Goosebumps: The Game | true | false | false | baixa | ? | - |
