@@ -11,7 +11,7 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 4,
     "estimatedHours": "20-30h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch and has no achievements. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Sharing games online needs Nintendo Switch Online and has no trophy. The research found no total, percentage or statistic in the game, only a mark on each puzzle and on each entry of Alice's Guide, so no trophy depends on a counter, except the number of Nodon, which the pause menu shows. The trophies of Free Programming ask for one thing that works on the game screen, never for quality or a number of hours. In a Checkpoint, a puzzle can be skipped: the next lesson opens, but the puzzle stays without its mark until you solve it, and you can go back at any time. The 50 puzzles of the Extra Checkpoint are harder and optional: the base list asks for one of them, and the full set is in a separate block that does not count toward the Platinum. The research did not confirm how that screen marks a solved puzzle. Names of Nodon in English come from one source. Nothing on the list can be missed.",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch and has no achievements. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. Sharing games online needs Nintendo Switch Online and has no trophy. The research found no total, percentage or statistic in the game, only a mark on each puzzle and on each entry of Alice's Guide, so no trophy depends on a counter or a total. The trophies of Free Programming ask for one thing that works on the game screen, never for quality or a number of hours. In a Checkpoint, a puzzle can be skipped: the next lesson opens, but the puzzle stays without its mark until you solve it, and you can go back at any time. The 50 puzzles of the Extra Checkpoint are harder and optional: the research did not confirm whether that screen marks a solved puzzle, so the list asks for two specific moments, a first puzzle and number 50, and never for a total. Names of Nodon in English come from one source. Nothing on the list can be missed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -99,7 +99,7 @@
     {
       "id": "GBGA-008",
       "name": "An Apple a Day",
-      "description": "Solve the five puzzles of Checkpoint 1 without skipping any.",
+      "description": "Earn the clear mark on all five puzzles of Checkpoint 1.",
       "tier": "bronze",
       "type": "challenge",
       "verification": "All five puzzles of Checkpoint 1 have the clear mark.",
@@ -111,24 +111,26 @@
     {
       "id": "GBGA-009",
       "name": "Halfway up the Tree",
-      "description": "Solve all the puzzles of Checkpoints 1 to 3 without skipping any.",
+      "description": "Earn the clear mark on all the puzzles of Checkpoints 1 to 3.",
       "tier": "silver",
       "type": "challenge",
       "verification": "Every puzzle of Checkpoints 1, 2 and 3 has the clear mark.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You can solve skipped puzzles later."
     },
     {
       "id": "GBGA-010",
       "name": "The Whole Orchard",
-      "description": "Solve all the puzzles of Checkpoints 1 to 6 without skipping any.",
+      "description": "Earn the clear mark on all the puzzles of Checkpoints 1 to 6.",
       "tier": "gold",
       "type": "challenge",
       "verification": "Every puzzle of the six Checkpoints has the clear mark.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You can solve skipped puzzles later."
     },
     {
       "id": "GBGA-011",
@@ -136,14 +138,26 @@
       "description": "Solve a puzzle of the Extra Checkpoint.",
       "tier": "bronze",
       "type": "postgame",
-      "verification": "The Person reaches the apple, or the goal of the puzzle is met, and the puzzle ends as solved.",
+      "verification": "The goal of the puzzle is met, and the game says that it is solved.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The Extra Checkpoint opens after the seven lessons."
+      "notes": "The Extra Checkpoint opens after the seven lessons. If it does not appear, solve the puzzles you skipped."
     },
     {
       "id": "GBGA-012",
+      "name": "Harder Core",
+      "description": "Solve puzzle 50 of the Extra Checkpoint.",
+      "tier": "gold",
+      "type": "postgame",
+      "verification": "The goal of puzzle 50 is met, and the game says that it is solved.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It is the last number on the list. The other puzzles of the Extra Checkpoint are not required by this trophy."
+    },
+    {
+      "id": "GBGA-013",
       "name": "Ask Alice",
       "description": "Complete an entry of Alice's Guide.",
       "tier": "bronze",
@@ -154,10 +168,10 @@
       "origin": "original"
     },
     {
-      "id": "GBGA-013",
+      "id": "GBGA-014",
       "name": "Teacher's Pet",
       "description": "Complete every entry of Alice's Guide.",
-      "tier": "gold",
+      "tier": "silver",
       "type": "collection",
       "verification": "Every entry in the list has a green check.",
       "missable": false,
@@ -166,18 +180,18 @@
       "notes": "New entries appear as you go through the lessons."
     },
     {
-      "id": "GBGA-014",
+      "id": "GBGA-015",
       "name": "Under New Management",
-      "description": "Change a game from the lessons in Free Programming and play your version.",
+      "description": "Add a new obstacle or enemy to a game from the lessons in Free Programming, and play your version.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The change appears on the game screen.",
+      "verification": "The new obstacle or enemy appears on the game screen and gets in the way of the player.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
-      "id": "GBGA-015",
+      "id": "GBGA-016",
       "name": "From Scratch",
       "description": "Make a new game in Free Programming where a Person moves with the stick and jumps with a button.",
       "tier": "bronze",
@@ -188,7 +202,7 @@
       "origin": "original"
     },
     {
-      "id": "GBGA-016",
+      "id": "GBGA-017",
       "name": "Pixel by Pixel",
       "description": "Draw a texture and put it on an object.",
       "tier": "bronze",
@@ -199,19 +213,19 @@
       "origin": "original"
     },
     {
-      "id": "GBGA-017",
+      "id": "GBGA-018",
       "name": "House Band",
-      "description": "Choose all four parts of the music for a game.",
+      "description": "Put background music in a game of your own.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "On the game screen of a game you made in Free Programming, the music plays with the melody, the two accompaniments and the rhythm you chose.",
+      "verification": "On the game screen of a game you made in Free Programming, the music plays.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Use the Background-Music Nodon."
+      "notes": "Use the Background-Music Nodon, where you can change the melody, the accompaniments and the rhythm."
     },
     {
-      "id": "GBGA-018",
+      "id": "GBGA-019",
       "name": "Keeping Score",
       "description": "Make a game that counts points and shows the number on the screen.",
       "tier": "silver",
@@ -223,7 +237,7 @@
       "notes": "The Counter and Number-Object Nodon do this together."
     },
     {
-      "id": "GBGA-019",
+      "id": "GBGA-020",
       "name": "Against the Clock",
       "description": "Make a game that ends or restarts when the time runs out.",
       "tier": "silver",
@@ -235,7 +249,7 @@
       "notes": "Use the Timer Nodon with End-Game or Retry."
     },
     {
-      "id": "GBGA-020",
+      "id": "GBGA-021",
       "name": "Tilt and Shake",
       "description": "Make a game that you control only with motion.",
       "tier": "bronze",
@@ -246,19 +260,31 @@
       "origin": "original"
     },
     {
-      "id": "GBGA-021",
+      "id": "GBGA-022",
       "name": "Point of View",
       "description": "Make a game seen through the eyes of a character.",
       "tier": "silver",
       "type": "mechanic",
-      "verification": "On the game screen of a game you made in Free Programming, the view moves with the head of the character.",
+      "verification": "On the game screen of a game you made in Free Programming, you see what the character sees, and the view follows the character when it moves.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The Head Nodon joins to a camera."
+      "notes": "Connect a Camera Nodon to the Person, for example through an invisible object at the height of the head."
     },
     {
-      "id": "GBGA-022",
+      "id": "GBGA-023",
+      "name": "Moving Parts",
+      "description": "Build a machine or vehicle with parts joined by a connector.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "On the game screen of a game you made in Free Programming, the joined parts swing, slide or turn when the machine moves.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "There are connectors that work as a slide, a hinge and a string."
+    },
+    {
+      "id": "GBGA-024",
       "name": "To Be Continued",
       "description": "Make two games where reaching the goal of the first one opens the second one.",
       "tier": "silver",
@@ -270,19 +296,19 @@
       "notes": "Both games need a Swap-Game Nodon with a keyword."
     },
     {
-      "id": "GBGA-023",
-      "name": "Full Garage",
-      "description": "Make a game of your own with 100 Nodon or more.",
+      "id": "GBGA-025",
+      "name": "Ready to Play",
+      "description": "Make a complete game of your own: a character you control, a danger that makes you lose, sound, and a goal that ends the game.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The pause menu of Free Programming shows 100 Nodon or more in a game that you started from an empty screen.",
+      "verification": "On the game screen of a game you made in Free Programming, you can lose to the danger and try again, and you can also reach the goal and see the game end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The limit of a game is 512."
+      "notes": "Start from a new game, not from one of the lessons."
     },
     {
-      "id": "GBGA-024",
+      "id": "GBGA-026",
       "name": "Master of the Garage",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -291,46 +317,6 @@
       "missable": false,
       "secret": false,
       "origin": "original"
-    }
-  ],
-  "dlc": [
-    {
-      "name": "Extra Checkpoint (optional)",
-      "trophies": [
-        {
-          "id": "GBGA-025",
-          "name": "Extra Credit",
-          "description": "Solve 10 puzzles of the Extra Checkpoint.",
-          "tier": "bronze",
-          "type": "postgame",
-          "verification": "Ten numbered puzzles of the Extra Checkpoint are solved. Write down their numbers if the screen does not mark them.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        },
-        {
-          "id": "GBGA-026",
-          "name": "Harder Core",
-          "description": "Solve 25 puzzles of the Extra Checkpoint.",
-          "tier": "silver",
-          "type": "postgame",
-          "verification": "Twenty-five numbered puzzles of the Extra Checkpoint are solved. Write down their numbers if the screen does not mark them.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        },
-        {
-          "id": "GBGA-027",
-          "name": "Fifty Apples",
-          "description": "Solve all 50 puzzles of the Extra Checkpoint.",
-          "tier": "gold",
-          "type": "postgame",
-          "verification": "Puzzles 1 to 50 of the Extra Checkpoint are solved. Write down their numbers if the screen does not mark them.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        }
-      ]
     }
   ]
 }
