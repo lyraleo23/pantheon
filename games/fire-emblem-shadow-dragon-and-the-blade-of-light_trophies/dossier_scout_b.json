@@ -1,0 +1,264 @@
+{
+  "beat": "side content",
+  "game": "Fire Emblem: Shadow Dragon and the Blade of Light",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "manual": "https://csassets.nintendo.com/noaext/image/private/t_KA_PDF/FESD_BL_NES_eManual_ENG (official Nintendo e-manual, read directly)",
+    "manualPage": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/53895/~/fire-emblem%3A-shadow-dragon-%26-the-blade-of-light-downloadable-game-manual",
+    "nintendo": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Fire-Emblem-Shadow-Dragon-the-Blade-of-Light-1861461.html",
+    "sfRecruit": "https://serenesforest.net/shadow-dragon-and-blade-of-light/characters/recruitment/",
+    "sfSecret": "https://serenesforest.net/shadow-dragon-and-blade-of-light/miscellaneous/secret-shops/",
+    "sfItems": "https://serenesforest.net/shadow-dragon-and-blade-of-light/inventory/items/",
+    "wikiVillage": "https://fireemblemwiki.org/wiki/Village/Nintendo_Entertainment_System_games",
+    "wikiChest": "https://fireemblemwiki.org/wiki/Chest/Family_Computer_games",
+    "wikiArena": "https://fireemblemwiki.org/wiki/Arena",
+    "wikiWeapons": "https://fireemblemwiki.org/wiki/List_of_weapons_in_Fire_Emblem:_Shadow_Dragon_&_the_Blade_of_Light",
+    "bai": "https://bai-gaming.com/guides/fire-emblem-shadow-dragon-and-the-blade-of-light-official-english-guide/ (fan walkthrough, has some errors)"
+  },
+  "findings": [
+    {
+      "category": "recruit-total",
+      "name": "Roster size",
+      "detail": "52 playable characters exist. Arran and Samson are mutually exclusive, so the most obtainable in one file is 51. 27 join automatically. 25 need an action (this includes both Arran and Samson), so at most 24 optional recruits in one file. All 27 automatic joins still die permanently if they fall.",
+      "trackable": "No roster counter or x/51 total found. Unit Selection screen lists the units you currently have.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["sfRecruit", "https://nintendowire.com/guides/fire-emblem-shadow-dragon-and-the-blade-of-light/recruitable-and-missable-characters/ (search summary: 52 total, 27 automatic)"]
+    },
+    {
+      "category": "recruit-automatic",
+      "name": "Automatic joins (27)",
+      "detail": "Ch1: Marth, Caeda, Jagen, Cain, Abel, Draug, Gordin. Ch2: Ogma, Barst, Bord, Cord. Ch3: Julian, Lena. Ch5: Hardin, Wolf, Sedgar, Roshea, Vyland. Ch8: Caesar, Radd. Ch12: Midia, Dolph, Macellan, Tomas, Boah. Ch24: Elice. Ch25: Gotoh.",
+      "trackable": "No counter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["sfRecruit", "manual (confirms spelling Marth, Jagen, Cain, Abel, Draug, Gordin, Caeda, Wrys)"]
+    },
+    {
+      "category": "recruit-optional",
+      "name": "Village recruits",
+      "detail": "Marth visits the village. Ch1 Wrys (western village). Ch4 Merric (northern village). Ch7 Bantu. Ch9 Jeorge. Ch11 Linde. Ch13 Beck. (Arran/Samson listed separately.) 6 characters.",
+      "trackable": "No counter. The village gate closes after a visit.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["sfRecruit", "wikiVillage", "bai"]
+    },
+    {
+      "category": "recruit-optional",
+      "name": "Talk recruits, chapters 2-9",
+      "detail": "Enemy unit, use Talk. Ch2: Castor (Caeda), Darros (Marth). Ch3: Navarre (Caeda). Ch4: Matthis (Lena). Ch5: Wendell (Marth or Merric). Ch6: Rickard (Marth or Julian). Ch8: Roger (Caeda).",
+      "trackable": "No counter.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["sfRecruit", "bai"]
+    },
+    {
+      "category": "recruit-optional",
+      "name": "Talk recruits, chapters 10-20",
+      "detail": "Ch10: Maria (Marth). Ch10: Minerva (Marth; Maria must be recruited first). Ch11: Jake (Caeda). Ch13: Astram (Midia). Ch14: Palla (Marth), Catria (Marth). Ch16: Xane (Marth). Ch18: Est (Marth, or Xane transformed as Marth). Ch19: Tiki (Bantu, so Bantu from ch7 must be recruited and alive). Ch20: Lorenz (Caeda).",
+      "trackable": "No counter.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["sfRecruit", "https://fireemblemwiki.org/wiki/Minerva", "https://fireemblemwiki.org/wiki/Est", "https://fireemblemwiki.org/wiki/Palla", "bai"]
+    },
+    {
+      "category": "recruit-exclusive",
+      "name": "Arran or Samson",
+      "detail": "Ch16 (The Battle for Altea). Two villages, Marth visits one and the other closes. Left village = Arran (paladin), right village = Samson (hero). Wiki coordinates: Arran (10,10), Samson (7,10). Those coordinates put Samson at the smaller column, which conflicts with the left/right wording, so do not rely on the position, only on the exclusivity. Fan walkthrough spells it Aran.",
+      "trackable": "No counter.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["sfRecruit", "wikiVillage", "bai"]
+    },
+    {
+      "category": "recruit-dependency",
+      "name": "Palla and Catria prerequisite",
+      "detail": "The fan walkthrough says Minerva must be recruited to get Palla and Catria. Serenes Forest and the wiki list only 'talk with Marth'. Unresolved.",
+      "trackable": "No.",
+      "missable": true,
+      "confidence": "low",
+      "sources": ["bai"]
+    },
+    {
+      "category": "villages",
+      "name": "All rewarding villages (16 rows, 15 visitable per file)",
+      "detail": "Ch1: 10,000 G; Wrys. Ch2: 5,000 G. Ch3: Devil Axe. Ch4: 5,000 G; Merric. Ch5: Firestone. Ch7: Bantu. Ch9: Jeorge. Ch11: Linde. Ch13: Beck. Ch14: Thoron. Ch16: Arran OR Samson. Ch20: Hammerne. Ch22: Starlight (only if Marth carries Lightsphere and Starsphere). Villages can be entered by Marth only, and enemy thieves can destroy them.",
+      "trackable": "No village counter anywhere in the manual. Only the closed gate on the map.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["wikiVillage", "manual", "bai"]
+    },
+    {
+      "category": "houses",
+      "name": "Houses",
+      "detail": "Any unit can visit a house. The manual and the walkthrough describe them as giving information/tips only, no items. No house count established.",
+      "trackable": "No.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["manual", "bai"]
+    },
+    {
+      "category": "chests",
+      "name": "Chest list (39 entries, 38 with contents)",
+      "detail": "Ch6 (5): 10,000 G, Killing Edge, Physic, Armorslayer, Seraph Robe. Ch9 (3): 15,000 G, Goddess Icon, Wyrmslayer. Ch10 (2): Physic, Levin Sword. Ch12 (6): Orion's Bolt, 20,000 G, Manual, Silver Sword, Master Key, Boots. Ch14 (2): 10,000 G, Silver Card. Ch15 (2): Talisman, Power Ring. Ch17 (6): Warp, Knight Crest, Devil Sword, 15,000 G, Secret Book, Dracoshield. Ch19 (10, one already empty): Skydrake Whip, Bolganone, Speed Ring, 30,000 G, Starsphere, Geosphere, Pure Water, Seraph Robe, Bishop's Ring. Ch23 (2): 10,000 G, Talisman. Ch24 (1): Devil Sword. Opened by thieves or with keys; enemy thieves can steal contents.",
+      "trackable": "No chest counter.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["wikiChest", "manual", "bai"]
+    },
+    {
+      "category": "secret-shop",
+      "name": "Secret shops (4): chapters 17, 21, 23, 24",
+      "detail": "Ch17: behind the door directly north of the throne; Thoron, Swarm, Barrier, Physic, Master Key. Ch21: lone forest surrounded by mountains, far northeast; Power Ring, Speed Ring, Secret Book, Goddess Icon. Ch23: behind the door directly north of the throne; Orion's Bolt, Hero Crest, Paladin's Honor, Bishop's Ring, Skydrake Whip. Ch24: single grassland tile surrounded by mountains, far southwest; Dracoshield, Seraph Robe, Boots, Talisman.",
+      "trackable": "No record of visits.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["sfSecret", "https://retroachievements.org/achievement/149223 (search summary, chapters 17/21/23/24)"]
+    },
+    {
+      "category": "key-item",
+      "name": "VIP Card (secret shop access; no 'Member Card' in this game)",
+      "detail": "Grants access to secret shops; the unit holding it steps on the hidden tile. First obtained in Ch17 from an enemy Bishop (most sources: far southwest; the fan walkthrough says priests in the northeast).",
+      "trackable": "Visible only in the holder's inventory or the convoy.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["sfItems", "https://strategywiki.org/wiki/Fire_Emblem:_Shadow_Dragon/Secrets (search summary)", "bai"]
+    },
+    {
+      "category": "key-item",
+      "name": "Silver Card",
+      "detail": "Halves shop prices. Ch14 chest.",
+      "trackable": "Inventory/convoy only.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["sfItems", "wikiChest", "bai"]
+    },
+    {
+      "category": "arena",
+      "name": "Arenas (6): chapters 4, 8, 11, 16, 18, 20",
+      "detail": "One-on-one duel using only the equipped weapon; win gives gold and EXP. Per the official manual, after five rounds with no winner it ends in a tie. Losing kills the unit. Curates, manaketes and others without an attack cannot enter (wiki). The wiki says fights go on until one side falls, which contradicts the manual; trust the manual.",
+      "trackable": "No arena win counter found in the manual or the wiki.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["wikiArena", "manual", "bai"]
+    },
+    {
+      "category": "spheres",
+      "name": "Lightsphere and Starsphere",
+      "detail": "Both Ch19 (Manakete Princess). Starsphere from a chest; Lightsphere dropped by an enemy thief carrying a Devil Sword. Lightsphere negates enemy terrain bonus; Starsphere stops weapon uses from decreasing. Both must be in Marth's inventory when he visits the Ch22 village.",
+      "trackable": "Inventory/convoy only. No sphere collection screen.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["wikiChest", "sfItems", "wikiVillage", "bai", "https://tasvideos.org/Forum/Topics/23642 (search summary)"]
+    },
+    {
+      "category": "spheres",
+      "name": "Geosphere",
+      "detail": "The third orb present in this game (some fan pages say Earthsphere). Ch19 chest. Damages all allies and enemies when used, 3 uses. Not required for Starlight.",
+      "trackable": "Inventory/convoy only.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["wikiChest", "sfItems", "bai"]
+    },
+    {
+      "category": "weapon",
+      "name": "Starlight",
+      "detail": "Tome from Gotoh's village in Ch22 (A Knight-Filled Sky) in exchange for Lightsphere + Starsphere. It cancels Gharnef's Imhullu protection. 12 uses.",
+      "trackable": "Inventory only.",
+      "missable": true,
+      "confidence": "high",
+      "sources": ["wikiVillage", "wikiWeapons", "https://fireemblemwiki.org/wiki/Sphere"]
+    },
+    {
+      "category": "weapon",
+      "name": "Falchion",
+      "detail": "Dropped by Gharnef in Ch23 (Dark Pontifex). Marth only; bonus damage to Medeus. Missability is an inference: the chapter is won by Marth taking the castle/throne, so it should be possible to skip Gharnef. Whether the final chapter can be beaten without Falchion is not confirmed.",
+      "trackable": "Inventory only.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/Falchion", "wikiWeapons", "manual"]
+    },
+    {
+      "category": "weapon",
+      "name": "Regalia and unique weapons",
+      "detail": "Gradivus (lance): dropped by Camus, Ch20. Parthia (bow): story event at the end of Ch12. Mercurius (sword, Marth only): carried by Est, who joins in Ch18 (she drops it if killed as an enemy, per wiki). Excalibur (Merric only): Merric's starting tome. Aura (Linde only): Linde's starting tome. Aum (Elice only, 1 use, revives one dead unit): Elice's starting staff, usable only in Ch24 one tile south of the altar. Rapier (Marth only): starts with Marth. Also special: Devil Sword, Devil Axe (can backfire), Levin Sword, Hammerne (Lena only, repairs one weapon but not Rapier, dragonstones or regalia).",
+      "trackable": "Inventory/convoy only. No weapon collection screen.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/Gradivus", "https://fireemblemwiki.org/wiki/Parthia", "https://fireemblemwiki.org/wiki/Est", "https://fireemblemwiki.org/wiki/Aum", "https://fireemblemwiki.org/wiki/Aura", "https://fireemblemwiki.org/wiki/Excalibur", "wikiWeapons"]
+    },
+    {
+      "category": "convoy",
+      "name": "Convoy",
+      "detail": "Holds 40 items; costs 10 G per item stored.",
+      "trackable": "Map Menu > Convoy lists stored items.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["manual"]
+    },
+    {
+      "category": "digital-extra",
+      "name": "Downloadable e-manual",
+      "detail": "Official PDF manual from Nintendo Support, English and French.",
+      "trackable": "Not tracked in game.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["manualPage", "manual"]
+    },
+    {
+      "category": "switch-exclusive",
+      "name": "System Menu features",
+      "detail": "Create/Load Bookmark (suspend point), Fast-Forward Settings (normal, enemy turns only, entire game), Turn Rewind (to the start of a prior turn), Change Display (Normal / Pixel Perfect), Reset Game. The manual states these were not in the original. First official English localization.",
+      "trackable": "Use of these is not recorded anywhere visible that was found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["manual", "nintendo"]
+    },
+    {
+      "category": "anniversary-edition",
+      "name": "Fire Emblem 30th Anniversary Edition (physical, limited)",
+      "detail": "Download code plus physical items: replica NES Game Pak and box, instruction booklet, map, art book. Physical goods, not in-game content.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/Fire_Emblem:_Shadow_Dragon_and_the_Blade_of_Light", "https://play-asia.com/fire-emblem-shadow-dragon-the-blade-of-light-30th-anniversary-e/13/70duq1"]
+    },
+    {
+      "category": "hidden-menu",
+      "name": "Sound Test / Animation Test / View Ending code",
+      "detail": "A cheats page reports a hidden button sequence after saving and choosing not to continue. Not verified on the Switch English version; exact inputs not collected.",
+      "trackable": "No.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.gamespot.com/games/fire-emblem-shadow-dragon-and-the-blade-of-light/cheats/ (search summary)"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Gold held, and turns elapsed on the CURRENT map only", "where": "Map Menu > Funds", "confidence": "high" },
+    { "stat": "Units on the current map and the items each carries", "where": "Map Menu > List", "confidence": "high" },
+    { "stat": "Units available for deployment (name, level, HP) and remaining deploy slots (max 15)", "where": "Unit Selection screen before a chapter", "confidence": "high" },
+    { "stat": "Unit stats: level, EXP, HP, Str, Skill, Wpn Lv, Spd, Luck, Def, Move, Res", "where": "Unit status (A before moving, or SELECT)", "confidence": "high" },
+    { "stat": "Stored items (of 40)", "where": "Map Menu > Convoy", "confidence": "high" },
+    { "stat": "NOT found: recruit total, village/chest/secret-shop counters, arena wins, kill count, completion percentage, bestiary, gallery or collection screen", "where": "None of these appears in the official manual's description of menus. Absence in the manual is strong but not absolute proof.", "confidence": "medium" }
+  ],
+  "versionNotes": [
+    { "note": "Switch release (4 Dec 2020) is the 1990 Famicom game with an English localization plus System Menu features (bookmark, fast-forward, turn rewind, display mode). No added story content, characters or maps were found.", "confidence": "high" },
+    { "note": "Sold only until 31 March 2021; owners keep it and can redownload.", "confidence": "high" },
+    { "note": "Bookmark, rewind and two save slots: saving is offered after winning a chapter, so anything missed is recoverable only if an earlier save, bookmark or rewind point still exists.", "confidence": "medium" },
+    { "note": "Character spellings come mostly from Serenes Forest. Only Marth, Jagen, Cain, Abel, Draug, Gordin, Caeda, Wrys are confirmed against the Switch manual. A fan walkthrough uses 'Rena' and 'Aran' for Lena and Arran; verify in game.", "confidence": "medium" },
+    { "note": "Do not use DS remake data (Serenes Forest path /shadow-dragon/ is the DS game; /shadow-dragon-and-blade-of-light/ is this one).", "confidence": "high" }
+  ],
+  "gaps": [
+    "Whether the ending shows per-unit records (battles/wins, turns, survivors) in the Famicom/Switch version. Sources found only describe this for the DS remake. Check gameplay footage before designing around it.",
+    "Whether a character's epilogue line is shown for each survivor (ROM reportedly has per-character ending text; unconfirmed).",
+    "No in-software art gallery, digital art book or unit encyclopedia found; absence not proven. A WebFetch summary once claimed Nintendo's page listed a gallery and extras, but the quoted page text does not, so it was discarded.",
+    "Whether Minerva is required to recruit Palla and Catria.",
+    "Whether Medeus / the game can be beaten without Falchion, and whether Ch23 can be won without killing Gharnef (assumed yes).",
+    "Whether Gradivus is lost if Camus is not defeated (assumed yes).",
+    "Exact Ch17 enemy that drops the VIP Card (southwest bishop vs northeast priests) and whether another VIP Card exists.",
+    "Village and chest tables rest mainly on one wiki; not cross-checked chapter by chapter. A fan walkthrough claims an Aum chest in Ch24, contradicted by the wiki (Elice starts with Aum).",
+    "Arena chapter list rests on one wiki page (partly agreed by a walkthrough for ch4 and ch8).",
+    "Ordinary (non-secret) shop and armory stock not catalogued.",
+    "Exact Turn Rewind depth (a review mentions a limit; not verified)."
+  ]
+}
