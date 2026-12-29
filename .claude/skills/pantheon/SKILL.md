@@ -74,6 +74,7 @@ While designing, hold on to these:
 - A trophy's `notes` show on the public site: write them as a tip for the player (what to do first, what can be missed), never as design reasoning or rule numbers. That goes in `game.notes`, which is not published.
 - The Platinum gets a thematic name (Rule 18), sits last, and is always `origin: original`.
 - IDs run `CODE-001` upward with no gaps. Pick a short uppercase `code` from the title.
+- Choose `game.slug` with care: it becomes the page address and cannot change after the list is published.
 
 ### Step 5 — Mechanical validation
 
@@ -86,6 +87,8 @@ Fix every ❌ before continuing. Warnings are judgment calls: either fix them or
 ### Step 6 — Audit
 
 Launch one `pantheon-auditor` subagent. Give it the path to `trophies.json`, the dossier, and the ruleset — and **nothing about your design reasoning**. Its verdict is only worth something if it is reading the list cold.
+
+If the list is already on the site (approved in `origin/main`), also give it the published `game.slug` and each trophy ID with its name, taken from `git show origin/main:games/<folder>/trophies.json`. It cannot read git, and it needs them to check that nothing changed.
 
 It returns `approve`, `revise` with specific findings, or `reject`.
 
@@ -158,5 +161,7 @@ games/<slug>/
 **Auditing an existing list** — skip to Step 6. Run the validator first anyway; it is nearly free.
 
 **Revising a list** — edit `trophies.json`, bump `game.listVersion`, validate, audit, render, then commit and open the PR (Step 9). Never renumber existing IDs; retired trophy IDs are not reused.
+
+**Never change `game.slug` once the list is in `main`**, not even to fix a typo or follow a new title: change `game.title` instead. The slug is the page address (`/game/<slug>/`) and the key of every player's saved progress, so a new one breaks shared links and makes that progress disappear. Challenge pools point to it too. If the user asks for the change, explain this and wait for a yes.
 
 **Adding DLC (Rule 14)** — a separate list under `dlc`. It never affects the base Platinum. Commit and open the PR (Step 9).

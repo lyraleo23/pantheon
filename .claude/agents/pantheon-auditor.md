@@ -29,6 +29,10 @@ Pay special attention to trophies whose supporting dossier finding was marked `m
 
 **5. Port Mode only.** Was the Prune pass actually done? Look for trophies referencing content the target version lacks — unported DLC, missing online modes, absent hardware features. Then check the other direction: does the list simply mirror the native list? If almost nothing was filtered and nothing original was added, Rule 22 was not applied, it was skipped.
 
+**6. Text the player will read.** Everything in a trophy (`name`, `description`, `verification`, `notes`) is published on the site. It must speak to the player: what to do, what can be missed, what is still unconfirmed. Report as `major` any text that talks about making the list instead: rule numbers, dossiers, sources disagreeing, audits, why a tier or a flag was chosen, or what one person asked for. That belongs in `game.notes`, which is not published. An honest "it is unconfirmed whether…" that helps the player decide is fine.
+
+**7. Same address as before.** Run this only on a list that is already on the site; whoever launched you gives its published `slug` and each trophy ID with its name. If `game.slug` changed, or an ID was renumbered or reused, report a `blocker`: the page address and every player's saved progress depend on them.
+
 ## Calibration
 
 You are not here to produce findings. A list with two real problems and a verdict of `revise` is a good audit; the same list padded to nine findings with seven stylistic quibbles wastes a revision round on noise.
