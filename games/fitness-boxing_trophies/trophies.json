@@ -10,8 +10,8 @@
     "genre": "Fitness, Rhythm",
     "releaseYear": 2018,
     "estimatedDifficulty": 3,
-    "estimatedHours": "35-50h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. The research found no achievement list in the game; that came with Fitness Boxing 2. It left the eShop on 30 November 2023, but owners can still play it and download it again. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for the first game. The two-player modes have no trophy, because they are made for two people. The game has no story and no ending, so the list follows the habit of training: days on the calendar, punches, songs, stars and Fitness Age. The calendar gives one stamp per real day, so the Platinum takes at least 30 days, which do not need to be in a row. The game keeps only the latest 36 months of data. These goals were left out: all the clothing (the last item needs about 198,000 punches), all the gloves (105 days or more), three stars in every exercise, and streaks of days, because it is not clear how the game counts them. The names of some menus in English were not confirmed.",
+    "estimatedHours": "22-30h",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. The research found no achievement list in the game; that came with Fitness Boxing 2. It left the eShop on 30 November 2023, but owners can still play it and download it again. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for the first game. The two-player modes have no trophy, because they are made for two people. The game has no story and no ending, so the list follows the habit of training: days on the calendar, punches, songs, stars and Fitness Age. The calendar gives one stamp per real day, so the Platinum takes at least 30 days, which do not need to be in a row. The punches need about 22 hours, or 30 days of about 45 minutes. The game keeps only the latest 36 months of data. These goals were left out: all the clothing (the last item needs about 198,000 punches), all the gloves (105 days or more), three stars in every exercise, and streaks of days, because it is not clear how the game counts them. The names of some menus in English were not confirmed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -22,8 +22,8 @@
       "name": "First Bell",
       "description": "Complete a Daily Workout.",
       "tier": "bronze",
-      "type": "story",
-      "verification": "The calendar shows a stamp on that day.",
+      "type": "mechanic",
+      "verification": "The calendar shows the stamp of the Daily Workout, in full color, on that day.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -42,30 +42,18 @@
     },
     {
       "id": "FTBX-003",
-      "name": "Limber Up",
-      "description": "Complete a Daily Workout with stretching.",
-      "tier": "bronze",
-      "type": "mechanic",
-      "verification": "The stretching plays as part of the workout, and the calendar shows a stamp on that day.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Turn on stretching in the settings of the workout."
-    },
-    {
-      "id": "FTBX-004",
       "name": "Eyes on the Target",
       "description": "Complete a Daily Workout with focus on one part of the body.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The calendar shows a stamp on that day.",
+      "verification": "The settings of the workout show the part you chose, and then the calendar shows the stamp of that day.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Choose an area, such as the arms or the core, in the settings of the workout."
+      "notes": "Choose an area, such as the arms or the core, before you start."
     },
     {
-      "id": "FTBX-005",
+      "id": "FTBX-004",
       "name": "My Own Corner",
       "description": "Complete an exercise in Free Training.",
       "tier": "bronze",
@@ -76,7 +64,7 @@
       "origin": "original"
     },
     {
-      "id": "FTBX-006",
+      "id": "FTBX-005",
       "name": "Three Stars Up",
       "description": "Get three stars in an exercise in Free Training.",
       "tier": "bronze",
@@ -87,19 +75,19 @@
       "origin": "original"
     },
     {
-      "id": "FTBX-007",
+      "id": "FTBX-006",
       "name": "Double Time",
       "description": "Complete an exercise with a song at the fast speed.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The results appear after the song.",
+      "verification": "The song screen shows the fast speed before you start, and the results appear at the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "Change the speed with L or R before you choose the song."
     },
     {
-      "id": "FTBX-008",
+      "id": "FTBX-007",
       "name": "New Look",
       "description": "Unlock a piece of clothing and put it on an instructor.",
       "tier": "bronze",
@@ -111,19 +99,19 @@
       "notes": "Clothing comes from stamps, stars and the total number of punches."
     },
     {
-      "id": "FTBX-009",
+      "id": "FTBX-008",
       "name": "One Week In",
-      "description": "Get stamps on 7 days.",
+      "description": "Complete the Daily Workout on 7 days.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The calendar shows stamps on 7 days.",
+      "verification": "The calendar shows Daily Workout stamps on 7 days.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The days do not need to be in a row."
     },
     {
-      "id": "FTBX-010",
+      "id": "FTBX-009",
       "name": "Five Thousand Strong",
       "description": "Throw 5,000 punches in total.",
       "tier": "bronze",
@@ -134,30 +122,31 @@
       "origin": "original"
     },
     {
-      "id": "FTBX-011",
+      "id": "FTBX-010",
       "name": "Two Weeks In",
-      "description": "Get stamps on 14 days.",
+      "description": "Complete the Daily Workout on 14 days.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The calendar shows stamps on 14 days.",
+      "verification": "The calendar shows Daily Workout stamps on 14 days.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The days do not need to be in a row."
     },
     {
-      "id": "FTBX-012",
+      "id": "FTBX-011",
       "name": "The Full Forty",
       "description": "Complete a Daily Workout of 40 minutes.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The calendar shows a stamp on that day, and your data shows the time of the exercise.",
+      "verification": "The calendar shows the stamp of the Daily Workout, in full color, on that day, and your data shows the time of the exercise.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Choose 40 minutes in the settings of the Daily Workout. The real time can be about 5 minutes shorter or longer."
     },
     {
-      "id": "FTBX-013",
+      "id": "FTBX-012",
       "name": "Heavy Hands",
       "description": "Get three stars in an exercise at the stronger intensity.",
       "tier": "silver",
@@ -169,18 +158,18 @@
       "notes": "The stronger intensity opens as you clear exercises at the light one."
     },
     {
-      "id": "FTBX-014",
-      "name": "Twenty Thousand Strong",
-      "description": "Throw 20,000 punches in total.",
+      "id": "FTBX-013",
+      "name": "Fifteen Thousand Strong",
+      "description": "Throw 15,000 punches in total.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The total number of punches in your data shows 20,000 or more.",
+      "verification": "The total number of punches in your data shows 15,000 or more.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
-      "id": "FTBX-015",
+      "id": "FTBX-014",
       "name": "Young at Heart",
       "description": "Get a Fitness Age of 25 or lower.",
       "tier": "silver",
@@ -192,43 +181,67 @@
       "notes": "It depends on your score, not on your real age."
     },
     {
+      "id": "FTBX-015",
+      "name": "Duck and Weave",
+      "description": "Complete an exercise with ducking and an exercise with weaving in Free Training.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "The list of exercises shows stars on both.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Exercises open one after another. Get at least two stars in one to open the next."
+    },
+    {
       "id": "FTBX-016",
+      "name": "The Last Lesson",
+      "description": "Complete the last exercise of the list in Free Training.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The list of exercises shows stars on the last one.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The light intensity is enough. Exercises open one after another; get at least two stars in one to open the next."
+    },
+    {
+      "id": "FTBX-017",
       "name": "The Whole Playlist",
       "description": "Unlock all 20 songs.",
-      "tier": "gold",
+      "tier": "silver",
       "type": "collection",
-      "verification": "The song list has no locked songs.",
+      "verification": "All 20 songs can be chosen in the song list of Free Training.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "Only a few songs are open at first. Exercise to different songs to open more."
     },
     {
-      "id": "FTBX-017",
+      "id": "FTBX-018",
       "name": "A Month of Mornings",
-      "description": "Get stamps on 30 days.",
+      "description": "Complete the Daily Workout on 30 days.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The calendar shows stamps on 30 days.",
+      "verification": "The calendar shows Daily Workout stamps on 30 days.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The days do not need to be in a row."
     },
     {
-      "id": "FTBX-018",
-      "name": "Fifty Thousand Strong",
-      "description": "Throw 50,000 punches in total.",
+      "id": "FTBX-019",
+      "name": "Thirty Thousand Strong",
+      "description": "Throw 30,000 punches in total.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The total number of punches in your data shows 50,000 or more.",
+      "verification": "The total number of punches in your data shows 30,000 or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It takes about 35 hours of exercise."
+      "notes": "It takes about 22 hours of exercise."
     },
     {
-      "id": "FTBX-019",
+      "id": "FTBX-020",
       "name": "Champion of Every Day",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
