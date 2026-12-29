@@ -46,7 +46,7 @@
       "description": "Complete a Daily Workout with focus on one part of the body.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The settings of the workout show the part you chose, and then the calendar shows the stamp of that day.",
+      "verification": "The settings show the part you chose before you start, and then the calendar shows the stamp of that day.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -55,7 +55,7 @@
     {
       "id": "FTBX-004",
       "name": "My Own Corner",
-      "description": "Complete an exercise in Free Training.",
+      "description": "Complete a song exercise in Free Training.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The results show the score and the stars of the exercise.",
@@ -66,7 +66,7 @@
     {
       "id": "FTBX-005",
       "name": "Three Stars Up",
-      "description": "Get three stars in an exercise in Free Training.",
+      "description": "Get three stars in a song exercise in Free Training.",
       "tier": "bronze",
       "type": "challenge",
       "verification": "The list of exercises shows three stars.",
@@ -80,7 +80,7 @@
       "description": "Complete an exercise with a song at the fast speed.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The song screen shows the fast speed before you start, and the results appear at the end.",
+      "verification": "The fast speed is selected on the song screen before you start, and the song plays to the results screen.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -104,7 +104,7 @@
       "description": "Complete the Daily Workout on 7 days.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The calendar shows Daily Workout stamps on 7 days.",
+      "verification": "Count the stamps in full color on the calendar: there are 7 or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -123,42 +123,30 @@
     },
     {
       "id": "FTBX-010",
-      "name": "Two Weeks In",
-      "description": "Complete the Daily Workout on 14 days.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "The calendar shows Daily Workout stamps on 14 days.",
+      "name": "Extra Round",
+      "description": "Complete a workout by goal or part of the body in Free Training.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The results of the workout appear at the end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The days do not need to be in a row."
+      "notes": "This is the other side of Free Training: the game chooses the exercises for you."
     },
     {
       "id": "FTBX-011",
       "name": "The Full Forty",
-      "description": "Complete a Daily Workout of 40 minutes.",
+      "description": "Complete a Daily Workout at the longest length.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The calendar shows the stamp of the Daily Workout, in full color, on that day, and your data shows the time of the exercise.",
+      "verification": "The settings show the longest length before you start, and then the calendar shows the stamp of that day.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Choose 40 minutes in the settings of the Daily Workout. The real time can be about 5 minutes shorter or longer."
+      "notes": "The longest length is 40 minutes, or 45 with stretching."
     },
     {
       "id": "FTBX-012",
-      "name": "Heavy Hands",
-      "description": "Get three stars in an exercise at the stronger intensity.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "The list of exercises shows three stars at the stronger intensity.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "The stronger intensity opens as you clear exercises at the light one."
-    },
-    {
-      "id": "FTBX-013",
       "name": "Fifteen Thousand Strong",
       "description": "Throw 15,000 punches in total.",
       "tier": "silver",
@@ -169,7 +157,7 @@
       "origin": "original"
     },
     {
-      "id": "FTBX-014",
+      "id": "FTBX-013",
       "name": "Young at Heart",
       "description": "Get a Fitness Age of 25 or lower.",
       "tier": "silver",
@@ -181,9 +169,9 @@
       "notes": "It depends on your score, not on your real age."
     },
     {
-      "id": "FTBX-015",
+      "id": "FTBX-014",
       "name": "Duck and Weave",
-      "description": "Complete an exercise with ducking and an exercise with weaving in Free Training.",
+      "description": "Complete a song exercise with ducking and one with weaving in Free Training.",
       "tier": "silver",
       "type": "mechanic",
       "verification": "The list of exercises shows stars on both.",
@@ -193,16 +181,28 @@
       "notes": "Exercises open one after another. Get at least two stars in one to open the next."
     },
     {
-      "id": "FTBX-016",
+      "id": "FTBX-015",
       "name": "The Last Lesson",
-      "description": "Complete the last exercise of the list in Free Training.",
-      "tier": "gold",
+      "description": "Complete the last song exercise of the list in Free Training.",
+      "tier": "silver",
       "type": "challenge",
       "verification": "The list of exercises shows stars on the last one.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The light intensity is enough. Exercises open one after another; get at least two stars in one to open the next."
+      "notes": "Low intensity is enough. Exercises open one after another; get at least two stars in one to open the next."
+    },
+    {
+      "id": "FTBX-016",
+      "name": "Heavy Hands",
+      "description": "Get three stars in a song exercise at high intensity in Free Training.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The list of exercises shows three stars at high intensity.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "High intensity opens after you master the exercises at low intensity."
     },
     {
       "id": "FTBX-017",
@@ -214,7 +214,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Only a few songs are open at first. Exercise to different songs to open more."
+      "notes": "Only a few songs are open at first. More open as you play; exercising to different songs is the main way reported."
     },
     {
       "id": "FTBX-018",
@@ -222,11 +222,11 @@
       "description": "Complete the Daily Workout on 30 days.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The calendar shows Daily Workout stamps on 30 days.",
+      "verification": "Count the stamps in full color on the calendar: there are 30 or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The days do not need to be in a row."
+      "notes": "The days do not need to be in a row. The game deletes stamps older than 36 months."
     },
     {
       "id": "FTBX-019",
