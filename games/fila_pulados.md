@@ -11,3 +11,4 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 | Fire Emblem: Fortune's Weave | não aprovada após duas rodadas de revisão: o fim da Parte II estava descrito errado; corrigido depois, mas sem nova auditoria. Lista em `draft` |
 | Fire Emblem: Shadow Dragon and the Blade of Light | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (faltava avisar que as três armas lendárias quebram com o uso) foi corrigido, falta auditar de novo |
 | Fitness Boxing 3: Your Personal Trainer | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (como comprovar os 30 dias de treino e a falta de um troféu de alongamento) foram corrigidos, falta auditar de novo |
+| Flip Wars | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (área verde sem troféu e contagem de nocautes sem confirmação offline) foram corrigidos, falta auditar de novo |
