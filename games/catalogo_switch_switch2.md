@@ -2922,7 +2922,7 @@
 | Hellblade: Senua’s Sacrifice | true | false | false | alta | false | 112,50 |
 | Hellboy Web of Wyrd | true | false | false | média | false | 73,99 |
 | Hell Is Us | false | true | false | média | false | 339,00 |
-| Hello Kitty and Friends: Freeze Tag Party | false | true | false | alta | true | - |
+| Hello Kitty and Friends: Freeze Tag Party | false | true | true | alta | true | - |
 | Hello Kitty and Friends: Happiness Parade | true | false | false | alta | ? | 105,20 |
 | Hello Kitty Island Adventure | true | true | false | média | false | 147,45 |
 | Hello Kitty Kruisers | true | false | false | alta | ? | - |
