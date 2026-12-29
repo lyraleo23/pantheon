@@ -10,8 +10,8 @@
     "genre": "Fitness, Rhythm",
     "releaseYear": 2024,
     "estimatedDifficulty": 3,
-    "estimatedHours": "15-25h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch and Nintendo Switch 2, with no system achievements. It has its own achievement list in My Data, but the research found no complete copy of it, so this list uses it as proof only for the few entries that were confirmed. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The list is for the Nintendo Switch version and also works in the Nintendo Switch 2 Edition of 2026; nothing in it needs the exclusive features of that edition (Boost Up, Advanced Judgment, camera play and GameShare). The game has no story mode with an ending, so the list follows the habit of training. The Platinum takes at least 30 days, which do not need to be in a row. These goals were left out: paid packs, two-player mode, the EX Achievements, all 45 sessions of Box and Bond, seasonal items (they depend on the date), streaks of days, body weight, and the extra EX exercises (their conditions are not clear). Stamps from the first two games can be moved to this one and appear on the calendar; the punches of those games are listed separately.",
+    "estimatedHours": "10-20h",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch and Nintendo Switch 2, with no system achievements. It has its own achievement list in My Data, but the research found no complete copy of it, so this list uses it as proof only for the few entries that were confirmed. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The list is for the Nintendo Switch version and also works in the Nintendo Switch 2 Edition of 2026; nothing in it needs the exclusive features of that edition (Boost Up, Advanced Judgment, camera play and GameShare). The game has no story mode with an ending, so the list follows the habit of training. The Platinum takes at least 30 days, which do not need to be in a row. These goals were left out: paid packs, two-player mode, the EX Achievements, all 45 sessions of Box and Bond, seasonal items (they depend on the date), a complete list of open exercises (the game shows no total), streaks of days, body weight, and the extra EX exercises (their conditions are not clear). Records of the first two games can be moved to this one. They do not count here: the Lounge shows the days of this game alone, and the play report lists the punches of each earlier game separately.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -30,15 +30,15 @@
     },
     {
       "id": "FBX3-002",
-      "name": "No Time to Lose",
-      "description": "Complete a Quick Workout.",
+      "name": "A Program of My Own",
+      "description": "Create a program in My Programs and complete it.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The result screen appears at the end.",
+      "verification": "The program plays to its end.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Start it from the title screen."
+      "notes": "It is in Free Training."
     },
     {
       "id": "FBX3-003",
@@ -70,13 +70,25 @@
       "description": "Complete a Stretch routine in Free Training.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The routine plays to its end, and Exercise History in My Data lists it.",
+      "verification": "The routine plays to its end.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
       "id": "FBX3-006",
+      "name": "The Next Step",
+      "description": "Open a locked exercise in Free Training.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The exercise no longer shows a padlock in the list.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Select a locked exercise to see what it asks for. Most of them need another exercise first."
+    },
+    {
+      "id": "FBX3-007",
       "name": "Three Stars Up",
       "description": "Get three stars in an exercise in Free Training.",
       "tier": "bronze",
@@ -87,7 +99,7 @@
       "origin": "original"
     },
     {
-      "id": "FBX3-007",
+      "id": "FBX3-008",
       "name": "Change of Coach",
       "description": "Complete a workout with a second instructor.",
       "tier": "bronze",
@@ -99,19 +111,19 @@
       "notes": "After your first session you can change the instructor."
     },
     {
-      "id": "FBX3-008",
+      "id": "FBX3-009",
       "name": "Mission of the Day",
       "description": "Complete a Daily Mission.",
       "tier": "bronze",
       "type": "sidequest",
-      "verification": "The mission is marked as completed in the Lounge.",
+      "verification": "The mission shows as cleared in the Lounge and pays its points.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The missions change every day."
     },
     {
-      "id": "FBX3-009",
+      "id": "FBX3-010",
       "name": "Money Well Spent",
       "description": "Buy a licensed song with points.",
       "tier": "bronze",
@@ -123,7 +135,7 @@
       "notes": "Points come from achievements and from Daily and Weekly Missions. Each song costs 4,000 points."
     },
     {
-      "id": "FBX3-010",
+      "id": "FBX3-011",
       "name": "Getting to Know You",
       "description": "Clear a Box and Bond session.",
       "tier": "bronze",
@@ -135,31 +147,31 @@
       "notes": "Train with the same instructor to open the sessions."
     },
     {
-      "id": "FBX3-011",
+      "id": "FBX3-012",
       "name": "First Week Down",
-      "description": "Get 7 stamps on the calendar.",
+      "description": "Train on 7 days in this game.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "Count the stamps on the calendar in the Lounge: there are 7 or more.",
+      "verification": "The Lounge shows the number of days for Fitness Boxing 3 alone: 7 or more. The calendar also shows the stamp of each day.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The days do not need to be in a row. The calendar gives one stamp per real day."
+      "notes": "The days do not need to be in a row. Stamps moved from the first two games do not count."
     },
     {
-      "id": "FBX3-012",
+      "id": "FBX3-013",
       "name": "Mission of the Week",
       "description": "Complete a Weekly Mission.",
-      "tier": "silver",
+      "tier": "bronze",
       "type": "sidequest",
-      "verification": "The mission is marked as completed in the Lounge.",
+      "verification": "The mission shows as cleared in the Lounge and pays its points.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The missions change every week."
     },
     {
-      "id": "FBX3-013",
+      "id": "FBX3-014",
       "name": "World Tour",
       "description": "Exercise on every stage.",
       "tier": "silver",
@@ -171,7 +183,7 @@
       "notes": "Change the stage with L or R before an exercise or a Daily Workout. There are five stages."
     },
     {
-      "id": "FBX3-014",
+      "id": "FBX3-015",
       "name": "Master of the Mitts",
       "description": "Get three stars in an Advanced course in Mitt Drills.",
       "tier": "silver",
@@ -182,30 +194,31 @@
       "origin": "original"
     },
     {
-      "id": "FBX3-015",
+      "id": "FBX3-016",
       "name": "Picked by the Pro",
       "description": "Put together an outfit that your instructor approves.",
-      "tier": "silver",
+      "tier": "bronze",
       "type": "collection",
       "verification": "The achievement for the outfit of that instructor is earned in My Data.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Only the top and the bottom count. Buy clothes with points."
-    },
-    {
-      "id": "FBX3-016",
-      "name": "Ten Thousand Punches",
-      "description": "Throw 10,000 punches in total.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "The total number of punches in My Data shows 10,000 or more.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
+      "notes": "Only the top and the bottom count. With Bernardo, Hiro or Janice it is simple: change the outfit, listen to the comment, and go back to the first outfit."
     },
     {
       "id": "FBX3-017",
+      "name": "High Difficulty",
+      "description": "Clear \"Challenge Combo 2\" of high difficulty in Free Training.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The result screen shows two stars or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "This exercise opens after you clear the first one of the same name with two stars. The name in English was not confirmed; in Japanese it is 高難度チャレンジコンビ2."
+    },
+    {
+      "id": "FBX3-018",
       "name": "Up the Ranks",
       "description": "Reach Gold or higher in the Monthly Rank.",
       "tier": "silver",
@@ -217,43 +230,43 @@
       "notes": "The rank starts again every month. Exercise often in the same month."
     },
     {
-      "id": "FBX3-018",
+      "id": "FBX3-019",
       "name": "Best of Friends",
       "description": "Clear the five Box and Bond sessions of one instructor.",
       "tier": "gold",
       "type": "sidequest",
-      "verification": "The fifth session ends with two stars or more, and the achievement for the friendship with that instructor is earned in My Data.",
+      "verification": "The fifth session ends with two stars or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "Players report about 90 exercises with the same instructor."
     },
     {
-      "id": "FBX3-019",
+      "id": "FBX3-020",
       "name": "A Month of Training",
-      "description": "Get 30 stamps on the calendar.",
+      "description": "Train on 30 days in this game.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "Count the stamps on the calendar in the Lounge: there are 30 or more.",
+      "verification": "The Lounge shows the number of days for Fitness Boxing 3 alone: 30 or more. The calendar also shows the stamp of each day.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The days do not need to be in a row. The calendar gives one stamp per real day."
+      "notes": "The days do not need to be in a row. Stamps moved from the first two games do not count."
     },
     {
-      "id": "FBX3-020",
+      "id": "FBX3-021",
       "name": "Thirty Thousand Punches",
       "description": "Throw 30,000 punches in total.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The total number of punches in My Data shows 30,000 or more.",
+      "verification": "The monthly report shows the total of all time for this game: 30,000 punches or more. The achievement for the total number of punches, in My Data, shows it too.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "It takes about 9 hours of exercise."
     },
     {
-      "id": "FBX3-021",
+      "id": "FBX3-022",
       "name": "Personal Best",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
