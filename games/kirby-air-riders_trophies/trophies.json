@@ -11,10 +11,10 @@
     "releaseYear": 2025,
     "estimatedDifficulty": 5,
     "estimatedHours": "30-45h",
-    "notes": "Genesis Mode: Switch 2 exclusive, no native list anywhere. The in-game Checklists are an internal achievement system and do not block the entry gate; the list picks representative blocks and quotes their text as proof. Block texts were read from the WiKirby wikitext (dossier_checklists.json), current for Ver. 1.1.0 and later. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (Online Checklist, ranked play and limited-time events left out), and repetitive post-game completion goes in a separate block outside the base Platinum. Hydra and the secret rooms are in that block because they depend on random field events; Leo because it needs 140 Road Trip blocks. No paid DLC exists. amiibo can unlock some riders early but are never required. Points to check in game: the completion mark of a Lessons category comes from one source; whether cumulative blocks show partial progress; estimated hours and difficulty are editorial guesses. Audit round 1: revise (secret rooms depend on a random event, full boards under-tiered, small text fixes); all findings addressed.",
+    "notes": "Genesis Mode: Switch 2 exclusive, no native list anywhere. The in-game Checklists are an internal achievement system and do not block the entry gate; the list picks representative blocks and quotes their text as proof. Block texts were read from the WiKirby wikitext (dossier_checklists.json), current for Ver. 1.1.0 and later. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (Online Checklist, ranked play and limited-time events left out), and repetitive post-game completion goes in a separate block outside the base Platinum. Hydra and the secret rooms are in that block because they depend on random field events; Leo because it needs 140 Road Trip blocks. No paid DLC exists. amiibo can unlock some riders early but are never required. Points to check in game: the completion mark of a Lessons category comes from one source; whether cumulative blocks show partial progress; estimated hours and difficulty are editorial guesses. Audit round 1: revise (secret rooms depend on a random event, full boards under-tiered, small text fixes); all findings addressed. Audit round 2: approved, medium confidence; its minor text suggestions were applied. A Gigantes trophy was suggested as optional and left out.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -326,14 +326,14 @@
     {
       "id": "KARS-028",
       "name": "Wings of the Dragon",
-      "description": "Unlock Dragoon, the legendary machine.",
+      "description": "Unlock the legendary machine Dragoon by completing its three parts on the City Trial Checklist.",
       "tier": "gold",
       "type": "collection",
       "verification": "The City Trial Checklist shows this block filled: \"Unlock Dragoon parts A, B, and C on the checklist\". Clear it by playing, not with an Open Block filler.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The three parts come from collecting 20 legendary-machine parts in total, swapping to vacant machines 100 times, and playing 16 different kinds of Stadium contests."
+      "notes": "The three parts come from collecting 20 legendary-machine parts in total, swapping to vacant machines 100 times, and playing 16 different kinds of Stadium contests. Building Dragoon during a match does not count. Some Stadium contests have to be unlocked before you can play them."
     },
     {
       "id": "KARS-029",
@@ -442,7 +442,7 @@
       "description": "Fill at least half of the blocks (75 of 150) on each of the Air Ride, Top Ride, City Trial and Road Trip Checklists.",
       "tier": "gold",
       "type": "collection",
-      "verification": "Each of the four Checklists shows at least 75 of its 150 blocks filled, anywhere on the grid.",
+      "verification": "Each of the four Checklists shows at least 75 of its 150 blocks filled, anywhere on the grid. The pop-up you open with ZL should also give each Checklist's completion percentage: 50% is 75 blocks.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -474,7 +474,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The rooms only open during a random field event. Follow the marker to the nearest one and open as many as you can. Opened rooms stay open for the rest of the match."
+          "notes": "There are six rooms, and they only open during a random field event. Follow the marker to the nearest one and open as many as you can. Opened rooms stay open for the rest of the match. It is unconfirmed whether all six must be entered in the same match."
         },
         {
           "id": "KARSPG-002",

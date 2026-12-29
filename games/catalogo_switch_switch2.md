@@ -3198,7 +3198,7 @@
 | King's Bounty II | true | false | false | média | false | 200,00 |
 | Kings of Paradise | true | false | false | baixa | ? | 129,99 |
 | Kinki Spiritual Affairs Bureau | false | true | false | baixa | ? | 72,45 |
-| Kirby Air Riders | false | true | false | alta | true | 389,90 |
+| Kirby Air Riders | false | true | true | alta | true | 389,90 |
 | Kirby and the Forgotten Land | true | true | false | alta | true | 329,90 |
 | Kirby Fighters 2 | true | false | false | alta | true | 109,90 |
 | Kirby's Dream Buffet | true | false | false | alta | true | 82,90 |
