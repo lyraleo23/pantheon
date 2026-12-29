@@ -11,7 +11,7 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 4,
     "estimatedHours": "12-20h",
-    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (co-op Scramble Blast and local multiplayer left out), only confirmed facts used, no DLC block because no paid DLC exists. Chapter titles and episode numbers are left out because they come from a single community source; story milestones use Rider unlocks, visible as padlocks. That Riders unlock through the story is confirmed by the manual; the order comes from one unlock list. Points to check in game: the 22 figures and 36 posters come from launch-era manual screenshots and may have changed with updates; what counts towards the 100% clear rate; whether Woz needs unlocking; the 12-upgrade limit was only seen on Zi-O; English menu labels of the Asian release were not seen. Estimated hours and difficulty are editorial guesses based on a 4-5 hour story.",
+    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (co-op Scramble Blast and local multiplayer left out), only confirmed facts used, no DLC block because no paid DLC exists. Chapter titles and episode numbers are left out because they come from a single community source; story milestones use Rider unlocks, visible as padlocks. That Riders unlock through the story is confirmed by the manual; the order comes from one unlock list. Points to check in game: the 22 figures and 36 posters come from launch-era manual screenshots and may have changed with updates; what counts towards the 100% clear rate; whether Woz needs unlocking; the 12-upgrade limit was only seen on Zi-O; English menu labels of the Asian release were not seen. Estimated hours and difficulty are editorial guesses based on a 4-5 hour story. Audit round 1: revise (upgrade levels start at 0, result screen also shown on defeat, Free Battle settings); all findings addressed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -119,7 +119,7 @@
     {
       "id": "KRCS-010",
       "name": "Moon in the Shadows",
-      "description": "Win a Free Battle against at least one COM as the hidden Rider, Shadow Moon.",
+      "description": "Win a Free Battle as the hidden Rider, Shadow Moon, against at least one COM that is not set to stand still.",
       "tier": "silver",
       "type": "challenge",
       "verification": "Your Rider is ranked first on the Free Battle result screen.",
@@ -181,11 +181,11 @@
       "description": "Clear the last stage of the story's final Chapter on Very Hard.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The result screen appears after the battle with Very Hard selected on that stage, and the Very Hard clear rate in My Page > Player Data goes up.",
+      "verification": "You win with Very Hard selected on that stage: no retry menu follows the result screen, and the Very Hard clear rate in My Page > Player Data is higher than before.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Meet both conditions of the stage first so that you can change its difficulty. Rider upgrades help."
+      "notes": "Meet both conditions of the stage first so that you can change its difficulty, and meet both again on Very Hard to be sure the clear rate goes up. Rider upgrades help."
     },
     {
       "id": "KRCS-016",
@@ -197,7 +197,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The game does not explain what counts towards the rate. Meet the mission condition of every stage and clear the Bonus Missions as they appear."
+      "notes": "The game does not explain what counts towards the rate. Meet the mission condition of every stage. It is unconfirmed whether a Bonus Mission can disappear, so clear each one when you see it."
     },
     {
       "id": "KRCS-017",
@@ -205,7 +205,7 @@
       "description": "Clear a story stage again using a Rider other than Zi-O or Geiz.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The result screen shows the Rider you picked.",
+      "verification": "You win: the result screen shows the Rider you picked and no retry menu follows.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -239,7 +239,7 @@
       "description": "Obtain half of the posters.",
       "tier": "silver",
       "type": "collection",
-      "verification": "My Page > Player Data: the poster total is at least half of the number shown next to it (18 of 36).",
+      "verification": "My Page > Player Data: the poster total is at least half of the number shown next to it (the official manual shows 36).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -250,11 +250,11 @@
       "description": "Obtain every figure.",
       "tier": "gold",
       "type": "collection",
-      "verification": "My Page > Player Data: the figure total is full (22 of 22), and no padlock is left in the figure list.",
+      "verification": "My Page > Player Data: the figure total matches the number shown next to it (22 in the official manual), and no padlock is left in the figure list.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Figures are story rewards. Check the reward box of each mission before you start it."
+      "notes": "Figures are story rewards. Check the reward box of each mission before you start, and meet the mission condition to be sure of the reward."
     },
     {
       "id": "KRCS-022",
@@ -262,11 +262,11 @@
       "description": "Obtain every poster.",
       "tier": "gold",
       "type": "collection",
-      "verification": "My Page > Player Data: the poster total is full (36 of 36), and no padlock is left in the poster list.",
+      "verification": "My Page > Player Data: the poster total matches the number shown next to it (36 in the official manual), and no padlock is left in the poster list.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Posters are story rewards. Check the reward box of each mission before you start it."
+      "notes": "Posters are story rewards. Check the reward box of each mission before you start, and meet the mission condition to be sure of the reward."
     },
     {
       "id": "KRCS-023",
@@ -274,7 +274,7 @@
       "description": "Buy your first upgrade on the My Rider screen.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The My Rider screen shows one stat above Lv. 1.",
+      "verification": "The My Rider screen shows that Rider's upgrade count at 1 or more (1/12, for example).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -284,12 +284,13 @@
       "id": "KRCS-024",
       "name": "Peak Condition",
       "description": "Raise one stat of any Rider to Lv. 5.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "mechanic",
       "verification": "The My Rider screen shows HP, ATK, DEF or SCR at Lv. 5.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "The cost of the higher levels is unconfirmed. Points belong to the Rider who earned them, so stick with one. Bonus Missions pay more."
     },
     {
       "id": "KRCS-025",
@@ -301,7 +302,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Points belong to the Rider who earned them, so stick with one. The limit does not let you max out all four stats."
+      "notes": "The cost of the higher levels is unconfirmed. Points belong to the Rider who earned them, so stick with one. The limit does not let you max out all four stats."
     },
     {
       "id": "KRCS-026",
@@ -352,7 +353,7 @@
     {
       "id": "KRCS-030",
       "name": "The Prophet's Blessing",
-      "description": "Win a Free Battle against at least one COM as Kamen Rider Woz.",
+      "description": "Win a Free Battle as Kamen Rider Woz against at least one COM that is not set to stand still.",
       "tier": "bronze",
       "type": "challenge",
       "verification": "Your Rider is ranked first on the Free Battle result screen.",
@@ -371,7 +372,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Keep the COM handicap at none or higher."
+      "notes": "Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
     },
     {
       "id": "KRCS-032",
@@ -383,7 +384,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Keep the COM handicap at none or higher."
+      "notes": "Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
     },
     {
       "id": "KRCS-033",
