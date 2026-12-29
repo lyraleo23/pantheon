@@ -9,9 +9,9 @@
     "publisher": "Nintendo",
     "genre": "Action, Party",
     "releaseYear": 2017,
-    "estimatedDifficulty": 4,
-    "estimatedHours": "4-8h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. The free update 1.1.0 added My Room, with records and an achievement list of its own, but the research found neither the list nor whether matches against the CPU count there. For this reason no trophy depends on My Room: each one is proven during a match or on its result screen. Two trophies ask for one win in each of the four areas, which is a checklist of four matches. Designed with the --auto defaults, without a checkpoint with the player: solo and offline against the CPU, built only on facts the research confirmed. Online Battle, Class Matches, rankings and local wireless have no trophy, because they need other people or a server. The game has no campaign, no characters to unlock and no ending, so the list goes through the three rules, the four areas and the devices of the stages, up to the strongest CPU. The base needs version 1.2.0 (free), which added Red Colosseum and the Spinner and the record window of the match. Names in English that were not confirmed (areas, items, layouts and CPU levels) are described in plain words. Trophies can be earned with other people in the room, but nothing asks for them.",
+    "estimatedDifficulty": 3,
+    "estimatedHours": "3-5h",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. The free update 1.1.0 added My Room, with records and an achievement list of its own, but the research found neither the list nor whether matches against the CPU count there. For this reason no trophy depends on My Room: each one is proven during a match or on its result screen. Designed with the --auto defaults, without a checkpoint with the player: solo and offline against the CPU, built only on facts the research confirmed. Online Battle, Class Matches, rankings and local wireless have no trophy, because they need other people or a server. The game has no campaign, no characters to unlock and no ending, so the list goes through the three rules, the four areas and the devices of the stages, up to the strongest CPU. The base needs version 1.2.0 (free), which added Red Colosseum, the Spinner and the record window of the match. Names in English that were not confirmed (areas, items, layouts and CPU levels) are described in plain words. Trophies can be earned with other people in the room, but nothing asks for them.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -49,7 +49,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The US store page calls this rule Time Battle. The player with the most knockouts wins when the time ends."
+      "notes": "The US store page calls this rule Time Battle. Score knockouts and avoid being knocked out until the time ends."
     },
     {
       "id": "FLIP-004",
@@ -101,14 +101,14 @@
     {
       "id": "FLIP-008",
       "name": "Push the Button",
-      "description": "Set off the button in the center of a stage with a shock panel.",
+      "description": "Set off the button in the center of an electric stage with a Hip Drop.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The panels around the button flip to your color.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Do a Hip Drop on the button."
+      "notes": "This type of stage has a button in the middle."
     },
     {
       "id": "FLIP-009",
@@ -132,79 +132,115 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The Spinner is a top that moves around the stage. It came with the free update 1.2.0, and the research did not confirm which stages have it."
+      "notes": "The Spinner is a top that moves around the stage. It came with the free update 1.2.0, so look for it from stage to stage."
     },
     {
       "id": "FLIP-011",
-      "name": "Around the Arenas",
-      "description": "Win a battle against three CPU opponents in each of the four areas.",
-      "tier": "silver",
+      "name": "Riding the Wave",
+      "description": "Win a battle against three CPU opponents in the blue area.",
+      "tier": "bronze",
       "type": "exploration",
-      "verification": "The result screen puts you in first place in one match in each area: green, blue, yellow and Red Colosseum.",
+      "verification": "The result screen puts you in first place on a stage of the blue area.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "These are four separate matches, at any CPU level. Jump over the waves of the blue area, watch for lightning in the yellow one, and leave the hot panels of Red Colosseum."
+      "notes": "Jump when the wave crosses the floor."
     },
     {
       "id": "FLIP-012",
-      "name": "Five Down",
-      "description": "Knock out five opponents in one battle.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "During the match, your record window shows five or more opponents knocked out.",
+      "name": "Eye of the Storm",
+      "description": "Win a battle against three CPU opponents in the yellow area.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The result screen puts you in first place on a stage of the yellow area.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "A Knock Out Battle with a long time limit is the best place for it. The window came with the free update 1.2.0."
+      "notes": "Lightning falls on random panels."
     },
     {
       "id": "FLIP-013",
+      "name": "Too Hot to Stand",
+      "description": "Win a battle in Red Colosseum against three CPU opponents at the middle level or higher.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "You set the level of the CPUs before the match, and the result screen puts you in first place on a stage of Red Colosseum.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It came with the free update 1.2.0. Leave the panels that heat up, because a burn changes the direction you move in."
+    },
+    {
+      "id": "FLIP-014",
+      "name": "Five Down",
+      "description": "Score five knockouts in a single battle.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "During the match, your record window shows five knockouts or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The same opponent counts again after each return. A Knock Out Battle with a long time limit is the best place for it. The window came with the free update 1.2.0."
+    },
+    {
+      "id": "FLIP-015",
       "name": "Floor Is Mine",
       "description": "Win a Panel Battle of one minute or more against three CPU opponents at the highest level.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "You set the three CPUs to the highest level before the match, and the result screen puts you in first place in a Panel Battle.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "FLIP-014",
-      "name": "Knockout Artist",
-      "description": "Win a Knock Out Battle of one minute or more against three CPU opponents at the highest level.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "You set the three CPUs to the highest level before the match, and the result screen puts you in first place in a Knock Out Battle.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "FLIP-015",
-      "name": "Nobody Left",
-      "description": "Win a Life Battle against three CPU opponents at the highest level.",
-      "tier": "gold",
-      "type": "challenge",
-      "verification": "You set the three CPUs to the highest level before the match, and the result screen puts you in first place in a Life Battle.",
+      "verification": "You set the time to one minute or more and the three CPUs to the highest level before the match, and the result screen puts you in first place.",
       "missable": false,
       "secret": false,
       "origin": "original"
     },
     {
       "id": "FLIP-016",
-      "name": "Expert of Every Arena",
-      "description": "Win a battle on the Expert stage of each of the four areas, against three CPU opponents at the highest level.",
-      "tier": "gold",
+      "name": "Knockout Artist",
+      "description": "Win a Knock Out Battle of one minute or more against three CPU opponents at the highest level.",
+      "tier": "silver",
       "type": "challenge",
-      "verification": "You set the three CPUs to the highest level before the match, and the result screen puts you in first place in one match on the Expert stage of each area.",
+      "verification": "You set the time to one minute or more and the three CPUs to the highest level before the match, and the result screen puts you in first place.",
       "missable": false,
       "secret": false,
-      "origin": "original",
-      "notes": "These are four separate matches, with any rule. The Expert stages have obstacles and fewer panels."
+      "origin": "original"
     },
     {
       "id": "FLIP-017",
+      "name": "Nobody Left",
+      "description": "Win a Life Battle with three lives or more against three CPU opponents at the highest level.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "You set three lives or more and the three CPUs to the highest level before the match, and the result screen puts you in first place.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Three lives is the default."
+    },
+    {
+      "id": "FLIP-018",
+      "name": "The Expert's Floor",
+      "description": "Win a Panel Battle of three minutes or more on an Expert stage, against three CPU opponents at the highest level.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "You choose the stage, the time and the highest level of the CPUs before the match, and the result screen puts you in first place.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The Expert stages have obstacles and fewer panels."
+    },
+    {
+      "id": "FLIP-019",
+      "name": "Champion of the Colosseum",
+      "description": "Win a Life Battle with three lives or more on the Expert stage of Red Colosseum, against three CPU opponents at the highest level.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "You choose the stage, the lives and the highest level of the CPUs before the match, and the result screen puts you in first place.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "FLIP-020",
       "name": "Master of the Flip",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
