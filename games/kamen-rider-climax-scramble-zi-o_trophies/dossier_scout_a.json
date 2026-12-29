@@ -1,0 +1,184 @@
+{
+  "beat": "campaign",
+  "game": "Kamen Rider: Climax Scramble Zi-O (仮面ライダー クライマックススクランブル ジオウ)",
+  "platform": "Nintendo Switch",
+  "primarySourceNote": "The official Japanese online manual (https://rider-csz.channel.or.jp/) has its text inside page images (img/pNN.jpg). Pages 05, 14, 16, 17, 18, 24, 25, 26 and 27 were read visually. 'manual pNN' below refers to https://rider-csz.channel.or.jp/img/pNN.jpg. Its screenshots may be from a pre-release build.",
+  "findings": [
+    {
+      "category": "identity",
+      "name": "仮面ライダー クライマックススクランブル ジオウ",
+      "detail": "Nintendo Switch, Bandai Namco, developed by Lancarse; released 2018-11-29 in Japan, Southeast Asia, South Korea (publisher Daewon Media), Taiwan and Hong Kong. CERO A. The Asian English release is reported to be titled 'Kamen Rider: Climax Scramble' (Zi-O dropped), with Japanese voices and English text/subtitles. It is a different game from Kamen Rider: Climax Fighters (PS4).",
+      "confidence": "high",
+      "sources": ["https://en.wikipedia.org/wiki/Kamen_Rider:_Climax", "https://rider-csz.bn-ent.net/", "https://www.gematsu.com/2018/08/kamen-rider-climax-scramble-coming-to-asia-in-english"]
+    },
+    {
+      "category": "identity",
+      "name": "Platform exclusivity and achievements",
+      "detail": "No port or release on any non-Nintendo platform was found; Wikipedia describes it as Switch exclusive. Therefore no native platform achievement list exists. The official main menu has only ストーリー, フリーバトル, チュートリアル, マイページ, オプション. No in-game achievement, title (称号) or global mission list appears on the manual pages read; My Page holds only player data, figures and posters.",
+      "confidence": "medium",
+      "sources": ["https://en.wikipedia.org/wiki/Kamen_Rider:_Climax", "manual p05", "manual p24"]
+    },
+    {
+      "category": "story-structure",
+      "name": "ストーリー (Story mode)",
+      "detail": "Original story led by Kamen Rider Zi-O with Geiz. Riders' memories have been swapped; beating them restores the memories and recruits them. Fights are against Riders and kaijin/grunts. 1 or 2 player co-op. No alternate routes or multiple endings were found in any source.",
+      "confidence": "high",
+      "sources": ["https://game.watch.impress.co.jp/docs/news/1142370.html", "https://dengekionline.com/elem/000/001/841/1841403/", "manual p16"]
+    },
+    {
+      "category": "story-structure",
+      "name": "Map, Chapters and stages",
+      "detail": "Stages are nodes on a map split into 'Chapter N' maps (Y button switches to earlier Chapters). Cleared nodes show 'CLEAR!' and the enemies fought are listed as 'ENEMY'. Cleared stages can be replayed.",
+      "trackable": "CLEAR! mark on each map node.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["manual p16"]
+    },
+    {
+      "category": "story-structure",
+      "name": "9 Chapters / 37 episodes (話)",
+      "detail": "Community sources give 9 Chapters with episodes numbered up to 37. The last listed unlock is Chapter 9 Episode 37, and the fandom wiki search snippet puts Episodes 35-37 in Chapter 9. Not confirmed by an official source. Whether bonus missions are part of the 37 is unknown.",
+      "confidence": "medium",
+      "sources": ["https://www.chaptercheats.com/cheat/switch/420775/kamen-rider-climax-scramble-zio/unlocks/105374", "https://kamenrider.fandom.com/wiki/Kamen_Rider:_Climax_Scramble_Zi-O (search snippet only; page fetch failed)", "https://www.youtube.com/watch?v=-bI0-sqxeVM (title: Chapter 9, Kamen Rider Core)"]
+    },
+    {
+      "category": "chapter-titles",
+      "name": "Chapter titles (English, as given by the fandom wiki)",
+      "detail": "1 'Reunion with the Genius Physicist'; 2 'Kings, Riders, and Ghosts'; 3 'Tale of the Half-Boiled Detective'; 4 'Prince of the Shadow Moon'; 5 'Prince of the Black Sun'; 6 'Weight of Neverending History'; 7 'Magicians like Fruit'; 8 'Running Detective, Walking Pediatrician'; 9 'Final Battle - Crimson King's Caliber'. Unknown whether these are the in-game English titles or wiki translations. Japanese titles not found. Do not put these in player-facing text without verification.",
+      "confidence": "low",
+      "sources": ["https://kamenrider.fandom.com/wiki/Kamen_Rider:_Climax_Scramble (search snippet only)"]
+    },
+    {
+      "category": "mission",
+      "name": "ストーリークリア条件 / ミッションクリア条件",
+      "detail": "Every story mission shows two conditions: the story clear condition (e.g. 敵を5体倒せ, 'defeat 5 enemies') and a mission clear condition (e.g. ライダーブーストを3回とれ, 'collect Rider Boost 3 times'; 240秒以内にクリア, 'clear within 240 seconds'). The screen shows a ごほうび (reward) box. Meeting conditions advances the story or grants items such as posters and figures.",
+      "trackable": "Conditions shown on the mission screen and pause menu. Whether the map marks which mission conditions have been met is not confirmed.",
+      "confidence": "high",
+      "sources": ["manual p16", "manual p17", "manual p14", "https://dengekionline.com/elem/000/001/841/1841403/"]
+    },
+    {
+      "category": "mission",
+      "name": "ボーナスミッション (Bonus mission)",
+      "detail": "May appear on the map as the story progresses; gives more Rider Points. The manual screenshot shows one in Chapter 1 ('defeat 6 enemies' / 'clear within 240 seconds') with a reward item. Total number unknown; appearance trigger unknown (manual says they 'sometimes appear'), so missability and randomness are not established.",
+      "confidence": "high",
+      "sources": ["manual p16"]
+    },
+    {
+      "category": "difficulty",
+      "name": "ノーマル / ハード / ベリーハード (Normal / Hard / Very Hard)",
+      "detail": "Three story difficulties, selected per stage with L/R. Per the official manual, a stage can be replayed at another difficulty once both its story clear and mission clear conditions have been cleared.",
+      "trackable": "Separate story clear rate for each difficulty on My Page.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["manual p17", "manual p24"]
+    },
+    {
+      "category": "replay",
+      "name": "Free character choice on cleared stages",
+      "detail": "Replaying a cleared stage opens character select with any obtained character. On first clear the lineup is mostly fixed to Zi-O/Geiz (a review says Zi-O is forced on over 90% of stages).",
+      "confidence": "high",
+      "sources": ["manual p17", "https://www.simplelove.co/entry/20181211/1544538897", "https://www.nerdly.co.uk/2019/04/23/kamen-rider-climax-scramble-review-nintendo-switch/"]
+    },
+    {
+      "category": "boss",
+      "name": "仮面ライダーコア (Kamen Rider Core)",
+      "detail": "Final boss of the story (Chapter 9), fought as Zi-O and Geiz. A community video describes it as returning stronger in successive phases.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://dic.pixiv.net/a/%E4%BB%AE%E9%9D%A2%E3%83%A9%E3%82%A4%E3%83%80%E3%83%BC%E3%82%B3%E3%82%A2 (search snippet)", "https://www.youtube.com/watch?v=ok-OV1AdDIA", "https://www.youtube.com/watch?v=-bI0-sqxeVM"]
+    },
+    {
+      "category": "boss",
+      "name": "仮面ライダーBLACK fights (Chapter 5)",
+      "detail": "A reviewer reports three identical 2-on-1 fights against Kamen Rider Black (Zi-O and Geiz) in Chapter 5 (Episodes 14-15 by video listing); Black is unlocked later, at Chapter 6 Episode 16.",
+      "confidence": "low",
+      "sources": ["http://ofswordsandjoysticks.blogspot.com/2019/05/review-641-kamen-rider-climax-scramble.html", "https://www.chaptercheats.com/cheat/switch/420775/kamen-rider-climax-scramble-zio/unlocks/105374"]
+    },
+    {
+      "category": "milestone",
+      "name": "Story character unlocks (chapter and episode)",
+      "detail": "Ch1 Ep3 Build and Cross-Z. Ch2 Ep5 OOO and Birth; Ep7 Ghost and Specter. Ch3 Ep10 W and Accel. Ch4 Ep12 Fourze and Meteor. Ch6 Ep16 Black; Ep17 Den-O; Ep18 Kuuga; Ep19 Agito; Ep20 Ryuki; Ep21 Faiz; Ep22 Blade; Ep23 Hibiki; Ep24 Kabuto; Ep25 Kiva; Ep26 Decade. Ch7 Ep27 Beast; Ep28 Wizard; Ep29 Baron; Ep30 Gaim. Ch8 Ep32 Drive and Mach; Ep34 Ex-Aid and Brave. Ch9 Ep37 Shadow Moon. Finishing the story on Normal unlocks all of these. Zi-O and Geiz are available from the start. Woz (update 1.2.0) is not in this list.",
+      "trackable": "Locked/unlocked icons on the My Rider screen and character select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.chaptercheats.com/cheat/switch/420775/kamen-rider-climax-scramble-zio/unlocks/105374", "manual p18", "manual p14"]
+    },
+    {
+      "category": "unlock",
+      "name": "Tutorials gated by story",
+      "detail": "Some tutorial entries are locked and open as the story advances. Clearing all steps of a tutorial shows 'FINISH'.",
+      "trackable": "Lock icon in tutorial select. No completion mark for finished tutorials was seen.",
+      "confidence": "high",
+      "sources": ["manual p25"]
+    },
+    {
+      "category": "collection",
+      "name": "フィギュア (Figures), 22",
+      "detail": "Obtained in Story mode, viewed on My Page; locked entries show a padlock. First entry: 仮面ライダージオウ&仮面ライダーゲイツ. Total 22 comes from the player data screenshot in the manual (0/22).",
+      "trackable": "My Page > Player Data 'フィギュア獲得総数 x/22' and figure list.",
+      "confidence": "medium",
+      "sources": ["manual p24"]
+    },
+    {
+      "category": "collection",
+      "name": "ポスター (Posters), 36",
+      "detail": "Obtained in Story mode, viewed on My Page; locked entries show a padlock (e.g. ジオウのポスター, ビルドのポスター). Total 36 comes from the manual screenshot (3/36).",
+      "trackable": "My Page > Player Data 'ポスター獲得総数 x/36' and poster list.",
+      "confidence": "medium",
+      "sources": ["manual p24"]
+    },
+    {
+      "category": "progression",
+      "name": "マイライダー / ライダーポイント",
+      "detail": "Rider Points are held per Rider and buy HP, ATK, DEF and SCR (Scramble Blast gauge) levels, each Lv.1-5, with a total upgrade cap counter (screenshot shows 1/12 for Zi-O). A reset button undoes upgrades. Story only.",
+      "trackable": "My Rider screen (X on the map): points held, levels, upgrades used/cap.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["manual p18"]
+    },
+    {
+      "category": "length",
+      "name": "Story length",
+      "detail": "Player reports of about 4-5 hours on Normal (one mentions skipping side paths).",
+      "confidence": "low",
+      "sources": ["https://kamenrider2.net/archives/44084"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "ストーリーのクリア率（ノーマル） Story clear rate, Normal (percentage with 2 decimals)", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "ストーリーのクリア率（ハード） Story clear rate, Hard", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "ストーリーのクリア率（ベリーハード） Story clear rate, Very Hard", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "総ライダーポイント Total Rider Points (whether lifetime earned or currently held is unknown)", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "フリーバトル総試合数 Total Free Battle matches", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "フィギュア獲得総数 Figures obtained (x/22)", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "ポスター獲得総数 Posters obtained (x/36)", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "総プレイ時間 Total play time", "where": "My Page > プレイヤーデータ", "confidence": "high" },
+    { "stat": "CLEAR! mark per story stage", "where": "Story map", "confidence": "high" },
+    { "stat": "Per-battle score, Rider Boosts collected, Scramble Blasts used, damage dealt, Rider Points earned (not cumulative)", "where": "Story battle result screen", "confidence": "high" }
+  ],
+  "versionNotes": [
+    { "note": "Switch only; no other platform version found.", "confidence": "medium" },
+    { "note": "Ver.1.0.1 (2018-11-29): stability; fixed total play time on My Page and reset the recorded play time on applying.", "confidence": "high" },
+    { "note": "Ver.1.1.0 (2018-12-25): stability and adjustments; Geiz's X special changed from Fourze Armor to Double Armor (Up+X keeps Fourze Armor).", "confidence": "high" },
+    { "note": "Ver.1.2.0 (2019-01-15): added playable Kamen Rider Woz; controller bug fix. Whether it changed any My Page totals is unknown.", "confidence": "high" },
+    { "note": "The Asian release has English text with Japanese voices; an in-game language setting (言語設定/Language) exists. Official English menu labels for My Page, clear conditions, figures, posters and difficulties were not confirmed.", "confidence": "medium" }
+  ],
+  "conflicts": [
+    "Higher difficulty access: the official manual says it is per stage, after clearing both of that stage's conditions. Press/reviews say it opens after clearing the story once. Trust the manual.",
+    "Dengeki says characters other than Zi-O and Geiz can take on the harder mode after a story clear; the manual says any cleared stage allows free character selection."
+  ],
+  "gaps": [
+    "Exact number of story missions/stages and bonus missions. The manual screenshot clear rate of 6.94% equals 5/72, which hints at a denominator of 72 (or a multiple), but that is arithmetic inference only and must not be used as a count.",
+    "Whether the story clear rate reaches 100% on story clear conditions alone, or also needs mission clear conditions and bonus missions.",
+    "Which missions award which figure or poster, and whether all 22 figures and 36 posters are obtainable in story alone or need Hard / Very Hard. No list was found.",
+    "Whether the figure/poster totals (22/36) match the retail patched build.",
+    "Whether the map visibly marks met mission conditions separately from CLEAR!, and whether unmet ones can be retried in every case (manual indicates cleared stages are replayable).",
+    "Whether bonus missions can be permanently missed or appear randomly.",
+    "Episode-to-Chapter ranges are only partly known: unlock points are listed, full ranges are not. No full stage list with enemies was found.",
+    "Japanese chapter titles, and whether the English chapter titles are official.",
+    "Full list of story bosses other than Kamen Rider Core; Shadow Moon appears as a story enemy, but the placement of its fights is unconfirmed.",
+    "Ending content and any post-ending content (extra chapter, Woz-related content). No alternate endings found, absence not proven.",
+    "Woz unlock condition.",
+    "Manual pages 02-04, 06-13, 15, 19-23 were not read (outside campaign or not opened); no dedicated title/achievement screen appears on the main menu."
+  ]
+}
