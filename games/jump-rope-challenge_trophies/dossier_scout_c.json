@@ -1,0 +1,176 @@
+{
+  "beat": "progression systems and trackable statistics",
+  "game": "Jump Rope Challenge",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "counter",
+      "name": "Current day's jump count",
+      "detail": "Main on-screen counter, mirrored by the rabbit. It is a daily figure: the date rolls over at 00:00 and, if play crosses midnight, the count restarts from 0 for the new day. One French review also describes a yellow bubble showing the number every ten jumps.",
+      "trackable": "Play screen. Saved per day into the record history.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Jump-Rope-Challenge-1797663.html", "https://gamenyan.net/jumpropechallenge100day/", "https://gouaig.fr/test-jump-rope-challenge-switch-un-jeu-gratuit-addictif"]
+    },
+    {
+      "category": "history",
+      "name": "Daily record history (line graph / timeline)",
+      "detail": "Each day's total is recorded and can be reviewed. Described as a line graph (Japanese Wikipedia, Ameblo), a timeline (English Wikipedia citing Mashable) and entries 'Day1, Day2...' (build-up.jp). No source describes a calendar with dates or stamps.",
+      "trackable": "In-game record view. Exact menu name and button not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://ja.wikipedia.org/wiki/ジャンプロープ_チャレンジ", "https://en.wikipedia.org/wiki/Jump_Rope_Challenge", "https://build-up.jp/health/5807/", "https://ameblo.jp/1122-1112/entry-12915334662.html"]
+    },
+    {
+      "category": "daily goal",
+      "name": "Daily jump goal",
+      "detail": "Default 100. Player-adjustable in steps of 100. Launch range 100-900; version 1.1.0 raised the maximum to 3,000. Play continues after the goal is met and the background changes (reviews describe a cat background with meow sounds).",
+      "trackable": "Progress bar toward the goal on the play screen (single French source for the bar, low for that detail). Background change marks completion.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/49886/~/how-to-update-jump-rope-challenge", "https://gouaig.fr/test-jump-rope-challenge-switch-un-jeu-gratuit-addictif", "https://www.gk-gk21.com/entry/2020/06/17/000000", "https://ameblo.jp/1122-1112/entry-12915334662.html"]
+    },
+    {
+      "category": "counter cap",
+      "name": "Maximum counted jumps per day",
+      "detail": "At launch the count stopped at 900/1,000 (KoopaTV and Inside Games say the counter stops at 1,000; goal maximum was 900; Japanese Wikipedia and Ameblo say the cap was 900). After 1.1.0 the cap is 3,000 and jumps beyond it are not shown.",
+      "trackable": "Daily counter stops.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamenyan.net/jumpropechallenge100day/", "https://ja.wikipedia.org/wiki/ジャンプロープ_チャレンジ", "https://www.koopatv.org/2020/06/jump-rope-challenge-nintendo-switch-review.html", "https://www.inside-games.jp/article/2020/06/16/128773.html"]
+    },
+    {
+      "category": "100-day milestone",
+      "name": "100-day results screen and second cycle",
+      "detail": "Added in 1.2.0 (September 8, 2020). After 100 days of play, a review/results screen shows past progress, and the player may reset the records and start a new 100-day cycle. Reads as 100 cumulative days played, not consecutive; consecutiveness is not stated by any source. A Japanese blog quotes the message '100日達成！おめでとうございます！'. The specific figures on the screen are unknown.",
+      "trackable": "Results screen once 100 days are reached. Day numbering (Day1, Day2...) appears in the records.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/49886/~/how-to-update-jump-rope-challenge", "https://nintendoeverything.com/jump-rope-challenge-update-out-now-version-1-2-0/", "https://gamenyan.net/jumpropechallenge100day/"]
+    },
+    {
+      "category": "destructive action",
+      "name": "Record reset when starting a new 100-day cycle",
+      "detail": "Choosing to start the second cycle resets the records, so the first cycle's history would presumably no longer be viewable. Whether the reset is optional to decline or offered again later is not confirmed.",
+      "trackable": "n/a",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://nintendoeverything.com/jump-rope-challenge-update-out-now-version-1-2-0/", "https://gamenyan.net/jumpropechallenge100day/"]
+    },
+    {
+      "category": "session timer",
+      "name": "Play time display",
+      "detail": "Timer at the top right of the screen. A Japanese blog says it wraps from 99:59 to 00:00. Whether the time is saved to the history is unknown.",
+      "trackable": "Play screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://gamenyan.net/jumpropechallenge100day/", "https://build-up.jp/health/5807/"]
+    },
+    {
+      "category": "visual milestone",
+      "name": "Flower added every 100 jumps",
+      "detail": "Inside Games says a flower is added at the top right for every 100 jumps. Not corroborated.",
+      "trackable": "Play screen, per day.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.inside-games.jp/article/2020/06/16/128773.html"]
+    },
+    {
+      "category": "two-player",
+      "name": "Two-player mode",
+      "detail": "Each player holds one Joy-Con on the same console; the screen shows the two players' combined jump total (two rabbits). No online features. Whether two-player jumps feed the daily record or goal is unknown.",
+      "trackable": "Combined count on the play screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://ja.wikipedia.org/wiki/ジャンプロープ_チャレンジ", "https://www.higopage.com/wp/2020/06/jump-rope-challenge/", "https://ameblo.jp/1122-1112/entry-12915334662.html", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/49745/~/jump-rope-challenge---frequently-asked-questions"]
+    },
+    {
+      "category": "move",
+      "name": "Double under (double jump)",
+      "detail": "Added in 1.1.0. Triggered by swinging the Joy-Con fast. How it is counted and whether double unders are tallied separately is unknown.",
+      "trackable": "No separate double-under counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://miketendo64.com/2021/05/18/switch-history-jump-rope-challenge/", "https://gamenyan.net/jumpropechallenge100day/"]
+    },
+    {
+      "category": "alternative motion",
+      "name": "No-jump play (knee bends or arm movement only)",
+      "detail": "Officially supported. The game reads only the arm/Joy-Con motion, so jumping is not verified. One forum user says only the right Joy-Con is sensed in single player (low). This is not a separate mode and there is no sign it is counted separately.",
+      "trackable": "Counts into the same daily total.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/jump-rope-challenge-switch/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/49745/~/jump-rope-challenge---frequently-asked-questions", "https://www.resetera.com/threads/jump-rope-challenge-released-by-nintendo-free-until-september-30.228514/"]
+    },
+    {
+      "category": "missed jumps",
+      "name": "No rope-catch or streak-break mechanic found",
+      "detail": "No source describes tripping, a miss counter, a combo or a consecutive-jump streak. A Japanese blog says there is no worry of the rope catching. Official pages mention that timing jumps and arm movements raises the count, so mistimed motions may simply not count. Absence of evidence, not a confirmed design fact.",
+      "trackable": "No streak, combo or best-consecutive display found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://ameblo.jp/1122-1112/entry-12915334662.html", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Jump-Rope-Challenge-1797663.html"]
+    },
+    {
+      "category": "cosmetics",
+      "name": "Rabbit costumes (18) and backgrounds",
+      "detail": "6 original costumes plus 12 Nintendo-themed ones from 1.1.0: Mario, Luigi, Peach, Bowser, Toad, Wario, Link, Samus, Isabelle, Inkling (girl), Inkling (boy), Arcade Bunny (Nintendo Badge Arcade). Changed with the D-pad left/right. 1.1.0 also added six background images. No unlock conditions found (one launch review says there are none). The goal-reached background change is the only conditional visual.",
+      "trackable": "No collection screen or counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://barukazu.com/nintendoswitch/jump-rope-challenge-update-new-costume/", "https://www.famitsu.com/news/202007/02201499.html", "https://miketendo64.com/2021/05/18/switch-history-jump-rope-challenge/", "https://www.koopatv.org/2020/06/jump-rope-challenge-nintendo-switch-review.html", "https://geektogeekmedia.com/geekery/reviews/jump-rope-challenge-video-game-review/"]
+    },
+    {
+      "category": "community total",
+      "name": "Worldwide jump total (publicity only)",
+      "detail": "Nintendo announced 200 million jumps after 3 days and over 2.5 billion after about three months, via social media and news. No source shows an in-game worldwide counter, and the FAQ says the game has no online features.",
+      "trackable": "Not displayed in game, as far as found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://x.com/Nintendo/status/1273814180974354432", "https://x.com/Nintendo/status/1311122511275286528", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/49745/~/jump-rope-challenge---frequently-asked-questions"]
+    },
+    {
+      "category": "randomness",
+      "name": "No randomised progression found",
+      "detail": "No random rewards or drops reported. One blog says backgrounds change daily; selection logic unknown.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://www.higopage.com/wp/2020/06/jump-rope-challenge/"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Today's jump count (0 to 3,000 cap)", "where": "Play screen; resets at 00:00", "confidence": "high" },
+    { "stat": "Jumps per day, historical", "where": "In-game record graph/timeline", "confidence": "high" },
+    { "stat": "Daily goal progress (goal 100 to 3,000, steps of 100)", "where": "Play screen; background changes when met. Progress bar reported by one source", "confidence": "high" },
+    { "stat": "Number of days played (Day N, up to the 100-day milestone)", "where": "Record history (Day1, Day2...) and 100-day results screen", "confidence": "medium" },
+    { "stat": "Play time", "where": "Top right of play screen (99:59 wraps)", "confidence": "medium" },
+    { "stat": "Two-player combined jumps", "where": "Play screen in two-player mode", "confidence": "medium" },
+    { "stat": "Hundreds reached today (flowers)", "where": "Top right of play screen", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "Launch version (June 15/16, 2020): goal 100-900, count capped at 900 or 1,000 (sources differ), 6 costumes, no double under.", "confidence": "medium" },
+    { "note": "Ver. 1.1.0 (July 1 US / July 2 JP, 2020): double under, goal maximum 3,000, 6 new backgrounds, 12 new costumes, fixes.", "confidence": "high" },
+    { "note": "Ver. 1.2.0 (September 8, 2020): results screen after 100 days, option to start a second 100-day cycle, fixes. Latest version found.", "confidence": "high" },
+    { "note": "Originally to be delisted September 30, 2020; kept free with no end date. Nintendo FAQ states no plans to remove it and no plans for additional content.", "confidence": "high" },
+    { "note": "Nintendo Switch 2: US store page lists it as supported, behaviour consistent with Nintendo Switch. No Switch 2 specific update or features found.", "confidence": "high" },
+    { "note": "Requires two Joy-Con; TV or tabletop mode only. Switch Lite: the US store page says not compatible, while the Nintendo FAQ and EU page say it can be played by pairing separate Joy-Con.", "confidence": "high" },
+    { "note": "Save Data Cloud backup is listed as supported.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "No all-time / lifetime jump total confirmed anywhere in the game. Pocket-lint says the game 'tracks your totals over time', which is ambiguous and may only mean the daily history.",
+    "No best-day / personal-record display confirmed. A Japanese search summary mentioned comparison with the previous day's result, but it could not be traced to a readable page.",
+    "No consecutive-day streak counter found, and no source says whether the 100 days must be consecutive or whether a skipped day appears in the graph.",
+    "No best consecutive jumps, combo, miss count, speed, pace or tempo statistic found. Music tempo adapts to jump pace (one review) but no number is shown.",
+    "Contents of the 100-day results screen are unknown (total jumps? average? best day?). Needs a screenshot or video.",
+    "Whether 'days' on the record/100-day counter means days with any jumps or days where the goal was met.",
+    "Whether the history keeps entries beyond 100 days if the player declines the reset, and how many days the graph shows.",
+    "Exact reset prompt wording and whether declining it lets the player reset later.",
+    "Whether two-player jumps count toward the solo daily record and goal.",
+    "How a double under increments the counter (1 or 2) and whether it is tallied separately.",
+    "Whether a calories estimate or any body-related figure is shown (none mentioned).",
+    "Behaviour under console clock changes (date manipulation) not documented.",
+    "Exact names of the original 6 costumes and of the backgrounds.",
+    "Could not open Nintendo Japan support pages, Nintendo Life review, Siliconera, NamuWiki, Fandom or the Japanese game wikis (403/402); no gameplay screenshot or video was visually inspected."
+  ]
+}
