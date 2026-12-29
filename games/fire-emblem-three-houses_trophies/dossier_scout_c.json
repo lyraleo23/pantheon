@@ -1,0 +1,314 @@
+{
+  "beat": "systems",
+  "game": "Fire Emblem: Three Houses",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "professor level",
+      "name": "Professor Level E to A+",
+      "detail": "Ten ranks with cumulative professor EXP: E 0, E+ 100, D 1500, D+ 3600, C 6400, C+ 10900, B 16300, B+ 24000, A 32800, A+ 44500. Activity points rise 1 to 10 (one per rank), lecture points 3 to 7, battle points 1 to 3 (2 at C+, 3 at A+). Monthly funds 1000 to 5000G (cap from C). Greenhouse seeds 1 to 5.",
+      "trackable": "Professor Level is shown in-game as a letter rank; exact screen and whether the EXP number is visible were not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/Professor_Level"]
+    },
+    {
+      "category": "professor level",
+      "name": "Professor Level unlocks",
+      "detail": "Adjutant slot 1 at C, 2 at B, 3 at A. Master class exams need C or higher. Forge recipes are rank-gated from E+ to A+ (rusted weapons that become Archanean regalia need A+).",
+      "trackable": "Via the professor rank.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://fireemblemwiki.org/wiki/Professor_Level", "https://serenesforest.net/three-houses/miscellaneous/adjutants/", "https://serenesforest.net/three-houses/classes/class-change/"]
+    },
+    {
+      "category": "professor level",
+      "name": "Realistic timing of A+",
+      "detail": "No source found states which chapter A+ is reached. Recollection only: a focused first playthrough reaches A or A+ in Part 2, not early. In New Game+ A+ can be bought outright for 4500 renown (nine steps of 500).",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["recollection", "https://forums.serenesforest.net/topic/88574-new-game-guide/", "https://fireemblemwiki.org/wiki/New_Game_%2B"]
+    },
+    {
+      "category": "class tiers",
+      "name": "Beginner / Intermediate / Advanced / Master",
+      "detail": "Levels 5 / 10 / 20 / 30 with Beginner, Intermediate, Advanced, Master Seals (Dark Seal for Dark Mage). Beginner: Myrmidon, Soldier, Fighter, Monk. Intermediate: Lord (house leaders only), Mercenary, Thief, Armored Knight, Cavalier, Brigand, Archer, Brawler (M), Mage, Dark Mage (M), Priest, Pegasus Knight (F). Advanced: Hero (M), Swordmaster, Assassin, Fortress Knight, Paladin, Wyvern Rider, Warrior, Sniper, Grappler (M), Warlock, Dark Bishop (M), Bishop. Master: Falcon Knight (F), Wyvern Lord, Mortal Savant, Great Knight, Bow Knight, Dark Knight, Holy Knight, War Master (M), Gremory (F). Master also needs Professor Level C.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://serenesforest.net/three-houses/classes/class-change/", "https://serenesforest.net/three-houses/classes/"]
+    },
+    {
+      "category": "class tiers",
+      "name": "Unique and DLC classes",
+      "detail": "Unique: Noble, Commoner, Dancer, Enlightened One, Armored Lord, High Lord, Wyvern Master, Emperor, Great Lord, Barbarossa, Death Knight. DLC Special (level 20, Expansion Pass): Trickster, War Monk/War Cleric, Dark Flier (F), Valkyrie (F). The source labels Death Knight as DLC, which conflicts with recollection (base game, tied to Jeritza/Dark Seal); treat its status as unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/classes/"]
+    },
+    {
+      "category": "certification exam",
+      "name": "Certification exams",
+      "detail": "Success rate is displayed after choosing a class and depends on skill levels versus the recommended ranks. Below 30% the exam cannot be attempted. A passed class never needs retaking. A seal is consumed even on failure (single guide).",
+      "trackable": "Success percentage on the certification screen. No lifetime counter of exams passed or failed was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/classes/class-change/", "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77587/classes"]
+    },
+    {
+      "category": "missable",
+      "name": "Dancer class (White Heron Cup)",
+      "detail": "Chapter 9 (Ethereal Moon) is the only chance. One student per playthrough; Byleth cannot be a Dancer. The representative must be chosen before the deadline within that month.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://attackofthefanboy.com/guides/fire-emblem-three-houses-guide-how-to-unlock-the-dancer-class/", "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77770/chapter-9-ethereal-moon"]
+    },
+    {
+      "category": "class mastery",
+      "name": "Mastered classes",
+      "detail": "Class mastery is per unit and per class, is carried into New Game+ only as a purchasable unlock (500 renown per level/mastery; recruited units only). Saint Cethleann statue gives Class Mastery gain +1.",
+      "trackable": "Per-unit mastery is shown on unit screens (recollection, exact screen not confirmed). No account-wide count of mastered classes was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/New_Game_%2B", "https://serenesforest.net/three-houses/monastery/renown-saint-statues/"]
+    },
+    {
+      "category": "skill levels",
+      "name": "Skill levels",
+      "detail": "Skills: Sword, Lance, Axe, Bow, Brawling, Reason, Faith, Authority, Heavy Armor, Riding, Flying. Ranks E to S+ (rank scale is recollection).",
+      "trackable": "Shown per unit on the roster/goals screens.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/monastery/renown-saint-statues/", "recollection for the E to S+ scale"]
+    },
+    {
+      "category": "budding talent",
+      "name": "Budding talents",
+      "detail": "Unlocked by repeatedly training the hidden skill. Serenes list (may be incomplete, it was condensed by the fetch tool): Faith: Byleth, Dorothea. Reason: Edelgard, Felix, Balthus, Sylvain, Ignatz, Flayn. Riding: Dimitri, Bernadetta, Anna. Axe: Claude, Hapi. Lance: Hubert, Marianne, Ashe. Bow: Mercedes, Yuri. Sword: Lysithea. Heavy Armor: Hilda, Ferdinand. Brawling: Constance. Flying: Jeritza. Balthus, Hapi, Yuri, Constance and Anna require the Expansion Pass.",
+      "trackable": "Stars appear next to the skill category once the talent is discovered and fill as it is trained. No account-wide count found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/characters/budding-talents/", "https://www.rpgsite.net/feature/8769-fire-emblem-three-houses-budding-talents-hidden-talents-and-their-bonuses"]
+    },
+    {
+      "category": "gambit",
+      "name": "Gambits",
+      "detail": "35 distinct gambits listed, e.g. Stride, Onslaught, Impregnable Wall, Retribution, Dance of the Goddess. The list may include gambits tied to battalions that are not freely obtainable or are DLC.",
+      "trackable": "Shown on the battalion/unit screens. No gambit usage counter or collection screen found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/miscellaneous/gambits/"]
+    },
+    {
+      "category": "battalion",
+      "name": "Battalions",
+      "detail": "Hired from the Knights (guild) at the monastery; they level up with use; each requires a minimum Authority rank (E to A). Battalions and their EXP carry into New Game+ automatically. A Serenes table yields about 186 unique names, but it includes enemy battalions, so it is not a player collection total. Some battalions are quest, paralogue or DLC bound.",
+      "trackable": "Battalion inventory in the Inventory menu. No 'x of y' collection counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/miscellaneous/battalions/", "https://fireemblemwiki.org/wiki/New_Game_%2B"]
+    },
+    {
+      "category": "adjutant",
+      "name": "Adjutants",
+      "detail": "Unlock at Professor Level C (assign with Y on deployment screen), max 3 slots. Three types: Follow-Up, Guard, Heal, scaling with support rank.",
+      "trackable": "No adjutant counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://serenesforest.net/three-houses/miscellaneous/adjutants/", "https://fireemblemwiki.org/wiki/Professor_Level"]
+    },
+    {
+      "category": "combat arts",
+      "name": "Combat arts",
+      "detail": "Learned through skill ranks, budding talents, class mastery and relics; equipped from the Inventory menu. Total count not verified.",
+      "trackable": "Per-unit list only.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://samurai-gamers.com/fire-emblem-three-houses/menu-guide/", "recollection"]
+    },
+    {
+      "category": "divine pulse",
+      "name": "Divine Pulse",
+      "detail": "Starts with 3 charges; maximum 13 on Normal and Hard, 10 on Maddening. Charges grow with story progress and one from each of the four statues' 3000-renown tier.",
+      "trackable": "Remaining charges shown in battle. No counter of lifetime uses found, so a 'finish without rewinding' condition has no confirmed game-side tracking.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/Divine_Pulse"]
+    },
+    {
+      "category": "statues",
+      "name": "Saint Statues: Saint Cichol, Saint Cethleann, Saint Macuil, Saint Indech",
+      "detail": "Cathedral, available after the Chapter 5 quest 'Tending to the Saints'. Tiers at cumulative 200, 500, 1000, 2000, 3000, 4000, 5000, 7500, 10000 renown; 10000 per statue, 40000 total. Tier 3000 = Divine Pulse +1; tier 10000 = stat caps +5. Progress carries into New Game+.",
+      "trackable": "Statue levels visible at the statues in the Cathedral.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://serenesforest.net/three-houses/monastery/renown-saint-statues/", "https://fireemblemwiki.org/wiki/New_Game_%2B", "https://gamefaqs.gamespot.com/switch/204445-fire-emblem-three-houses/faqs/77587/renown-saint-statues-and-ng"]
+    },
+    {
+      "category": "renown",
+      "name": "Renown",
+      "detail": "Earned: completing a chapter mission with Byleth as MVP (100), skirmishes (100), quests, route clear, Cindered Shadows (10000). Per the wiki, New Game+ clear bonus is 10000 per cleared playthrough on the same save up to 50000, and clearing gives 3000/6000/9000 on Normal/Hard/Maddening. How those two interact was not verified. Cap 999999. Spent on statues, NG+ buybacks and Abyss features.",
+      "trackable": "Current renown total is displayed (spendable balance, not lifetime earned).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/Renown"]
+    },
+    {
+      "category": "forge and repair",
+      "name": "Blacksmith forging and repair",
+      "detail": "Opens in the marketplace after the Chapter 5 quest 'Forge the Way'. Forging into '+' or higher weapons uses Smithing Stone, Wootz Steel, Black-Sand Steel, Arcane Crystal, Venomstone, Mythril, Agarthium plus gold and a professor rank. Weapons cannot be renamed. Repair costs half the shop value. Rusted weapons can be restored.",
+      "trackable": "No forge/repair counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://serenesforest.net/three-houses/miscellaneous/forge-repair/"]
+    },
+    {
+      "category": "relics",
+      "name": "Hero's Relics",
+      "detail": "Umbral Steel (from monsters) repairs: Thunderbrand, Blutgang, Sword of the Creator, Lance of Ruin, Areadbhar, Luin, Freikugel, Crusher, Failnaught. Sword of the Creator comes in Chapter 4; Aymr, Areadbhar, Failnaught are Part 2 route-specific. Several others come from paralogues that need the relevant characters recruited, so they are missable per route/run.",
+      "trackable": "Only as inventory items; no relic collection screen found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/miscellaneous/forge-repair/", "https://www.shacknews.com/article/113153/how-to-get-all-hero-relic-weapons-in-fire-emblem-three-houses"]
+    },
+    {
+      "category": "seminar",
+      "name": "Seminars",
+      "detail": "Free-day (Sunday) activity available from the 25th of the 5th month; instructor teaches two skills; attendance depends on study goals and motivation.",
+      "trackable": "No seminar counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://serenesforest.net/three-houses/monastery/seminars/"]
+    },
+    {
+      "category": "goals",
+      "name": "Goals",
+      "detail": "Per-character study goals set in the Goals menu, which also shows motivation and skill levels.",
+      "trackable": "Goals menu; no record of completed goals found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://samurai-gamers.com/fire-emblem-three-houses/menu-guide/"]
+    },
+    {
+      "category": "supports",
+      "name": "Support ranks and totals",
+      "detail": "Ranks C to A, with some C+, B+, A+; pairs cap between B and A; only Byleth reaches S. 304 supporting pairs counting male and female Byleth separately, 28 of them DLC. Anna has no supports. A single save cannot see all of them (route and Byleth gender).",
+      "trackable": "Support menu in-game (per file); Support Log under title-screen Extras. No completion percentage found.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/List_of_supports_in_Fire_Emblem:_Three_Houses"]
+    },
+    {
+      "category": "supports",
+      "name": "S support",
+      "detail": "Chosen once, at a calendar event just before the final battle, among characters at A/A+ with Byleth (which partners qualify at exactly A vs A+ not verified). The scene plays after the endgame if the partner survived. One per playthrough. Sources differ on the chapter number per route.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": ["https://fireemblem.fandom.com/wiki/Support"]
+    },
+    {
+      "category": "supports",
+      "name": "Time-locked supports",
+      "detail": "Some C/B conversations must be started before the time skip or the chain is locked until another playthrough. Community examples: Byleth-Leonie C before end of Chapter 9; Byleth-Edelgard C and C+ before Chapter 11; Dimitri-Felix C and Dedue-Shamir C pre-skip. Most A supports are Part 2 only. Do not build anything on individual deadlines without checking.",
+      "missable": true,
+      "confidence": "low",
+      "sources": ["https://forums.serenesforest.net/topic/88696-time-locked-support-conversations-compilation-thread-minor-spoilers/ (seen only through search summary; page returned 403)", "https://gamefaqs.gamespot.com/boards/204445-fire-emblem-three-houses/77959892"]
+    },
+    {
+      "category": "records",
+      "name": "Title screen Extras",
+      "detail": "Contains music library, movie gallery, Support Log, Event Gallery (unlocked after clearing the game; Goddess Tower events added in 1.0.2), voice language and data wipe. Two songs reportedly unlock only with Japanese voice.",
+      "trackable": "Lists unlocked entries; no percentage or total counter found. Cross-file persistence of these galleries is likely but not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://samurai-gamers.com/fire-emblem-three-houses/game-modes-4/", "https://fireemblemwiki.org/wiki/List_of_version_differences/Fire_Emblem:_Three_Houses", "https://gamefaqs.gamespot.com/boards/204445-fire-emblem-three-houses/77953714"]
+    },
+    {
+      "category": "records",
+      "name": "In-game menu (pocket diary)",
+      "detail": "Menu entries: Goals, Roster, Inventory, Support, Quests, Storehouse, Save, Guide, Options, Calendar. No Records, Statistics, Journal-of-stats or Achievements entry. Guide is a set of help articles unlocked by progress.",
+      "trackable": "Quests menu shows completed and pending quests.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://samurai-gamers.com/fire-emblem-three-houses/menu-guide/"]
+    },
+    {
+      "category": "records",
+      "name": "Per-unit battle and victory counts",
+      "detail": "Recollection only: unit data and/or the ending epilogue show each character's battle count and victory (kill) count. No search result confirmed this.",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["recollection"]
+    },
+    {
+      "category": "new game plus",
+      "name": "New Game+ carry-over",
+      "detail": "Needs a cleared save. Automatic: renown, hired battalions and their EXP, shop inventories, statue levels, play time, and Abyss improvements (DLC). Not carried: gold. Buyable with renown at Byleth's journal: professor level (500 per step), skill levels and class masteries (500 each, recruited units only), Byleth supports (400 each, only if possible on that route), crest items (1000). Only levels/supports actually unlocked in the source file can be bought.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://fireemblemwiki.org/wiki/New_Game_%2B", "https://www.rpgsite.net/feature/8750-fire-emblem-three-houses-new-game-plus-and-renown-guide", "https://gamewith.net/fire-emblem-three-houses/article/show/10486"]
+    },
+    {
+      "category": "save system",
+      "name": "Save slots",
+      "detail": "25 slots since version 1.1.0 (5 before). Cindered Shadows has its own separate saves (3) and autosave.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://fireemblemwiki.org/wiki/List_of_version_differences/Fire_Emblem:_Three_Houses", "https://nintendoeverything.com/fire-emblem-three-houses-update-out-now-version-1-2-0/", "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses"]
+    },
+    {
+      "category": "difficulty",
+      "name": "Maddening",
+      "detail": "Free in version 1.0.2; Normal and Hard from launch; Casual and Classic styles (recollection). Cindered Shadows has only Normal and Hard. Clearing Maddening without New Game+ changes the title screen (single wiki claim).",
+      "trackable": "Title-screen change only (unverified).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://fireemblemwiki.org/wiki/List_of_version_differences/Fire_Emblem:_Three_Houses", "https://fireemblemwiki.org/wiki/Downloadable_content_in_Fire_Emblem:_Three_Houses"]
+    },
+    {
+      "category": "rng",
+      "name": "RNG elements",
+      "detail": "Confirmed: certification exam success is a percentage. Recollection: level-up growths, lecture critical results, tournament outcomes, fishing and greenhouse yields, combat hit/crit are random; Divine Pulse rewinds do not reliably reroll the same action.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://serenesforest.net/three-houses/classes/class-change/", "recollection"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Professor Level rank (E to A+)", "where": "In-game HUD/monastery menus", "confidence": "medium" },
+    { "stat": "Renown balance", "where": "Statue / renown spending screens", "confidence": "medium" },
+    { "stat": "Saint statue levels (4)", "where": "Cathedral statues", "confidence": "high" },
+    { "stat": "Unit level, skill ranks, class mastery", "where": "Roster / unit screens, per file", "confidence": "medium" },
+    { "stat": "Support ranks per pair", "where": "Support menu (per file); Support Log in Extras", "confidence": "medium" },
+    { "stat": "Completed quests", "where": "Quests menu", "confidence": "medium" },
+    { "stat": "Unlocked events, movies, music", "where": "Title screen Extras galleries; no percentage found", "confidence": "medium" },
+    { "stat": "Divine Pulse remaining charges", "where": "Battle", "confidence": "high" },
+    { "stat": "Per-unit battles / victories", "where": "Unconfirmed (recollection)", "confidence": "low" }
+  ],
+  "versionNotes": [
+    { "note": "1.0.1 (26 Jul 2019): free - eShop link on title, outfit change for Byleth in quarters, fixes. Paid wave 1: Officers Academy outfits.", "confidence": "high" },
+    { "note": "1.0.2 (10/11 Sep 2019): free - Maddening, larger NG+ renown bonus, Goddess Tower scenes in Event Gallery, new male Byleth English voice. Paid wave 2: five auxiliary battles, supply items, music track, loungewear and glasses.", "confidence": "high" },
+    { "note": "1.1.0 (8 Nov 2019): free - save slots 5 to 25, Jeritza recruitable from Chapter 13 (Crimson Flower only), more allies in Part 2. Paid wave 3: Anna, sauna, animal feeding, extra quests, outfits, maid/butler battalions.", "confidence": "high" },
+    { "note": "1.1.1 (19 Dec 2019): only supports the paid Sothis Regalia outfit.", "confidence": "medium" },
+    { "note": "1.2.0 (13 Feb 2020): free - lost-item delivery and tea with Rhea, new Bernadetta support partner, outfit options, fixes (free status of the non-Rhea items is inferred from not being labeled DLC). Paid wave 4: Cindered Shadows, Abyss, Yuri/Balthus/Constance/Hapi, new classes, paralogues. A 'sauna statistic' is mentioned in the notes; meaning unclear.", "confidence": "medium" },
+    { "note": "Expansion Pass is sold as one bundle only. A platinum-style list should not require it unless the design explicitly allows DLC.", "confidence": "medium" },
+    { "note": "1.2.0 is reported as the latest version by the wiki; five updates since launch.", "confidence": "medium" },
+    { "note": "Fire Emblem Warriors: Three Hopes content was deliberately excluded.", "confidence": "high" }
+  ],
+  "gaps": [
+    "The game has no confirmed achievement list, Records or statistics menu; absence rests on one menu guide and failed searches, not an official statement.",
+    "Could not confirm per-unit battle/victory counters or MVP counts anywhere (menus or epilogue). Verify before any kill/battle-count trophy.",
+    "No confirmed counters for: enemies defeated, gambits used, Divine Pulse uses, exams passed, forges/repairs, fish caught, meals, tea parties, seminars, tournament wins.",
+    "No confirmed completion percentage or 'x of y' total in Support Log, Event Gallery, music or movie galleries; persistence across save files not confirmed.",
+    "Professor EXP table and activity point values come from one wiki page (Serenes professor page returned 404).",
+    "No source for the chapter at which A+ is realistically reached.",
+    "Exact per-chapter support deadlines not verified (Serenes thread returned 403; wiki page truncated).",
+    "Exact A vs A+ requirement for S support per partner and the chapter of the S-support event per route not verified.",
+    "Budding talent list may be incomplete; Death Knight DLC/base status conflicts.",
+    "Total combat arts, abilities and player-obtainable battalion counts not established.",
+    "Interaction between the 10000-per-playthrough NG+ renown bonus and the 3000/6000/9000 difficulty bonus not resolved.",
+    "Meaning of the 1.2.0 'sauna statistic' unknown.",
+    "Did not check Nintendo's own patch-note page directly; did not check for any post-2020 or Switch 2-era patch.",
+    "Difficulty-change rules mid-file (lowering difficulty) and Casual/Classic locks not verified."
+  ]
+}
