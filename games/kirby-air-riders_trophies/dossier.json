@@ -1,0 +1,1332 @@
+{
+  "game": "Kirby Air Riders",
+  "platform": "Nintendo Switch 2",
+  "mode": "genesis",
+  "conflicts": [
+    "City Trial stat cap: 19 vs 18 (HP 16).",
+    "CPU levels: 1-9 vs 1-10.",
+    "Ver. 1.1.1 date: 19 vs 20 November 2025.",
+    "Starting riders and machines: some also appear as checklist rewards.",
+    "Lowest Road Trip difficulty: Casual vs Easy.",
+    "Stage 11 boss choice differs between sources.",
+    "Standard machine count: 22, 23 or 24.",
+    "Which square gives Hydra part X or Y."
+  ],
+  "findings": [
+    {
+      "category": "platform",
+      "name": "Nintendo Switch 2 exclusive",
+      "detail": "Released November 20, 2025. Developed by Bandai Namco Studios and Sora Ltd., published by Nintendo, directed by Masahiro Sakurai.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "platform",
+      "name": "No native achievement list",
+      "detail": "Switch 2 has no system-wide achievement or trophy system, and the game is on no other platform. The in-game Checklist is the closest equivalent. Sources on the system date from 2025; no later change found.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://kotaku.com/switch-2-nintendo-no-achievements-trophies-xbox-steam-1851775079",
+        "https://insider-gaming.com/nintendo-switch-2-wont-have-achievements/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Road Trip",
+      "detail": "Single-player story mode. Branching route of numbered stages; the player picks challenges built on the other modes, gains stats, machines and Road Miles (currency spent in shops), and picks route characters at crossroads.",
+      "trackable": "Road Trip has its own Checklist of 150 blocks; story cutscenes collected under Collection > Movies.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "stage",
+      "name": "Road Trip stage and path names",
+      "detail": "1: Grassland Lane. 2: Big Brawny Jungle / Mega-Blossom Meadow / Sugarcoated Straightaway. 3: Glowtree Garden Drive / Metro Motorway / Lake-Breeze Lane / Prism Overpass. 4: Freezing Freeway / Full-Throttle Racetrack / Mushgloom Route. 5: Reefside Ride. 6: Mt. Daylight Pass / Sunset Shoreline. 7: Bone-Dry Run / Silent Side Street / Low-Road Cavern. 8: Digital Superhighway / Neon Promenade. 9: Foundry Thoroughfare / Crystal-Clear Crossing / Boiler Boulevard. 10: Ruinous Runway / Deep-Dive Drive. 11: The Farthest Reach. 12: Journey's End (true ending only). Slashes are alternative branches.",
+      "trackable": "Title screen of the mode shows the most recently played stage. No per-path completion screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Gigantes",
+      "detail": "Mandatory final boss at the end of Stage 11 on every route (normal ending), followed by a race against Noir Dedede.",
+      "trackable": "Checklist: 'Watch the normal ending in Road Trip' (reward: Gigantes legendary-machine part).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://www.thegamer.com/kirby-air-riders-true-ending-road-trip-how-to-unlock-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Noir Dedede",
+      "detail": "Recurring rival. Can replace a challenge in various stages; final race at the end of the normal ending. Defeating him drops memory fragments that unlock cutscenes (Ch. 5 tied to Stage 6, Ch. 7 to Stage 8).",
+      "trackable": "Checklist: 'Defeat Noir Dedede 7 times'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://wikirby.com/wiki/Theater",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Hyper Gigantes",
+      "detail": "True-ending only (New Game+ with all Air Ride machines). Fought before Journey's End.",
+      "trackable": "Covered by 'Defeat the true boss in Road Trip and watch the ending'.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://www.thegamer.com/kirby-air-riders-true-ending-road-trip-how-to-unlock-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Galactic Nova",
+      "detail": "True final boss at the end of Stage 12, Journey's End. The player rides Leo during this stage.",
+      "trackable": "Checklist: 'Defeat the true boss in Road Trip and watch the ending' (reward: Noir Dedede rider).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://www.thegamer.com/kirby-air-riders-true-ending-road-trip-how-to-unlock-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Marx, Robo Dedede, Zero Two, Nightmare",
+      "detail": "The four VS. Bosses. Search summaries of Game8 place Zero Two in Stage 8 Digital Superhighway, Marx in Stage 8 Neon Promenade, Nightmare in Stage 9 Crystal-Clear Crossing and Robo Dedede in Stage 9 Boiler Boulevard, so one run cannot meet both bosses of the same stage through the branches; all four reappear in the Stage 12 boss rush. Stage placement is medium-low (snippets only); boss identity is high.",
+      "trackable": "Each has a Road Trip Checklist block ('Defeat Marx' etc.) and unlocks its VS. stadium.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/VS._Boss",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://game8.co/games/Kirby-Air-Riders/archives/566997"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Dyna Blade, Kracko, Grand Wheelie",
+      "detail": "City Trial bosses also fought in Road Trip. A Game8 summary says one of the three can be chosen near the end of Stage 11; another snippet shows a VS. Kracko at Stage 3 Prism Overpass. Optional or mandatory status unconfirmed.",
+      "trackable": "Checklist: 'Defeat Dyna Blade', 'Defeat Kracko', 'Defeat Grand Wheelie'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://game8.co/games/Kirby-Air-Riders/archives/566936"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Tac, Whispy Woods, Lovely (other encounters)",
+      "detail": "Checklist has 'Defeat Tac'. Snippets mention VS. Whispy Woods at Grassland Lane and VS. Lovely at Mega-Blossom Meadow.",
+      "trackable": "'Defeat Tac' is a Checklist block.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://game8.co/games/Kirby-Air-Riders/archives/566901"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Normal ending",
+      "detail": "Clear Stage 11: beat Gigantes, then win the race against Noir Dedede. Losing that race shows a bad-ending scene ('Everything Resets') and the player can retry.",
+      "trackable": "Checklist block; the rider's icon is added to the Road Trip title screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://www.thegamer.com/kirby-air-riders-true-ending-road-trip-how-to-unlock-guide/",
+        "https://wikirby.com/wiki/Theater"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "True ending",
+      "detail": "After one clear, play New Game+ and collect all Air Ride machines (22 per Game8 and Wikipedia). Then: Hyper Gigantes, Stage 12 Journey's End boss rush, Galactic Nova. New Game+ marks paths that lead to still-missing machines with an exclamation mark; some machines are bought in shops.",
+      "trackable": "Checklist block; Movies (Grand Finale, True Credits). Whether there is a 'x/22 machines' counter is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://www.thegamer.com/kirby-air-riders-true-ending-road-trip-how-to-unlock-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "replay",
+      "name": "New Game+",
+      "detail": "Unlocked by clearing Road Trip once; required for the true ending. A WiKirby trivia note says the true ending may be reachable without it in version 1.0.0, unverified.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://www.gamereactor.eu/how-to-see-the-true-ending-and-secret-boss-in-kirby-air-riders-and-what-do-you-unlock-1637853/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Road Trip difficulties",
+      "detail": "Four: the lowest is called 'Casual' in one search summary and 'Easy' in the WiKirby summary, then Normal, Hard, Super Hard. Super Hard unlocks after one clear, has no Retry (only Start Over from stage start or midpoint) and a Super Hard run cannot change difficulty; other runs can. Retry costs Road Miles on Normal and Hard up to two times.",
+      "trackable": "Checklist: 'Clear challenges on Hard difficulty or higher 5 times' and '15 times'. No difficulty-specific clear record confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Road_Trip",
+        "https://game8.co/games/Kirby-Air-Riders/archives/566887"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "cutscene",
+      "name": "Road Trip cutscenes",
+      "detail": "Memories Ch. 1-9: 'Zorah, Cosmic Drifter' (Stage 1), 'Surrendering to Time' (3), 'A Wish for Freedom' (4), 'Creation of the Machines' (5), 'Riders and Machines as One' (beat Noir Dedede, 6), 'Zorah, Torn to Pieces' (7), 'A Call to All Machines' (beat Noir Dedede, 8), 'The Trip Begins' (9), 'Noir, Battling in Secret' (10). Also: Road Trip, Ignition Toward the End, The Last Dash, Everything Resets, Gigantes Destroyed, Credits, Hyper Gigantes, The Road to Nova, Grand Finale, True Credits.",
+      "trackable": "Viewable in Collection > Movies once unlocked. A counter there is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Theater",
+        "https://game8.co/games/Kirby-Air-Riders/archives/567471"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Route-specific machines and encounters",
+      "detail": "Taking one branch skips the others' machines and bosses in that run. Not permanently missable: New Game+ and further runs allow them. No permanently missable content found.",
+      "trackable": "New Game+ exclamation marks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://game8.co/games/Kirby-Air-Riders/archives/567458",
+        "https://www.thegamer.com/kirby-air-riders-true-ending-road-trip-how-to-unlock-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "checklist",
+      "name": "Road Trip Checklist (150 blocks)",
+      "detail": "150 tasks (two overlapping reads of the WiKirby table give 39 + 111). Includes: 'Clear stages 3 times' / '20 times', 'Clear a stage without retrying', 'Defeat a stage's final boss 3 times', 'Reach Lv. 100' / 'Reach Lv. 250', 'Obtain 12 kinds of machines', 'Obtain every kind of machine', 'Clear a challenge with every machine', 'Play Road Trip for a total of 200 min.', 'Defeat 500 enemies', 'Power up all stats to 27 or higher', 'Collect 400,000 Road Miles', 'Spend 300,000 Road Miles', 'Watch the normal ending in Road Trip', 'Defeat the true boss in Road Trip and watch the ending', 'Defeat the true final boss and fill in at least 140 Checklist blocks' (reward: a Leo part).",
+      "trackable": "Checklist grid for Road Trip.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "checklist",
+      "name": "Five Checklists: Air Ride, Top Ride, City Trial, Road Trip, Online",
+      "detail": "150 blocks each for the four main modes. '100%' (per WiKirby) = those four filled; Open Block fillers allowed but some blocks reject them; Online not required. Filling one gives an ending movie/image and other rewards.",
+      "trackable": "Grid per mode; Game8 summary reports a counter like 0/150 and 0%.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://game8.co/games/Kirby-Air-Riders/archives/565185"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Air Ride",
+      "detail": "Submodes: Race, Time Attack, Free Run, Online Match. 18 courses (9 new, 9 returning), up to 6 players.",
+      "trackable": "Air Ride Checklist. Best-time display location unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Air_Ride",
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "course",
+      "name": "Air Ride courses available from start (8)",
+      "detail": "Floria Fields, Waveflow Waters, Airtopia Ruins, Crystalline Fissure, Steamgust Forge, Cavernous Corners, Cyberion Highway, Mount Amberfalls.",
+      "trackable": "Course select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Air_Ride"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "course",
+      "name": "Air Ride courses that must be unlocked (10)",
+      "detail": "Galactic Nova (win 15 times in Air Ride); returning: Fantasy Meadows, Celestial Valley, Sky Sands, Frozen Hillside, Magma Flows, Beanstalk Park, Machine Passage, Checker Knights, Nebula Belt.",
+      "trackable": "Via Air Ride Checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Air_Ride",
+        "https://wikirby.com/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Top Ride",
+      "detail": "Submodes: Top Ride (up to 8 riders), Time Attack, Free Run. 9 courses: Flower, Flow, Air, Crystal, Steam, Cave, Cyber, Mountain, Nova. All open from start except Nova (win Top Ride 15 times). Dragoon, Hydra, Leo only in Time Attack/Free Run; Compact Star, Flight Warp Star, Gigantes unusable.",
+      "trackable": "Top Ride Checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Top_Ride"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "City Trial",
+      "detail": "Menu has City Trial (explore Skyah, 3-7 minute limit, then a Stadium; up to 16 players), Stadium (play unlocked stadiums directly) and Free Run.",
+      "trackable": "City Trial Checklist (150 blocks).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/City_Trial",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68636/~/how-to-start-a-multiplayer-game-(kirby-air-riders)",
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "stadium",
+      "name": "Stadium types (16, including VS. Gigantes) with variant counts",
+      "detail": "Kirby Melee (2), Dustup Derby (5), Big Battle (3), Single Race (17), Drag Race (4), Oval Circuit (1), Rail Panic (1), Beam Gauntlet (2), Air Glider (1), High Jump (1), Target Flight (3), VS. Boss (4: VS. Marx, VS. Robo Dedede, VS. Zero Two, VS. Nightmare), Gourmet Race (1), Skydive (2), Button Rush (2), VS. Gigantes (1). Counts sum to 50.",
+      "trackable": "Stadium menu lists stadiums once unlocked/played. No counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/City_Trial",
+        "https://wikirby.com/wiki/Stadium"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "stadium",
+      "name": "Stadium variants gated behind the City Trial Checklist",
+      "detail": "Kirby Melee 2; Dustup Derby 3, 4, 5; Target Flight 2, 3; Big Battle 2, 3; Skydive 2; Beam Gauntlet 2; Button Rush 2; Drag Race 3, 4; VS. Gigantes. The list may be incomplete. VS. bosses unlock by defeating the boss in Road Trip or via the Online Checklist. Snippets also say a stadium becomes selectable in Stadium mode once played in City Trial.",
+      "trackable": "City Trial Checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://wikirby.com/wiki/VS._Boss",
+        "https://wikirby.com/wiki/Stadium"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Free Run",
+      "detail": "Not one standalone mode: it is a submode of Air Ride, Top Ride and City Trial. No opponents; no time limit. City Trial Free Run has no items or events, unlocked machines except Gigantes are parked in the underground mall lot, and no CPUs or figure players. Compact Star and Flight Warp Star are available there by default.",
+      "trackable": "Some Checklist tasks use it. No Free Run completion display found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/City_Trial",
+        "https://wikirby.com/wiki/Air_Ride",
+        "https://wikirby.com/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Riders available from start (conflicted)",
+      "detail": "WiKirby summary says Kirby, King Dedede, Meta Knight, Waddle Dee. But the Checklist table also lists King Dedede and Waddle Dee as Road Trip rewards, and Kirby and King Dedede as City Trial rewards. Do not build on this.",
+      "trackable": "Unconfirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "checklist",
+      "name": "Five Checklists: Air Ride, Top Ride, City Trial, Road Trip, Online",
+      "detail": "150 squares each (10 rows x 15), 750 total. Online tab was added by the Ver. 1.1.1 day-one update.",
+      "trackable": "Checklist screens; ZL opens a pop-up from most menus.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WK-CHK",
+        "WK-CL",
+        "WK-UPD"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist",
+      "name": "Neighbour reveal",
+      "detail": "Clearing a square reveals the conditions of adjacent squares. Players can select a square to jump into trying it. 1 or 2 random objectives appear in menus and pause.",
+      "trackable": "On the grid.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CHK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion",
+      "name": "Full completion",
+      "detail": "Fill the Air Ride, Top Ride, City Trial and Road Trip checklists (600 squares). Open Blocks count. Online checklist is NOT required and locks no riders or machines. Shows a splash screen.",
+      "trackable": "Checklists.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-100",
+        "WK-CHK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_reward",
+      "name": "Per-board completion rewards",
+      "detail": "Air Ride/Top Ride/City Trial: 'Ending: <mode>' movie, License theme and a Miles Shop track. Road Trip: Noir Dedede alternate colour, License theme, track 'The Legendary Air Ride Machine'. All four: Starlit Journey (JP and EN) in the Miles Shop. Online: License sticker set of game logos.",
+      "trackable": "Completed board reveals an illustration.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL",
+        "WK-100",
+        "WK-CHK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_filler",
+      "name": "Open Block (checklist filler)",
+      "detail": "Awarded by certain squares: Air Ride 3, Top Ride 3, City Trial 3, Road Trip 0 (Online: none seen). Counts came from partial reads. Many squares reject it, e.g. 'Play every course', 'Finish a race with every rider', 'Win a total of 15 times' (Air Ride); 'Win on all courses', 'Win a total of 30 times' and the Nova squares (Top Ride).",
+      "trackable": "Unconfirmed how the held count is shown.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_sample",
+      "name": "Air Ride notable squares",
+      "detail": "'Play every course'; 'Finish a race with every rider' (Laps); 'Win a total of 15 times'; 'Win with course, rider, and machine selections set to random'; 'Find and defeat the special enemy, Gemaine'; 'Perform a perfect landing 5 times in a single race'.",
+      "trackable": "Air Ride checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_sample",
+      "name": "Top Ride notable squares",
+      "detail": "'Win a total of 30 times'; 'Win on all courses'; 'Win against a Lv. 5 or higher CPU rider' (Nova); 'Go through the hidden passage and finish within 0:55.00'; 'Hit 2 riders at once with a Sensor Bomb'.",
+      "trackable": "Top Ride checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_sample",
+      "name": "City Trial notable squares",
+      "detail": "'Ride every kind of machine in Skyah at least once'; 'Experience all field events'; 'Collect a total of 20 legendary-machine parts'; 'Swap to vacant machines 100 times'; 'Play 16 different kinds of Stadium contests'; 'Defeat other riders a total of 50 times' (Dustup Derby); 'Collect a total of 7 Gigantes parts'; 'Ride on Leo's back' (Offline).",
+      "trackable": "City Trial checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_sample",
+      "name": "Road Trip notable squares",
+      "detail": "'Watch the normal ending in Road Trip'; 'Defeat the true boss in Road Trip and watch the ending'; 'Defeat the true final boss and fill in at least 140 Checklist blocks'; 'Obtain every kind of machine'; 'Clear a challenge with every machine'; 'Spend 300,000 Road Miles'; 'Collect 400,000 Road Miles'; 'Power up all stats to 27 or higher'; 'Play Road Trip for a total of 200 min.'; 'Defeat 500 enemies'.",
+      "trackable": "Road Trip checklist. Whether it shows partial progress (e.g. 250/500) is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "checklist_online",
+      "name": "Online board: needs online or local network play",
+      "detail": "Squares are labelled Online (paddock, Quick Match, Team Battle, Team Relay). Examples: 'Receive 100 licenses'; 'Obtain a total of 100 gummies during online play'; 'Spend a total of 30 minutes in paddocks'; 'Create 10 matches'. Some can reportedly be done alone in an own paddock with CPUs (single forum claim). Licence-receiving squares need other humans.",
+      "trackable": "Online checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL",
+        "https://gamefaqs.gamespot.com/boards/524838-kirby-air-riders/81079615"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rider",
+      "name": "Roster: 21 riders, 4 at start",
+      "detail": "Start: Kirby, King Dedede, Meta Knight, Waddle Dee.",
+      "trackable": "Character select; unlocks via Checklist squares.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "WK-MAIN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rider",
+      "name": "17 unlockable riders (any one listed condition)",
+      "detail": "Bandana Waddle Dee: CT destroy 2 boxes within 30 sec of start / RT clear Top Ride challenges 3x (amiibo). Waddle Doo: AR Floria Fields no enemy crash / TR hit a rider with a Course Quaker. Chef Kawasaki: AR Mount Amberfalls eat teahouse onigiri / RT clear Air Ride challenges 3x (amiibo). Knuckle Joe: CT steal a ridden machine / RT all stats 1+. Rick: TR Mountain win by 5 sec / RT enter shop 3x. Gooey: TR Air win after tornado 3x / CT Skydive 2,000 points. Cappy: TR Flower lap 0:30 with Warp Star / CT no power-down items. Rocky: TR use 30 items / RT open a treasure chest on the road. Scarfy: AR Waveflow Waters defeat calm Scarfy / CT destroy a machine in first 60 sec. Starman: TR Crystal 4 laps in lead / CT fall 6 sec after one Boost. Lololo & Lalala: AR Crystalline Fissure within 3:30 / RT defeat 10 riders on star machines. Marx: AR Free Run lap never below 30 km/h / RT spend 300,000 Road Miles. Daroach: AR defeat Gemaine / TR win lapping 1 rider. Magolor: TR Drill Driver same rider twice / CT enter all secret rooms. Taranza: AR Beanstalk Park 5,000 m total / CT win a Short Race. Susie: AR 5 perfect landings in a race / RT hit 3 enemies with one attack. Noir Dedede: RT defeat true boss and watch ending (amiibo).",
+      "trackable": "Checklist squares.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MAIN",
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "rider_colour",
+      "name": "Alternate colours",
+      "detail": "Riders have alternate colours unlocked by checklist tasks (Kirby, King Dedede, Meta Knight in fixed order); some linked to Miles Shop stickers. Exact total unknown.",
+      "trackable": "Character select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MAIN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine",
+      "name": "24 standard machines (WikiRby count)",
+      "detail": "Warp Star, Compact Star (City Trial only), Winged Star, Shadow Star, Wagon Star, Slick Star, Formula Star, Bulk Star, Rocket Star, Swerve Star, Turbo Star, Jet Star, Wheelie Bike, Rex Wheelie, Wheelie Scooter, Hop Star, Vampire Star, Paper Star, Chariot, Battle Chariot, Tank Star, Bull Tank, Transform Star, Flight Warp Star (City Trial Free Run default). Listed as default: Warp Star, Compact Star, Winged Star, Wagon Star, Flight Warp Star. Other sources say 22 (conflict).",
+      "trackable": "Machine select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MAIN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "machine_unlock",
+      "name": "Machine checklist squares (partial; several machines have one per mode)",
+      "detail": "AR: Slick (3 enemies by spitting stars), Rex Wheelie (20 enemies Waveflow), Chariot (Airtopia 3:00), Paper (Crystalline Fissure glide 3 sec), Hop (Checker Knights wall), Transform (Cyberion switch 2x), Warp (Nebula Belt 1st), Formula (Galactic Nova columns), Bulk (Steamgust cargo), Wagon (Cavernous Corners 1:50), Wheelie Scooter (Floria 1st). TR: Battle Chariot, Chariot, Warp, Formula, Tank, Swerve, Shadow, Transform, Wheelie Scooter. CT: Rocket, Paper, Jet, Bulk, Bull Tank, Winged, Shadow, Wheelie Bike, Slick, Hydra, Dragoon, Leo. RT: Wagon (shop 15x), Rocket, Swerve, Tank, Turbo, Jet, Wheelie Bike, Hop, Vampire (defeat 15 kinds of enemies), Rex Wheelie, Winged (swap 30x). Some machines are also sold in the Miles Shop (e.g. Transform Star 7,250 Miles).",
+      "trackable": "Checklist squares.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "legendary",
+      "name": "Dragoon (parts A, B, C)",
+      "detail": "Parts are unlocked as City Trial checklist rewards: A = collect 20 legendary-machine parts total; B = swap to vacant machines 100 times; C = play 16 kinds of Stadium contests. Then square 'Unlock Dragoon parts A, B, and C on the checklist' unlocks the machine. In a match, the 3 parts are collected from red boxes to assemble it.",
+      "trackable": "City Trial checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "legendary",
+      "name": "Hydra (parts X, Y, Z)",
+      "detail": "Part squares: touch down on all floating isles around Skyah; power all stats to at least 12 in one match; experience all field events (Z). Which of the first two is X vs Y differed between reads. Then 'Unlock Hydra parts X, Y, and Z on the checklist'.",
+      "trackable": "City Trial checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "legendary",
+      "name": "Gigantes",
+      "detail": "Parts appear in City Trial after watching the Road Trip normal ending. Separate City Trial squares for collecting 3 and 7 Gigantes parts.",
+      "trackable": "Checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MAIN",
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "legendary",
+      "name": "Leo",
+      "detail": "Parts appear after 'Defeat the true final boss and fill in at least 140 Checklist blocks' (Road Trip). Then 'Ride on Leo's back' in offline City Trial unlocks it for Free Run/Time Trial. Rideable online without unlocking.",
+      "trackable": "Checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-LEO",
+        "WK-CL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "road_trip_secret",
+      "name": "True ending / New Game+",
+      "detail": "Clearing Road Trip unlocks New Game+. True ending requires obtaining all machines in Road Trip (branching routes, needs more than one run), true final boss Galactic Nova, Stage 12 'Journey's End'. Road Miles carry to NG+. Primarily the campaign scout's beat.",
+      "trackable": "Checklist squares.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.gamereactor.eu/how-to-see-the-true-ending-and-secret-boss-in-kirby-air-riders-and-what-do-you-unlock-1637853/",
+        "WK-MILE"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "courses",
+      "name": "Secret courses",
+      "detail": "Air Ride: 18 courses, 8 open at start (Floria Fields, Waveflow Waters, Airtopia Ruins, Crystalline Fissure, Steamgust Forge, Cavernous Corners, Cyberion Highway, Mount Amberfalls), 10 to unlock (Galactic Nova, Fantasy Meadows, Celestial Valley, Sky Sands, Frozen Hillside, Magma Flows, Beanstalk Park, Machine Passage, Checker Knights, Nebula Belt). Top Ride: 9, with Nova unlocked by 15 Top Ride wins.",
+      "trackable": "Course select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "DS"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "customisation",
+      "name": "My Machine",
+      "detail": "Six option types: Colors (8 custom materials open by default), Patterns, Accessories (one each back/left/right), Decals (max 20), Effects, Sounds (Normal, Type A, B, C). Up to 100 My Machines. All machines customisable except Compact Star, Dragoon, Hydra, Gigantes, Leo. Extra copies of a machine are bought in the Miles Shop.",
+      "trackable": "Garage holds built machines; no parts-collection percentage found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MM"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "customisation",
+      "name": "Machine Market (online)",
+      "detail": "Buy/sell custom machines for Miles; max 3 own listings. Requires online.",
+      "trackable": "No sales counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MM"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "customisation",
+      "name": "Headwear: 44 pieces",
+      "detail": "1 start item (Red Cap), 29 Miles Shop, 3 checklist (Pilot's Cap, Silk Hat, Viking Helm), 10 event-only (Heart Springs, Holiday Cap, Fancy Hat, Painted Egg, Chef Kawasaki, Bug Eyes, Straw Hat, Ghost, Dragoon Helm, Party Cake), 1 Sword Kirby amiibo only.",
+      "trackable": "No counter confirmed.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "WK-HAT"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "license",
+      "name": "License card",
+      "detail": "Shows icon, street name, username, Global Win Power, online Class, last-updated date. Customise icon, street name, theme, frame, stickers. Not a statistics screen.",
+      "trackable": "License screen; no playtime or completion stats found on it.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-LIC"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "license",
+      "name": "License parts counts",
+      "detail": "Themes 172 + 11 amiibo = 183. Stickers at least 295. Street names about 356 (177 first half, 179 second half; hand-counted). Sources: default, Miles (often 300), checklist, online rank, events, amiibo. Event and amiibo items make 100% of these impractical.",
+      "trackable": "No counter confirmed.",
+      "missable": true,
+      "confidence": "low",
+      "sources": [
+        "WK-THEME",
+        "WK-STK",
+        "WK-SN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "music",
+      "name": "Music Player (Collection tab)",
+      "detail": "132 tracks on WikiRby's table (JP and EN Starlit Journey counted separately): 23 at start, 42 checklist only, 47 Miles Shop only, 20 checklist plus shop. Nintendo Music release lists 114 (different product).",
+      "trackable": "Music Player list; no completion counter found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "WK-JUKE"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "currency",
+      "name": "Miles",
+      "detail": "Earned by actively playing races and matches, offline or online, plus some squares. Start with 300.",
+      "trackable": "Results screen and shop balance; no lifetime total found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MILE"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "currency",
+      "name": "Road Miles",
+      "detail": "Road Trip only, per playthrough; used in Road Shops and retries.",
+      "trackable": "Within Road Trip.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MILE"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "shop",
+      "name": "Miles Shop",
+      "detail": "Five categories: machines, My Machine parts, headwear, license parts, sounds. Stock expands as you play. Forum claim: it can be bought out. Shop goods are separate from checklist rewards.",
+      "trackable": "No item counter or sold-out percentage confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-SHOP",
+        "https://gamefaqs.gamespot.com/boards/524838-kirby-air-riders/81078626"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collection",
+      "name": "Gummies",
+      "detail": "27 distinct slots (one per machine; Transform Star forms share; no Flight Warp Star). Offline match gives 0-3 random; online one per opponent beaten; Road Trip one per Rest Stop. Cannot be bought.",
+      "trackable": "Collection > Gummies: total at top left, + opens list with count of each type. Best-confirmed collection counter outside the checklists.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-GUM",
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "events",
+      "name": "Limited-time online events",
+      "detail": "About every two weeks (28 listed Nov 2025 to Dec 2026). Point milestones 200-2,000 give stickers, themes, street names, decals, accessories, headwear. Online required. Some rerun; WikiRby says roughly yearly.",
+      "trackable": "Event point milestones.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "WK-EVT"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "7 dedicated amiibo",
+      "detail": "Kirby & Warp Star, Bandana Waddle Dee & Winged Star (20 Nov 2025); Meta Knight & Shadow Star (5 Mar 2026); King Dedede & Tank Star (2 Jul 2026); Chef Kawasaki & Hop Star (3 Sep 2026); Sword Kirby & Dragoon, Noir Dedede & Hydra (12 Nov 2026). They unlock riders early and create trainable CPU figure players. Exclusive: Sword Kirby headwear; 11 amiibo themes (any Kirby or KAR series amiibo).",
+      "trackable": "Figure player levels (amiibo-only).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "WK-MAIN",
+        "WK-HAT",
+        "WK-THEME",
+        "WK-UPD"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "No paid DLC",
+      "detail": "Sakurai stated there would be no DLC or sequel; no later reversal found. Post-launch: free patches and online events.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NODLC",
+        "WK-UPD"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mechanic",
+      "name": "Boost Charge / Boost Dash (Boost Charge Gauge)",
+      "detail": "Machines move forward automatically. Holding the Boost Charge button (B) brakes, drifts and fills the gauge; releasing triggers a Boost Dash. Alternate buttons (A, X, ZL, ZR) are listed by fan guides.",
+      "trackable": "Live gauge only. No lifetime counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/featured-games/kirby-air-riders/basics/",
+        "https://wikirby.com/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Special / Special Gauge",
+      "detail": "Rider-unique move on the Y button. Gauge fills by attacking rivals and enemies; usable when full. Since Ver. 1.3.0 the gauge is kept after swapping or stealing a machine in City Trial.",
+      "trackable": "Live gauge only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Kirby_Air_Riders/Update_history"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Quick Spin",
+      "detail": "Shake or flick the Control Stick side to side to spin-attack.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/featured-games/kirby-air-riders/basics/",
+        "https://wikirby.com/wiki/Kirby_Air_Riders"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Star Slide",
+      "detail": "Machines leave a trail of stars; riding in another rider's trail gives speed. Hitting enemies or rivals also produces stars.",
+      "trackable": "Some Checklist tasks use it. No statistic found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Lessons"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Landing; Inhale / Capture; Grind Rails",
+      "detail": "Landing level with the ground after flying gives a boost. B near an enemy inhales it; riders without Inhale use Capture.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Lessons",
+        "https://wikirby.com/wiki/Kirby_Air_Riders",
+        "https://www.nintendo.com/us/gaming-systems/switch-2/featured-games/kirby-air-riders/basics/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "copy ability",
+      "name": "Fire, Sword, Bomb, Wheel, Mike, Cutter, Jet, Steel Ball (and others)",
+      "detail": "These eight are on Nintendo's basics page, which is not stated to be the full list (patch notes also name Missile). Since 1.3.0 an ability can be discarded without triggering Special.",
+      "trackable": "No ability-collection screen confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/gaming-systems/switch-2/featured-games/kirby-air-riders/basics/",
+        "https://wikirby.com/wiki/Kirby_Air_Riders/Update_history"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "lessons",
+      "name": "Lessons: 31 in 5 categories",
+      "detail": "Basics (11): Turning, Boost Charge, Boost Dash, Drifting, Flying, Perfect Landings, Inhale/Capture, Quick Spin, Special, Grind Rails, Review. City Trial (3): Breaking Boxes, Hopping On and Off Machines, Swapping Machines. Copy Abilities (4): Proximity Copy Abilities, Projectile-Based Copy Abilities, Charge-Based Copy Abilities, Unique Copy Abilities. Advanced (6): Defeat and Accelerate, Star Slide, Brake Pumping, Sudden and Slow Stops, Racing on Mount Amberfalls, Racing on Checker Knights. Machines (7): Bulk Star, Transform Star, Swerve Star, Vampire Star, Hop Star, Slick Star, Rocket Star. Offline.",
+      "trackable": "A category is marked completed when all its lessons are finished.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Lessons"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "checklist",
+      "name": "Checklist (5 tabs: Air Ride, Top Ride, City Trial, Road Trip, Online)",
+      "detail": "150 blocks per tab, 750 total. Each block is an objective with a reward. 'Open Block' items fill some blocks; some blocks refuse them. Completing a whole tab grants extra rewards (e.g. ending movie, License Card theme, Miles Shop track). This is the game's main visible progress system. Some 'total' tasks are worded as totals but apply within a single match.",
+      "trackable": "Checklist screen shows cleared blocks. Whether it shows a numeric progress count for cumulative tasks, or an overall percentage, was NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Time Attack and Free Run (Air Ride and Top Ride)",
+      "detail": "Time Attack: solo, set number of laps, with specific enemies. Free Run: endless, no enemies, aim for fastest lap. Neither has online rankings (official account). Transform Star and legendary machines (not Gigantes) are limited to these two modes in Air Ride once unlocked.",
+      "trackable": "Personal Best is stored per course and per machine; since 1.3.0 individual machine records can be deleted. Free Run shows best time with the current machine and previous lap times. A saved 'Best Run' can be loaded (mentioned in 1.3.1 notes).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://x.com/KirbyAirRiders/status/1990970787939987756",
+        "https://wikirby.com/wiki/Free_Run",
+        "https://wikirby.com/wiki/Air_Ride",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68635/~/how-to-update-kirby-air-riders"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "Checklist tasks on records",
+      "detail": "'Set records with at least 10 kinds of machines' exists for Time Attack and Free Run in Air Ride and Top Ride. Free Run also: complete an entire lap without dropping below 30 km/h (19 mph). No medals or developer target times found.",
+      "trackable": "Checklist blocks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Free_Run",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "CPU level Lv. 1-9",
+      "detail": "WiKirby says Riders uses 1-9 (Top Ride changed from 1-5 in the GameCube game). Checklist tasks reference 'Lv. 8 or higher' and 'Lv. 5 or higher'. One review (Shacknews) says 1-10.",
+      "trackable": "Match setting only; no record of highest CPU level beaten other than specific Checklist blocks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/CPU",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://www.shacknews.com/article/146872/kirby-air-riders-review-score"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Road Trip difficulty: Casual, Normal, Hard, Super Hard",
+      "detail": "Super Hard unlocks after first clear and is selectable only from a new game. Some Checklist tasks require Hard or higher.",
+      "trackable": "Checklist blocks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://strategywiki.org/wiki/Kirby_Air_Riders/Road_Trip",
+        "https://game8.co/games/Kirby-Air-Riders/archives/567370"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "race settings",
+      "name": "Air Ride rules",
+      "detail": "Rules: Laps or Time. No. of Laps: default (1-3 by course) or 1-99. Time: 1-99 min. 18 courses (9 new, 9 returning); Galactic Nova and returning courses unlock via Checklist.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Air_Ride"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "machine stats",
+      "name": "City Trial patches: Boost, Top Speed, Turn, Charge, Glide, Weight, Offense, Defense, HP, All Up",
+      "detail": "Nine stats plus All Up (+1 to every stat). Per-stat cap is DISPUTED: WiKirby says 19; antberry.com says 18 for eight stats and 16 for HP. Road Trip uses a separate, much higher scale (Checklist task: all stats to 27 or higher; WiKirby mentions up to 99).",
+      "trackable": "Shown in match and before the Stadium. City Trial Checklist: 'Power up all your machine's stats to at least 12 in a single match' (was 14 before 1.1.0), and tasks for 2 and 4 different stats at max level in one match. Do not state a numeric max in a trophy.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Patch",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://antberry.com/max-stats-in-city-trial-kirby-air-riders-how-maxed-out-really-works/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "city trial settings",
+      "name": "City Trial rules and Free Run",
+      "detail": "Time 3-7 min, 2-16 riders, plus Game Tempo, Stadium Vote, Active Stadiums, Field Events, Field Change, Team Attack, etc. City Trial Free Run: no items, events, CPUs or time limit; call unlocked machines from the pause menu (not Gigantes). Only one Checklist task works there: 'Free Run: Call 3 kinds of machines'.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/City_Trial",
+        "https://wikirby.com/wiki/Free_Run"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "city trial events",
+      "name": "Field Events (40 listed; names are WiKirby's CONJECTURAL labels, not confirmed on-screen text)",
+      "detail": "Air Ride Machine Formation; Battleship Halberd; Broken Machine; Cracked Boxes All Over; Danger! Meteors Incoming!; Dash Zones; Dense Fog; Dustup Derby; Endless Quick Spins; Energy Tanks Running Amok; Fake Rare Boxes; Flipped Controls; Flying Machines; Giant Items; Gordos; Grand Wheelie; Heavy Machines; Huge Pillars; Item Rails; Kracko; Massive, Mysterious Flying Machine; The Mysterious Bird Dyna Blade; No Fair! Same Item!; Reward Rings; Parking Lot; Portals; Raining Boxes; Rare Boxes; Secret Rooms; Short Race; Slippery Ground; Stadium Prediction (wrong about 20% of the time); Tacs; Tiny Boxes; Tiny Riders; Treasure Chests; Treasure Stars; UFO Ability; Vacant Machines; Wild Legendary Machine.",
+      "trackable": "City Trial Checklist has 'Experience all field events'; Online has 'experience a total of 5 kinds of field events'. No per-event list or counter in game was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Field_Event",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "random elements",
+      "name": "City Trial randomness",
+      "detail": "Field events, box contents and legendary machine parts appear randomly; Stadium is voted from four options at match end. Daily Air Ride picks a random course each day.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirby_Air_Riders",
+        "https://wikirby.com/wiki/Field_Event",
+        "https://wikirby.com/wiki/Event"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online ranking",
+      "name": "Class and Global Win Power",
+      "detail": "Ranked Match changes them; Quick Match does not (StrategyWiki). Class is one of seven rainbow colors, separate for Air Ride, Top Ride and City Trial, used for matchmaking; higher Class also changes City Trial. Global Win Power is per multiplayer mode, based on total wins. Requires Nintendo Switch Online.",
+      "trackable": "Shown on the License (bottom-left: Global Win Power; bottom-right: Class icon, name, last update). The player can hide them from others.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/whatsnew/a-second-kirby-air-riders-direct-presentation-shares-more-new-features-modes-and-customizable-fun/",
+        "https://wikirby.com/wiki/License",
+        "https://strategywiki.org/wiki/Kirby_Air_Riders/Online"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "profile",
+      "name": "License, Rivals, Collection",
+      "detail": "License: icon, street name, username, Global Win Power, Class; customized with themes, frames, stickers. Rivals (past opponents) is in the Collection menu. Collection also holds Gummies, the Miles Shop and Garage (contents belong to another beat).",
+      "trackable": "The License was not found to show play time, race totals or completion percentage.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/License",
+        "https://game8.co/games/Kirby-Air-Riders/archives/566942"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online-dependent",
+      "name": "Online-only content",
+      "detail": "Needs servers: Ranked and Quick matches, Paddock, Grand Prix (paddock), Machine Market, Spectate / replay sharing, Daily Air Ride, Limited-Time Events, and the Online Checklist tab (tasks include paddock time, opening paddocks, creating matches). Offline: Lessons, Air Ride (incl. Time Attack, Free Run), Top Ride, City Trial, Road Trip and their four Checklist tabs. Whether any Online tab block clears via local wireless/LAN is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Air_Riders/Update_history",
+        "https://wikirby.com/wiki/Checklist_(Kirby_Air_Riders)",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/Kirby-Air-Riders-2785805.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Limited-Time Events and their rewards",
+      "detail": "28 events listed from 27 Nov 2025 to 14 Dec 2026, some reruns; two were cancelled and replaced. Rewards: street names, stickers, themes, decals, headwear. Events were announced as running for a year after launch; no schedule past mid-December 2026 was found. Treat event rewards as time-gated and unsafe for trophies.",
+      "trackable": "Event points are spent on rewards during events.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Event",
+        "https://nintendowire.com/news/2025/11/21/kirby-air-riders-will-feature-at-least-one-year-of-scheduled-in-game-events/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "Road Trip route-exclusive machines",
+      "detail": "Some machines appear only on particular routes; New Game+ (Start Over+) keeps machines and marks routes with missing ones, so they are recoverable. A plain new game does not carry over. Details belong to the campaign scout.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendolife.com/guides/kirby-air-riders-how-to-unlock-the-true-ending-in-road-trip-mode",
+        "https://allthings.how/kirby-air-riders-story-mode-explained-road-trip-on-switch-2"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Checklist blocks filled, per mode (150 each for Air Ride, Top Ride, City Trial, Road Trip)",
+      "where": "Checklist (main menu Extras tab, per Game8)",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Checklist counter/percentage (x/150, %)",
+      "where": "Checklist screen (search summary of Game8 only; not verified on the page)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Road Trip cleared per rider (rider icons, in order of completion)",
+      "where": "Road Trip title screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Most recently played Road Trip stage",
+      "where": "Road Trip title screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Unlocked cutscenes and movies",
+      "where": "Collection > Movies",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Squares filled per checklist (5 boards of 150)",
+      "where": "Checklist grids",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Completion percentage per checklist",
+      "where": "ZL pop-up from most menus",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Gummy total and count per type (27 slots)",
+      "where": "Collection > Gummies, + for list",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Personal bests per machine and course",
+      "where": "In-game records (one review snippet; screen name unknown)",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Global Win Power and online Class",
+      "where": "License card",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Event points against reward milestones",
+      "where": "Event mode",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Miles balance",
+      "where": "Results and shop screens (no lifetime total found)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Checklist blocks cleared (150 per tab, 5 tabs)",
+      "where": "Checklist screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Personal Best time per course and machine",
+      "where": "Time Attack / Free Run (exact screen name and layout unconfirmed)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Free Run best time with current machine and previous lap times",
+      "where": "Free Run, Air Ride and Top Ride",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Global Win Power (per multiplayer mode) and Class color",
+      "where": "License card",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Lesson category completion marks",
+      "where": "Lessons menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Final machine stats and power-up count",
+      "where": "End of the City Trial roaming phase, before the Stadium",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Only platform is Switch 2; no platform differences.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.1.0 changed several Checklist thresholds (e.g. a Road Trip speed task went from 350 km/h to 100 km/h per the summary).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.3.0 (January 26, 2026) added online Grand Prix and GameShare, and unlocks the 'Everything Resets' memory on reaching the Road Trip ending even if not seen before.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Latest patch found: Ver. 1.3.4 (dated November 4, 2026 by the search summary), bug fixes. No new courses, stadiums or story content found in updates.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Switch 2 exclusive title; no other platform versions.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "1.1.1 (day one, 20 Nov 2025): online play and the Online checklist. 1.2.0 (11 Dec 2025): paddock amiibo scanning, balance and checklist fixes.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "1.3.0 (26 Jan 2026): GameShare, paddock Air Ride Grand Prix, Sub-In Series rules, two players per console online; Open Block completion-mark bug fixed. 1.3.1 (24 Feb 2026): three amiibo, balance, checklist counting and missing completion reward fixes.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "1.3.2 (11 Mar 2026) bug fixes; 1.3.3 (2 Jun 2026) two amiibo; 1.3.4 (4 or 5 Nov 2026) bug fixes. No riders, machines or courses added by updates.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Some square thresholds changed in 1.1.0 (e.g. Road Miles 500,000 to 400,000, stat task 30 to 27, Dragoon Part B swaps 300 to 100). Pre-release guides may show old numbers.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.1.0/1.1.1 (19 Nov 2025 per Nintendo; WiKirby says 20 Nov): online play, local wireless/LAN, Online Checklist tab, Daily Air Ride, Limited-Time Events, replay sharing/video conversion. Deletes Personal Bests recorded on 1.0.0. Several Checklist requirements were reworded or lowered at 1.1.0.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.2.0 (11 Dec 2025): amiibo figure players in paddocks, balance changes, fixes for Checklist tasks that could become unachievable after deleting Checklist data.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.3.0 (26 Jan 2026): GameShare, Grand Prix mode, Sub-In Series rules, two players per system online, deletion of individual Personal Best records, City Trial Special gauge kept on machine swap, ability discard, balance changes, Open Block completion-mark bug fixed.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.3.1 (24 Feb 2026): amiibo support (Meta Knight & Shadow Star, King Dedede & Tank Star, Chef Kawasaki & Hop Star), balance changes; Checklist fixes: event/machine/rider counts correct after restart, full-tab completion rewards now obtainable, Kaboomb task counts online.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.3.2 (11 Mar 2026): bug fixes (paddock stalls, Hop Star speed, Boost Dash start exploit).",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.3.3 (2 Jun 2026): amiibo support for Sword Kirby & Dragoon and Noir Dedede & Hydra.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.3.4 (4 Nov 2026): latest found. Fixes Gooey overcount in Gourmet Race Stadium and a Kirby Melee freeze, plus other gameplay fixes; no balance changes. Old replays may not work.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Switch 2 only; no platform variants. Global Test Ride demo (Nov 2025) offered a subset (Lessons and Air Ride without NSO).",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "[a] Game8 and StrategyWiki blocked direct fetching (403), Fandom returned 402; Game8 facts come from search summaries only.",
+    "[a] No complete per-stage boss list; unconfirmed whether every stage ends in a boss and which bosses are mandatory versus optional.",
+    "[a] Conflict on Stage 11 choice: one summary says Magolor, King Dedede, Daroach or Gigantes (likely route characters), another says one of three City Trial bosses.",
+    "[a] Conflict on lowest difficulty name: 'Casual' vs 'Easy'.",
+    "[a] No Records/statistics screen found: unconfirmed whether best times, stadium best scores, play counts, total enemies defeated, total Road Miles or cumulative checklist progress (e.g. 37/500) are displayed anywhere.",
+    "[a] Unconfirmed whether the game shows a counter for machines collected in a Road Trip run (needed for 22), for Movies, or for courses/stadiums unlocked.",
+    "[a] Unconfirmed whether machines or stats carry over into New Game+ and exactly which roster makes up the 22.",
+    "[a] Unconfirmed whether the title screen icon records difficulty or true ending separately.",
+    "[a] Full starting state of stadiums and riders not confirmed; WiKirby Checklist page was too long to read whole.",
+    "[a] Player caps for Stadium mode and City Trial Free Run conflict between sources (4, 8, 16).",
+    "[b] Exact on-screen format of checklist progress (percentage vs X/150) and whether cumulative squares show partial progress counters.",
+    "[b] City Trial and Road Trip first rows and part of the tables were truncated; no verified complete list of squares or of non-fillable City Trial/Road Trip squares.",
+    "[b] Open Block counts per board and where the held count is shown; whether any are obtainable outside squares.",
+    "[b] Whether any non-Online square requires a second human player. None was seen, but not all squares were read.",
+    "[b] Machine total: 24 (WikiRby, includes Flight Warp Star) vs 22 (most guides, Wikipedia) vs 23 (Gamereactor). Do not put a machine number in a trophy without saying which set.",
+    "[b] Winged Star and Wagon Star are listed as default yet also appear as checklist rewards; unclear whether unlocks are per mode.",
+    "[b] No collection counter or percentage confirmed for Miles Shop, headwear, decals, My Machine parts, license parts, music, colours or garage.",
+    "[b] Total number of My Machine parts/decals and of rider alternate colours.",
+    "[b] In-game records/statistics screen: whether playtime, races played, wins or distance are displayed anywhere.",
+    "[b] Stadium total and Top Ride/City Trial lesson content not researched.",
+    "[b] Figure player maximum level.",
+    "[b] Event rerun schedule for 2027; whether Ghost headwear (event cancelled 30 Oct 2026, replaced by a different event's rewards) is obtainable.",
+    "[c] No in-game general statistics screen was found (play time, total races, wins, distance, enemies defeated, boxes broken, per-rider or per-machine usage). Do not assume any exists.",
+    "[c] Could not confirm whether the Checklist shows numeric progress (e.g. 23/50) on cumulative tasks, or any overall completion percentage.",
+    "[c] Could not confirm the Checklist reveal rule (hidden blocks, adjacent reveal) in Riders; the GameCube behaviour was deliberately not carried over. Also unconfirmed: how many Open Blocks exist.",
+    "[c] Time Attack: exact records screen name and location, ghost display or toggle, and any medals or target times. None found; 'Best Run' data appears in 1.3.1 patch notes but its function is not documented.",
+    "[c] City Trial per-stat cap: 19 (WiKirby) vs 18, HP 16 (antberry).",
+    "[c] Field Event names are conjectural per WiKirby; official on-screen text unverified. No in-game list of events seen was found.",
+    "[c] CPU range 1-9 rests mainly on WiKirby; one review says 1-10. Default CPU level unknown.",
+    "[c] No source for an options list (e.g. Boost Charge Hold setting, Quick Spin sensitivity names) or for assist settings; only a guide mention.",
+    "[c] Class promotion and demotion rules, and what exactly changes in City Trial at higher Class, are undocumented.",
+    "[c] Whether Limited-Time Events continue, rerun or stop after December 2026 is unknown.",
+    "[c] Whether an already-lowered or removed online feature affects any Online Checklist block is unknown; full list of Online tasks was only partly read.",
+    "[c] Full Copy Ability list not verified in this beat (8 named on Nintendo's page, plus Missile and others).",
+    "[c] StrategyWiki, Game8, GameFAQs and Nintendo Life pages refused direct fetch (403); facts citing them come from search summaries only."
+  ]
+}
