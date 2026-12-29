@@ -9,11 +9,7 @@ const KEY = 'pantheon-prefs-v1'
 
 export type StatusFilter = 'all' | 'pending' | 'earned'
 
-export const STATUS_OPTIONS: { value: StatusFilter; label: string }[] = [
-  { value: 'all', label: 'Todos' },
-  { value: 'pending', label: 'Pendentes' },
-  { value: 'earned', label: 'Obtidos' },
-]
+export const STATUS_FILTERS: StatusFilter[] = ['all', 'pending', 'earned']
 
 export interface Prefs {
   version: 1

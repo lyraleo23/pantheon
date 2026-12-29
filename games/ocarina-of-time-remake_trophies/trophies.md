@@ -271,7 +271,7 @@ Collect all 100 Gold Skulltula Tokens and claim the final reward at the House of
 
 **How to verify:** The House of Skulltula hands over its 100-token reward (reported as a Gold Rupee).
 
-> Requires every token, which in the original includes Magic Bean, age-gated and night-only tokens; kept by explicit player decision. Missable status is unverified for the remake (none reported missable by KeenGamer). No confirmed console-side total; the optional ZELDA NOTES map can help but is not the verification.
+> In the original game some tokens need Magic Beans, a certain age or nighttime. No token is known to be missable in the remake, but this is unconfirmed. The optional ZELDA NOTES map can help you find them.
 
 ---
 

@@ -303,7 +303,7 @@ Complete the base game's Paldea Pokédex, before installing any DLC.
 
 **How to verify:** The Shiny Charm is granted by Jacq, confirming every non-Mythical base-game Pokédex entry has been registered as caught.
 
-> The Paldea Pokédex expands to include Teal Mask/Indigo Disk species once that DLC is installed, which would pull paid DLC content into a base-game trophy's requirements (Rule 14) if pursued out of order. Complete this trophy — and claim the Shiny Charm — before installing either DLC pack; the Charm persists afterward even as the Pokédex grows. Separately, the Pokédex includes Miraidon's slot, Violet's exclusive legendary — completing the dex requires trading for one from another player's Violet copy (or a second personal copy), the same category of external dependency this list already excludes Palafin's Union Circle evolution for under Rule 13. This is standard, unavoidable series behavior rather than a design flaw, but the player should know going in rather than discover it at the very last entry.
+> Finish this, and claim the Shiny Charm, before you install any DLC: the Paldea Pokédex grows with Teal Mask and Indigo Disk species. The Charm stays with you afterwards. The Pokédex also includes Miraidon, which is exclusive to Violet, so you need to trade for one.
 
 ---
 

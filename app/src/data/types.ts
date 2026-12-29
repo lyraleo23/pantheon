@@ -51,8 +51,6 @@ export interface GameMeta {
   code: string
   targetPlatform: string
   mode: 'genesis' | 'port'
-  sourcePlatform?: string
-  nativeCount?: number
   developer?: string
   publisher?: string
   genre?: string
@@ -61,15 +59,12 @@ export interface GameMeta {
   estimatedHours?: string
   listVersion: string
   rulesetVersion: string
-  status?: 'draft' | 'audited' | 'approved'
-  notes?: string
 }
 
 export interface TrophyList {
   game: GameMeta
   trophies: Trophy[]
   dlc?: DlcPack[]
-  excluded?: { originId: string; reason: string; rule?: number }[]
 }
 
 /** Uma linha do `catalog.json`, gerado por `scripts/build-catalog.mjs`. */
@@ -82,7 +77,6 @@ export interface CatalogEntry {
   code: string
   targetPlatform: string
   mode: 'genesis' | 'port'
-  status: 'draft' | 'audited' | 'approved'
   developer?: string
   genre?: string
   releaseYear?: number
@@ -95,6 +89,9 @@ export interface CatalogEntry {
   dlcTotal: number
 }
 
+/** Texto nas duas línguas. String solta é formato antigo e vale para ambas. */
+export type Localized = string | { en: string; pt: string }
+
 /**
  * `challenges/<AAAA-MM>-<N>.json`, escrito pelo agente pantheon-challenger. Um
  * mês comporta de 1 a 3 desafios; o limite é conferido em `build-catalog.mjs`.
@@ -102,10 +99,10 @@ export interface CatalogEntry {
 export interface Challenge {
   /** `AAAA-MM-N`: o mês e a vaga dele (1, 2 ou 3). */
   id: string
-  title: string
+  title: Localized
   /** A regra em texto: o app não a interpreta, só exibe. */
-  condition: string
-  rationale?: string
+  condition: Localized
+  rationale?: Localized
   /** AAAA-MM-DD, inclusivos. Só conta troféu obtido dentro da janela. */
   start: string
   end: string
@@ -126,8 +123,8 @@ export interface ChallengeSuggestions {
   checkedAt: string
   games: {
     title: string
-    genre?: string
-    why?: string
+    genre?: Localized
+    why?: Localized
     /** Metascore (crítica) da versão de Switch, ou da plataforma principal; ausente se não houver. */
     metacritic?: { score: number; url: string }
     prices: {

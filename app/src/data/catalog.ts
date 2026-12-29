@@ -10,38 +10,66 @@ async function fetchJson<T>(path: string): Promise<T> {
   return (await response.json()) as T
 }
 
-// Os dados são estáticos e cabem na memória: uma vez baixados, ficam. Guardar a
-// promessa, e não o resultado, evita duas requisições simultâneas do mesmo jogo.
-let catalogPromise: Promise<Catalog> | undefined
-const listPromises = new Map<string, Promise<TrophyList>>()
+/**
+ * Um arquivo de dados. São estáticos e cabem na memória: uma vez baixados, ficam.
+ * Guardar a promessa evita duas requisições simultâneas do mesmo arquivo; guardar
+ * o valor deixa a página nascer pronta, sem piscar "carregando" ao voltar para ela.
+ */
+class Resource<T> {
+  value: T | undefined
+  private promise: Promise<T> | undefined
 
-export function loadCatalog(): Promise<Catalog> {
-  catalogPromise ??= fetchJson<Catalog>(`${DATA}catalog.json`).catch((error) => {
-    // Sem isso um erro de rede ficaria memorizado para sempre.
-    catalogPromise = undefined
-    throw error
-  })
-  return catalogPromise
-}
+  constructor(private path: string) {}
 
-let challengesPromise: Promise<Challenge[]> | undefined
-
-export function loadChallenges(): Promise<Challenge[]> {
-  challengesPromise ??= fetchJson<Challenge[]>(`${DATA}challenges.json`).catch((error) => {
-    challengesPromise = undefined
-    throw error
-  })
-  return challengesPromise
-}
-
-export function loadGame(slug: string): Promise<TrophyList> {
-  let promise = listPromises.get(slug)
-  if (!promise) {
-    promise = fetchJson<TrophyList>(`${DATA}games/${slug}.json`).catch((error) => {
-      listPromises.delete(slug)
-      throw error
-    })
-    listPromises.set(slug, promise)
+  load(): Promise<T> {
+    this.promise ??= fetchJson<T>(`${DATA}${this.path}`).then(
+      (value) => (this.value = value),
+      (error) => {
+        // Sem isso um erro de rede ficaria memorizado para sempre.
+        this.promise = undefined
+        throw error
+      },
+    )
+    return this.promise
   }
-  return promise
+
+  /** Usado pela pré-geração do HTML, que lê os arquivos do disco. */
+  prime(value: T) {
+    this.value = value
+    this.promise = Promise.resolve(value)
+  }
+}
+
+const catalog = new Resource<Catalog>('catalog.json')
+const challenges = new Resource<Challenge[]>('challenges.json')
+const lists = new Map<string, Resource<TrophyList>>()
+
+function listOf(slug: string): Resource<TrophyList> {
+  let list = lists.get(slug)
+  if (!list) {
+    list = new Resource<TrophyList>(`games/${slug}.json`)
+    lists.set(slug, list)
+  }
+  return list
+}
+
+export const loadCatalog = () => catalog.load()
+export const peekCatalog = () => catalog.value
+export const primeCatalog = (value: Catalog) => catalog.prime(value)
+
+export const loadChallenges = () => challenges.load()
+export const peekChallenges = () => challenges.value
+
+export const loadGame = (slug: string) => listOf(slug).load()
+export const peekGame = (slug: string) => lists.get(slug)?.value
+export const primeGame = (slug: string, value: TrophyList) => listOf(slug).prime(value)
+
+/** Todas as listas, na ordem do catálogo. */
+export function loadAllGames(): Promise<TrophyList[]> {
+  return loadCatalog().then((c) => Promise.all(c.games.map((g) => loadGame(g.slug))))
+}
+
+export function peekAllGames(): TrophyList[] | undefined {
+  const all = catalog.value?.games.map((g) => peekGame(g.slug))
+  return all?.every((list) => list !== undefined) ? (all as TrophyList[]) : undefined
 }

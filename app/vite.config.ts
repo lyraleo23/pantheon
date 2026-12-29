@@ -1,18 +1,29 @@
+import { copyFileSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import { BASE } from './site.config'
 
-// O GitHub Pages serve o app em https://<usuario>.github.io/<repo>/,
-// então o build precisa de base. Em dev fica na raiz.
-const REPO = 'pantheon'
+const file = (path: string) => fileURLToPath(new URL(path, import.meta.url))
 
-export default defineConfig(({ command, isPreview }) => ({
+export default defineConfig(({ command, isPreview, isSsrBuild }) => ({
   // O preview também precisa do base, senão testa uma configuração diferente
   // da que vai para o ar. Só o dev server fica na raiz.
-  base: command === 'build' || isPreview ? `/${REPO}/` : '/',
+  base: command === 'build' || isPreview ? BASE : '/',
+  build: { target: 'es2022' },
+  resolve: isSsrBuild
+    ? { alias: { 'virtual:pwa-register/react': file('./src/pwa-stub.ts') } }
+    : undefined,
   plugins: [
     react(),
-    VitePWA({
+    !isSsrBuild && {
+      // O index.html vira a página inicial pré-gerada (scripts/prerender.mjs). O
+      // app offline precisa do original, vazio, que serve para qualquer endereço.
+      name: 'pantheon-shell',
+      writeBundle: () => copyFileSync(file('./dist/index.html'), file('./dist/shell.html')),
+    },
+    !isSsrBuild && VitePWA({
       // Versão nova espera a pessoa tocar em "Atualizar" (components/UpdateBar).
       registerType: 'prompt',
       includeAssets: ['favicon.svg', 'apple-touch-icon.png'],
@@ -20,8 +31,8 @@ export default defineConfig(({ command, isPreview }) => ({
         id: '.',
         name: 'Pantheon',
         short_name: 'Pantheon',
-        description: 'Listas de troféus do Pantheon, com o seu progresso.',
-        lang: 'pt-BR',
+        description: 'Custom trophy lists for games that have no achievements.',
+        lang: 'en',
         start_url: '.',
         scope: '.',
         display: 'standalone',
@@ -43,6 +54,10 @@ export default defineConfig(({ command, isPreview }) => ({
         // O json entra no precache porque é onde moram as listas: sem ele o
         // app abre offline e não encontra troféu nenhum.
         globPatterns: ['**/*.{js,css,html,svg,png,ico,woff2,json}'],
+        globIgnores: ['index.html', 'og.png'],
+        navigateFallback: 'shell.html',
+        // Endereço com extensão é arquivo, como o sitemap.xml, não página.
+        navigateFallbackDenylist: [/\.\w+$/],
         cleanupOutdatedCaches: true,
       },
     }),

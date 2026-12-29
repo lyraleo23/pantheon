@@ -143,7 +143,19 @@ function update(slug: string, change: (game: GameProgress) => GameProgress) {
   commit({ ...state, games: { ...state.games, [slug]: change(current) } })
 }
 
+/**
+ * Pede ao navegador para não descartar o progresso quando faltar espaço. Uma vez
+ * por visita, e só depois de um gesto: há navegador que mostra uma pergunta.
+ */
+let askedToPersist = false
+function keepStorage() {
+  if (askedToPersist) return
+  askedToPersist = true
+  navigator.storage?.persist?.().catch(() => {})
+}
+
 export function toggleTrophy(slug: string, id: string) {
+  keepStorage()
   update(slug, (game) => {
     const earned = { ...game.earned }
     if (id in earned) {

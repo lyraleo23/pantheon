@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { loadCatalog, loadChallenges, loadGame } from '../data/catalog'
+import { loadChallenges, peekChallenges } from '../data/catalog'
 import type {
   Challenge,
   ChallengeLevel,
@@ -9,6 +9,9 @@ import type {
   TrophyList,
 } from '../data/types'
 import { useAsync } from '../hooks/useAsync'
+import { useLists } from '../hooks/useCatalog'
+import { usePageMeta } from '../hooks/usePageMeta'
+import { pickText, useLang, useMessages } from '../i18n'
 import {
   EMPTY_GAME,
   resumeChallenge,
@@ -37,15 +40,17 @@ import {
   openResume,
   windowsOf,
 } from '../lib/challenges'
-import { formatDate } from '../lib/format'
+import { formatDate, formatDay } from '../lib/format'
+import { pageMeta } from '../lib/meta'
+import { gamePath, ROUTES } from '../lib/routes'
 import { TrophyRow } from '../components/TrophyRow'
 import { Modal } from '../components/Modal'
 import { ArrowUpRightIcon, ChevronDownIcon, EyeIcon, EyeOffIcon } from '../components/icons'
 
-const LEVELS: { key: ChallengeLevel; label: string; icon: string }[] = [
-  { key: 'mortal', label: 'Mortal', icon: '🗿' },
-  { key: 'heroi', label: 'Herói', icon: '🛡️' },
-  { key: 'divino', label: 'Divino', icon: '⚡' },
+const LEVELS: { key: ChallengeLevel; icon: string }[] = [
+  { key: 'mortal', icon: '🗿' },
+  { key: 'heroi', icon: '🛡️' },
+  { key: 'divino', icon: '⚡' },
 ]
 
 /**
@@ -101,7 +106,7 @@ function levelReached(c: Challenge, done: number) {
  */
 function onBacklog(list: TrophyList, game: GameProgress): boolean {
   if (shelfOf(game) !== 'backlog') return false
-  const base = list.trophies.filter((t) => t.tier !== 'platinum').map((t) => t.id)
+  const base = list.trophies.filter((x) => x.tier !== 'platinum').map((t) => t.id)
   return !platinumUnlocked(base, game.earned)
 }
 
@@ -114,13 +119,12 @@ function LevelTrack({
   done: number
   resumed?: boolean
 }) {
+  const t = useMessages()
   const goal = challenge.levels.divino
   return (
     <div className="stack" style={{ gap: 8 }}>
       <div className="bar__label">
-        <span>
-          {done} obtidos {resumed ? 'somando os períodos' : 'no período'}
-        </span>
+        <span>{t.challenges.earned(done, Boolean(resumed))}</span>
         <span>
           {done}/{goal}
         </span>
@@ -129,12 +133,12 @@ function LevelTrack({
         <div className="bar__fill" style={{ width: `${Math.min(100, (done / goal) * 100)}%` }} />
       </div>
       <div className="chip-grid">
-        {LEVELS.map(({ key, label, icon }) => (
+        {LEVELS.map(({ key, icon }) => (
           <span
             key={key}
             className={done >= challenge.levels[key] ? 'chip-option is-active' : 'chip-option'}
           >
-            {icon} {label} · {challenge.levels[key]}
+            {icon} {t.level[key]} · {challenge.levels[key]}
           </span>
         ))}
       </div>
@@ -144,32 +148,32 @@ function LevelTrack({
 
 const BRL = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' })
 
-/** AAAA-MM-DD → DD/MM/AAAA, sem passar por Date para não escorregar de fuso. */
-function dayBR(day: string) {
-  const [y, m, d] = day.split('-')
-  return `${d}/${m}/${y}`
-}
-
 /**
  * Jogos fora do catálogo indicados para o tema, do mais barato ao mais caro.
- * Preço muda: a data da conferência fica à vista.
+ * Preço muda: a data da conferência fica à vista. Os preços são da eShop brasileira,
+ * então só aparecem em português; em inglês fica a indicação do jogo.
  */
 function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
+  const t = useMessages()
+  const lang = useLang()
+  const { pricesChecked } = t.challenges
   const cheapest = (g: ChallengeSuggestions['games'][number]) =>
     Math.min(...g.prices.map((p) => p.brl), Infinity)
   const games = [...suggestions.games].sort((a, b) => cheapest(a) - cheapest(b))
   return (
     <div className="stack" style={{ gap: 8 }}>
       <h3 className="section-title" style={{ margin: 0 }}>
-        Jogos sugeridos
+        {t.challenges.suggested}
       </h3>
-      <p className="hint" style={{ margin: 0 }}>
-        Preços conferidos em {dayBR(suggestions.checkedAt)}; podem ter mudado.
-      </p>
+      {pricesChecked && (
+        <p className="hint" style={{ margin: 0 }}>
+          {pricesChecked(formatDay(suggestions.checkedAt, t.locale))}
+        </p>
+      )}
       {games.map((g) => (
         <div key={g.title} className="card" style={{ padding: 12 }}>
           <b>{g.title}</b>
-          {g.genre && <span className="hint"> · {g.genre}</span>}
+          {g.genre && <span className="hint"> · {pickText(g.genre, lang)}</span>}
           {g.metacritic && (
             <>
               <span className="hint"> · </span>
@@ -178,7 +182,7 @@ function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
                 href={g.metacritic.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                title="Nota da crítica no Metacritic"
+                title={t.challenges.metacritic}
               >
                 Metacritic {g.metacritic.score}
               </a>
@@ -186,10 +190,10 @@ function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
           )}
           {g.why && (
             <p className="hint" style={{ margin: '4px 0 0' }}>
-              {g.why}
+              {pickText(g.why, lang)}
             </p>
           )}
-          <div className="chip-grid" style={{ marginTop: 8 }}>
+          {pricesChecked && <div className="chip-grid" style={{ marginTop: 8 }}>
             {g.prices.map((p) => (
               <a
                 key={p.store}
@@ -204,7 +208,7 @@ function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
                 )}
               </a>
             ))}
-          </div>
+          </div>}
         </div>
       ))}
     </div>
@@ -212,15 +216,14 @@ function Suggestions({ suggestions }: { suggestions: ChallengeSuggestions }) {
 }
 
 export function ChallengesPage() {
+  const t = useMessages()
+  const lang = useLang()
+  usePageMeta(pageMeta(ROUTES.challenges))
   const progress = useProgress()
-  const { data, error, loading } = useAsync(
-    () =>
-      Promise.all([
-        loadChallenges(),
-        loadCatalog().then((c) => Promise.all(c.games.map((g) => loadGame(g.slug)))),
-      ]),
-    [],
-  )
+  const { lists = [], ...listState } = useLists()
+  const challengeState = useAsync(loadChallenges, [], peekChallenges)
+  const loading = listState.loading || challengeState.loading
+  const error = listState.error ?? challengeState.error
 
   const [pick, setPick] = useState(loadPick)
 
@@ -235,7 +238,10 @@ export function ChallengesPage() {
 
   const [confirming, setConfirming] = useState<Challenge>()
 
-  const [challenges = [], lists = []] = data ?? []
+  const challenges =
+    loading || error
+      ? []
+      : (challengeState.data ?? [])
   const now = Date.now()
   const current = challenges.filter((c) => {
     const { from, to } = monthWindow(c)
@@ -269,17 +275,17 @@ export function ChallengesPage() {
     <>
       <header className="header">
         <div className="header__titles">
-          <h1>Desafios</h1>
+          <h1>{t.challenges.title}</h1>
           <p className="header__sub">
             {loading
-              ? 'Carregando…'
+              ? t.common.loading
               : active.length > 1
-                ? `${active.length} desafios em andamento`
+                ? t.challenges.manyActive(active.length)
                 : current.length
-                  ? 'Desafio do mês em andamento'
+                  ? t.challenges.monthActive
                   : resumedNow.length
-                    ? 'Desafio retomado em andamento'
-                    : 'Nenhum desafio ativo'}
+                    ? t.challenges.resumedActive
+                    : t.challenges.noneActive}
           </p>
         </div>
       </header>
@@ -288,7 +294,7 @@ export function ChallengesPage() {
         {error && (
           <div className="empty">
             <div className="empty__icon">⚠️</div>
-            <p className="empty__title">Não deu para carregar os desafios</p>
+            <p className="empty__title">{t.challenges.failed}</p>
             <p className="hint">{error.message}</p>
           </div>
         )}
@@ -296,19 +302,18 @@ export function ChallengesPage() {
         {!loading && !error && challenges.length === 0 && (
           <div className="empty">
             <div className="empty__icon">🎯</div>
-            <p className="empty__title">Nenhum desafio ainda</p>
-            <p className="hint">Crie um com /challenge no Claude Code.</p>
+            <p className="empty__title">{t.challenges.empty}</p>
+            <p className="hint">{t.challenges.emptyHint}</p>
           </div>
         )}
 
         {unlocked && resumable.length > 0 && (
           <div className="card stack" style={{ marginBottom: 12 }}>
             <div>
-              <b>{current.length ? '🏆 Desafios do mês concluídos' : '↺ Nenhum desafio ativo agora'}</b>
+              <b>{current.length ? t.challenges.monthDone : t.challenges.noneNow}</b>
               <p className="hint" style={{ margin: '4px 0 0' }}>
-                {current.length ? 'Todos chegaram ao Divino. ' : ''}
-                Dá para continuar um desafio anterior que ficou pela metade: o que você obtiver até
-                o fim do mês soma ao que já tinha.
+                {current.length ? t.challenges.allDivine : ''}
+                {t.challenges.resumeHint}
               </p>
             </div>
             <div>
@@ -319,7 +324,7 @@ export function ChallengesPage() {
                   document.getElementById('anteriores')?.scrollIntoView({ behavior: 'smooth' })
                 }
               >
-                Escolher desafio
+                {t.challenges.choose}
               </button>
             </div>
           </div>
@@ -337,10 +342,11 @@ export function ChallengesPage() {
                   className={c === open ? 'segmented__option is-active' : 'segmented__option'}
                   onClick={() => setPick(c.id)}
                   aria-pressed={c === open}
-                  title={c.title}
+                  title={pickText(c.title, lang)}
                 >
                   <span className="segmented__label">
-                    {resumedNow.includes(c) ? `↺ ${c.title}` : c.title}
+                    {resumedNow.includes(c) ? '↺ ' : ''}
+                    {pickText(c.title, lang)}
                   </span>
                   <span className="segmented__count">
                     {level ? `${level.icon} ` : ''}
@@ -362,12 +368,12 @@ export function ChallengesPage() {
           />
         )}
 
-        {upcoming.length > 0 && <h2 className="section-title">Em breve</h2>}
+        {upcoming.length > 0 && <h2 className="section-title">{t.challenges.upcoming}</h2>}
         {upcoming.map((c) => (
           <div key={c.id} className="card" style={{ marginBottom: 8 }}>
-            <b>{c.title}</b>
+            <b>{pickText(c.title, lang)}</b>
             <p className="hint" style={{ margin: '4px 0 0' }}>
-              {c.condition} · começa em {c.start}
+              {pickText(c.condition, lang)} · {t.challenges.startsOn(formatDay(c.start, t.locale))}
             </p>
             {c.suggestions && (
               <div style={{ marginTop: 12 }}>
@@ -379,12 +385,12 @@ export function ChallengesPage() {
 
         {past.length > 0 && (
           <h2 id="anteriores" className="section-title">
-            Anteriores
+            {t.challenges.past}
           </h2>
         )}
         {!loading && !unlocked && resumable.length > 0 && (
           <p className="hint" style={{ margin: '0 0 8px' }}>
-            Leve os desafios ativos ao Divino para continuar um dos que ficaram pela metade.
+            {t.challenges.pastHint}
           </p>
         )}
         {past.map((c) => {
@@ -394,14 +400,14 @@ export function ChallengesPage() {
           return (
             <div key={c.id} className="card" style={{ marginBottom: 8 }}>
               <b>
-                {c.start.slice(0, 7)} · {c.title}
+                {c.start.slice(0, 7)} · {pickText(c.title, lang)}
               </b>
               <p className="hint" style={{ margin: '4px 0 0' }}>
-                {done}/{c.levels.divino} · {level ? `${level.icon} ${level.label}` : 'Nenhum nível'}
+                {done}/{c.levels.divino} · {level ? `${level.icon} ${t.level[level.key]}` : t.challenges.noLevel}
                 {resumedNow.includes(c)
-                  ? ' · ↺ retomado, em andamento'
+                  ? t.challenges.resumedNow
                   : resumes > 0
-                    ? ` · ↺ retomado ${resumes === 1 ? 'uma vez' : `${resumes} vezes`}`
+                    ? t.challenges.resumedTimes(resumes)
                     : ''}
               </p>
               {unlocked && resumable.includes(c) && (
@@ -411,7 +417,7 @@ export function ChallengesPage() {
                   style={{ marginTop: 10 }}
                   onClick={() => setConfirming(c)}
                 >
-                  ↺ Continuar este desafio
+                  {t.challenges.resume}
                 </button>
               )}
             </div>
@@ -421,20 +427,22 @@ export function ChallengesPage() {
 
       {confirming && (
         <Modal
-          title={`Continuar “${confirming.title}”?`}
-          confirmLabel="Continuar"
+          title={t.challenges.resumeTitle(pickText(confirming.title, lang))}
+          confirmLabel={t.challenges.resumeConfirm}
           onCancel={() => setConfirming(undefined)}
           onConfirm={confirmResume}
         >
           <p style={{ marginTop: 0 }}>
-            Você está em {countDone(confirming, progress)} de {confirming.levels.divino}, de{' '}
-            {monthLabel(confirming)}
-            {progress.challenges?.[confirming.id]?.resumed?.length ? ' e das retomadas' : ''}. Até{' '}
-            {formatDate(endOfMonth(now) - 1)}, o que obtiver do desafio soma a isso.
+            {t.challenges.resumeBody(
+              countDone(confirming, progress),
+              confirming.levels.divino,
+              monthLabel(confirming, t.locale),
+              Boolean(progress.challenges?.[confirming.id]?.resumed?.length),
+              formatDate(endOfMonth(now) - 1, t.locale),
+            )}
           </p>
           <p className="hint" style={{ marginBottom: 0 }}>
-            Enquanto ele não chegar ao Divino, não dá para escolher outro. Dá para parar quando
-            quiser, e o que já contou fica.
+            {t.challenges.resumeWarning}
           </p>
         </Modal>
       )}
@@ -454,6 +462,8 @@ function CurrentChallenge({
   /** A retomada em curso, quando o desafio é de um mês que já passou. */
   resume?: ResumeWindow
 }) {
+  const t = useMessages()
+  const lang = useLang()
   const done = countDone(challenge, progress)
   const windows = windowsOf(challenge, progress)
   const until = resume?.to ?? monthWindow(challenge).to
@@ -534,23 +544,26 @@ function CurrentChallenge({
     <section className="stack" style={{ marginBottom: 24 }}>
       <div className="card stack">
         <div>
-          <h2 style={{ margin: 0 }}>{challenge.title}</h2>
-          <p style={{ margin: '4px 0 0' }}>{challenge.condition}</p>
+          <h2 style={{ margin: 0 }}>{pickText(challenge.title, lang)}</h2>
+          <p style={{ margin: '4px 0 0' }}>{pickText(challenge.condition, lang)}</p>
           {challenge.rationale && (
             <p className="hint" style={{ margin: '4px 0 0' }}>
-              {challenge.rationale}
+              {pickText(challenge.rationale, lang)}
             </p>
           )}
           <p className="hint" style={{ margin: '4px 0 0' }}>
             {challenge.pool.length
-              ? `${shown} troféus em ${kept.length} ${kept.length === 1 ? 'jogo ativo' : 'jogos ativos'}`
-              : 'Nenhum jogo do catálogo ainda'}{' '}
-            · {daysLeft} {daysLeft === 1 ? 'dia restante' : 'dias restantes'}
+              ? t.challenges.active(shown, kept.length)
+              : t.challenges.noCatalogGame}{' '}
+            · {t.challenges.daysLeft(daysLeft)}
           </p>
           {resume && (
             <p className="hint" style={{ margin: '4px 0 0' }}>
-              ↺ Retomado em {formatDate(resume.from)}: soma ao que valeu em {monthLabel(challenge)}
-              {windows.length > 2 ? ' e nas retomadas anteriores' : ''}.
+              {t.challenges.resumedOn(
+                formatDate(resume.from, t.locale),
+                monthLabel(challenge, t.locale),
+                windows.length > 2,
+              )}
             </p>
           )}
         </div>
@@ -562,7 +575,7 @@ function CurrentChallenge({
               className="btn btn--sm btn--ghost"
               onClick={() => stopResume(challenge.id)}
             >
-              Parar de continuar
+              {t.challenges.stop}
             </button>
           </div>
         )}
@@ -577,7 +590,7 @@ function CurrentChallenge({
               onClick={() => setShowIgnored(!listing)}
               aria-pressed={listing}
             >
-              🙈 Mostrar ignorados · {skipped}
+              {t.challenges.showIgnored(skipped)}
             </button>
           )}
           {withSecrets.length > 0 && (
@@ -587,7 +600,7 @@ function CurrentChallenge({
               onClick={() => setChallengeReveal(challenge.id, reveal.next)}
               aria-pressed={reveal.on}
             >
-              🔒 Revelar secretos
+              {t.common.revealSecrets}
             </button>
           )}
         </div>
@@ -598,18 +611,17 @@ function CurrentChallenge({
         (skipped > 0 ? (
           <div className="empty">
             <div className="empty__icon">🙈</div>
-            <p className="empty__title">Tudo o que sobrou foi ignorado</p>
+            <p className="empty__title">{t.challenges.allIgnored}</p>
             <p className="hint">
-              Toque em “Mostrar ignorados” para trazer algum de volta, ou adicione um jogo do backlog à
-              lista principal.
+              {t.challenges.allIgnoredHint}
             </p>
           </div>
         ) : (
           <div className="empty">
             <div className="empty__icon">📚</div>
-            <p className="empty__title">Nenhum troféu deste desafio em jogos ativos</p>
+            <p className="empty__title">{t.challenges.noneInActive}</p>
             <p className="hint">
-              O que falta está em jogos do backlog. Abra um e toque em “Adicionar à lista principal”.
+              {t.challenges.noneInActiveHint}
             </p>
           </div>
         ))}
@@ -623,8 +635,8 @@ function CurrentChallenge({
             const pending = rows.filter((r) => !r.skipped && game.earned[r.trophy.id] === undefined).length
             const left = rows.filter((r) => r.skipped).length
             const rest = [
-              pending > 0 && `${pending} ${pending === 1 ? 'pendente' : 'pendentes'}`,
-              left > 0 && `${left} ${left === 1 ? 'ignorado' : 'ignorados'}`,
+              pending > 0 && t.challenges.pendingCount(pending),
+              left > 0 && t.challenges.ignoredCount(left),
             ].filter(Boolean)
             return (
               <div key={slug} className={isOpen ? 'game-group is-open' : 'game-group'}>
@@ -644,10 +656,10 @@ function CurrentChallenge({
                     </span>
                   </button>
                   <Link
-                    to={`/jogo/${slug}`}
+                    to={gamePath(slug)}
                     className="game-group__link"
-                    aria-label={`Abrir ${list.game.title}`}
-                    title="Abrir o jogo"
+                    aria-label={t.challenges.open(list.game.title)}
+                    title={t.challenges.openTitle}
                   >
                     <ArrowUpRightIcon width={18} height={18} />
                   </Link>
@@ -655,37 +667,37 @@ function CurrentChallenge({
 
                 {isOpen && (
                   <div className="trophy-list">
-                    {rows.map(({ trophy: t, skipped: off }) => {
+                    {rows.map(({ trophy, skipped: off }) => {
                       const reveal = reveals(game)
-                      const name = t.secret && !reveal ? 'troféu oculto' : t.name
+                      const name = trophy.secret && !reveal ? t.trophy.hiddenLower : trophy.name
                       return (
                         <TrophyRow
-                          key={t.id}
-                          trophy={t}
-                          earnedAt={game.earned[t.id]}
+                          key={trophy.id}
+                          trophy={trophy}
+                          earnedAt={game.earned[trophy.id]}
                           reveal={reveal}
                           muted={off}
-                          subtitle={off ? 'Ignorado neste desafio' : undefined}
+                          subtitle={off ? t.challenges.ignoredHere : undefined}
                           aside={
                             // Só o que falta se ignora: obtido na janela já conta e fica.
-                            game.earned[t.id] === undefined && (
+                            game.earned[trophy.id] === undefined && (
                               <button
                                 type="button"
                                 className="trophy__aside"
                                 onClick={() => {
-                                  toggleIgnored(challenge.id, trophyKey(slug, t.id))
+                                  toggleIgnored(challenge.id, trophyKey(slug, trophy.id))
                                   // Devolveu o último: o botão some, e o próximo ignorado
                                   // não pode reaparecer já à vista.
                                   if (off && skipped === 1) setShowIgnored(false)
                                 }}
-                                aria-label={off ? `Voltar a indicar ${name}` : `Ignorar ${name} neste desafio`}
-                                title={off ? 'Voltar a indicar' : 'Ignorar neste desafio'}
+                                aria-label={off ? t.challenges.unignoreName(name) : t.challenges.ignoreName(name)}
+                                title={off ? t.challenges.unignore : t.challenges.ignore}
                               >
                                 {off ? <EyeIcon /> : <EyeOffIcon />}
                               </button>
                             )
                           }
-                          onToggle={() => toggleTrophy(slug, t.id)}
+                          onToggle={() => toggleTrophy(slug, trophy.id)}
                         />
                       )
                     })}
@@ -704,7 +716,7 @@ function CurrentChallenge({
       {challenge.pool.length === 0 && !challenge.suggestions && (
         <div className="empty">
           <div className="empty__icon">📭</div>
-          <p className="empty__title">Nenhum jogo do catálogo cabe neste desafio ainda</p>
+          <p className="empty__title">{t.challenges.noGameFits}</p>
         </div>
       )}
 
@@ -727,6 +739,7 @@ function Reserve({
   games: { list: TrophyList; game: GameProgress; trophies: Trophy[] }[]
   reveals: (game: GameProgress) => boolean
 }) {
+  const t = useMessages()
   const [show, setShow] = useState(false)
   const [expanded, setExpanded] = useState<string[]>([])
   const total = games.reduce((sum, g) => sum + g.trophies.length, 0)
@@ -741,16 +754,14 @@ function Reserve({
           aria-pressed={show}
           aria-controls={`reserve-${challengeId}`}
         >
-          📚 No backlog · {games.length} {games.length === 1 ? 'jogo' : 'jogos'} · {total}{' '}
-          {total === 1 ? 'troféu' : 'troféus'}
+          {t.challenges.reserve(games.length, total)}
         </button>
       </div>
 
       {show && (
         <div id={`reserve-${challengeId}`} className="stack" style={{ gap: 8 }}>
           <p className="hint" style={{ margin: 0 }}>
-            Só referência: estes jogos não estão ativos. Para valer, abra um e toque em “Adicionar à
-            lista principal”.
+            {t.challenges.reserveHint}
           </p>
           <div className="game-groups">
             {games.map(({ list, game, trophies }) => {
@@ -772,14 +783,14 @@ function Reserve({
                       <ChevronDownIcon className="game-group__chevron" width={18} height={18} />
                       <span className="game-group__title">{list.game.title}</span>
                       <span className="game-group__count">
-                        {trophies.length} {trophies.length === 1 ? 'troféu' : 'troféus'}
+                        {t.challenges.trophies(trophies.length)}
                       </span>
                     </button>
                     <Link
-                      to={`/jogo/${slug}`}
+                      to={gamePath(slug)}
                       className="game-group__link"
-                      aria-label={`Abrir ${list.game.title}`}
-                      title="Abrir o jogo"
+                      aria-label={t.challenges.open(list.game.title)}
+                      title={t.challenges.openTitle}
                     >
                       <ArrowUpRightIcon width={18} height={18} />
                     </Link>
@@ -787,13 +798,13 @@ function Reserve({
 
                   {isOpen && (
                     <div className="trophy-list">
-                      {trophies.map((t) => (
+                      {trophies.map((trophy) => (
                         <TrophyRow
-                          key={t.id}
-                          trophy={t}
+                          key={trophy.id}
+                          trophy={trophy}
                           reveal={reveals(game)}
                           muted
-                          onToggle={() => toggleTrophy(slug, t.id)}
+                          onToggle={() => toggleTrophy(slug, trophy.id)}
                         />
                       ))}
                     </div>

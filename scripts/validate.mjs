@@ -9,6 +9,7 @@
  * Usage:
  *   node scripts/validate.mjs games/<slug>/trophies.json
  *   node scripts/validate.mjs --all
+ *   node scripts/validate.mjs --all --approved   # skips drafts: what the deploy checks
  *
  * Exit codes: 0 = passed (warnings allowed), 1 = errors found.
  */
@@ -286,6 +287,15 @@ function run(file) {
   validate(data, file);
 }
 
+/** Drafts never reach the site. Unreadable JSON is not skipped: run() reports it. */
+function isApproved(file) {
+  try {
+    return JSON.parse(readFileSync(file, "utf8")).game?.status === "approved";
+  } catch {
+    return true;
+  }
+}
+
 const args = process.argv.slice(2);
 if (args.length === 0) {
   console.error("usage: node scripts/validate.mjs <path/to/trophies.json> | --all");
@@ -304,8 +314,10 @@ if (args[0] === "--all") {
   if (slugs.length === 0) console.log("games/ is empty, nothing to validate");
   for (const slug of slugs) {
     const file = join(dir, slug, "trophies.json");
-    if (existsSync(file)) run(file);
-    else warn(`${slug}/: no trophies.json`);
+    if (existsSync(file)) {
+      if (args.includes("--approved") && !isApproved(file)) continue;
+      run(file);
+    } else warn(`${slug}/: no trophies.json`);
   }
 } else {
   run(args[0]);

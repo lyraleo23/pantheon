@@ -1,4 +1,5 @@
 import { useEffect, type ReactNode } from 'react'
+import { useMessages } from '../i18n'
 
 interface Props {
   title: string
@@ -11,6 +12,7 @@ interface Props {
 
 /** Confirmação para o que não dá para desfazer: importar backup e limpar dados. */
 export function Modal({ title, children, confirmLabel, onConfirm, onCancel, danger }: Props) {
+  const t = useMessages()
   useEffect(() => {
     function onKey(event: KeyboardEvent) {
       if (event.key === 'Escape') onCancel()
@@ -33,7 +35,7 @@ export function Modal({ title, children, confirmLabel, onConfirm, onCancel, dang
         {children}
         <div className="modal__actions">
           <button type="button" className="btn btn--ghost" onClick={onCancel}>
-            Cancelar
+            {t.common.cancel}
           </button>
           <button
             type="button"

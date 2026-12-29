@@ -1,30 +1,28 @@
 import { useState } from 'react'
-import { loadCatalog, loadGame } from '../data/catalog'
 import type { Tier } from '../data/types'
-import { useAsync } from '../hooks/useAsync'
+import { useLists } from '../hooks/useCatalog'
+import { usePageMeta } from '../hooks/usePageMeta'
+import { useMessages, type Messages } from '../i18n'
 import { EMPTY_GAME, revealToggle, toggleTrophy, useProgress } from '../store/progress'
 import { usePrefs } from '../store/prefs'
-import { TIERS, TIER_ICON, TIER_LABEL } from '../lib/labels'
+import { TIERS, TIER_ICON } from '../lib/labels'
+import { pageMeta } from '../lib/meta'
+import { ROUTES } from '../lib/routes'
 import { normalize } from '../lib/format'
 import { collectPending, type PendingItem } from '../lib/pending'
 import { TrophyRow } from '../components/TrophyRow'
 
 type SortKey = 'game' | 'tier' | 'name' | 'platform'
 
-const SORT_OPTIONS: { value: SortKey; label: string }[] = [
-  { value: 'game', label: 'Jogo' },
-  { value: 'tier', label: 'Tier' },
-  { value: 'name', label: 'Nome' },
-  { value: 'platform', label: 'Console' },
-]
+const SORT_KEYS: SortKey[] = ['game', 'tier', 'name', 'platform']
 
 /** Em qual bloco o item cai, conforme a ordenação escolhida. */
-function groupOf(item: PendingItem, sort: SortKey): string {
+function groupOf(item: PendingItem, sort: SortKey, t: Messages): string {
   switch (sort) {
     case 'game':
       return item.game.title
     case 'tier':
-      return `${TIER_ICON[item.trophy.tier]} ${TIER_LABEL[item.trophy.tier]}`
+      return `${TIER_ICON[item.trophy.tier]} ${t.tier[item.trophy.tier]}`
     case 'platform':
       return item.game.targetPlatform
     case 'name':
@@ -33,14 +31,14 @@ function groupOf(item: PendingItem, sort: SortKey): string {
   }
 }
 
-function compare(a: PendingItem, b: PendingItem, sort: SortKey): number {
+function compare(a: PendingItem, b: PendingItem, sort: SortKey, t: Messages): number {
   if (sort === 'tier') {
     const byTier = TIERS.indexOf(a.trophy.tier) - TIERS.indexOf(b.trophy.tier)
     if (byTier !== 0) return byTier
   } else if (sort === 'name') {
-    return a.trophy.name.localeCompare(b.trophy.name, 'pt-BR')
+    return a.trophy.name.localeCompare(b.trophy.name, t.locale)
   } else {
-    const byGroup = groupOf(a, sort).localeCompare(groupOf(b, sort), 'pt-BR')
+    const byGroup = groupOf(a, sort, t).localeCompare(groupOf(b, sort, t), t.locale)
     if (byGroup !== 0) return byGroup
   }
 
@@ -49,12 +47,11 @@ function compare(a: PendingItem, b: PendingItem, sort: SortKey): number {
 }
 
 export function PendingPage() {
+  const t = useMessages()
+  usePageMeta(pageMeta(ROUTES.pending))
   const state = useProgress()
   const prefs = usePrefs()
-  const { data, error, loading } = useAsync(
-    () => loadCatalog().then((c) => Promise.all(c.games.map((g) => loadGame(g.slug)))),
-    [],
-  )
+  const { lists, error, loading } = useLists()
 
   const [query, setQuery] = useState('')
   const [tier, setTier] = useState<Tier | 'all'>('all')
@@ -67,7 +64,7 @@ export function PendingPage() {
   const reveals = (item: PendingItem) =>
     revealAll ?? state.games[item.game.slug]?.revealSecrets ?? prefs.revealSecrets
 
-  const items = collectPending(data ?? [], state.games)
+  const items = collectPending(lists ?? [], state.games)
   const withSecrets = items
     .filter((i) => i.trophy.secret)
     .map((i) => state.games[i.game.slug] ?? EMPTY_GAME)
@@ -91,10 +88,12 @@ export function PendingPage() {
 
       return true
     })
-    .sort((a, b) => compare(a, b, sort))
+    .sort((a, b) => compare(a, b, sort, t))
 
   // Só os tiers que existem entre os pendentes viram chip.
-  const tiersPresentes = TIERS.filter((t) => t !== 'platinum' && items.some((i) => i.trophy.tier === t))
+  const tiersPresentes = TIERS.filter(
+    (value) => value !== 'platinum' && items.some((i) => i.trophy.tier === value),
+  )
 
   let lastGroup: string | null = null
 
@@ -102,9 +101,9 @@ export function PendingPage() {
     <>
       <header className="header">
         <div className="header__titles">
-          <h1>Pendentes</h1>
+          <h1>{t.pending.title}</h1>
           <p className="header__sub">
-            {loading ? 'Carregando…' : `${visible.length} de ${items.length} troféus a conquistar`}
+            {loading ? t.common.loading : t.pending.summary(visible.length, items.length)}
           </p>
         </div>
       </header>
@@ -113,7 +112,7 @@ export function PendingPage() {
         {error && (
           <div className="empty">
             <div className="empty__icon">⚠️</div>
-            <p className="empty__title">Não deu para carregar as listas</p>
+            <p className="empty__title">{t.common.listsFailed}</p>
             <p className="hint">{error.message}</p>
           </div>
         )}
@@ -122,13 +121,14 @@ export function PendingPage() {
           <input
             className="input"
             type="search"
-            placeholder="Buscar troféu…"
+            placeholder={t.common.searchTrophy}
+            aria-label={t.common.searchTrophy}
             value={query}
             onChange={(event) => setQuery(event.target.value)}
           />
 
           <div className="chip-grid">
-            {SORT_OPTIONS.map(({ value, label }) => (
+            {SORT_KEYS.map((value) => (
               <button
                 key={value}
                 type="button"
@@ -136,7 +136,7 @@ export function PendingPage() {
                 onClick={() => setSort(value)}
                 aria-pressed={sort === value}
               >
-                {label}
+                {t.pending.sort[value]}
               </button>
             ))}
           </div>
@@ -148,8 +148,8 @@ export function PendingPage() {
                 type="button"
                 className={tier === value ? 'chip-option is-active' : 'chip-option'}
                 onClick={() => setTier(tier === value ? 'all' : value)}
-                title={TIER_LABEL[value]}
-                aria-label={`Filtrar por ${TIER_LABEL[value]}`}
+                title={t.tier[value]}
+                aria-label={t.common.filterBy(t.tier[value])}
                 aria-pressed={tier === value}
               >
                 {TIER_ICON[value]}
@@ -161,7 +161,7 @@ export function PendingPage() {
               onClick={() => setMissable(!missable)}
               aria-pressed={missable}
             >
-              ⚠️ Perdíveis
+              {t.common.missable}
             </button>
             <button
               type="button"
@@ -178,7 +178,7 @@ export function PendingPage() {
                 onClick={() => setRevealAll(reveal.next)}
                 aria-pressed={reveal.on}
               >
-                🔒 Revelar secretos
+                {t.common.revealSecrets}
               </button>
             )}
           </div>
@@ -188,15 +188,15 @@ export function PendingPage() {
           <div className="empty">
             <div className="empty__icon">{items.length === 0 ? '💎' : '🔍'}</div>
             <p className="empty__title">
-              {items.length === 0 ? 'Nada pendente' : 'Nenhum troféu com esses filtros'}
+              {items.length === 0 ? t.common.nothingPending : t.common.noTrophyMatch}
             </p>
-            {items.length === 0 && <p className="hint">Você conquistou tudo que há para conquistar.</p>}
+            {items.length === 0 && <p className="hint">{t.common.nothingPendingHint}</p>}
           </div>
         )}
 
         <div className="trophy-list" style={{ marginTop: 16 }}>
           {visible.map((item) => {
-            const group = groupOf(item, sort)
+            const group = groupOf(item, sort, t)
             const header = group && group !== lastGroup ? group : null
             lastGroup = group
 

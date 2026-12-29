@@ -39,9 +39,9 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
 ```json
 {
   "id": "2026-12-1",
-  "title": "Short, catchy, in Portuguese",
-  "condition": "The rule, in Portuguese, precise enough to check by hand",
-  "rationale": "One sentence in Portuguese: why this month, which games it brings back",
+  "title": { "en": "Short and catchy", "pt": "Curto e chamativo" },
+  "condition": { "en": "The rule, precise enough to check by hand", "pt": "A mesma regra, em português" },
+  "rationale": { "en": "One sentence: why this month, which games it brings back", "pt": "A mesma frase, em português" },
   "start": "2026-12-01",
   "end": "2026-12-31",
   "levels": { "mortal": 3, "heroi": 5, "divino": 8 },
@@ -50,6 +50,8 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
   "suggestions": { "checkedAt": "2026-11-29", "games": ["… about 5, format below"] }
 }
 ```
+
+The site is public and speaks English and Portuguese: `title`, `condition`, `rationale`, and each suggestion's `genre` and `why` are always `{ "en": "…", "pt": "…" }`, both saying the same thing. The build rejects a missing language. Write for any player: never mention what one person has played, owns or left on hold.
 
 `countBy` is optional and defaults to `"trophy"` (levels count trophies earned). Use `"game"` when the challenge is about variety ("one trophy in each of N different games"): the levels then count distinct games with at least one pool trophy earned, so size them against the number of games in the pool, not the trophies.
 
@@ -61,14 +63,14 @@ The `suggestions` block lists games to buy, each with prices verified on the web
 "suggestions": {
   "checkedAt": "2026-11-29",
   "games": [
-    { "title": "…", "genre": "…", "why": "One sentence in Portuguese",
+    { "title": "…", "genre": { "en": "…", "pt": "…" }, "why": { "en": "One sentence", "pt": "A mesma frase" },
       "metacritic": { "score": 82, "url": "https://www.metacritic.com/game/…" },
       "prices": [{ "store": "Nintendo eShop (BR)", "brl": 37.49, "regularBrl": 74.99, "url": "https://…" }] }
   ]
 }
 ```
 
-`regularBrl` only when `brl` is a sale price. `metacritic` is the critics' Metascore (Switch version when it has one, otherwise the main platform), verified on the web; omit it when the game has none. The app lists the suggestions at the end of the challenge, cheapest first, with the check date. The build accepts an empty pool only with suggestions, and skips the `divino <= pool size` check then. If a suggested game enters the catalog while its challenge's month is still running, its fitting trophies go into the pool; once the month is over the challenge is history and stays as it was.
+`regularBrl` only when `brl` is a sale price. `metacritic` is the critics' Metascore (Switch version when it has one, otherwise the main platform), verified on the web; omit it when the game has none. The app lists the suggestions at the end of the challenge, cheapest first, with the check date. Prices are from the Brazilian eShop, so they only show in Portuguese. The build accepts an empty pool only with suggestions, and skips the `divino <= pool size` check then. If a suggested game enters the catalog while its challenge's month is still running, its fitting trophies go into the pool; once the month is over the challenge is history and stays as it was.
 
 `start` is the first day of the month and `end` the last. Write the file with exactly these keys; do not touch anything else in the repo.
 

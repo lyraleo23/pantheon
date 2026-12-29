@@ -34,7 +34,11 @@ jobs:
           node-version: 22
           cache: npm
           cache-dependency-path: app/package-lock.json
+      # Lista aprovada com erro ou teste quebrado não vai para o ar.
+      - run: node scripts/validate.mjs --all --approved
+        working-directory: .
       - run: npm ci
+      - run: npm test
       - run: npm run build
       # O site de Pages precisa existir no GitHub antes do deploy. Em repositórios
       # com política de organização ou de segurança que bloqueia a criação via API,

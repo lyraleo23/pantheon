@@ -61,9 +61,9 @@ export function endOfMonth(now: number): number {
   return new Date(d.getFullYear(), d.getMonth() + 1, 1).getTime()
 }
 
-const MONTH = new Intl.DateTimeFormat('pt-BR', { month: 'long', year: 'numeric' })
-
-/** "novembro de 2026". */
-export function monthLabel(c: Challenge): string {
-  return MONTH.format(new Date(`${c.start}T00:00:00`))
+/** "novembro de 2026", "November 2026". */
+export function monthLabel(c: Challenge, locale: string): string {
+  return new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' }).format(
+    new Date(`${c.start}T00:00:00`),
+  )
 }
