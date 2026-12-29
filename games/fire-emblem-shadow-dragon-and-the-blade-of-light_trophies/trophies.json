@@ -11,7 +11,7 @@
     "releaseYear": 2020,
     "estimatedDifficulty": 5,
     "estimatedHours": "15-30h",
-    "notes": "Genesis Mode: this is the 1990 Famicom game in its official English version for Nintendo Switch, not the 2008 remake for Nintendo DS. Neither version has achievements. The game was sold only until 31 March 2021, but owners can still download it and play it. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for this version. The game keeps almost no records: there are no counters for villages, chests, arena wins, defeated enemies or recruited characters. For this reason every trophy is proven by a unit, an item or an event on screen, and there is no trophy for recruiting everyone. There is also no trophy for finishing without losses, because Turn Rewind and bookmarks can undo a loss and the game does not record it. Many trophies are missable, because the 25 chapters are played once, in order, and a lost unit does not return. Turn Rewind and a save kept from an earlier chapter are the ways to recover.",
+    "notes": "Genesis Mode: this is the 1990 Famicom game in its official English version for Nintendo Switch, not the 2008 remake for Nintendo DS. Neither version has achievements. The game was sold only until 31 March 2021, but owners can still download it and play it. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for this version. The game keeps almost no records: there are no counters for villages, chests, arena wins, defeated enemies or recruited characters. For this reason every trophy is proven by a unit, an item or an event on screen, and there is no trophy for recruiting everyone. The Aum staff also has no trophy, because it needs a dead ally. There is also no trophy for finishing without losses, because Turn Rewind and bookmarks can undo a loss and the game does not record it. Many trophies are missable, because the 25 chapters are played once, in order, and a lost unit does not return. Turn Rewind and a save kept from an earlier chapter are the ways to recover.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -180,7 +180,7 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Talk to Palla and Catria in Chapter 14, and to Est in Chapter 18, with Marth. Recruit Minerva first, to be safe. The three sisters must be alive at the same time."
+      "notes": "Talk to Palla and Catria in Chapter 14, and to Est in Chapter 18, with Marth. You must recruit Minerva in Chapter 10 and keep her alive, or the sisters do not appear. All three must be alive at the same time."
     },
     {
       "id": "FEBL-015",
@@ -192,7 +192,7 @@
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "A unit with the VIP Card must stand on a hidden tile. An enemy in Chapter 17 carries the card. There are secret shops in Chapters 17, 21, 23 and 24. In Chapters 17 and 23 the shop is behind the door directly north of the throne."
+      "notes": "A unit with the VIP Card must stand on a hidden tile. An enemy Curate or Bishop in Chapter 17 carries the card. There are secret shops in Chapters 17, 21, 23 and 24. In Chapters 17 and 23 the tile is north of the throne."
     },
     {
       "id": "FEBL-016",
@@ -213,7 +213,7 @@
       "tier": "silver",
       "type": "boss",
       "verification": "Camus falls in Chapter 20, \"Camus the Sable\".",
-      "missable": true,
+      "missable": false,
       "secret": true,
       "origin": "original"
     },
@@ -231,18 +231,6 @@
     },
     {
       "id": "FEBL-019",
-      "name": "Back from the Altar",
-      "description": "Revive an ally with the Aum staff.",
-      "tier": "silver",
-      "type": "mechanic",
-      "verification": "The ally you chose is back in your army.",
-      "missable": true,
-      "secret": true,
-      "origin": "original",
-      "notes": "Only Elice can use Aum, one time only, at the altar in Chapter 24. You need at least one fallen ally."
-    },
-    {
-      "id": "FEBL-020",
       "name": "The Shadow Dragon Falls",
       "description": "Finish the game.",
       "tier": "silver",
@@ -253,15 +241,27 @@
       "origin": "original"
     },
     {
+      "id": "FEBL-020",
+      "name": "A Promise in Altea",
+      "description": "Finish the game with Caeda alive.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "In the ending, Marth asks Caeda to come to Altea.",
+      "missable": true,
+      "secret": true,
+      "origin": "original"
+    },
+    {
       "id": "FEBL-021",
       "name": "Peak of the Army",
       "description": "Raise a unit to level 20.",
       "tier": "gold",
       "type": "challenge",
       "verification": "The status screen of the unit shows level 20.",
-      "missable": false,
+      "missable": true,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "No chapter can be played again, so give most of the experience to one or two units. The last arena is in Chapter 20."
     },
     {
       "id": "FEBL-022",
@@ -273,7 +273,7 @@
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "Parthia comes from the story at the end of Chapter 12. Est brings Mercurius in Chapter 18. Camus drops Gradivus in Chapter 20."
+      "notes": "Parthia comes from the story at the end of Chapter 12. Est brings Mercurius in Chapter 18, but she appears only if you recruited Minerva in Chapter 10 and she is alive. Camus drops Gradivus in Chapter 20."
     },
     {
       "id": "FEBL-023",
