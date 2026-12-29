@@ -11,19 +11,35 @@ import type {
 import { useAsync } from '../hooks/useAsync'
 import {
   EMPTY_GAME,
+  resumeChallenge,
   revealToggle,
   setChallengeReveal,
   shelfOf,
+  stopResume,
   toggleIgnored,
   toggleTrophy,
   trophyKey,
   useProgress,
   type GameProgress,
   type ProgressState,
+  type ResumeWindow,
 } from '../store/progress'
 import { usePrefs } from '../store/prefs'
 import { platinumUnlocked } from '../lib/stats'
+import {
+  countDone,
+  earnedInWindows,
+  endOfMonth,
+  inWindows,
+  isConcluded,
+  monthLabel,
+  monthWindow,
+  openResume,
+  windowsOf,
+} from '../lib/challenges'
+import { formatDate } from '../lib/format'
 import { TrophyRow } from '../components/TrophyRow'
+import { Modal } from '../components/Modal'
 import { ArrowUpRightIcon, ChevronDownIcon, EyeIcon, EyeOffIcon } from '../components/icons'
 
 const LEVELS: { key: ChallengeLevel; label: string; icon: string }[] = [
@@ -75,28 +91,6 @@ function saveOpen(challengeId: string, slugs: string[]) {
   }
 }
 
-/** Datas AAAA-MM-DD no fuso do aparelho: o mês do desafio é o mês do jogador. */
-function windowOf(c: Challenge): [number, number] {
-  const from = new Date(`${c.start}T00:00:00`).getTime()
-  const to = new Date(`${c.end}T00:00:00`).getTime() + 86_400_000
-  return [from, to]
-}
-
-/** Troféus do pool obtidos dentro da janela. Antes dela não vale. */
-function earnedInWindow(c: Challenge, progress: ProgressState) {
-  const [from, to] = windowOf(c)
-  return c.pool.filter(({ slug, trophyId }) => {
-    const at = progress.games[slug]?.earned[trophyId]
-    return at !== undefined && at >= from && at < to
-  })
-}
-
-/** O que os níveis medem: troféus obtidos ou, com `countBy: 'game'`, jogos distintos. */
-function countDone(c: Challenge, progress: ProgressState): number {
-  const earned = earnedInWindow(c, progress)
-  return c.countBy === 'game' ? new Set(earned.map((p) => p.slug)).size : earned.length
-}
-
 function levelReached(c: Challenge, done: number) {
   return [...LEVELS].reverse().find((l) => done >= c.levels[l.key])
 }
@@ -111,12 +105,22 @@ function onBacklog(list: TrophyList, game: GameProgress): boolean {
   return !platinumUnlocked(base, game.earned)
 }
 
-function LevelTrack({ challenge, done }: { challenge: Challenge; done: number }) {
+function LevelTrack({
+  challenge,
+  done,
+  resumed,
+}: {
+  challenge: Challenge
+  done: number
+  resumed?: boolean
+}) {
   const goal = challenge.levels.divino
   return (
     <div className="stack" style={{ gap: 8 }}>
       <div className="bar__label">
-        <span>{done} obtidos no período</span>
+        <span>
+          {done} obtidos {resumed ? 'somando os períodos' : 'no período'}
+        </span>
         <span>
           {done}/{goal}
         </span>
@@ -229,17 +233,37 @@ export function ChallengesPage() {
     }
   }, [pick])
 
+  const [confirming, setConfirming] = useState<Challenge>()
+
   const [challenges = [], lists = []] = data ?? []
   const now = Date.now()
   const current = challenges.filter((c) => {
-    const [from, to] = windowOf(c)
+    const { from, to } = monthWindow(c)
     return now >= from && now < to
   })
-  const upcoming = challenges.filter((c) => windowOf(c)[0] > now)
-  const past = challenges.filter((c) => windowOf(c)[1] <= now)
+  const upcoming = challenges.filter((c) => monthWindow(c).from > now)
+  const past = challenges.filter((c) => monthWindow(c).to <= now)
+
+  // Retomado conta como ativo enquanto o período corre e o Divino não chega.
+  // Chegando, ele volta para os anteriores como concluído e libera o próximo.
+  const resumedNow = past.filter((c) => openResume(c, progress, now) && !isConcluded(c, progress))
+  const active = [...current, ...resumedNow]
+  // Mês sem desafio também libera: não há nada do mês para deixar de lado.
+  const unlocked = !loading && active.every((c) => isConcluded(c, progress))
+  const resumable = past.filter(
+    (c) => !isConcluded(c, progress) && !openResume(c, progress, now),
+  )
 
   // Escolha de um mês que já passou não vale para o seguinte: volta ao primeiro.
-  const open = current.find((c) => c.id === pick) ?? current[0]
+  const open = active.find((c) => c.id === pick) ?? active[0]
+
+  function confirmResume() {
+    if (!confirming) return
+    resumeChallenge(confirming.id, endOfMonth(Date.now()))
+    setPick(confirming.id)
+    setConfirming(undefined)
+    window.scrollTo({ top: 0 })
+  }
 
   return (
     <>
@@ -249,11 +273,13 @@ export function ChallengesPage() {
           <p className="header__sub">
             {loading
               ? 'Carregando…'
-              : current.length > 1
-                ? `${current.length} desafios do mês em andamento`
+              : active.length > 1
+                ? `${active.length} desafios em andamento`
                 : current.length
                   ? 'Desafio do mês em andamento'
-                  : 'Nenhum desafio ativo'}
+                  : resumedNow.length
+                    ? 'Desafio retomado em andamento'
+                    : 'Nenhum desafio ativo'}
           </p>
         </div>
       </header>
@@ -275,9 +301,33 @@ export function ChallengesPage() {
           </div>
         )}
 
-        {current.length > 1 && (
+        {unlocked && resumable.length > 0 && (
+          <div className="card stack" style={{ marginBottom: 12 }}>
+            <div>
+              <b>{current.length ? '🏆 Desafios do mês concluídos' : '↺ Nenhum desafio ativo agora'}</b>
+              <p className="hint" style={{ margin: '4px 0 0' }}>
+                {current.length ? 'Todos chegaram ao Divino. ' : ''}
+                Dá para continuar um desafio anterior que ficou pela metade: o que você obtiver até
+                o fim do mês soma ao que já tinha.
+              </p>
+            </div>
+            <div>
+              <button
+                type="button"
+                className="btn btn--sm btn--primary"
+                onClick={() =>
+                  document.getElementById('anteriores')?.scrollIntoView({ behavior: 'smooth' })
+                }
+              >
+                Escolher desafio
+              </button>
+            </div>
+          </div>
+        )}
+
+        {active.length > 1 && (
           <div className="segmented" style={{ marginBottom: 12 }}>
-            {current.map((c) => {
+            {active.map((c) => {
               const done = countDone(c, progress)
               const level = levelReached(c, done)
               return (
@@ -289,7 +339,9 @@ export function ChallengesPage() {
                   aria-pressed={c === open}
                   title={c.title}
                 >
-                  <span className="segmented__label">{c.title}</span>
+                  <span className="segmented__label">
+                    {resumedNow.includes(c) ? `↺ ${c.title}` : c.title}
+                  </span>
                   <span className="segmented__count">
                     {level ? `${level.icon} ` : ''}
                     {done}/{c.levels.divino}
@@ -301,7 +353,13 @@ export function ChallengesPage() {
         )}
 
         {open && (
-          <CurrentChallenge key={open.id} challenge={open} lists={lists} progress={progress} />
+          <CurrentChallenge
+            key={open.id}
+            challenge={open}
+            lists={lists}
+            progress={progress}
+            resume={resumedNow.includes(open) ? openResume(open, progress, now) : undefined}
+          />
         )}
 
         {upcoming.length > 0 && <h2 className="section-title">Em breve</h2>}
@@ -319,10 +377,20 @@ export function ChallengesPage() {
           </div>
         ))}
 
-        {past.length > 0 && <h2 className="section-title">Anteriores</h2>}
+        {past.length > 0 && (
+          <h2 id="anteriores" className="section-title">
+            Anteriores
+          </h2>
+        )}
+        {!loading && !unlocked && resumable.length > 0 && (
+          <p className="hint" style={{ margin: '0 0 8px' }}>
+            Leve os desafios ativos ao Divino para continuar um dos que ficaram pela metade.
+          </p>
+        )}
         {past.map((c) => {
           const done = countDone(c, progress)
           const level = levelReached(c, done)
+          const resumes = progress.challenges?.[c.id]?.resumed?.length ?? 0
           return (
             <div key={c.id} className="card" style={{ marginBottom: 8 }}>
               <b>
@@ -330,11 +398,46 @@ export function ChallengesPage() {
               </b>
               <p className="hint" style={{ margin: '4px 0 0' }}>
                 {done}/{c.levels.divino} · {level ? `${level.icon} ${level.label}` : 'Nenhum nível'}
+                {resumedNow.includes(c)
+                  ? ' · ↺ retomado, em andamento'
+                  : resumes > 0
+                    ? ` · ↺ retomado ${resumes === 1 ? 'uma vez' : `${resumes} vezes`}`
+                    : ''}
               </p>
+              {unlocked && resumable.includes(c) && (
+                <button
+                  type="button"
+                  className="btn btn--sm"
+                  style={{ marginTop: 10 }}
+                  onClick={() => setConfirming(c)}
+                >
+                  ↺ Continuar este desafio
+                </button>
+              )}
             </div>
           )
         })}
       </div>
+
+      {confirming && (
+        <Modal
+          title={`Continuar “${confirming.title}”?`}
+          confirmLabel="Continuar"
+          onCancel={() => setConfirming(undefined)}
+          onConfirm={confirmResume}
+        >
+          <p style={{ marginTop: 0 }}>
+            Você está em {countDone(confirming, progress)} de {confirming.levels.divino}, de{' '}
+            {monthLabel(confirming)}
+            {progress.challenges?.[confirming.id]?.resumed?.length ? ' e das retomadas' : ''}. Até{' '}
+            {formatDate(endOfMonth(now) - 1)}, o que obtiver do desafio soma a isso.
+          </p>
+          <p className="hint" style={{ marginBottom: 0 }}>
+            Enquanto ele não chegar ao Divino, não dá para escolher outro. Dá para parar quando
+            quiser, e o que já contou fica.
+          </p>
+        </Modal>
+      )}
     </>
   )
 }
@@ -343,14 +446,18 @@ function CurrentChallenge({
   challenge,
   lists,
   progress,
+  resume,
 }: {
   challenge: Challenge
   lists: TrophyList[]
   progress: ProgressState
+  /** A retomada em curso, quando o desafio é de um mês que já passou. */
+  resume?: ResumeWindow
 }) {
   const done = countDone(challenge, progress)
-  const [from, to] = windowOf(challenge)
-  const daysLeft = Math.ceil((to - Date.now()) / 86_400_000)
+  const windows = windowsOf(challenge, progress)
+  const until = resume?.to ?? monthWindow(challenge).to
+  const daysLeft = Math.ceil((until - Date.now()) / 86_400_000)
   const [showIgnored, setShowIgnored] = useState(false)
   const prefs = usePrefs()
   const revealHere = progress.challenges?.[challenge.id]?.revealSecrets
@@ -364,13 +471,13 @@ function CurrentChallenge({
     setExpanded((open) => (open.includes(slug) ? open.filter((s) => s !== slug) : [...open, slug]))
 
   // Agrupa o pool por jogo, na ordem do catálogo, para dar cara de "volte a este jogo".
-  // Fica o que conta (obtido na janela, de qualquer lista) e o que dá para buscar
-  // (pendente de jogo ativo). Obtido antes do início não volta a valer, e
-  // pendente de jogo no backlog não é indicado. Pendente que o jogador ignorou
-  // sai das indicações e só volta à vista com "Mostrar ignorados".
-  // Contando por jogo, o jogo que já valeu no mês não pede mais nada: só mostra o obtido.
+  // Fica o que conta (obtido em algum período do desafio, de qualquer lista) e o
+  // que dá para buscar (pendente de jogo ativo). Obtido fora dos períodos não volta
+  // a valer, e pendente de jogo no backlog não é indicado. Pendente que o jogador
+  // ignorou sai das indicações e só volta à vista com "Mostrar ignorados".
+  // Contando por jogo, o jogo que já valeu não pede mais nada: só mostra o obtido.
   const counted = new Set(
-    challenge.countBy === 'game' ? earnedInWindow(challenge, progress).map((p) => p.slug) : [],
+    challenge.countBy === 'game' ? earnedInWindows(challenge, progress).map((p) => p.slug) : [],
   )
   const all = lists.map((list) => {
     const slug = list.game.slug
@@ -382,7 +489,7 @@ function CurrentChallenge({
       if (!ids.has(trophy.id)) continue
       const at = game.earned[trophy.id]
       if (at !== undefined) {
-        if (at >= from && at < to) rows.push({ trophy, skipped: false })
+        if (inWindows(at, windows)) rows.push({ trophy, skipped: false })
       } else if (!benched) {
         rows.push({ trophy, skipped: ignored.has(trophyKey(slug, trophy.id)) })
       }
@@ -440,8 +547,25 @@ function CurrentChallenge({
               : 'Nenhum jogo do catálogo ainda'}{' '}
             · {daysLeft} {daysLeft === 1 ? 'dia restante' : 'dias restantes'}
           </p>
+          {resume && (
+            <p className="hint" style={{ margin: '4px 0 0' }}>
+              ↺ Retomado em {formatDate(resume.from)}: soma ao que valeu em {monthLabel(challenge)}
+              {windows.length > 2 ? ' e nas retomadas anteriores' : ''}.
+            </p>
+          )}
         </div>
-        <LevelTrack challenge={challenge} done={done} />
+        <LevelTrack challenge={challenge} done={done} resumed={Boolean(resume)} />
+        {resume && (
+          <div>
+            <button
+              type="button"
+              className="btn btn--sm btn--ghost"
+              onClick={() => stopResume(challenge.id)}
+            >
+              Parar de continuar
+            </button>
+          </div>
+        )}
       </div>
 
       {(skipped > 0 || withSecrets.length > 0) && (
