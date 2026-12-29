@@ -1,0 +1,87 @@
+{
+  "beat": "systems",
+  "game": "Kamen Rider: Climax Scramble Zi-O",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "MANUAL": "Official online manual, https://rider-csz.channel.or.jp/ (page N = pN.html, image img/pNN.jpg). Linked from the official site. Japanese only; screenshots show Ver.1.0.1, so it predates updates 1.1.0 and 1.2.0. 'high' on MANUAL alone means official source.",
+    "UPDATE": "https://rider-csz.bn-ent.net/update.html"
+  },
+  "findings": [
+    { "category": "mode", "name": "Main menu: ストーリー / フリーバトル / マイページ / チュートリアル / オプション", "detail": "Story is 1P or 2P. Free Battle is 1人で遊ぶ (vs 1-3 COM), みんなで遊ぶ (one console), or ローカル通信 (up to 4 consoles and 4 copies). No arcade, survival or online mode is listed.", "trackable": "n/a", "missable": false, "confidence": "high", "sources": ["MANUAL p5, p16, p19, p22"] },
+
+    { "category": "difficulty", "name": "Story difficulty: ノーマル / ハード / ベリーハード", "detail": "Changed with L/R on a CLEARED stage for which both ストーリークリア条件 and ミッションクリア条件 have been met. Not a global setting.", "trackable": "マイページ > プレイヤーデータ shows a separate story clear rate for each of the three.", "missable": false, "confidence": "high", "sources": ["MANUAL p17, p24", "https://dengekionline.com/elem/000/001/841/1841403/ (says higher difficulty opens after clearing)"] },
+    { "category": "difficulty", "name": "Free Battle COMレベル: 簡単 / 普通 / 難しい / 停止", "detail": "Set per COM. 停止 makes the COM stand still, so any 'win a Free Battle' condition can be trivialised. ハンデ (attack and stamina) -2, -1, なし, +1, +2.", "trackable": "Not recorded anywhere.", "missable": false, "confidence": "high", "sources": ["MANUAL p19"] },
+
+    { "category": "story-structure", "name": "ストーリークリア条件 and ミッションクリア条件", "detail": "Each mission shows two conditions and a reward box (ごほうび). Observed examples: '敵を5体倒せ' with 'ライダーブーストを3回とれ'; '敵を6体倒せ' with '240秒以内にクリア'. Map is split into Chapters (Y button, Chapter選択).", "trackable": "Map marks cleared stages 'CLEAR!'. The manual does not show a separate mark for the mission condition.", "missable": false, "confidence": "high", "sources": ["MANUAL p16, p17"] },
+    { "category": "story-structure", "name": "ボーナスミッション", "detail": "Appears as story progresses ('あらわれることがあります', i.e. 'sometimes appears') and gives more Rider Points. Whether appearance is random, scripted, or can be lost once it appears is unknown.", "trackable": "No bonus-mission counter in プレイヤーデータ.", "missable": false, "confidence": "medium", "sources": ["MANUAL p16"] },
+    { "category": "story-structure", "name": "Replay with any rider", "detail": "Cleared stages open a character select with any acquired rider. A review says Zi-O is only selectable or forced on first play of stages.", "trackable": "n/a", "missable": false, "confidence": "high", "sources": ["MANUAL p17", "http://ofswordsandjoysticks.blogspot.com/2019/05/review-641-kamen-rider-climax-scramble.html"] },
+    { "category": "story-structure", "name": "Retry menu on defeat: 再戦する / マップへ戻る / メインメニューへ戻る", "detail": "Losing is not permanent. Nothing in the manual describes a point of no return, branching choices or one-time rewards.", "trackable": "Losses are not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p17"] },
+
+    { "category": "progression", "name": "ライダーポイント (Rider Points) and マイライダー upgrades", "detail": "Per rider: points can only be spent on the rider that holds them. Four stats HP, ATK, DEF, SCR (Scramble Blast gauge charge), each Lv1-5. The upgrade screen shows 強化上限 '1/12', so a rider can take at most 12 of the 20 levels (seen on Zi-O). ATK effect list: 3/5/8/12/17%. リセット undoes upgrades. No separate player or rider 'level' exists.", "trackable": "マイライダー (X on story map) shows each rider's points, the levels bought and the n/12 count.", "missable": false, "confidence": "high", "sources": ["MANUAL p18", "https://dengekionline.com/elem/000/001/841/1841403/"] },
+    { "category": "progression", "name": "Upgrades are Story-only; only the rider used earns points", "detail": "A review says the CPU partner Geiz earns none.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["http://ofswordsandjoysticks.blogspot.com/2019/05/review-641-kamen-rider-climax-scramble.html", "MANUAL p18"] },
+    { "category": "currency", "name": "No shop or spendable currency other than ライダーポイント", "detail": "No shop appears in the manual or menus.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["MANUAL table of contents p2"] },
+
+    { "category": "collectible", "name": "フィギュア (Figures), 22 total", "detail": "Obtained in ストーリー. First entry is '仮面ライダージオウ&仮面ライダーゲイツ'. The total comes from the manual screenshot '0 / 22' (pre-update build).", "trackable": "マイページ: フィギュア獲得総数 n/22, plus a viewer list with padlocks on unobtained entries.", "missable": false, "confidence": "medium", "sources": ["MANUAL p24", "https://dengekionline.com/elem/000/001/841/1841403/"] },
+    { "category": "collectible", "name": "ポスター (Posters), 36 total", "detail": "Obtained in ストーリー. Examples: ジオウのポスター, ビルドのポスター. The total comes from the manual screenshot '3 / 36' (pre-update build).", "trackable": "マイページ: ポスター獲得総数 n/36, plus a viewer list with padlocks.", "missable": false, "confidence": "medium", "sources": ["MANUAL p24", "https://dengekionline.com/elem/000/001/841/1841403/"] },
+    { "category": "collectible", "name": "Playable riders (unlocked through Story)", "detail": "Only Zi-O and Geiz at start. Character select (pre-update manual) shows 33 slots, the last being '?'. Roster itself is left to the other scouts.", "trackable": "Character select and マイライダー show padlocks. No n/total roster counter on プレイヤーデータ.", "missable": false, "confidence": "high", "sources": ["MANUAL p18, p19"] },
+    { "category": "unlock", "name": "シャドームーン (Shadow Moon), hidden playable", "detail": "Unlocked by clearing Chapter 9, Episode 37 per a cheat site. The same list says clearing Story on Normal unlocks all characters.", "trackable": "Fills a slot on the character select.", "missable": false, "confidence": "medium", "sources": ["https://www.chaptercheats.com/cheat/switch/420775/kamen-rider-climax-scramble-zio/unlocks/105374", "https://kamenrider2.net/archives/44084"] },
+
+    { "category": "battle-rules", "name": "ライフ, 制限時間, 戦闘不能", "detail": "Stamina bar plus a life count shared by team. A KO at 0 lives loses. On TIME UP more lives wins; on a tie only score ranking is shown.", "trackable": "HUD only.", "missable": false, "confidence": "high", "sources": ["MANUAL p6"] },
+    { "category": "battle-system", "name": "スクランブルブラスト (Scramble Blast)", "detail": "L+R at full スクランブルブラストゲージ: changes to the rider's strongest form, no flinching, lasts until the gauge empties or stamina hits 0. Gauge fills by hitting, being hit, and self or ally KOs.", "trackable": "Activation count on each result screen only; no lifetime total.", "missable": false, "confidence": "high", "sources": ["MANUAL p11, p12", "https://game.watch.impress.co.jp/docs/news/1142370.html"] },
+    { "category": "battle-system", "name": "超必殺技 (super finisher)", "detail": "L+R again during Scramble Blast, once per activation.", "trackable": "Not counted anywhere.", "missable": false, "confidence": "high", "sources": ["MANUAL p12"] },
+    { "category": "battle-system", "name": "協力スクランブルブラスト (co-op Scramble Blast)", "detail": "2P Story only: a nearby ally can activate even without a full gauge. REQUIRES A SECOND HUMAN PLAYER.", "trackable": "Not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p12", "https://www.4gamer.net/games/428/G042883/20181126092/"] },
+    { "category": "battle-system", "name": "必殺技 (X button) and キャンセル", "detail": "Cancel types: ダッシュキャンセル, 必殺技キャンセル, スクランブルブラストキャンセル, 超必殺技キャンセル. Some finishers are unblockable and glow yellow.", "trackable": "Not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p9, p10"] },
+    { "category": "battle-system", "name": "スキル (L-stick press) and スキルゲージ", "detail": "Rider-specific ability including form changes. Form-change skills last until the gauge empties or stamina hits 0.", "trackable": "Skill use not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p10"] },
+    { "category": "battle-system", "name": "ガード (L) and ガードクラッシュ", "detail": "Guard colour goes blue, yellow, red; a hit on red breaks it.", "trackable": "Not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p10, p11"] },
+    { "category": "battle-system", "name": "ステップ / 空中ステップ / ダッシュ (R) / ダッシュゲージ", "detail": "Double-tap direction to step; early frames are invincible; uses the dash gauge.", "trackable": "Not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p7"] },
+    { "category": "battle-system", "name": "受身 / 空中受身 (B), DOWN forced knockdown, ロックオン切り替え (A)", "detail": "Recovery and target switching.", "trackable": "Not counted.", "missable": false, "confidence": "high", "sources": ["MANUAL p12, p13"] },
+    { "category": "battle-system", "name": "ライダーブースト (Rider Boost)", "detail": "Pickups that appear at times during battle: 体力回復, 攻撃力強化, 防御力強化, スクランブルブラストゲージ増加, ライダーポイント獲得. Can be turned on/off in Free Battle.", "trackable": "ライダーブースト取得数 on result screens only; no lifetime total.", "missable": false, "confidence": "high", "sources": ["MANUAL p13, p20"] },
+    { "category": "battle-system", "name": "No 覚醒 (Awakening) or assist system found in the manual", "detail": "One user comment on a fan blog mentions 覚醒; the official manual has no such term (likely refers to Scramble Blast or the PS4 predecessor). Do not use 'Awakening' or 'assist' in trophy text. No stage gimmicks are documented either.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["MANUAL p2 table of contents", "https://kamenrider2.net/archives/44084"] },
+
+    { "category": "results-screen", "name": "Story リザルト", "detail": "Per player: placing (1st/2nd), ライダーポイント, スコア, スクランブルブラスト, ライダーブースト取得数, 与えたダメージ. No letter or star rank. The manual shows no clear time on it.", "trackable": "Shown once after battle; not stored as a best.", "missable": false, "confidence": "high", "sources": ["MANUAL p17"] },
+    { "category": "results-screen", "name": "Free Battle リザルト", "detail": "Placing, スコア, スクランブルブラスト, 与えたダメージ, 戦闘不能, ライダーブースト取得数, 受けたダメージ. No letter or star rank.", "trackable": "Shown once after battle; not stored.", "missable": false, "confidence": "high", "sources": ["MANUAL p21"] },
+
+    { "category": "free-battle-settings", "name": "ルールの設定 and 詳細設定", "detail": "ステージ (includes ランダム; 学校施設 seen), 視点, ライフ 1-10 or infinite, 制限時間 180/240/300/infinite, infinite stamina/dash/skill/Scramble gauges, boost on/off, チーム A-D or '?' (random).", "trackable": "n/a", "missable": false, "confidence": "high", "sources": ["MANUAL p19, p20"] },
+    { "category": "controls", "name": "操作: ふつう / かんたん / ふりふり", "detail": "かんたん adds auto-guard and one-button combos into finishers. ふりふり is Joy-Con motion control. Freely switchable.", "trackable": "Not recorded.", "missable": false, "confidence": "high", "sources": ["MANUAL p14, p19, p26"] },
+    { "category": "tutorial", "name": "チュートリアル", "detail": "Several lessons (移動について, 通常技について, 必殺技について, 空中攻撃について, ガードについて, more below the fold); some are padlocked until Story progress. Finishing shows 'FINISH'.", "trackable": "No tutorial completion counter or checkmark confirmed.", "missable": false, "confidence": "high", "sources": ["MANUAL p25"] },
+
+    { "category": "records", "name": "No titles (称号), in-game achievements, rankings or per-rider records", "detail": "マイページ offers only プレイヤーデータ, フィギュア and ポスター per the manual.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["MANUAL p24"] },
+    { "category": "random", "name": "Random elements", "detail": "Rider Boost spawns, ランダム stage, '?' random teams, possibly bonus mission appearance. No gacha or random collectible drops found.", "trackable": "n/a", "missable": false, "confidence": "medium", "sources": ["MANUAL p13, p16, p19, p20"] },
+    { "category": "online", "name": "No online play; everything except co-op Scramble Blast and local multiplayer is solo and offline", "detail": "Only ローカル通信 (local wireless) exists. No server-dependent content found. Updates 1.1.0 and 1.2.0 (incl. Woz) need a one-time download from Nintendo. Cloud save is supported. One blog review says battle is 'offline or online', which conflicts with the manual, the Nintendo store page and another review; treat that as wrong.", "trackable": "n/a", "missable": false, "confidence": "high", "sources": ["MANUAL p22", "https://store-jp.nintendo.com/item/software/D70010000008810", "https://www.simplelove.co/entry/20181211/1544538897"] }
+  ],
+  "trackableStats": [
+    { "stat": "ストーリーのクリア率（ノーマル） (%)", "where": "マイページ > プレイヤーデータ", "confidence": "high" },
+    { "stat": "ストーリーのクリア率（ハード） (%)", "where": "マイページ > プレイヤーデータ", "confidence": "high" },
+    { "stat": "ストーリーのクリア率（ベリーハード） (%)", "where": "マイページ > プレイヤーデータ", "confidence": "high" },
+    { "stat": "総ライダーポイント", "where": "マイページ > プレイヤーデータ (unknown whether lifetime earned or currently held)", "confidence": "high" },
+    { "stat": "フリーバトル総試合数 (matches played, not wins)", "where": "マイページ > プレイヤーデータ", "confidence": "high" },
+    { "stat": "フィギュア獲得総数 n/22", "where": "マイページ > プレイヤーデータ and figure list", "confidence": "high" },
+    { "stat": "ポスター獲得総数 n/36", "where": "マイページ > プレイヤーデータ and poster list", "confidence": "high" },
+    { "stat": "総プレイ時間", "where": "マイページ > プレイヤーデータ", "confidence": "high" },
+    { "stat": "Per-rider upgrade levels, n/12, Rider Points", "where": "マイライダー (story map, X)", "confidence": "high" },
+    { "stat": "CLEAR! mark per stage", "where": "Story map", "confidence": "high" },
+    { "stat": "Unlocked riders (padlocks, no number)", "where": "Character select, マイライダー", "confidence": "high" }
+  ],
+  "versionNotes": [
+    { "note": "Ver.1.0.1 (dated 2018/11/29): stability, and a fix to My Page total play time; applying it resets recorded play time.", "confidence": "high" },
+    { "note": "Ver.1.1.0 (2018/12/25): stability; Kamen Rider Zi-O's X special changes from Fourze Armor to Double Armor (Up+X is still Fourze Armor).", "confidence": "high" },
+    { "note": "Ver.1.2.0 (2019/01/15): free playable Kamen Rider Woz (仮面ライダーウォズ); controller button fixes. How Woz is unlocked (immediately or via Story) is unconfirmed.", "confidence": "high" },
+    { "note": "Japan release 2018-11-29 (Zi-O in title); Southeast Asia release the same day as 'Kamen Rider: Climax Scramble' with Japanese voices and English subtitles; Korean and Traditional Chinese versions also exist. Japanese store page lists Japanese, English, Korean and Traditional Chinese. No content differences between regions were found.", "confidence": "medium" },
+    { "note": "Premium Edition extras are physical goods (DX Zi-O Ridewatch, keychain, bath sheets); early bonus is a Ganbarizing card. No gameplay content difference found.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Whether updates 1.1.0/1.2.0 changed the 22 figure or 36 poster totals (totals are from a Ver.1.0.x manual).",
+    "Which mission or condition awards each figure and poster; whether any posters are granted by something other than Story (3/36 is shown after 35 seconds of play in a manual screenshot, possibly dev data).",
+    "What counts toward the story clear rate (story condition only, mission condition, bonus missions, Shadow Moon stages) and whether 100% is reachable on each difficulty. Not confirmed by any source.",
+    "Whether rewards or clear-rate progress require clearing with the mission condition in the same run, and whether Hard/Very Hard give extra rewards.",
+    "Total number of chapters and episodes (only 'Chapter 9 Episode 37' seen; campaign scout should settle it).",
+    "Total number of bonus missions, whether their appearance is random, and whether they can disappear.",
+    "Whether 強化上限 12 is the same for every rider, the Rider Point cost of each level, and any cap on 総ライダーポイント.",
+    "Official English on-screen names (Rider Points, Scramble Blast, My Page, difficulty names, etc.). Only the Japanese manual was read; English renderings here are translations.",
+    "Full list and count of Free Battle stages and whether any are locked; no stage gimmicks found.",
+    "Number of tutorial lessons and whether completion is marked.",
+    "Whether 2P Story play or Free Battle results affect the clear rate or unlocks.",
+    "Current eShop availability of the game and its update in each region (the Japanese store page shows no delisting notice).",
+    "Exact Shadow Moon condition rests on a cheat-site list; GameFAQs page could not be fetched."
+  ]
+}
