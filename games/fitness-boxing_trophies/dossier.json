@@ -1,0 +1,1200 @@
+{
+  "game": "Fitness Boxing",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Exercise courses: 27 per intensity (two reviews and a list with names), 25 (two blogs) or 50 in total (official site). No total is used.",
+    "All gloves: 105 or 112 stamps. Not used.",
+    "Last punch reward: about 198,000 punches (two sources) or 170,500 (one player). Not used.",
+    "Songs open after a workout to a certain song (most sources), at punch milestones or with daily workouts.",
+    "The day count may be consecutive or cumulative. No trophy uses a streak."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Exercise game with no campaign or ending",
+      "detail": "Rhythm-boxing fitness title. No story, final boss or credits-style goal. One review states there is no victory condition and the goal can be changed at any time. The only long-term completion targets found are the clothing rewards, course unlocks and songs. No end condition was found.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://moegamer.net/2019/01/10/fitness-boxing-switch-fit/",
+        "https://kakuyomu.jp/works/1177354054881038781/episodes/16816452219583557010",
+        "https://en.wikipedia.org/wiki/Fitness_Boxing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Daily Workout (JP: デイリーモード)",
+      "detail": "Once per day. The player picks a goal, target body area, stretching on/off and length; the game assembles the routine. Finishing it gives one calendar stamp.",
+      "trackable": "Calendar stamp.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://gaming-age.com/2019/01/fitness-boxing-review-for-nintendo-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Free Training (JP: フリーモード)",
+      "detail": "Repeatable. Choose by goal/body area/time, or pick individual exercise courses and songs. Unlocked after the first day (the JP trial blog says it opens after clearing Daily Mode day 1). Reviews also mention a 'basic training' option and a 'Work Out to a Song' menu; the exact English in-game labels are unverified.",
+      "trackable": "Stars per exercise course.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/",
+        "https://yumegiwa.hatenablog.com/entry/2019/09/03/154709",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Two-player: 2P Tandem, 2P Combo Chain, 2P VS (JP: ダブル, デュエット, バーサス)",
+      "detail": "Tandem = work out together. Combo Chain = co-op, chain punches. VS = the player who lands more punches wins. Each works with one Joy-Con pair per player or one Joy-Con per player (only one arm judged in the latter case). The official JP site names only Duet and Versus.",
+      "trackable": "No persistent record of 2P results was found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html",
+        "https://ja.wikipedia.org/wiki/Fit_Boxing",
+        "https://fitboxing.net/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "goal",
+      "name": "Daily workout goal types",
+      "detail": "Three types: JP ダイエット / 体力強化 / 健康維持 (diet / strength / health maintenance). English reviews render them as cardio / strength and cardio / maintenance; exact English labels unverified. Body focus options per reviews: full body plus specific areas (biceps, chest, core, legs, calves; JP: upper arms, bust, waist, calves). Height and weight are entered for BMI.",
+      "trackable": "Settings only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/",
+        "https://yumegiwa.hatenablog.com/entry/2019/09/03/154709",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://www.dualshockers.com/fitness-boxing-review-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "duration",
+      "name": "Daily workout lengths: 10 / 20 / 30 / 40 minutes",
+      "detail": "Optional stretching adds about 5 minutes, which probably explains other reviews quoting 15/25/35/45 (that explanation is an inference). Real length varies by a few minutes.",
+      "trackable": "Total play time appears in the data records (see trackableStats).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://yumegiwa.hatenablog.com/entry/2019/09/03/154709",
+        "https://gaming-age.com/2019/01/fitness-boxing-review-for-nintendo-switch/",
+        "https://www.dualshockers.com/fitness-boxing-review-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "intensity",
+      "name": "Two course intensities: しっかり (strong) and かるい (light)",
+      "detail": "Each free-mode course has both. Song/playback speed can be set to Normal or Fast (普通/速い). Official English names of the intensity levels are unverified (reviews say low/high).",
+      "trackable": "Stars are earned per course; miketendo64 implies light and strong carry separate stars (162-star total).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://natsumi1984.com/blog/fitness/fitboxing-free/",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "exercise list",
+      "name": "27 exercise courses (JP names, in order)",
+      "detail": "1 ストレートコンビ1; 2 ストレートコンビ2; 3 フックコンビ1; 4 フックコンビ2; 5 アッパーコンビ1; 6 アッパーコンビ2; 7 初級コンビネーション1; 8 初級コンビネーション2; 9 ダッキングコンビ1; 10 ダッキングコンビ2; 11 ウィービングコンビ1; 12 ウィービングコンビ2; 13 トリプルコンビ1; 14 トリプルコンビ2; 15 中級コンビネーション1; 16 中級コンビネーション2; 17 ボディストレートコンビ; 18 ボディフックコンビ; 19 ボディアッパーコンビ; 20 前後ステップコンビ; 21 ダブルコンビ1; 22 ダブルコンビ2; 23 ブロックコンビ; 24 スウェーバックコンビ; 25 左右ステップコンビ; 26 上級コンビネーション1; 27 上級コンビネーション2. English in-game names were NOT found; do not translate these into trophy text as if official. The official JP site advertises '50 courses', while this list gives 27 x 2 intensities = 54; unreconciled.",
+      "trackable": "Each course carries a 0-3 star rating.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://natsumi1984.com/blog/fitness/fitboxing-free/",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://fitboxing.net/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Exercise course unlocking",
+      "detail": "Courses unlock progressively by playing. miketendo64: each needs at least 2 stars on the previous one. A JP player says they simply open up through normal play. The 2-star rule rests on a single source for this game.",
+      "trackable": "Course list in free mode.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://kakuyomu.jp/works/1177354054881038781/episodes/16816452219583557010"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "stars",
+      "name": "Course stars (0-3 per course), 162 maximum",
+      "detail": "162 = 27 courses x 2 intensities x 3 stars (arithmetic matches the miketendo64 figure). The best result per course counts toward clothing rewards.",
+      "trackable": "Per course; whether a running total is displayed is unconfirmed (reward calendar/outfit screen may show it).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://w.atwiki.jp/gcmatome/sp/pages/7862.html (search snippet only)",
+        "https://h1g.jp/Fit_Boxing/ (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "songs",
+      "name": "20 instrumental licensed songs",
+      "detail": "Only a few (3-4) selectable at first. miketendo64 and a JP blog: playing a song/exercising to songs opens more. DualShockers says punch counts unlock songs; the exact rule is unresolved. Full 20-title list not verified.",
+      "trackable": "Song selection list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://hashimo91-blog.com/fit-boxing/",
+        "https://gamingtrend.com/reviews/switch-sparring-fitness-boxing-review/",
+        "https://www.dualshockers.com/fitness-boxing-review-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "instructor",
+      "name": "Six instructors: Lin, Evan, Martina, Sophie, Laura, Bernardo",
+      "detail": "JP: リン, エヴァン, マルティーナ, ソフィ, ラウラ, ベルナルド. Four women, two men. Lin is the default and runs the introduction. Voices in English or Japanese.",
+      "trackable": "Instructor select screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/",
+        "https://ja.wikipedia.org/wiki/Fit_Boxing",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Instructor availability",
+      "detail": "The other five become selectable almost immediately: miketendo64 says after the first daily workout, a JP blog says right after Lin's introduction, another says all are selectable from the start. Do not build a trophy on unlocking instructors.",
+      "trackable": "Instructor select screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://yumegiwa.hatenablog.com/entry/2019/09/03/154709",
+        "https://game.girldoll.org/fitboxing-review/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "reward system",
+      "name": "Clothing rewards from three counters: daily stamps, stars, total punches",
+      "detail": "Outfits/accessories (tops, bottoms, gloves, shoes, glasses) for instructors. Trainer hair, skin and eye colour are customisable separately. Wikipedia calls these 'achievements' but no named achievements menu was found for this first game; the JP wiki calls them プレゼント (presents).",
+      "trackable": "Calendar shows when the next present is due; a GameFAQs user (search snippet) says locked items show their requirement when selected.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://kakuyomu.jp/works/1177354054881038781/episodes/16816452219583557010",
+        "https://kentworld-blog.com/archives/fitboxing-review.html",
+        "https://en.wikipedia.org/wiki/Fitness_Boxing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "reward threshold",
+      "name": "Stamp rewards (gloves)",
+      "detail": "JP wiki snippet: a reward every 7 stamps (7 = men's gloves, 14 = women's gloves, alternating), listed up to 112. miketendo64 says all gloves require 105 stamps. CONFLICT (105 vs 112); confirm in game before using either. At one stamp per real day this is 3.5+ months.",
+      "trackable": "Calendar.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search snippet only; page returns 403)",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "reward threshold",
+      "name": "Star rewards (shoes, glasses)",
+      "detail": "JP wiki snippet: shoes at 10, 15, 20 ... 35, 40 stars (alternating men's/women's), glasses start at 43 stars. Full ladder and the last threshold unknown.",
+      "trackable": "See stars.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "reward threshold",
+      "name": "Punch rewards (tops and bottoms); final one about 198,000 punches",
+      "detail": "Early steps per JP wiki snippet: 500 (Lin), 1,000 (Evan), 1,500 (Laura), 2,000 (Martina), up to at least 45,000 (Sophie). The last outfit is at 198,000 total punches per two independent sources; one player reached it after about 152 hours of play over almost 4 years (198,069 punches).",
+      "trackable": "Total punches is shown in the records/calendar.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/sayurusky/n/n5cdec98d75e3",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "date-dependent",
+      "name": "Stamps are limited by real calendar days",
+      "detail": "One daily stamp per day, so stamp rewards are time-gated. A JP player reports that finishing a daily after midnight can award two stamps (daily stamp for the previous day plus a hollow training stamp for the new one); clock-edge behaviour, do not rely on it. The same player suspects, without confirming, that a missed day ends the streak. No permanently missable or holiday-limited content was found.",
+      "trackable": "Calendar.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://kakuyomu.jp/works/1177354054881038781/episodes/16816452219583557010",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "system achievements",
+      "name": "No native platform achievements",
+      "detail": "Nintendo Switch has no system-level achievement system.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "general platform knowledge"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "in-game achievements",
+      "name": "No in-game achievements list found in the first game",
+      "detail": "Japanese Wikipedia describes an achievements feature only for Fit Boxing 2. English Wikipedia says costumes are unlocked 'by earning achievements', which appears to refer to the milestone rewards. No screen name such as 'Achievements' was confirmed for this game.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Fit_Boxing",
+        "https://en.wikipedia.org/wiki/Fitness_Boxing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "availability",
+      "name": "Delisted from the eShop on 30 November 2023 (all regions)",
+      "detail": "Announced 30 August 2023; likely music licensing (not an official reason). Digital sale and demo ended; physical production reported ceased. Existing cartridges and prior downloads remain the way to play.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://automaton-media.com/en/news/20230830-21238/",
+        "https://en.wikipedia.org/wiki/Fitness_Boxing",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html",
+        "https://ja.wikipedia.org/wiki/Fit_Boxing"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "availability",
+      "name": "Offline play",
+      "detail": "Local single-player and local two-player game; no online mode or server dependency appeared in any source. Not explicitly confirmed by an official statement.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "inference from the reviews and official pages above"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "demo",
+      "name": "Demo existed, no longer downloadable",
+      "detail": "EU 29 November 2018, NA 13 December 2018. Trial limits per a JP blog: Lin only, song exercises capped at 10 runs, progress did not carry over to the full game.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fitness_Boxing",
+        "https://yumegiwa.hatenablog.com/entry/2019/09/03/154709",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "song_list",
+      "name": "20 licensed songs (instrumental covers)",
+      "detail": "1. She Looks So Perfect (5 Seconds of Summer); 2. Cartoon Heroes (Aqua); 3. Girlfriend (Avril Lavigne); 4. Video Killed the Radio Star (The Buggles); 5. Call Me Maybe (Carly Rae Jepsen); 6. Baby (Justin Bieber ft. Ludacris); 7. Stronger (Kelly Clarkson); 8. Bad Romance (Lady Gaga); 9. Born This Way (Lady Gaga); 10. Funkytown (Lipps Inc.); 11. Party Rock Anthem (LMFAO); 12. Moves Like Jagger (Maroon 5 ft. Christina Aguilera); 13. Sugar (Maroon 5); 14. All About That Bass (Meghan Trainor); 15. I'm in the Mood for Dancing (The Nolans); 16. Live While We're Young (One Direction); 17. Good Time (Owl City & Carly Rae Jepsen); 18. Timber (Pitbull ft. Kesha); 19. 20th Century Boy (T. Rex); 20. Shut Up and Dance (Walk the Moon). The order is Wikipedia's listing order, not the unlock order.",
+      "trackable": "No song-collection counter confirmed. A song picker exists in Free Training; whether it shows locked entries or an X/20 total is unknown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fitness_Boxing",
+        "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%9F%E3%81%A8%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "song_unlock",
+      "name": "Songs unlock through play; only a few are open at the start",
+      "detail": "The most specific accounts say that finishing a workout to a particular song unlocks another, so some songs are chained behind others (Vooks, Truly Geek Reviews, Miketendo64). Solo and two-player play both count (Miketendo64). DualShockers says songs unlock at punch milestones, and a Nintendo Life forum answer (seen only via search summary) says daily workouts unlock them. The exact chain and starting songs were not found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.vooks.net/fitness-boxing-switch-review/",
+        "https://trulygeekreviews.wordpress.com/2020/07/30/fitness-boxing-review-for-nintendo-switch/",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://www.dualshockers.com/fitness-boxing-review-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "exercise_unlock",
+      "name": "27 single-song exercises, two intensities, 162 stars",
+      "detail": "In the Western version's exercise list, at least two stars on one exercise unlocks the next. After mastering them on low intensity, high intensity opens. Maximum is 162 stars (consistent with 27 x 2 intensities x 3 stars). The 27 count comes from two reviews.",
+      "trackable": "Star ratings are shown per exercise. Whether the game shows a total out of 162 is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://trulygeekreviews.wordpress.com/2020/07/30/fitness-boxing-review-for-nintendo-switch/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "exercise_count",
+      "name": "50 exercise courses in Free mode (Japanese sources)",
+      "detail": "The official Japanese site, Dengeki and GameWith give 50 courses. This conflicts with, or counts something different from, the 27 above. Do not use either number as a completion target without an in-game check.",
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/",
+        "https://dengekionline.com/articles/54236/",
+        "https://gamewith.jp/switch/game/article/show/4353/15078"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "instructor",
+      "name": "Lin, Sophie, Martina, Laura, Bernardo, Evan (6)",
+      "detail": "Lin is the default. The other five unlock after completing the first daily workout. Japanese names: Rin, Sofi, Martina, Laura, Bernardo, Evan. Hair, skin and eye colour can be changed.",
+      "trackable": "Instructor selection screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://fitboxing.net/",
+        "https://en.wikipedia.org/wiki/Fitness_Boxing"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfits",
+      "name": "Unlockable instructor wear: tops, bottoms, gloves, shoes, glasses",
+      "detail": "Items are granted automatically when thresholds are reached; no ticket or currency purchase was found for this game. A Japanese account of the split: gloves come from stamp count (days exercised), shoes and glasses from total stars, tops and bottoms from cumulative punches. A reader comment on the same page disputes the accessory rule. No total item count was found.",
+      "trackable": "The calendar predicts when the next reward ('present') arrives. No X/Y outfit collection counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gameboku.com/archives/21013934.html",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search excerpts only)",
+        "https://www.vooks.net/fitness-boxing-switch-review/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit_threshold",
+      "name": "Last punch-count wear: about 198,000 cumulative punches",
+      "detail": "A player reports the final wear unlocking at about 198,000 punches (day 1,394, 152h20m played, 198,069 punches at the time of the screenshot). Miketendo64 independently says one item needs 198,000 punches. Another excerpt attributes it to Sophie's last wear.",
+      "trackable": "Cumulative punch count is shown in the calendar / My Data.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://note.com/sayurusky/n/n5cdec98d75e3",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit_threshold",
+      "name": "Early punch tiers: 500, 1,000, 1,500",
+      "detail": "Wiki excerpt: 500 punches gives Lin top and bottom, 1,000 Evan, 1,500 Laura. One English review says a new outfit every 1,000 punches, and contradicts itself with a 20,000 caption. Treat the interval as unverified.",
+      "confidence": "low",
+      "sources": [
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search excerpt only; direct fetch returned 403)",
+        "https://trulygeekreviews.wordpress.com/2020/07/30/fitness-boxing-review-for-nintendo-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit_threshold",
+      "name": "All gloves at 105 stamps",
+      "detail": "105 stamps means at least 105 separate real days. A wiki excerpt agrees that the 105-stamp reward is a male instructor's gloves, but other excerpts of the same page suggest the stamp list may run to 112 (other items). The highest stamp reward overall is not established.",
+      "trackable": "Stamps are shown on the calendar.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search excerpts only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "outfit_threshold",
+      "name": "Star-gated shoes and glasses",
+      "detail": "Wiki excerpts show shoes starting at 10 stars (running to about 40-43) and glasses at 50, 105 or 125 stars. The excerpts were garbled and contradict each other. Do not use these numbers.",
+      "confidence": "low",
+      "sources": [
+        "https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 (search excerpts only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "in_game_achievements",
+      "name": "No in-game achievement system found",
+      "detail": "Japanese comparisons describe 'Achievements' and outfit tickets as new in Fit Boxing 2. No source for the first game shows an achievement list. Nintendo UK's vague line 'completing challenges may unlock new content' is the only hint in the other direction and appears to refer to the unlock thresholds. This is absence of evidence, not an official statement.",
+      "trackable": "No achievement screen known.",
+      "confidence": "medium",
+      "sources": [
+        "https://gameboku.com/archives/21013934.html",
+        "https://dengekionline.com/articles/54236/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "two_player_mode",
+      "name": "2P Tandem, 2P Combo Chain, 2P VS (Japanese: Double, Duet, Versus)",
+      "detail": "Found in Free Training. Tandem: both do the same workout. Combo Chain / Duet: cooperate to keep combos going. VS / Versus: head-to-head; accounts differ on the exact win rule (filling a meter by accuracy, most punches, or knockout with punches and blocks). Simultaneous play needs one controller per player (Nintendo UK). Japanese and some English accounts say it can be played with one Joy-Con each. Whether one person can run them by operating both sides was not confirmed; they are designed for two people.",
+      "trackable": "No record of two-player wins or plays was found.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://laplace-man.com/fit-boxing-switch-game/",
+        "https://fitboxing.net/",
+        "https://ladiesgamers.com/which-switch-fitness-game-should-you-buy/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "two_player_progress",
+      "name": "Player 2 does not get their own progress",
+      "detail": "Two-player session data goes to the main player's account and counts toward their daily goals. The second player must earn stars again on their own account.",
+      "confidence": "medium",
+      "sources": [
+        "https://purenintendo.com/review-fitness-boxing-nintendo-switch/",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "daily_content",
+      "name": "Daily Workout: one stamp per real day",
+      "detail": "One Daily Workout and at most one stamp per day; extra sessions are done in Free Training. Goals: cardio, strength and cardio, or maintenance; length 10 to 40 minutes (some sources list 15/25/35/45). The day rollover can be moved from 0:00 to 3:00. Stamp rewards are calendar-gated but cumulative; no evidence that a missed day loses anything or that consecutive days are required.",
+      "trackable": "Calendar.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://dengekionline.com/articles/13035/",
+        "https://trulygeekreviews.wordpress.com/2020/07/30/fitness-boxing-review-for-nintendo-switch/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "data_expiry",
+      "name": "My Data is kept for only 36 months",
+      "detail": "Official notice: records 37 or more months before the latest play month are deleted monthly (stamps, exercise time, calories, punches, body age, weight, BMI). The day count is reduced for deleted stamps. Also applies to the overseas versions. Whether this can lower reward progress for stamps or punches is not stated; a player still reached 198,000 punches after nearly 4 years.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/announce/20220113.php",
+        "https://note.com/sayurusky/n/n5cdec98d75e3"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "cosmetic_options",
+      "name": "6 stage backgrounds and 6 target themes",
+      "detail": "Stages: cosmic, grid & cubes, square ripple, illumination, fractals, circles. Targets: default, glass, wood, water, steel, lava. No unlock requirement was reported for either. Song speed can be changed with L or R.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "move_unlock",
+      "name": "Moves are introduced gradually",
+      "detail": "Jab and straight first, then hooks, uppercuts, ducking, sway and steps, mostly within the first week of play.",
+      "confidence": "medium",
+      "sources": [
+        "https://dengekionline.com/articles/13035/",
+        "https://ladiesgamers.com/which-switch-fitness-game-should-you-buy/",
+        "https://gamewith.jp/switch/game/article/show/4353/15078"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc_updates",
+      "name": "No DLC or content update found",
+      "detail": "Nothing about paid DLC or added songs or outfits for the first game appears on the official site, Wikipedia or the Nintendo UK page. In March 2019 the producer said no specific additions could be announced.",
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/",
+        "https://www.4gamer.net/games/423/G042357/20190313041/",
+        "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%9F%E3%81%A8%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "No amiibo support found",
+      "detail": "Not mentioned on the Nintendo UK page or in any review read.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "No online play; two-player is local only",
+      "detail": "No online mode or ranking is described. Nintendo UK lists platform-level Save Data Cloud.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-1451183.html",
+        "https://www.co-optimus.com/game/10899/nintendo-switch/fitness-boxing.html (search summary only)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "scoring",
+      "name": "Timing judgments",
+      "detail": "Three judgments. English: Perfect (on time), OK (mistimed, described as too soon), Miss (not thrown). Japanese reported as JUST / GOOD / MISS. Detection is lenient: a quick movement with correct timing can register Perfect regardless of punch quality.",
+      "trackable": "Shown live during the exercise. No lifetime count of Perfects or Misses was found.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://w.atwiki.jp/gcmatome/pages/7862.html (search excerpt only; page returned 403)",
+        "https://xinsweald.wordpress.com/2020/04/03/a-boxers-review-of-fitness-boxing-2019-nintendo-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Score and star rating",
+      "detail": "Each exercise (stretches excluded) ends with a score out of 100 (reported as 2 decimal places) and a 1 to 3 star rating. Score or star thresholds per star were not found. A reviewer says more than one Miss can cost a star, especially in combos; that is an observation, not a threshold.",
+      "trackable": "Results screen. In free mode the stars earned fill in on the exercise list, per intensity.",
+      "confidence": "medium",
+      "sources": [
+        "https://gamingtrend.com/reviews/switch-sparring-fitness-boxing-review/",
+        "https://w.atwiki.jp/gcmatome/pages/7862.html (search excerpt only)",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://note.com/sayurusky/n/n66adc49d9531"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Total stars: 162",
+      "detail": "27 'Work Out to a Song' exercises, each up to 3 stars on low and on high intensity (27 x 3 x 2 = 162). Getting at least 2 stars on one unlocks the next. Some outfit items require a star total. CONFLICT: two Japanese blogs count 25 courses, and the official site says 50 free-mode courses (possibly 25 x 2 intensities, or 27 x 2 = 54). Do not rely on 162 or 27 without in-game verification.",
+      "trackable": "Stars per exercise visible in the free-mode list. Whether a running star total is displayed is unconfirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://maitake-blog.hatenablog.com/entry/fit-boxing-2-hikaku",
+        "https://dennou-life.jp/9972/",
+        "https://fitboxing.net/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Combo / full combo mark",
+      "detail": "Punches are grouped into combinations, and co-op two-player has a combo-chain mode. No source mentions a full-combo mark, a max-combo record or a lifetime combo statistic in the first game. Do not assume one exists.",
+      "trackable": "No combo record found.",
+      "confidence": "low",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "moves",
+      "name": "Punch and movement types",
+      "detail": "Jabs, straights, hooks, uppercuts (to face or body), ducking and weaving (incl. left/right), slips, blocks/guards, forward and back steps. Moves and harder combinations unlock as you play. Exercises switch stance (orthodox/southpaw) halfway through. No user stance setting was found; the instructor display can be set to mirror or copy.",
+      "trackable": "No per-punch-type counter found. Only total punches.",
+      "confidence": "medium",
+      "sources": [
+        "https://xinsweald.wordpress.com/2020/04/03/a-boxers-review-of-fitness-boxing-2019-nintendo-switch/",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistic",
+      "name": "Fitness Age (JP: body age)",
+      "detail": "Given at the end of the daily workout, based on game performance/score, not on the player's real age (which is not asked). Reported range 18 to 69. Higher scores give a younger age; 18 is attainable and players report it often within weeks. Exact formula unknown.",
+      "trackable": "Daily workout results and My Data graph/calendar.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://fitboxing.net/",
+        "https://note.com/sayurusky/n/nca47bb4983af",
+        "https://try-log.com/fit-boxing-review2/",
+        "https://purenintendo.com/review-fitness-boxing-nintendo-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistic",
+      "name": "Calories, punches, exercise time",
+      "detail": "Estimated calories (uses height and weight) and punch count are shown after a workout, and kept by day. Cumulative totals of exercise time, estimated calories and punches are displayed in-game (a player quoted 35h53m, 13,347 kcal, 49,326 punches from a screenshot).",
+      "trackable": "Results screen per session; My Data calendar/graphs by day (calories viewable daily, weekly, monthly per one review); cumulative totals in the data screen. Exact menu name of the totals screen not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://gamingtrend.com/reviews/switch-sparring-fitness-boxing-review/",
+        "https://try-log.com/fit-boxing-review2/",
+        "https://fitboxing.net/",
+        "https://tendosource.com/reviews/fitness-boxing-nintendo-switch-review/",
+        "https://fitboxing.net/announce/20220113.php"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistic",
+      "name": "Daily stamps and calendar",
+      "detail": "Completing the Daily Workout stamps the current day; only one per day. The daily workout itself can only be done once per day. One player reports an orange stamp for daily workouts and a different 'line' stamp for free-mode-only days. Some outfit items require a stamp count (all gloves reportedly need 105 stamps).",
+      "trackable": "Calendar in My Data. Whether a numeric stamp total is printed is unconfirmed (day counts are, see next item).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://xinsweald.wordpress.com/2020/04/03/a-boxers-review-of-fitness-boxing-2019-nintendo-switch/",
+        "https://note.com/sayurusky/n/n7476c8190cdc",
+        "https://www.torinoenikki.com/entry/20190802-game",
+        "https://fitboxing.net/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistic",
+      "name": "Day counts (consecutive / cumulative)",
+      "detail": "The game shows a day count (players cite 'day 100', 279th day, 476 consecutive days). Sources disagree on semantics: the Japanese term used is 'continued days', which some blogs treat as a streak that resets after one missed day, while others treat a cumulative total as something that keeps counting despite rest days. Players with rest days still report 'day N' counts advancing. Must be checked in-game before a streak trophy is built.",
+      "trackable": "A cumulative figure is shown at the lower right of the calendar/data screen (one player's photo).",
+      "confidence": "low",
+      "sources": [
+        "https://junchan.jp/archives/6115",
+        "https://junchan.jp/archives/4327",
+        "https://note.com/sayurusky/n/nca47bb4983af",
+        "https://fitboxing.net/announce/20220113.php"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "data log",
+      "name": "Body data: weight and BMI",
+      "detail": "Height (cm) and weight (kg) are entered at setup; metric only. BMI is computed. Weight is logged and graphed. No body-fat or waist logging was confirmed (bloggers' extra measurements come from outside the game). Basal metabolism appears on a player's results log.",
+      "trackable": "My Data graphs.",
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/announce/20220113.php",
+        "https://purenintendo.com/review-fitness-boxing-nintendo-switch/",
+        "https://gaming-age.com/2019/01/fitness-boxing-review-for-nintendo-switch/",
+        "https://note.com/sayurusky/n/n40a52d63721c"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlock",
+      "name": "Instructors (6)",
+      "detail": "Lin (default), Sophie, Martina, Laura, Bernardo, Evan. The other five unlock after the first daily workout (single source; the Japanese Wikipedia says all six are available from launch).",
+      "trackable": "Instructor select.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://en.wikipedia.org/wiki/Fitness_Boxing",
+        "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlock",
+      "name": "Instructor outfit items",
+      "detail": "Tops, bottoms, gloves, shoes and shades, unlocked by cumulative punches, stamps/days worked out, or stars. Reported thresholds: about 20,000 punches unlocks a few; gloves complete at 105 stamps; an item at 198,000 punches, corroborated by a player who got the last wear at about 198,000 (198,069) in 2023. CONFLICT: another player names 170,500 punches as the 'last costume' goal; a third source cites 192,500 for one set (search excerpt only). Total item count and full threshold table unknown. Hair, skin and eye colour are also customisable.",
+      "trackable": "Selecting a locked item shows its requirement (one GameFAQs user, search excerpt only). No 'x of y unlocked' counter or percentage found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://note.com/sayurusky/n/n5cdec98d75e3",
+        "https://try-log.com/fit-boxing-review2/",
+        "https://gamefaqs.gamespot.com/boards/241469-fitness-boxing/77540148 (search excerpt only; page returned 403)",
+        "https://gameyourworkout.com/the-skinny-on-fitness-boxing-for-the-nintendo-switch/ (search excerpt only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "unlock",
+      "name": "Songs (20) and exercise progression",
+      "detail": "20 instrumental licensed pop songs, unlocked by working out to songs one at a time. Intermediate and advanced lessons unlock after previous levels are cleared. A favourites/playlist can be built.",
+      "trackable": "Song and exercise lists. No collection counter found.",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fitness_Boxing",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://xinsweald.wordpress.com/2020/04/03/a-boxers-review-of-fitness-boxing-2019-nintendo-switch/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Daily Workout settings",
+      "detail": "Goal type (cardio, strength plus cardio, maintenance), body focus (biceps, chest, core, legs, calves, full body), optional stretching, length 10/20/30/40 minutes (some reviews say 10 to 45). Songs/routines are picked by the game. Changing length requires redoing the initial settings.",
+      "trackable": "Completion gives the day's stamp.",
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://gaming-age.com/2019/01/fitness-boxing-review-for-nintendo-switch/",
+        "https://kouen-to-otya.com/fitboxing-difference-1-and-2"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Free mode and two-player",
+      "detail": "Free training by body part or song, available regardless of the daily workout. Before choosing a song, L/R makes it faster or slower. Two-player modes: tandem/duet, combo chain, versus. The Daily Workout is single-player. Single Joy-Con play judges one arm only.",
+      "trackable": "Progress saves to the main player's account; a partner's co-op stars do not carry to their own account.",
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "http://www.nintendoworldreport.com/review/49291/fitness-boxing-switch-review",
+        "https://purenintendo.com/review-fitness-boxing-nintendo-switch/",
+        "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%83%E3%83%88%E3%83%9C%E3%82%AF%E3%82%B7%E3%83%B3%E3%82%B0"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Options present",
+      "detail": "BGM/SFX/voice volume, HD Rumble, instructor mirror or copy, English or Japanese voice, mute instructor, 6 stages and 6 target skins (default, glass, wood, water, steel, lava), day-change time (0:00 or 3:00, in My Page settings, added by a 2019 update).",
+      "trackable": "Not applicable.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://www.torinoenikki.com/entry/20190802-game"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Options absent (sequel features; do not use)",
+      "detail": "The first game has no per-move exclusion or judgment-off (no 'no uppercuts', no defence/step off), no achievements system, and no light/normal/heavy daily adjustment. These arrived in Fitness Boxing 2. An alarm is also listed by a comparison blog as a 2-era addition; no source shows an alarm in the first game. A dedicated 'defence only' option was not found.",
+      "trackable": "Not applicable.",
+      "confidence": "medium",
+      "sources": [
+        "https://dennou-life.jp/9972/",
+        "https://maitake-blog.hatenablog.com/entry/fit-boxing-2-hikaku",
+        "https://kouen-to-otya.com/fitboxing-difference-1-and-2",
+        "https://www.torinoenikki.com/entry/20190802-game"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "save data",
+      "name": "Profiles, saves and real-date dependency",
+      "detail": "Progress is saved per Nintendo Account / Switch user. Daily workout, stamps and calendar follow the console's real date (day boundary 0:00 or 3:00). My Data keeps only the latest 36 months: older stamps, time, calories, punches, body age, weight and BMI are deleted by month, and deleted stamp days are subtracted from the consecutive-day count.",
+      "trackable": "Very large cumulative targets beyond 36 months of play may be affected by the deletion.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/announce/20220113.php",
+        "https://miketendo64.com/2019/01/17/switch-review-fitness-boxing/",
+        "https://www.torinoenikki.com/entry/20190802-game"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Daily stamps (workout days)",
+      "where": "In-game calendar",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Total punches thrown",
+      "where": "Records/calendar screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Calories burned, per day and total (estimate)",
+      "where": "Data mode: calendar and graph views",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Fitness Age (reported range 18-69)",
+      "where": "Shown after workouts; history graph in data mode",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "BMI / weight",
+      "where": "Player data",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Total play time and days since start (day counter is reported to behave oddly past 36 months)",
+      "where": "Records screen (inferred from a player's completion report)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Perfect / OK / Miss counts, combos, percentage score, 1-3 stars",
+      "where": "Results after each sequence/workout; not necessarily kept as lifetime totals",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Best stars per exercise course",
+      "where": "Free mode course list",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Next present due (projected from average punches per session)",
+      "where": "Calendar",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Consecutive-day 'fitness streak'",
+      "where": "Mentioned by one review; screen not identified",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Stamps (days exercised)",
+      "where": "Calendar / My Data",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Cumulative punch count",
+      "where": "Calendar / My Data",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Exercise time",
+      "where": "My Data",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Estimated calories burned",
+      "where": "Calendar / My Data",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Fitness (body) age, reported range 18-69; weight; BMI",
+      "where": "My Data graphs",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Star rating (0-3) per exercise",
+      "where": "Results and exercise selection",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Next reward forecast",
+      "where": "Calendar",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Total punches thrown",
+      "where": "Cumulative data screen (exact menu name unconfirmed); per session on results; per day in My Data",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total estimated calories and total exercise time",
+      "where": "Cumulative data screen; per day in My Data",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Day count (consecutive or cumulative, semantics unresolved)",
+      "where": "Calendar/data screen",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Stamps per day",
+      "where": "Calendar in My Data",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Fitness Age per day",
+      "where": "Daily results and My Data graph",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Weight and BMI history",
+      "where": "My Data graphs",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Stars per free-mode exercise (1-3, per intensity)",
+      "where": "Free-mode exercise list and results",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Outfit unlock requirement per locked item",
+      "where": "Instructor customisation menu",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Switch only. Japanese title Fit Boxing (20 December 2018), EU 21 December 2018, NA 4 January 2019. Nothing from Fitness Boxing 2/3 (achievements, tickets, extra modes) applies here.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "No regional content differences or content-changing updates were found.",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Released in Japan 20 Dec 2018 as Fit Boxing (Imagineer), Europe 21 Dec 2018 and North America 4 Jan 2019 as Fitness Boxing (Nintendo). Switch only.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Digital sales ended 30 Nov 2023 in all regions. Owners can still play and re-download.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Western and Japanese mode names differ: Tandem / Combo Chain / VS versus Double / Duet / Versus. The mapping is inferred from their descriptions.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "A free demo existed. Whether demo progress carries over was not checked.",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "note": "Released in Japan 2018-12-20 (Imagineer), Europe 2018-12-21 and North America 2019-01-04 (Nintendo). Demos existed late 2018.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.1 (2019-02-06) added screenshot capture.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "A 2019 update (live by August 2019; version number unknown) added the day-change time setting (0:00 or 3:00).",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "note": "Nintendo's support page lists only Ver. 1.1.1 (2022-10-07), rights information revision.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Digital sales ended 2023-11-30; existing owners can redownload.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Fit Boxing 3 imports first-game data and shows a FB1 play report with total punches, total calories, total time, best body age, lowest weight, lowest BMI. This is FB3's display; it does not prove the first game shows 'best body age' or lowest weight/BMI itself.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "The 'Ver.1.0.3' carry-over of streak days and stamps is a Fit Boxing 2 update, not a first-game update.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "English in-game names of the 27 exercise courses, the goal types, the intensity levels and the data/calendar menus.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether free mode has 50 or 54 course entries (official '50' vs 27 per intensity).",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact course unlock rule (2 stars on the previous course is single-source).",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact song unlock rule and the full 20-song list.",
+      "scout": "a"
+    },
+    {
+      "gap": "Full reward ladders for stamps, stars and punches; whether the last glove is at 105 or 112 stamps.",
+      "scout": "a"
+    },
+    {
+      "gap": "Total number of clothing items and whether any owned/total counter or completion percentage is displayed. None was found.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether a total-stars count is displayed anywhere.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether lifetime workouts, 2P matches or Perfect punches are tracked.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether changing the console clock affects stamps.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact English label of the 'basic training' and 'Work Out to a Song' menus and whether they are sub-menus of Free Training.",
+      "scout": "a"
+    },
+    {
+      "gap": "Official manual not located; Nintendo Life review, atwiki, GameFAQs and h1g returned 403 (only search snippets used where noted).",
+      "scout": "a"
+    },
+    {
+      "gap": "Total number of outfit and accessory items, per instructor or overall.",
+      "scout": "b"
+    },
+    {
+      "gap": "Complete reward table (punches, stars, stamps). The h1g.jp wiki presents page has it but returned 403; only garbled search excerpts were seen. A human should open https://h1g.jp/Fit_Boxing/?%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88 in a browser.",
+      "scout": "b"
+    },
+    {
+      "gap": "Highest star and stamp thresholds, so it is unknown which requirement is the last to complete everything.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact song unlock chain and which songs are open at the start.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the game shows any collection counter for songs (x/20), outfits or total stars (x/162). Assume none until checked in game.",
+      "scout": "b"
+    },
+    {
+      "gap": "27 exercises versus 50 courses: the relationship between these counts is unresolved.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether there is any title or achievement screen (none found, not officially denied).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether two-player modes can be completed by one person, and whether VS or Combo Chain keep any record.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the 36-month data deletion reduces totals used for unlocks.",
+      "scout": "b"
+    },
+    {
+      "gap": "Not accessible: Nintendo Life review and forum, atwiki game catalog, co-optimus, h1g.jp (all 403). The official manual was not found.",
+      "scout": "b"
+    },
+    {
+      "gap": "No official manual or official first-game systems page was obtained. GameFAQs, Nintendo Life, atwiki and Destructoid returned 403, so some points rest on search excerpts or one player blog.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact names of in-game menus and of the cumulative-totals screen.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the day count shown is consecutive, cumulative, or both, and what happens after a missed day.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether a numeric total-stamp count is displayed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether a total-star count is displayed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact number of free-mode exercises (25, 27 or 50 courses; sources conflict) and therefore the maximum star total.",
+      "scout": "c"
+    },
+    {
+      "gap": "Score thresholds for 1, 2 and 3 stars.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether any full-combo mark, max-combo record or lifetime Perfect count exists (none found).",
+      "scout": "c"
+    },
+    {
+      "gap": "Full outfit unlock table, total item count, final punch threshold (170,500 vs 198,000) and whether an unlock counter exists.",
+      "scout": "c"
+    },
+    {
+      "gap": "Fitness Age formula; whether the 18-69 range is exact.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether there is any alarm in the first game (none found).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether there is any defence-only setting or user-selectable stance (none found).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the game has special missed-day penalties or comeback dialogue.",
+      "scout": "c"
+    },
+    {
+      "gap": "Behaviour if the console clock is changed.",
+      "scout": "c"
+    },
+    {
+      "gap": "Official Western wording of the judgments (one review says hit/perfect/miss, another Perfect/OK/Miss).",
+      "scout": "c"
+    },
+    {
+      "gap": "tcrf.net was not consulted, as instructed.",
+      "scout": "c"
+    }
+  ]
+}
