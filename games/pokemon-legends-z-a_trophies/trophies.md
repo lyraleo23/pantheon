@@ -344,7 +344,7 @@ Complete the Lumiose Pokédex.
 
 ⚠️ **MISSABLE**
 
-> Marked missable out of caution: an unconfirmed, low-confidence report suggests at least one required species may have only a single non-repeatable encounter in the whole game. Not independently verified — flagged so the player double-checks a guide before passing up any unfamiliar single encounter, rather than discovering a locked-out Pokédex late.
+> Be careful with one-time encounters: there is only one wild Steelix in the game, for example. It is unconfirmed whether missing one can block the Pokédex, so check a guide before you pass up a Pokémon you have not registered.
 
 ---
 
