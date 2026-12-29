@@ -1,0 +1,1524 @@
+{
+  "game": "Fitness Boxing 2: Rhythm & Exercise",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "scoutSources": [
+    "dossier_scout_a.json (campaign)",
+    "dossier_scout_b.json (side content)",
+    "dossier_scout_c.json (systems)"
+  ],
+  "conflicts": [
+    "Exercise count: 66 menus (official), 33 combinations (guide text) or 30 (names in the same guide). No total is used.",
+    "Achievement count: 200 in the list of the guide, 179 in its introduction. No total is used.",
+    "End of sales: 23 or 27 November 2025, depending on the source.",
+    "Lengths of the Daily Workout differ between sources (10-40, 15-45 or 18-48 minutes)."
+  ],
+  "findings": [
+    {
+      "category": "mode",
+      "name": "Daily Workout",
+      "detail": "One generated session per day, built from the chosen goal, body focus, stretch on/off, duration and intensity. Supports 1-2 players. Nintendo and reviews use the names 'Daily Workout' and 'Free Training'.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-2-Rhythm-Exercise-1843189.html",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/",
+        "https://fitboxing.net/2/about/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Free Training",
+      "detail": "Player picks an unlocked exercise, intensity, music, music speed and stage. Supports 1-2 players.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-2-Rhythm-Exercise-1843189.html",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Basic Training",
+      "detail": "Tutorial menu: how to hold Joy-Con, basic rules, the individual actions (a review says 26) and combinations. Menu name is high confidence; the action count of 26 is medium.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-2-Rhythm-Exercise-1843189.html",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Two-player",
+      "detail": "Co-operative, available in Daily Workout and Free Training, one Joy-Con or a pair per player. It is not a separate top-level mode. A review says the first game's two-player fighting (versus) mode was removed (medium).",
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/2/about/",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-2-Rhythm-Exercise-1843189.html",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "workout goals",
+      "name": "Daily Workout goals (translations of Japanese options)",
+      "detail": "Three goals: Diet (ダイエット), Strength/stamina building (体力強化), Health maintenance (健康維持). Body focus options: Upper Arm, Bust, Waist, Hip, Calf, All. Exact English on-screen labels are NOT confirmed; English reviews paraphrase them.",
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n1fab9d01dc26?hl=en",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/",
+        "https://h1g.jp/fit_boxing2/ (search snippet only)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "workout length",
+      "name": "Duration options",
+      "detail": "Sources differ. Free mode: 10/20/30/40 minutes. Daily: a fan wiki says 15/25/35/45 minutes; another source gives 18/28/38/48 including stretching; NWR says 10 to 'upwards of 40'. Do not put an exact Daily minute value in a trophy.",
+      "confidence": "low",
+      "sources": [
+        "https://h1g.jp/fit_boxing2/ (search snippet)",
+        "http://www.nintendoworldreport.com/review/55842/fitness-boxing-2-rhythm-n-exercise-switch-review",
+        "https://ietore-story.com/fb2-daily-time/ (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "intensity",
+      "name": "Exercise intensities: Low (かるい), High (しっかり), No Mercy (おに)",
+      "detail": "These are the per-exercise levels in Free Training. Daily Workout has its own setting, かるい / いつも通り / 重め (light/normal/heavy; official English labels unconfirmed). Low and High are in the base game. No source states that High has any unlock requirement, but no source explicitly states it is open from the first boot either. Exercises unlock progressively.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/",
+        "https://sumikuni.hatenablog.com/entry/2021/01/14/081444",
+        "https://note.com/fitboxing_img/n/n1fab9d01dc26?hl=en"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "intensity unlock",
+      "name": "No Mercy (鬼モード): free DLC per instructor, not an in-game unlock",
+      "detail": "Opened by downloading the free No Mercy add-on from the eShop (per instructor or bundle for the 9 launch instructors; released Dec 2020 to early 2021). Then: Free Training, set intensity to おに (R button); in Daily Workout, choosing 重め mixes No Mercy exercises in. Guy (Nov 2021) and Leo (Dec 2022) launched with their No Mercy at the same time; the official DLC list reportedly says Leo's needs no separate download.",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "https://sumikuni.hatenablog.com/entry/2021/01/14/081444",
+        "https://mynintendonews.com/2021/02/21/nintendo-free-no-mercy-dlc-updates-are-now-available-for-all-trainers-in-fitness-boxing-2/",
+        "https://www.imagineer.co.jp/news/article.php?id=1734",
+        "https://www.famitsu.com/news/202111/04239585.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "intensity availability",
+      "name": "Launch-instructor No Mercy can no longer be newly obtained",
+      "detail": "Official notice: DLC distribution ended 2025-11-27 23:59 JST along with the game. Already-downloaded DLC can still be played and re-downloaded. The notice does not name the free No Mercy packs specifically, but they are DLC. Anyone who did not acquire them before then (including a new physical-copy buyer) should be assumed unable to get them. No trophy should depend on No Mercy.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n2c64ea5f35cc",
+        "https://www.famitsu.com/article/202508/50861"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "exercise list",
+      "name": "33 combinations (English names, launch list)",
+      "detail": "Straight Combo 1, Straight Combo 2, Hook Combo 1, Hook Combo 2, Uppercut Combo 1, Uppercut Combo 2, Beginner Combo 1, Beginner Combo 2, Defensive Combo 1, Defensive Combo 2, Weaving Combo 1, Weaving Combo 2, Triple Combo 1, Triple Combo 2, Intermediate Combo 1, Intermediate Combo 2, Body Straight Combo, Body Hook Combo, Body Uppercut Combo, Front-Back Step Combo, Double Combo 1, Double Combo 2, Block Combo, Sway Back Combo, Left-Right Combo, Advanced Combo 1, Advanced Combo 2, Biceps Shape Focus Combo, Waist Shape Focus Combo, Hip Shape Focus Combo. NOTE: the source says 33 but the fetched extraction returned only these 30 names; see gaps. Single pre-release source; on-screen spelling may differ.",
+      "trackable": "Listed in Free Training; locked entries greyed out; per-exercise star rating.",
+      "confidence": "low",
+      "sources": [
+        "https://miketendo64.com/2020/11/17/fitness-boxing-2-combos/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "exercise count",
+      "name": "66 exercise menus (official), against a review's 30 exercises x 2 difficulties",
+      "detail": "Official JP site and official X account: 66 menus. A launch review: 30 exercises in two difficulties, 180 stars total. A news piece says No Mercy adds 33 courses. Possible reading is 33 x Low/High = 66 (inference, not stated). Do not put 30, 33, 60 or 66 in a trophy without an in-game check.",
+      "confidence": "medium",
+      "sources": [
+        "https://fitboxing.net/2/about/",
+        "https://x.com/FitBoxingInfo/status/1760858013470966161",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "exercise unlock",
+      "name": "Get at least 2 stars on an exercise to unlock the next one",
+      "detail": "Only Straight Combo 1 is open at the start. 2 stars on an exercise unlocks further menu(s); e.g. 2 stars on Basic Combination 1 and 2 opens ducking/weaving menus (those are translated names from a JP page). Intensity reportedly does not matter for unlocking. Free Training unlocks faster than Daily, which picks randomly. Selecting a locked entry in Free Training shows its condition.",
+      "trackable": "Free Training > Exercise list: locked entries greyed; press A to view the condition.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://piano-panda.com/fb2-newexercise/",
+        "https://note.com/fitboxing_img/n/n1fab9d01dc26?hl=en"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "hidden exercises",
+      "name": "High-difficulty Challenge Combos 1-3 (高難度チャレンジコンビ)",
+      "detail": "Japanese name. Hidden exercises that open after completing all (normal) achievements. English name and presence in the Western version are NOT confirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://ameblo.jp/gohan-to-pan---mogumogu/entry-12824851172.html",
+        "https://note.com/fitboxer/n/nf4639fcb68ce"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "instructor",
+      "name": "9 launch instructors: Lin, Evan, Bernardo, Laura, Martina, Sophie, Janice, Karen, Hiro",
+      "detail": "Janice, Karen and Hiro are new relative to the first game. Spellings from English guide; a JP site's image alt text uses Rin and Sofie. No source mentions an unlock requirement, and they appear selectable from the start (inference).",
+      "trackable": "Instructor selection screen.",
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2020/12/06/guide-fitness-boxing-2-achievements/",
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/",
+        "https://fitboxing.net/2/instructor/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "instructor",
+      "name": "Guy (10th) and Leo (11th), free software updates",
+      "detail": "Guy: Ver. 1.1.0, 3 Nov 2021 (Americas). Leo: Ver. 1.2.0, 24 Jan 2023 (Americas), 25 Jan 2023 (Europe), 28 Dec 2022 (Japan). Not unlocked through play. Official notice says update data can still be received after the delisting.",
+      "confidence": "high",
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/53909/",
+        "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Fitness-Boxing-2-Rhythm-Exercise-1888629.html",
+        "https://note.com/fitboxing_img/n/n2c64ea5f35cc"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "instructor",
+      "name": "Ryoji (12th): Japanese version only, as far as confirmed",
+      "detail": "Added to Japan's Fit Boxing 2 on 2023-12-28 (Ver. 1.3.0 per release notes). Nintendo's US and EU update pages stop at Ver. 1.2.0. Treat the Western roster as 11, not 12.",
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/Fit_Boxing",
+        "https://fitboxing.net/2/lp2/",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/53909/",
+        "https://gamefaqs.gamespot.com/boards/300978-fitness-boxing-2-rhythm-and-exercise/80655464 (search snippet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "No ending or campaign",
+      "detail": "Open-ended fitness title; no source describes a final stage, credits or completion state other than achievement completion. This is an inference from absence.",
+      "confidence": "medium",
+      "sources": [
+        "https://miketendo64.com/2020/12/11/switch-review-fitness-boxing-2/",
+        "https://fitboxing.net/2/about/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "availability",
+      "name": "Delisted digitally in November 2025; playable offline if owned",
+      "detail": "Official JP notice: download game, DLC and demo ended 2025-11-27 23:59; physical copies no longer manufactured (used or remaining stock only). Re-download and updates remain for owners. Western reports give 23, 27 or 28 November depending on region. Offline play: it is a local game with no online requirement found in any source; no source states 'works offline' explicitly.",
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n2c64ea5f35cc",
+        "https://www.famitsu.com/article/202508/50861",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Fitness-Boxing-2-Rhythm-Exercise-1843189.html",
+        "https://nintendoeverything.com/fitness-boxing-2-to-be-pulled-from-the-nintendo-switch-eshop/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "demo",
+      "name": "Free demo existed, no longer downloadable",
+      "detail": "3-day limit, Daily once per day, Free 10 exercises total, no stretching, no Guy (JP description). Distribution ended with the delisting. Coverage says demo save data could be carried to the full game (medium).",
+      "confidence": "high",
+      "sources": [
+        "https://note.com/fitboxing_img/n/n0c5ebc239293",
+        "https://note.com/fitboxing_img/n/n2c64ea5f35cc",
+        "https://gonintendo.com/stories/372716-fitness-boxing-2-rhythm-exercise-has-a-new-demo-available-on-n"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "save transfer",
+      "name": "Import of play records from the first Fitness Boxing",
+      "detail": "Official JP page: carries cumulative and daily records: consecutive days, stamps, punch count, estimated calories, exercise time, body age, height, weight, BMI. Outfits reportedly do not carry. Offered only at the first check; later play in the first game is not merged. Not possible between Japanese and overseas versions. Consequence: cumulative totals, stamps and streaks can be non-zero from the first minute, so achievements or trophies based on them can be met partly by imported data. Whether imported values count toward FB2 achievements is NOT confirmed. A user comment says achievements/workouts must be earned anew (low).",
+      "confidence": "high",
+      "sources": [
+        "https://fitboxing.net/2/about/",
+        "https://note.com/fitboxing_img/n/nf975c13818b9"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "native achievements",
+      "name": "No system-level achievements on Nintendo Switch",
+      "detail": "The Switch has no platform achievement system. The game has its own internal Achievements list: 200 entries in a launch-era guide (its intro says 179), rewarding outfit tickets; EX achievements appear after 100% in the Japanese version. Includes star tiers, stamps, total punches, perfect punches, per-instructor, stretching and body data entries.",
+      "trackable": "In-game Achievements screen (exact menu path and progress-bar display not confirmed).",
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2020/12/06/guide-fitness-boxing-2-achievements/",
+        "general platform knowledge"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "date-dependent",
+      "name": "Once-per-day accrual",
+      "detail": "Daily Workout is once per day; calendar stamps and weight entries increase by at most 1 per day, so stamp and weigh-in goals need that many separate calendar days. No seasonal, holiday or birthday exclusive content was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://note.com/fitboxer/n/nf4639fcb68ce",
+        "https://miketendo64.com/2020/12/06/guide-fitness-boxing-2-achievements/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievement-system",
+      "name": "Achievements (JP: アチーブメント)",
+      "detail": "Built-in list. Launch list has 200 numbered regular achievements, broken into the 'achievement:*' entries below (#n = list number). Each listed reward is 3 tickets, spent on instructor cosmetics, except #84-86 where the guide shows none (possible omission). After all are cleared, EX Achievements appear. The numbered list comes from one English guide plus a reader's corrected list in its comments; Japanese sources corroborate only the top punch tier (135,000), the top JUST tier (100,000) and the nine-instructor structure.",
+      "trackable": "Achievements screen. Bloggers quote a completion percentage; one saw 91% on a single multi-instructor entry.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "BF",
+        "FBX"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:setup (#1-9)",
+      "name": "Get a Grip; Get Ready; Get the Idea; First Stamp; Set 'Em Up; Know Yourself; Exercise Checker; Combo Checker; Stage Master",
+      "detail": "In order: learn how to hold the Joy-Con; learn the Basic Stance; learn the Basic Rules; acquire the first stamp; set your Daily Goal; check your data; check actions in Basic Training; check combinations in Training; exercise on all 6 stages.",
+      "trackable": "Achievements list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:stars (#10-23)",
+      "name": "Rising Star Lv.1-7; Champion Star Lv.1-7",
+      "detail": "Cumulative stars 6, 12, 18, 24, 32, 42, 54. Rising Star counts low-intensity workouts, Champion Star high-intensity workouts.",
+      "trackable": "Achievements list. A running star total was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:score (#24-29)",
+      "name": "Good Score; Great Score; Super Score; Hyper Score; Ultra Score; Miracle Score",
+      "detail": "Combo #2 score: Good 12,000+ (Beginner, low); Great 16,000+ (Intermediate, low); Super 24,000+ (Advanced, low); Hyper 40,000+ (Beginner, high); Ultra 44,000+ (Intermediate, high); Miracle 52,000+ (Advanced, high).",
+      "trackable": "Score on result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:music (#30-32)",
+      "name": "Music Lover; Sound Tester; Speedy Sound Tester",
+      "detail": "Unlock all 23 songs; play all songs on Normal speed; play all songs on Fast speed. A Japanese player reports DLC songs do not count and no per-song play history is shown.",
+      "trackable": "Song List shows locks; play history per speed reportedly not shown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "FBX"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:stamps (#33-44)",
+      "name": "Starting Stamper Lv.1-3; Stalwart Stamper Lv.1-3; Super Stamper Lv.1-3; Supreme Stamper Lv.1-3",
+      "detail": "Stamps 5/10/15; 20/30/40; 50/60/70; 80/90/100. One stamp per calendar day, so the top tier needs 100 distinct days.",
+      "trackable": "Stamp calendar in the lounge.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "FBX",
+        "OFFD"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:punches (#45-95)",
+      "name": "<Class> Puncher Lv.1-3 for 17 weight classes: Minimumweight, Light Flyweight, Flyweight, Super Flyweight, Bantamweight, Super Bantamweight, Featherweight, Super Featherweight, Lightweight, Super Lightweight, Welterweight, Super Welterweight, Middleweight, Super Middleweight, Light Heavyweight, Cruiserweight, Heavyweight",
+      "detail": "Cumulative punch hits in order (#45 to #95): 500, 1000, 1500, 2000, 3000, 4000, 6000, 7500, 9000, 10500, 12000, 13500, 15000, 16500, 18000, 20000, 22000, 24000, 26000, 28000, 30000, 32500, 35000, 37500, 40000, 42500, 45000, 48000, 51000, 54000, 57000, 60000, 63000, 66500, 70000, 73500, 77000, 80500, 84000, 88000, 92000, 96000, 100000, 104000, 108000, 112500, 117000, 121500, 126000, 130500, 135000. Blocks and ducks reportedly do not count.",
+      "trackable": "Punch totals in My Data.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "FBX"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:instructor (#96-167)",
+      "name": "<Name>'s New Student; Best Student; Stylist; Fashion Designer; Fashion Saboteur; Trainee; Buddy; Best Friend",
+      "detail": "8 per instructor, 72 total, instructor order Janice, Karen, Hiro, Lin, Sophie, Laura, Martina, Bernardo, Evan. New Student: exercise with them. Best Student: receive a 3-star rating. Stylist: change their outfit. Fashion Designer: put together a matching outfit. Fashion Saboteur: put together a mismatched outfit. Trainee: 10 daily workouts. Buddy: 10 free exercises. Best Friend: reach a trusting partnership; hidden until other achievements for that instructor (reported: Trainee and Buddy) are done.",
+      "trackable": "Achievements list; Best Friend entries appear late.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "BF"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:body-data (#168-173)",
+      "name": "Measure Up; On Your Weigh; One Weigh or Another; Weigh Forward; Weigh to Go; New Weigh to Life",
+      "detail": "Enter height; enter weight once; on 2 days; on 10 days; on 20 days; on 30 days.",
+      "trackable": "Weight graph in My Data.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:stretching (#174-177)",
+      "name": "Soft Stretcher; Big Stretcher; Lithe Stretcher; Perfect Stretcher",
+      "detail": "Stretch 10, 20, 40, 60 times.",
+      "trackable": "Achievements list only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:just (#178-194)",
+      "name": "Calm, Breezy, Windy, High Windy, Strong Windy, Blast, Gale, Strong Gale, Storm, Thunderstorm, Typhoon, Cyclone, Hurricane, Subsonic, Transonic, Supersonic, Hypersonic (each '... Hitter')",
+      "detail": "Perfect (JUST) punches in order: 500, 1000, 2000, 3000, 4000, 5000, 10000, 15000, 25000, 30000, 40000, 50000, 60000, 70000, 80000, 90000, 100000. JUST blocks/ducks reportedly count.",
+      "trackable": "Achievements list; a lifetime JUST total screen was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "FBX"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievement:completion (#195-200)",
+      "name": "Little, Light, Middle, Big, Grand, King (each '... Fit Fighter')",
+      "detail": "10%, 30%, 50%, 70%, 90%, 100% of all achievements.",
+      "trackable": "Achievements screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "ex-achievement-system",
+      "name": "EX Achievements (JP: EXアチーブメント)",
+      "detail": "Second list, unlocked by clearing every regular achievement; also unlocks harder challenge combo courses. One blog lists 82 EX entries in 22 groups, but other sources cite higher tiers (540,000 punches, 365-day streak, 50 h per instructor), so 82 is NOT a reliable final total; more tiers may appear later. EX names below are Japanese or blog translations, not official English names.",
+      "trackable": "Separate list in game. Rewards not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SAK",
+        "TEN",
+        "RAK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "ex-achievement",
+      "name": "Daily streak (肉体改造) tiers",
+      "detail": "Consecutive Daily-mode days; official notice says tiers run from 30 up to 365 days (the blog list shows 30/60/120).",
+      "trackable": "Lounge shows consecutive days.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "BUG",
+        "SAK",
+        "TEN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "ex-achievement",
+      "name": "心友 (per instructor)",
+      "detail": "Play time with each of the nine original instructors: over 30 hours (two sources) or over 50 hours (one source, 450 h total; excludes Guy, Leo, Ryoji). Possibly separate tiers.",
+      "trackable": "EX list; per-instructor hour counter not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "SAK",
+        "TEN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "ex-achievement",
+      "name": "Other EX groups",
+      "detail": "3-star sets (all light, all vigorous, daily all-3-star 30 times); 'Extra Trainer' Lv.1-6 (28,000+ on challenge combos 1-3 light, 56,000+ on vigorous); stamps 150-450 (6); punches 150,000-270,000 in 30,000 steps and 315,000-495,000 in 45,000 steps (another source: 540,000 top tier); perfect scores 30/50/100/150/200 times.",
+      "trackable": "EX list.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SAK",
+        "TEN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "ex-achievement",
+      "name": "Other EX groups (single source)",
+      "detail": "Per instructor, coordination praised 10+ times and criticised 10+ times (18); beat daily record for punches, calories, time 1/2/3 times (9); body-part exercises for upper arms, bust, waist, hips, calves 100 and 200 times (10); 25/55/75% EX completion (3).",
+      "trackable": "EX list.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "SAK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "song",
+      "name": "Birdsong; Aim High; South Nocturne",
+      "detail": "The 3 original base-game compositions. Total base songs: 23.",
+      "trackable": "My Data > Song List; locked songs are greyed and show their condition.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "ENW",
+        "PL",
+        "PP"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "song",
+      "name": "Break Free; Castle on the Hill; What Makes You Beautiful; Beauty and a Beat; Something Just Like This; Bang Bang; Girls Just Want to Have Fun; Don't You Worry Child; Boogie Wonderland; Can't Hold Us; It's My Life; Hot n Cold; Alone; Animals; Born to Be Wild; So What; Sandstorm; Venus; I'm an Albatraoz; Y.M.C.A.",
+      "detail": "The 20 licensed base-game songs (instrumental arrangements). Order here is not the in-game numbering, which was not confirmed.",
+      "trackable": "Song List.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "ENW",
+        "PL"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock",
+      "name": "Song unlock chain",
+      "detail": "Play a specific other song in Free mode; press A on a locked song to see its condition. Example: Boogie Wonderland unlocks after playing Something Just Like This. Another blog says playing the song two rows above works.",
+      "trackable": "Song List.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "PP",
+        "RAK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock",
+      "name": "Exercise course unlock chain",
+      "detail": "2 stars or more on an exercise unlocks the one below it in Free mode; intensity does not matter. Official note: 66 courses at launch. 3 hard challenge combos unlock after all regular achievements.",
+      "trackable": "Free mode exercise list; locked entries greyed with condition. No numeric counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "PP",
+        "OFFN",
+        "TEN"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "instructors",
+      "name": "Lin, Evan, Martina, Sophie, Laura, Bernardo, Karen, Hiro, Janice",
+      "detail": "Nine at launch (six returning; Karen, Hiro, Janice new). Only these have instructor achievements in the launch list.",
+      "trackable": "Instructor select.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "JAW",
+        "M",
+        "OFFI"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "instructors",
+      "name": "Guy, Leo, Ryoji",
+      "detail": "Free update instructors. Guy: v1.1.0, 3-4 Nov 2021. Leo: v1.2.0, 28 Dec 2022 Japan, 24-25 Jan 2023 West. Ryoji: late Dec 2023 (27 or 28) in Japan; NOT confirmed for the Western release. A blog says no Guy achievements were added.",
+      "trackable": "Instructor select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "UPD",
+        "JAW",
+        "KYO",
+        "OFF"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "friendship",
+      "name": "Trust level (信頼度)",
+      "detail": "Per instructor; 100 needed for Best Friend. About 2 points per daily workout, more on consecutive days; around 150 sessions reported.",
+      "trackable": "Where the value is displayed was not confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "BF",
+        "BF2",
+        "M"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "cosmetics",
+      "name": "Outfits and accessories",
+      "detail": "Tops, bottoms, gloves, shoes, glasses, swimsuits; hair, eye and skin colour editable. Very few outfits at start. Items first become available through play, then are bought with tickets. Total counts not found.",
+      "trackable": "Outfit change screen; no 'x/y owned' counter confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "OUT",
+        "OUT2",
+        "NOE",
+        "IMORE"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock",
+      "name": "Cosmetic availability conditions",
+      "detail": "A blogger assumes, from the first game, gloves by stamps, shoes and glasses by total stars, tops and bottoms by total punches. Nintendo says high scores unlock instructor accessories. Not verified as exact rules.",
+      "trackable": "No condition display confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "OUT2",
+        "NOE",
+        "OUT"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "cosmetics",
+      "name": "Swimsuits",
+      "detail": "Cost 3 Outfit Tickets each once available. Trigger unknown; one player got one at a 69% achievement rate after 50 stars in vigorous exercises (unconfirmed).",
+      "trackable": "Unknown.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "SWIM",
+        "PPS"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "currency",
+      "name": "Tickets (Outfit Tickets)",
+      "detail": "Earned from achievements. No coin or other currency found.",
+      "trackable": "Ticket balance; exact screen not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "M",
+        "NWR",
+        "SWIM"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Daily Workout, Free Training, Basic Training, Stretch",
+      "detail": "Stretch has quick and thorough menus; stretching alone earns the day's stamp.",
+      "trackable": "Stamp calendar; My Data graphs.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NOE",
+        "OFFD"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Two-player local co-op",
+      "detail": "Daily and Free modes, 1 or 2 Joy-Con per player, separate profiles and saves. No two-player achievement in the launch list.",
+      "trackable": "No two-player counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "NOE",
+        "IMORE",
+        "OFFA"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Oni Mode (Western listing: No Mercy)",
+      "detail": "Free harder mode with stricter instructor lines; a blog says no achievement requires it.",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "OFFA",
+        "NOE",
+        "RAK"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online",
+      "name": "No online play found",
+      "detail": "No online multiplayer or leaderboard in any source; Nintendo lists only cloud saves / Switch Online support.",
+      "trackable": "N/A",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "NOE"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Western paid DLC: Musical Journey, Instructor Tunes, EDM Workout, Rock Workout, Nature Stages",
+      "detail": "10, 10, 3 and 3 tracks; Nature Stages adds Forest, Lagoon, Snow Field. Track titles not collected.",
+      "trackable": "Song List / stage select.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "NOE",
+        "MJ"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dlc",
+      "name": "Japanese DLC (17 packs)",
+      "detail": "Includes anime Vol.1-6, J-pop/pop/summer packs, SideM, Touken Ranbu, Cinderella Girls, REBORN! (21 Mar 2024). Do not assume any exist in the Western release.",
+      "trackable": "Song List.",
+      "missable": true,
+      "confidence": "medium",
+      "sources": [
+        "JAW"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Digital store closure",
+      "detail": "Digital sales of game and DLC ended late Nov 2025 (Nintendo UK: 23:59 on 27 Nov; English Wikipedia: 23 Nov). Owners can re-download; DLC can no longer be newly bought.",
+      "trackable": "N/A",
+      "missable": true,
+      "confidence": "high",
+      "sources": [
+        "NOE",
+        "ENW",
+        "JAW",
+        "OFF"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "Counter reset bug",
+      "detail": "Official notice (May 2022): quitting through the over-30-minutes break prompt could break EX consecutive-day counts and skip that day's daily/free counts. v1.2.0 notes list a fix for a quit-after-30-minutes event. Lost records are not restored.",
+      "trackable": "N/A",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "BUG",
+        "UPD"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "Counts are cumulative or repeatable. Streaks need consecutive real days (day resets at 0:00) but can be restarted. Stamps and weight-entry days advance at most once per day.",
+      "trackable": "N/A",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "RAK",
+        "FBX"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "scoring",
+      "name": "Judgments",
+      "detail": "Three tiers. English: Perfect / OK (too early or late) / Miss (not performed). Japanese: JUST / GOOD / MISS. Judgment is timed to when the motion stops rather than when it starts (player observation).",
+      "trackable": "Shown live during play; judgment counts appear on the post-exercise record screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "MT-review",
+        "nintybuzz",
+        "giga-jp",
+        "giga-en",
+        "https://plaza.rakuten.co.jp/kakokaraworeha/diary/202306010001/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Results / exercise record screen",
+      "detail": "Shows judgments, play time, number of punches (relabelled 'Number of Actions' in the English version by Ver. 1.0.4), estimated calories, total score (right side) and star rating. Per session, not cumulative.",
+      "trackable": "After each exercise.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "giga-jp",
+        "giga-en",
+        "nintendo-updates"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Zone state (gauge)",
+      "detail": "Good timing fills a gauge around the target boxes; in Zone, points double and the background changes. Ver. 1.0.4 'Light' and 'Simple' stage settings suppress the Zone visual effect.",
+      "trackable": "Gauge visible during play. No lifetime Zone statistic found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MT-review",
+        "https://note.com/fitboxing_img/n/nbbb24ddd267f"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "scoring",
+      "name": "Combo / full combo",
+      "detail": "'Combination' (コンビ) is the name of exercise types. NO source confirmed a consecutive-hit combo counter, a 'full combo' mark or a max-combo statistic in Fitness Boxing 2. Do not design around any of these. The Combo training menu shows, per combination, a scoring rate over the last 100 performances and how many times it has been performed.",
+      "trackable": "Per-combination count and rate in the combo training menu (single source).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MT-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "stars",
+      "name": "Stars per exercise",
+      "detail": "Up to 3 stars per exercise, separately on low and high intensity (JP かるい / しっかり). Rating is reportedly driven mainly by number of misses. 2 stars or more unlocks further key-locked exercises. Exact numeric thresholds are unknown.",
+      "trackable": "Stars shown on the results screen; presence of a total-star counter not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "giga-jp",
+        "nintybuzz",
+        "https://plaza.rakuten.co.jp/kakokaraworeha/diary/202306180000/",
+        "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14256346269",
+        "MT-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "stars",
+      "name": "Total star count",
+      "detail": "One review states 30 exercises x 2 difficulties x 3 = 180 stars. The official site speaks of 66 training menus/courses, which may count low/high and other variants differently. Treat 180 as unverified.",
+      "trackable": "No in-game total confirmed.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "MT-review",
+        "official"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "move",
+      "name": "Move types",
+      "detail": "Punches: jab, straight, hook, uppercut, including body shots and step-plus-punch. Defence: ducking, weaving, block, sway-back. Footwork: forward/back and left/right steps. The game reads Joy-Con motion, not lower-body movement as such. Defensive moves reportedly do not count toward punch-total achievements (fan claim).",
+      "trackable": "Basic Training menu lists actions.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://plaza.rakuten.co.jp/kakokaraworeha/diary/202306180000/",
+        "fitboxer"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "daily",
+      "name": "Daily Workout (デイリー)",
+      "detail": "Player picks a goal (diet/fat burn, stamina building, health maintenance; goal affects song tempo), a body-part focus, stretching on/off and a preferred duration. Each day a lighter/normal/heavier variant can be chosen: JP 軽め / いつも通り / 重め (iMore words them Light/Medium/Heavy). Durations are reported as about 10 to 40+ minutes; shortest light run about 5 minutes. Exact minute options unconfirmed. A stretch-only option exists.",
+      "trackable": "Ends with a calendar stamp.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MT-review",
+        "slatch",
+        "trylog",
+        "imore",
+        "https://note.com/edf_riora/n/n6f6acaea1a67"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Exclude moves and assist",
+      "detail": "Settings > Daily Workout settings excludes exercises containing chosen actions (e.g. ducking, steps, body punches). Action Assist auto-judges chosen actions as JUST. Ver. 1.2.0 added 'Remove Blocking' and 'Auto-Score Blocking'. Any accuracy or score trophy can be trivialised in part by Action Assist; whether assist affects stars or achievements is unknown.",
+      "trackable": "Settings only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "official-x-exclude",
+        "yoshigadge",
+        "giga-jp",
+        "nintendo-updates"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Other settings",
+      "detail": "Judgment timing adjust (判定調整); vibration on/off; instructor dialogue auto-advance and speed; stage effects Normal/Light/Simple (1.0.4); day-change time 0:00 or 3:00 (設定 > 基本設定 > 日付変更時間); first day of week for the calendar.",
+      "trackable": "Settings only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "slatch",
+        "yoshigadge",
+        "official-x-reset",
+        "nintendo-updates"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "options",
+      "name": "Alarm",
+      "detail": "Reminder settable per day of the week at a chosen time (15-minute steps reported). Joy-Con vibrate and HOME button light flashes.",
+      "trackable": "Settings only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "official",
+        "nintybuzz",
+        "imore",
+        "MT-review"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "stamp",
+      "name": "Calendar stamp (スタンプ)",
+      "detail": "Earned by finishing the Daily session (punch the Joy-Con to stamp). Limited to one per day. Player reports say even a single stretch or a minimal light menu counts. Stamp colour reportedly differs if the date rolls over mid-session. Stamps can be carried over from Fit Boxing 1 (since Ver. 1.0.3), shown as distinct from new ones.",
+      "trackable": "Calendar in My Data. Whether a total stamp number is displayed is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "giga-jp",
+        "imore",
+        "gachi",
+        "fitboxer",
+        "https://www.kyo-nani.com/fit-boxing2_news/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "streak",
+      "name": "Consecutive days (継続日数)",
+      "detail": "Count of days in a row with a stamp; missing one day breaks it. Stretch-only days keep it (player reports). Day boundary is 0:00 or 3:00 by setting. Only stamps within the 120-month retention window count. Official note: quitting via the confirmation prompt that appeared after 30+ minutes broke the EX-achievement streak counter (not the lounge one); a fix was announced, and Ver. 1.2.0 removed that 30-minute prompt.",
+      "trackable": "Shown on the lounge screen ('〇日継続中').",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "gachi",
+        "sayuru",
+        "official-interrupt",
+        "official-retention",
+        "nintendo-updates"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "date",
+      "name": "Real-date dependence",
+      "detail": "Stamps, streak, daily graphs, weight entries and alarm all use the console clock. Ver. 1.0.3 fixed a consecutive-days bug caused by changing date/time. A player comment claims changing time zone can rescue a missed day (unofficial, low). Ver. 1.2.0 fixed a summer-time display issue.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "nintendo-updates",
+        "official-x-reset"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "fit-age",
+      "name": "Fitness Age (カラダ年齢)",
+      "detail": "Age value computed from performance; the game itself says it has no real relation to the body. Players find it erratic; free training tends to give different (lower) values. Formula unknown. Age, height and weight are entered after the tutorial (skippable). A lower-is-better value tied to an opaque formula is a poor trophy basis.",
+      "trackable": "Results / play report and a graph in My Data.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "chasing",
+        "MT-review",
+        "official",
+        "nintendo-updates"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "calories",
+      "name": "Estimated calories",
+      "detail": "Estimate based on entered data; reviewers disagree strongly on accuracy. Samples: 16.88 kcal in a short daily record; one combination 43.68 kcal light vs 80.64 kcal firm (GIGAZINE); a player reports light daily of about 18 min at 45 to under 130 kcal; a reviewer saw about 660 kcal for half an hour; another 400-600 per 45 min.",
+      "trackable": "Per session, per day, cumulative total and graph.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "giga-en",
+        "soraichigo",
+        "chasing",
+        "official"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "body-data",
+      "name": "Body data",
+      "detail": "Age, height, current weight, target weight; BMI derived. Weight can be logged daily (My Data > data entry > weight); Ver. 1.2.0 added a weight-entry shortcut in the lounge. Weight/BMI trophies are health-sensitive.",
+      "trackable": "Play report and graphs.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "official",
+        "MT-review",
+        "nintendo-updates"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "profiles",
+      "name": "Profiles, two players and saves",
+      "detail": "Records are kept per Nintendo Switch user account; every course supports two players, including Daily. Optional password on personal data. Save data from Fit Boxing 1 can be imported (totals, daily graphs, weight, stamps, streak); outfits and exercise unlocks do not carry over. Nintendo Switch Online cloud save support was not checked.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "official",
+        "imore",
+        "MT-review",
+        "trylog",
+        "https://yoshigadge.com/fitboxing2-data/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "In-game achievements (アチーブメント)",
+      "detail": "New in this entry; most award 3 tickets used to buy instructor outfits. A guide written near launch lists 200: stars (6 to 54 total on low and on high), score targets on specific combos (e.g. 52,000 on Advanced Combo #2 high), stamps 5 to 100, punch totals 500 to 135,000, Perfect punches 500 to 100,000, stretches 10 to 60, weight entries 2 to 30 days, per-instructor sets, and 10/30/50/70/90/100% meta. Count may differ after updates; Guy received no achievements.",
+      "trackable": "An in-game achievement screen exists with a completion percentage (inferred from player reports). A wiki snippet says it does not list what was just earned. Per-achievement progress numbers are NOT confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "MT-ach",
+        "fitboxer",
+        "sayuru",
+        "gcmatome",
+        "https://www.kyo-nani.com/fit-boxing2_news/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievements",
+      "name": "EX achievements",
+      "detail": "Hidden set that appears after all normal achievements are earned. Includes: 3 stars on all light and all intense exercises; 3 stars in Daily 30 times; 28,000+ / 56,000+ on high-difficulty challenge combos; daily streaks of 30 up to 365 days (official note says 10 items); 30+ hours with each of nine instructors; 150 to 450 stamps; punch totals 150,000-270,000 and 315,000-495,000; max score 30 to 200 times; breaking personal daily records; 100/200 body-part exercises. Total number of EX achievements unknown.",
+      "trackable": "Appears only after 100% of normal achievements.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "sakana-ex",
+        "official-interrupt",
+        "gachi"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "session-volume",
+      "name": "Punches per session / per day",
+      "detail": "No reliable per-session or per-hour figure found. Rough derivations from lifetime totals of dedicated players: 273,761 at one year (about 750/day) and 487,538 after about 19 months (about 800-850/day). These are heavy users and are my own arithmetic. Only the first figure's source page was not verified directly (search snippet).",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "memobun",
+        "https://steam4.com/post-32150/ (probable origin of the 273,761 figure; search snippet only)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "session-volume",
+      "name": "Time benchmarks",
+      "detail": "One player: 94 hours and 60,861 kcal over a 365-day streak (session set to 28 min, light about 18). Another: 90 hours at completion of normal achievements. Another finished all visible normal achievements on day 265 using about 38-minute sessions.",
+      "trackable": "Exercise time is in the play report.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "soraichigo",
+        "https://blog.bouzuya.net/2023/07/07/",
+        "gachi"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Stars per exercise (up to 3, separate by intensity)",
+      "where": "Free Training exercise list",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Total stars for Low and High",
+      "where": "Drives the in-game Rising Star / Champion Star achievements (tiers 6, 12, 18, 24, 32, 42, 54); a running total on screen is not confirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Scoring rate over the last 100 attempts and times performed, per combo",
+      "where": "Combo screen",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Punches thrown, estimated calories, exercise time, fitness/body age, weight, BMI, body parts trained, song listen counts",
+      "where": "My Data > Play report",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Progress graph (calories, weight over time)",
+      "where": "My Data",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Stamps, consecutive days and days played",
+      "where": "Stamp calendar / play report",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Unlocked songs (23 at base)",
+      "where": "My Data > Song List; locked songs greyed",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Exercise unlock state",
+      "where": "Free Training exercise list; locked entries greyed with condition",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Achievements unlocked",
+      "where": "In-game Achievements screen",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Achievement completion (list and overall rate)",
+      "where": "Achievements screen",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Per-achievement progress percentage",
+      "where": "Achievements screen (one report, multi-instructor entry)",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Daily stamps and consecutive days",
+      "where": "Stamp calendar / lounge",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Punches thrown, estimated calories, BMI/weight, body age",
+      "where": "My Data",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Score and stars",
+      "where": "Result screen; a per-exercise best list was not confirmed",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Locked songs",
+      "where": "My Data > Song List",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Locked exercises",
+      "where": "Free mode exercise list",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Song play history per speed",
+      "where": "Reportedly NOT shown",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Consecutive days",
+      "where": "Lounge screen; also in records per official site",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total punches (defensive moves reportedly excluded)",
+      "where": "LOUNGE > My Data (マイデータ) > Play Report (プレイレポート)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total estimated calories burned",
+      "where": "My Data > Play Report; daily values in calendar/graph",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total exercise time",
+      "where": "My Data > Play Report",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Fitness age (カラダ年齢)",
+      "where": "Results and Play Report, with graph",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Weight and BMI history",
+      "where": "My Data > Play Report and graphs",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Body parts trained; times each song was played",
+      "where": "My Data > Play Report",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Calendar stamps (days exercised)",
+      "where": "My Data calendar. A numeric stamp total is not confirmed",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-combination times performed and scoring rate over last 100",
+      "where": "Combo training menu",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Session judgments, punches/actions, time, calories, total score, stars",
+      "where": "Post-exercise record screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Achievement completion",
+      "where": "In-game achievement screen (exact menu path and percentage display unconfirmed)",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Personal daily records (punches, calories, time)",
+      "where": "Implied by EX achievements about breaking them; display screen unknown",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Japan has 12 instructors (includes Ryoji, Dec 2023); Western update pages stop at 1.2.0, giving 11. Nintendo's store text still says ten.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Ver. 1.2.0 added Remove Blocking and Auto-Score Blocking options, which change which actions are performed or auto-graded.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "A save-retention limit of 120 months applies to My Data in both Japanese and overseas versions; older daily data is deleted.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "An unpatched physical cartridge has only the 9 launch instructors.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Excluded as other games: Fit Boxing (first), Fitness Boxing 3, Fist of the North Star, feat. Hatsune Miku.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "English achievement names are from the Western launch version; EX details are from Japanese blogs about Fit Boxing 2.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Ryoji and many licensed DLC packs are documented only for the Japanese release.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Updates: 1.0.2, 1.0.3 (data carry-over and streak fixes), 1.0.4 (stage effect levels), 1.1.0 (Guy), 1.2.0 (Leo, song list sorting, fixes).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Records and stamps older than 120 months are deleted on a rolling basis.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "One-time data transfer from the first game (punches, calories, play time, calendar); whether it counts toward achievements is unknown.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Sources about Fitness Boxing 3, Fist of the North Star and Hatsune Miku were not used.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver. 1.0.2 (2020-12-04): fixed a freeze after launch.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.3 (JP 2021-01-28 / US page 2021-01-27): carry-over of stamps and consecutive days from Fit Boxing 1; fixed body-age bug (69 recorded after stretching), 2-player calorie bug, date-change streak bug.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.4 (JP 2021-05-27 / US page 05-26): stage effect Normal/Light/Simple, larger action panels, results label 'Number of Punches' renamed 'Number of Actions' in English, various fixes.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.1.0 (2021-11-03/04): added free instructor Guy (includes Oni mode; no achievements for him) and Korean voices for some characters.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.2.0 (JP 2022-12-28, US 2023-01-24): added instructor Leo, Remove Blocking and Auto-Score Blocking, song order customisation, played-course view on the results screen, lounge weight shortcut; removed the 30-minute quit prompt.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Oni mode (鬼モード) is free downloadable content for the launch instructors; music packs are paid DLC.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Data retention is 120 months: older calories, punches, fitness age, weight, BMI and stamps are deleted monthly, which also reduces the day count.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Delisted from sale in late November 2025 (official notice 2025-08-28; Japanese press says 2025-11-27, Wikipedia says 2025-11-23). DLC and demo delisted too; owners keep access. Players without a copy of the DLC can no longer buy it.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Companion smartphone app (2021) shows FB2 punches and calories, plus FIT30 data that is app-only. Do not treat app features as in-game.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    {
+      "gap": "Exact English on-screen names of Daily Workout goals, body focuses, durations and Daily intensity options.",
+      "scout": "a"
+    },
+    {
+      "gap": "Full English exercise list: the single source states 33 combos but only 30 names were extracted; which 3 are missing or whether the count is 30 is unresolved (30 x 2 x 3 = 180 stars matches a review, 66 official menus suggests 33 x 2).",
+      "scout": "a"
+    },
+    {
+      "gap": "Full unlock chain (which exercise opens which) and whether High must be unlocked separately from Low.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the game shows a total star count.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether all instructors are selectable from first boot (assumed, not stated by any source).",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether the Western version has EX achievements and the Challenge Combos, and their English names.",
+      "scout": "a"
+    },
+    {
+      "gap": "Whether a physical owner who never downloaded the free No Mercy DLC can still get it (official notice implies no). Whether Guy and Leo No Mercy is delivered by the update alone in Western versions.",
+      "scout": "a"
+    },
+    {
+      "gap": "Exact rules of demo-to-full and first-game import on the Western version, and whether imported totals count toward achievements.",
+      "scout": "a"
+    },
+    {
+      "gap": "No printed or electronic manual was retrieved. Nintendo Life review, GameFAQs, ietore-story and h1g.jp pages could not be fetched (403/404); claims citing them rest on search snippets.",
+      "scout": "a"
+    },
+    {
+      "gap": "Current Switch 2 compatibility was not checked.",
+      "scout": "a"
+    },
+    {
+      "gap": "No official or independent second copy of the 200-entry list; it rests on one English guide and a commenter. ietore-story.com list pages returned 404; atwiki returned 403.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact English menu name and path for the Achievements screen.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the screen shows x/200, a percentage, or both, and whether every entry has a progress bar.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether updates added regular achievements beyond #200 (none found; Guy reportedly none; Leo and Ryoji not confirmed either way).",
+      "scout": "b"
+    },
+    {
+      "gap": "Full EX list, final EX total, English EX names, EX rewards.",
+      "scout": "b"
+    },
+    {
+      "gap": "Reward for #84-86.",
+      "scout": "b"
+    },
+    {
+      "gap": "Unlock condition for each song, which songs are open at the start, and in-game song numbering.",
+      "scout": "b"
+    },
+    {
+      "gap": "Total outfits/accessories, per-item ticket cost (only swimsuits known), per-item unlock condition, ownership counter.",
+      "scout": "b"
+    },
+    {
+      "gap": "Where trust level is displayed, if anywhere.",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether tickets suffice to buy everything (one player was short at 87%; another says tickets pile up).",
+      "scout": "b"
+    },
+    {
+      "gap": "Whether the 6 stages of Stage Master are all base-game (assumed).",
+      "scout": "b"
+    },
+    {
+      "gap": "DLC track titles.",
+      "scout": "b"
+    },
+    {
+      "gap": "Western availability of Ryoji and of the Japanese collaboration packs.",
+      "scout": "b"
+    },
+    {
+      "gap": "Any in-game date-dependent events or seasonal content.",
+      "scout": "b"
+    },
+    {
+      "gap": "Exact 1/2/3-star thresholds (only 'fewer misses' is reported).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether any full-combo mark, combo counter or max-combo statistic exists. Nothing found.",
+      "scout": "c"
+    },
+    {
+      "gap": "Numeric point values per judgment and the maximum score per exercise.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether the achievement screen shows per-achievement progress, and the exact total count of normal and EX achievements in Ver. 1.2.0 (200 comes from one launch-era guide; its English names come only from that guide).",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether there is a displayed cumulative Perfect/JUST count, stretch count, total stamp number, total star number or number of perfect-score plays.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact English menu names for My Data sub-screens and whether the Play Report total punches includes Free Training and two-player sessions.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact daily duration options in minutes and exact English labels of the goal and intensity options.",
+      "scout": "c"
+    },
+    {
+      "gap": "Exact number of exercises (30 per one review vs 66 menus per official site) and whether Oni mode stars are counted anywhere.",
+      "scout": "c"
+    },
+    {
+      "gap": "Fitness age formula.",
+      "scout": "c"
+    },
+    {
+      "gap": "Typical punches per session or per hour from a direct source.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether Action Assist or move exclusion affects stars, score or achievements.",
+      "scout": "c"
+    },
+    {
+      "gap": "Whether 'Stamps' can be earned from Free Training alone (reports refer to Daily).",
+      "scout": "c"
+    },
+    {
+      "gap": "No electronic manual was located. Pages that failed and were not read in full: ietore-story guides, gcmatome wiki, h1g.jp wiki, Nintendo Life review.",
+      "scout": "c"
+    },
+    {
+      "gap": "Sources about Fitness Boxing 1, 3 and Fist of the North Star appeared in searches and were not used for FB2 mechanics (retention and carry-over facts that explicitly compare FB1 and FB2 were used). tcrf.net was not fetched.",
+      "scout": "c"
+    }
+  ]
+}
