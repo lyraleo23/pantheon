@@ -35,6 +35,8 @@ Whatever your beat, always capture:
 - **Version differences** — content present on one platform and absent on another, cut features, added exclusives, changed endings.
 - **Missable content** — anything that becomes permanently unavailable.
 
+If your beat is the campaign, also report **how sources classify the game**: the genres and themes given by its TrueAchievements or TrueTrophies page (when the game exists on Xbox or PlayStation; those sites often refuse automated access, so do not insist), the publisher or store page, and the Wikipedia infobox. Copy their terms as written, with the source; mapping them to Pantheon's vocabulary happens downstream.
+
 ## Output
 
 Write JSON to the path you are given:
@@ -57,6 +59,9 @@ Write JSON to the path you are given:
   ],
   "trackableStats": [
     { "stat": "Completion percentage", "where": "Save file screen", "confidence": "high" }
+  ],
+  "classification": [
+    { "source": "TrueAchievements", "genres": ["Action-Adventure", "Metroidvania"], "themes": ["Fantasy"], "url": "…" }
   ],
   "versionNotes": [
     { "note": "Switch version omits the arena mode present on PC.", "confidence": "medium" }

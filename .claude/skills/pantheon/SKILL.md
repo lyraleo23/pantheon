@@ -45,7 +45,7 @@ Launch **three `pantheon-scout` subagents in a single turn**, each with a differ
 
 | Scout | Covers |
 |---|---|
-| A | Campaign structure, mandatory and optional bosses, story milestones, endings |
+| A | Campaign structure, mandatory and optional bosses, story milestones, endings, and how sources classify the game (genres and themes) |
 | B | Collectibles, side quests, secret areas, minigames, post-game, DLC |
 | C | Progression systems, trackable in-game statistics, missable content, RNG systems, **version differences between the target platform and others** |
 
@@ -75,6 +75,7 @@ While designing, hold on to these:
 - The Platinum gets a thematic name (Rule 18), sits last, and is always `origin: original`.
 - IDs run `CODE-001` upward with no gaps. Pick a short uppercase `code` from the title.
 - Choose `game.slug` with care: it becomes the page address and cannot change after the list is published.
+- Classify the game in `game.genres` and `game.themes` — see *Genres and themes* below.
 
 ### Step 5 — Mechanical validation
 
@@ -145,6 +146,16 @@ Otherwise, once the list is approved, open a PR with **only this game**, without
 The body is in Portuguese: a table with game, number of trophies (DLC blocks apart), mode, and audit round and confidence; the validator warnings left; and what still has to be confirmed in the game.
 
 Give the user the PR link in the final message. If the push or the PR fails, say so with the error; the commit is safe locally.
+
+## Genres and themes
+
+`schema/genres.json` holds the vocabulary: the TrueAchievements "Genre or Theme" list, 88 genres and 14 themes, each with an `id`. A list stores ids only, never names or free text.
+
+- **`genres`** (required, one or more): what a player would filter by to find this game. Usually 1–3, at most 4. Start from the main genre, then add the structure tags that define the game: Open World, Metroidvania, Roguelite, Sandbox, Turn Based, Real Time.
+- **Pair a specific genre with its broad one** when the list has both: Shooter with First Person Shooter or Third Person Shooter, Racing with Arcade Racing or Simulation Racing, Sports with the sport itself (Golf, Basketball…), Strategy with Turn Based or Real Time.
+- **`themes`** (optional, 0–3): only when the theme is central to the setting or tone — Fantasy, Science fiction, Horror, Warfare, Comedy, Mystery. Kids only for games made for young children. Leave it empty rather than guess.
+- If the same game has a TrueAchievements or TrueTrophies page, its genres are the first reference. Otherwise map from Scout A's findings: the publisher, the store page and the Wikipedia infobox.
+- An id that is not in the vocabulary is a validation error. If a game truly fits none, pick the nearest and say why in `game.notes`; never add ids to `schema/genres.json` by hand.
 
 ## Directory layout
 

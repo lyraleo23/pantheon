@@ -5,7 +5,7 @@ import { loadGame, peekGame } from '../data/catalog'
 import type { Tier, Trophy } from '../data/types'
 import { useAsync } from '../hooks/useAsync'
 import { usePageMeta } from '../hooks/usePageMeta'
-import { useMessages } from '../i18n'
+import { pickText, useLang, useMessages } from '../i18n'
 import {
   setRevealSecrets,
   setShelf,
@@ -39,6 +39,7 @@ export function GamePage() {
 
 function GameView({ slug }: { slug: string }) {
   const t = useMessages()
+  const lang = useLang()
   const { data, error, loading } = useAsync(
     () => loadGame(slug),
     [slug],
@@ -147,7 +148,7 @@ function GameView({ slug }: { slug: string }) {
   const facts = [
     game.developer,
     game.releaseYear,
-    game.genre,
+    game.genres?.map((g) => pickText(g.name, lang)).join(', '),
     game.estimatedDifficulty && t.game.difficulty(game.estimatedDifficulty),
     game.estimatedHours && `⏱️ ${game.estimatedHours}`,
   ].filter(Boolean)

@@ -33,6 +33,8 @@ Pay special attention to trophies whose supporting dossier finding was marked `m
 
 **7. Same address as before.** Run this only on a list that is already on the site; whoever launched you gives its published `slug` and each trophy ID with its name. If `game.slug` changed, or an ID was renumbered or reused, report a `blocker`: the page address and every player's saved progress depend on them.
 
+**8. Genres and themes.** `game.genres` and `game.themes` hold ids from `schema/genres.json`; read it. Are they true to the game, and are they what a player would filter by? Report as `minor` a missing main genre, a tag that does not fit, a specific genre without its broad one (First Person Shooter without Shooter, a sport without Sports), or a pile of loosely related tags. Themes are optional: an empty list is fine, a wrong one is not.
+
 ## Calibration
 
 You are not here to produce findings. A list with two real problems and a verdict of `revise` is a good audit; the same list padded to nine findings with seven stylistic quibbles wastes a revision round on noise.

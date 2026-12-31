@@ -15,6 +15,16 @@
 
 import { readFileSync, writeFileSync, existsSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = dirname(dirname(fileURLToPath(import.meta.url)));
+const VOCABULARY = JSON.parse(readFileSync(join(ROOT, "schema", "genres.json"), "utf8"));
+
+/** Genre or theme ids → their English names, as on TrueAchievements. */
+function names(ids, group) {
+  if (!ids?.length) return null;
+  return ids.map((id) => VOCABULARY[group].find((g) => g.id === id)?.en ?? id).join(", ");
+}
 
 const TIER_LABEL = {
   bronze: "🥉 Bronze",
@@ -64,7 +74,8 @@ function renderTrophies(data) {
   const info = [
     ["Developer", game.developer],
     ["Publisher", game.publisher],
-    ["Genre", game.genre],
+    ["Genres", names(game.genres, "genres")],
+    ["Themes", names(game.themes, "themes")],
     ["Release", game.releaseYear],
     ["Estimated difficulty", game.estimatedDifficulty ? `${game.estimatedDifficulty}/10` : null],
     ["Estimated time to Platinum", game.estimatedHours],

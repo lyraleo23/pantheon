@@ -53,7 +53,9 @@ export interface GameMeta {
   mode: 'genesis' | 'port'
   developer?: string
   publisher?: string
-  genre?: string
+  /** Do vocabulário em `schema/genres.json` (a lista da TrueAchievements), já com o nome nas duas línguas. */
+  genres?: GenreTag[]
+  themes?: GenreTag[]
   releaseYear?: number
   estimatedDifficulty?: number
   estimatedHours?: string
@@ -78,7 +80,9 @@ export interface CatalogEntry {
   targetPlatform: string
   mode: 'genesis' | 'port'
   developer?: string
-  genre?: string
+  /** Do vocabulário em `schema/genres.json` (a lista da TrueAchievements), já com o nome nas duas línguas. */
+  genres?: GenreTag[]
+  themes?: GenreTag[]
   releaseYear?: number
   estimatedDifficulty?: number
   estimatedHours?: string
@@ -87,6 +91,12 @@ export interface CatalogEntry {
   counts: Record<Tier, number>
   dlcPacks: number
   dlcTotal: number
+}
+
+/** Um gênero ou tema: `id` estável, nome para mostrar. */
+export interface GenreTag {
+  id: string
+  name: { en: string; pt: string }
 }
 
 /** Texto nas duas línguas. String solta é formato antigo e vale para ambas. */
