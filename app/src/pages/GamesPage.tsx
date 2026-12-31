@@ -1,9 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import type { CatalogEntry } from '../data/types'
+import type { CatalogEntry, GenreTag } from '../data/types'
 import { useCatalog } from '../hooks/useCatalog'
 import { usePageMeta } from '../hooks/usePageMeta'
-import { useMessages } from '../i18n'
+import { pickText, useLang, useMessages } from '../i18n'
 import { useProgress, shelfOf, EMPTY_GAME, type Shelf } from '../store/progress'
 import { catalogProgress, platinumEarnedAt, type Progress } from '../lib/stats'
 import { PLATFORMS, matchesPlatforms, shortPlatforms } from '../lib/platforms'
@@ -32,9 +32,14 @@ interface View {
   sort: SortKey
   /** IDs de `PLATFORMS`. Vazio = todos. */
   platforms: string[]
+  /**
+   * IDs de gênero ou tema (`schema/genres.json`). O jogo precisa ter todos: cada
+   * um a mais estreita a lista, como "RPG" + "Por turnos". Vazio = todos.
+   */
+  genres: string[]
 }
 
-const DEFAULT_VIEW: View = { shelf: 'all', sort: 'progress', platforms: [] }
+const DEFAULT_VIEW: View = { shelf: 'all', sort: 'progress', platforms: [], genres: [] }
 
 /**
  * Abrir um jogo desmonta esta página: sem guardar a vista, voltar dele zeraria
@@ -67,6 +72,10 @@ function loadView(): View {
       platforms: Array.isArray(parsed.platforms)
         ? parsed.platforms.filter((id) => PLATFORMS.some((p) => p.id === id))
         : [],
+      // Quem não existe mais no catálogo é descartado na hora de filtrar.
+      genres: Array.isArray(parsed.genres)
+        ? parsed.genres.filter((id): id is string => typeof id === 'string')
+        : [],
     }
   } catch {
     // Storage corrompido ou bloqueado não pode impedir a página de abrir.
@@ -80,6 +89,11 @@ interface Item {
   tab: Place
   /** Quando a Platina acendeu. Só existe nos concluídos. */
   completedAt?: number
+}
+
+/** Gêneros e temas do jogo, na ordem em que a lista os traz. */
+function tagsOf(entry: CatalogEntry): GenreTag[] {
+  return [...(entry.genres ?? []), ...(entry.themes ?? [])]
 }
 
 function byTitle(a: Item, b: Item): number {
@@ -107,6 +121,7 @@ function byCompletion(a: Item, b: Item): number {
 
 export function GamesPage() {
   const t = useMessages()
+  const lang = useLang()
   usePageMeta(DEFAULT_META)
   const { games: entries, error, loading } = useCatalog()
   const state = useProgress()
@@ -115,6 +130,7 @@ export function GamesPage() {
   const patch = (change: Partial<View>) => setView((current) => ({ ...current, ...change }))
 
   const [query, setQuery] = useState(loadQuery)
+  const [genresOpen, setGenresOpen] = useState(false)
 
   useEffect(() => {
     try {
@@ -150,9 +166,27 @@ export function GamesPage() {
   const earned = games.reduce((sum, g) => sum + g.progress.earned, 0)
   const total = games.reduce((sum, g) => sum + g.progress.total, 0)
 
+  // Só vira chip o gênero que algum jogo do catálogo tem.
+  const present = new Map<string, { tag: GenreTag; theme: boolean }>()
+  for (const { entry } of games) {
+    for (const tag of entry.genres ?? []) present.set(tag.id, { tag, theme: false })
+    for (const tag of entry.themes ?? []) present.set(tag.id, { tag, theme: true })
+  }
+  const picked = view.genres.filter((id) => present.has(id))
+  const nameOf = (id: string) => pickText(present.get(id)!.tag.name, lang)
+  const hasAll = (g: Item, ids: string[]) => {
+    const own = tagsOf(g.entry).map((tag) => tag.id)
+    return ids.every((id) => own.includes(id))
+  }
+  const toggleGenre = (id: string) =>
+    patch({
+      genres: picked.includes(id) ? picked.filter((v) => v !== id) : [...picked, id],
+    })
+
   const needle = normalize(query.trim())
   const matches = (g: Item) =>
     matchesPlatforms(g.entry.targetPlatform, view.platforms) &&
+    hasAll(g, picked) &&
     (!needle || normalize(g.entry.title).includes(needle))
 
   const isOn = (g: Item, tab: Tab) => tab === 'all' || g.tab === tab
@@ -166,6 +200,21 @@ export function GamesPage() {
   const visible = onTab
     .filter(matches)
     .sort(view.sort === 'title' ? byTitle : view.shelf === 'done' ? byCompletion : byProgress)
+
+  // Cada chip diz quantos jogos sobram se ele for marcado, contando aba, busca e os
+  // outros filtros. O que zeraria a lista não aparece; o já marcado fica sempre.
+  const facets = [...present.values()]
+    .map(({ tag, theme }) => ({
+      id: tag.id,
+      theme,
+      name: pickText(tag.name, lang),
+      on: picked.includes(tag.id),
+      count: picked.includes(tag.id)
+        ? visible.length
+        : onTab.filter((g) => matches(g) && hasAll(g, [tag.id])).length,
+    }))
+    .filter((f) => f.on || f.count > 0)
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, lang))
 
   // Só os consoles que algum jogo do catálogo tem viram chip.
   const platformsPresentes = PLATFORMS.filter((p) =>
@@ -283,6 +332,65 @@ export function GamesPage() {
                 </button>
               ))}
             </div>
+
+            {present.size > 0 && (
+              <div className="chip-grid">
+                <button
+                  type="button"
+                  className={genresOpen || picked.length > 0 ? 'chip-option is-active' : 'chip-option'}
+                  onClick={() => setGenresOpen(!genresOpen)}
+                  aria-expanded={genresOpen}
+                  aria-controls="genre-filter"
+                >
+                  🏷️ {t.home.genres}
+                  {picked.length > 0 && ` · ${picked.length}`} {genresOpen ? '▴' : '▾'}
+                </button>
+                {!genresOpen &&
+                  picked.map((id) => (
+                    <button
+                      key={id}
+                      type="button"
+                      className="chip-option is-active"
+                      onClick={() => toggleGenre(id)}
+                      aria-label={t.home.removeGenre(nameOf(id))}
+                    >
+                      {nameOf(id)} ✕
+                    </button>
+                  ))}
+                {picked.length > 0 && (
+                  <button type="button" className="chip-option" onClick={() => patch({ genres: [] })}>
+                    {t.home.clearGenres}
+                  </button>
+                )}
+              </div>
+            )}
+
+            {genresOpen && (
+              <div id="genre-filter" className="stack" style={{ gap: 8 }}>
+                {[false, true].map((theme) => {
+                  const group = facets.filter((f) => f.theme === theme)
+                  if (group.length === 0) return null
+                  return (
+                    <div key={String(theme)} className="stack" style={{ gap: 6 }}>
+                      {theme && <p className="hint" style={{ margin: 0 }}>{t.home.themes}</p>}
+                      <div className="chip-grid" role="group" aria-label={theme ? t.home.themes : t.home.genres}>
+                        {group.map((f) => (
+                          <button
+                            key={f.id}
+                            type="button"
+                            className={f.on ? 'chip-option is-active' : 'chip-option'}
+                            onClick={() => toggleGenre(f.id)}
+                            aria-pressed={f.on}
+                          >
+                            {f.name} · {f.count}
+                          </button>
+                        ))}
+                      </div>
+                    </div>
+                  )
+                })}
+              </div>
+            )}
           </div>
         )}
 
@@ -294,6 +402,16 @@ export function GamesPage() {
                 <p className="empty__title">
                   {needle ? t.home.noneSearch : t.home.noneFilter}
                 </p>
+                {picked.length > 0 && (
+                  <button
+                    type="button"
+                    className="btn"
+                    style={{ marginTop: 12 }}
+                    onClick={() => patch({ genres: [] })}
+                  >
+                    {t.home.clearGenres}
+                  </button>
+                )}
                 {elsewhere.length > 0 && (
                   <div className="chip-grid" style={{ justifyContent: 'center', marginTop: 8 }}>
                     {elsewhere.map(({ tab, count }) => (
@@ -358,6 +476,11 @@ export function GamesPage() {
               </div>
 
               <p className="game-card__meta">{shortPlatforms(entry.targetPlatform)}</p>
+              {(entry.genres?.length ?? 0) > 0 && (
+                <p className="game-card__genres">
+                  {entry.genres!.map((tag) => pickText(tag.name, lang)).join(' · ')}
+                </p>
+              )}
 
               {entry.dlcPacks > 0 && (
                 <div className="chip-grid" style={{ marginTop: 8 }}>
