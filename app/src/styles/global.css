@@ -385,6 +385,16 @@ a {
   letter-spacing: -0.01em;
 }
 
+/* Uma linha só: o card não cresce por causa de um jogo com muitos gêneros. */
+.game-card__genres {
+  color: var(--text-faint);
+  font-size: 12px;
+  margin: 2px 0 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
 .game-card__meta {
   color: var(--text-dim);
   font-size: 13px;
