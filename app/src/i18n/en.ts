@@ -185,6 +185,8 @@ export const en = {
     emptyHint: 'A new one shows up here every month.',
     earned: (count: number, resumed: boolean) =>
       `${count} earned ${resumed ? 'across all periods' : 'in the period'}`,
+    completed: (count: number, resumed: boolean) =>
+      `${n(count, 'game', 'games')} completed ${resumed ? 'across all periods' : 'in the period'}`,
     monthDone: "🏆 This month's challenges are done",
     noneNow: '↺ No active challenge right now',
     allDivine: 'All of them reached Divine. ',

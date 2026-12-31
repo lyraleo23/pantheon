@@ -120,8 +120,10 @@ export interface Challenge {
   /**
    * O que os níveis contam. `trophy` (padrão): cada troféu do pool obtido.
    * `game`: cada jogo distinto com ao menos um troféu do pool obtido.
+   * `complete`: cada jogo com todos os troféus do pool obtidos, o último deles
+   * dentro da janela; os outros podem ser de antes.
    */
-  countBy?: 'trophy' | 'game'
+  countBy?: 'trophy' | 'game' | 'complete'
   /** Pode ser vazio quando nenhum jogo do catálogo cabe no tema; aí há `suggestions`. */
   pool: { slug: string; trophyId: string }[]
   /** Jogos fora do catálogo indicados para comprar, com preço conferido em `checkedAt`. */
