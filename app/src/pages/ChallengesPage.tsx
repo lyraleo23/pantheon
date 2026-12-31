@@ -124,7 +124,11 @@ function LevelTrack({
   return (
     <div className="stack" style={{ gap: 8 }}>
       <div className="bar__label">
-        <span>{t.challenges.earned(done, Boolean(resumed))}</span>
+        <span>
+          {challenge.countBy === 'complete'
+            ? t.challenges.completed(done, Boolean(resumed))
+            : t.challenges.earned(done, Boolean(resumed))}
+        </span>
         <span>
           {done}/{goal}
         </span>

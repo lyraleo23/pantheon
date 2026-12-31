@@ -53,7 +53,7 @@ A month holds 1 to 3 challenges running side by side. You write one of them, in 
 
 The site is public and speaks English and Portuguese: `title`, `condition`, `rationale`, and each suggestion's `genre` and `why` are always `{ "en": "…", "pt": "…" }`, both saying the same thing. The build rejects a missing language. Write for any player: never mention what one person has played, owns or left on hold.
 
-`countBy` is optional and defaults to `"trophy"` (levels count trophies earned). Use `"game"` when the challenge is about variety ("one trophy in each of N different games"): the levels then count distinct games with at least one pool trophy earned, so size them against the number of games in the pool, not the trophies.
+`countBy` is optional and defaults to `"trophy"` (levels count trophies earned). Use `"game"` when the challenge is about variety ("one trophy in each of N different games"): the levels then count distinct games with at least one pool trophy earned, so size them against the number of games in the pool, not the trophies. Use `"complete"` when the challenge is about finishing games: a game counts once every one of its pool trophies is earned, the last of them within the month, no matter when the others were. The pool must then hold the entire base list of each game (no DLC, no platinum), and the levels are very low (1 / 2 / 3).
 
 When no catalog game fits the player's theme, do not stretch it: report that and offer alternatives. If the player chooses to keep the theme anyway, write `"pool": []`; the suggestions are then the whole challenge.
 

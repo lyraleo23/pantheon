@@ -165,6 +165,8 @@ export const pt: Messages = {
     empty: 'Nenhum desafio ainda',
     emptyHint: 'Todo mês aparece um novo aqui.',
     earned: (count, resumed) => `${count} obtidos ${resumed ? 'somando os períodos' : 'no período'}`,
+    completed: (count, resumed) =>
+      `${n(count, 'jogo completado', 'jogos completados')} ${resumed ? 'somando os períodos' : 'no período'}`,
     monthDone: '🏆 Desafios do mês concluídos',
     noneNow: '↺ Nenhum desafio ativo agora',
     allDivine: 'Todos chegaram ao Divino. ',

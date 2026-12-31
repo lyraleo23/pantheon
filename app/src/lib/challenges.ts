@@ -35,8 +35,24 @@ export function earnedInWindows(c: Challenge, progress: ProgressState) {
   })
 }
 
-/** O que os níveis medem: troféus obtidos ou, com `countBy: 'game'`, jogos distintos. */
+/**
+ * Jogos com todos os troféus do pool obtidos, o último deles dentro de algum
+ * período do desafio. Quando os outros vieram não importa.
+ */
+export function completedInWindows(c: Challenge, progress: ProgressState): string[] {
+  const windows = windowsOf(c, progress)
+  const last = new Map<string, number>()
+  for (const { slug, trophyId } of c.pool) {
+    // Um pendente basta para o jogo não estar completo: Infinity não cabe em período algum.
+    const at = progress.games[slug]?.earned[trophyId] ?? Infinity
+    last.set(slug, Math.max(last.get(slug) ?? 0, at))
+  }
+  return [...last].filter(([, at]) => inWindows(at, windows)).map(([slug]) => slug)
+}
+
+/** O que os níveis medem: troféus obtidos, jogos distintos ou jogos completados (`countBy`). */
 export function countDone(c: Challenge, progress: ProgressState): number {
+  if (c.countBy === 'complete') return completedInWindows(c, progress).length
   const earned = earnedInWindows(c, progress)
   return c.countBy === 'game' ? new Set(earned.map((p) => p.slug)).size : earned.length
 }

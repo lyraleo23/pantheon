@@ -6,7 +6,8 @@ import { fromLegacyHash } from '../src/lib/routes'
 import { gameMeta } from '../src/lib/meta'
 import { shortPlatforms } from '../src/lib/platforms'
 import { catalogProgress } from '../src/lib/stats'
-import type { CatalogEntry } from '../src/data/types'
+import { countDone } from '../src/lib/challenges'
+import type { CatalogEntry, Challenge } from '../src/data/types'
 
 describe('endereços antigos', () => {
   it('leva cada um para o novo', () => {
@@ -73,6 +74,43 @@ describe('página de jogo', () => {
       earned: 3,
       complete: true,
     })
+  })
+})
+
+describe('desafio de completar jogos', () => {
+  const day = (iso: string) => new Date(`${iso}T12:00:00`).getTime()
+  const challenge: Challenge = {
+    id: '2027-01-1',
+    title: 'x',
+    condition: 'x',
+    start: '2027-01-01',
+    end: '2027-01-31',
+    levels: { mortal: 1, heroi: 2, divino: 3 },
+    countBy: 'complete',
+    pool: ['A', 'B'].map((trophyId) => ({ slug: 'g', trophyId })),
+  }
+  const done = (earned: Record<string, number>, resumed?: { from: number; to: number }[]) =>
+    countDone(challenge, {
+      version: 1,
+      games: { g: { earned } },
+      challenges: { '2027-01-1': { ignored: [], resumed } },
+    })
+
+  it('conta pelo último troféu, seja quando for que o jogo começou', () => {
+    expect(done({ A: day('2026-03-10'), B: day('2027-01-31') })).toBe(1)
+    expect(done({ A: day('2027-01-05'), B: day('2027-01-06') })).toBe(1)
+  })
+
+  it('não conta jogo com pendente, nem completado fora do mês', () => {
+    expect(done({})).toBe(0)
+    expect(done({ B: day('2027-01-10') })).toBe(0)
+    expect(done({ A: day('2026-03-10'), B: day('2026-12-31') })).toBe(0)
+    expect(done({ A: day('2027-01-10'), B: day('2027-02-01') })).toBe(0)
+  })
+
+  it('conta o que foi completado numa retomada', () => {
+    const resumed = [{ from: day('2027-03-01'), to: day('2027-03-31') }]
+    expect(done({ A: day('2027-01-10'), B: day('2027-03-10') }, resumed)).toBe(1)
   })
 })
 

@@ -160,7 +160,7 @@ function run() {
   const dlc = catalog.reduce((sum, g) => sum + g.dlcTotal, 0);
   console.log(`\n  📦 catalog.json — ${catalog.length} games, ${trophies} trophies (+${dlc} DLC)`);
 
-  buildChallenges(ids);
+  buildChallenges(ids, new Map(catalog.map((g) => [g.slug, g.trophyIds])));
 }
 
 /**
@@ -186,7 +186,7 @@ const CHALLENGE_ID = /^(\d{4}-\d{2})-(\d+)$/;
  * pantheon-challenger agent. The app never interprets the condition, so a pool
  * entry that points nowhere has to fail here, not silently count as zero.
  */
-function buildChallenges(ids) {
+function buildChallenges(ids, baseIds) {
   const challenges = [];
   const files = existsSync(CHALLENGES_DIR)
     ? readdirSync(CHALLENGES_DIR).filter((f) => f.endsWith(".json"))
@@ -255,20 +255,37 @@ function buildChallenges(ids) {
     const bad = c.pool.filter((p) => !ids.get(p.slug)?.has(p.trophyId));
     if (bad.length) fail(`unknown trophies: ${bad.map((p) => `${p.slug}/${p.trophyId}`).join(", ")}`);
 
-    // countBy "game" makes the levels count distinct games, so they cap at the
-    // number of games in the pool instead of the number of trophies.
+    // countBy "game" and "complete" make the levels count distinct games, so they
+    // cap at the number of games in the pool instead of the number of trophies.
     const countBy = c.countBy ?? "trophy";
-    if (countBy !== "trophy" && countBy !== "game") fail(`countBy must be "trophy" or "game"`);
+    if (!["trophy", "game", "complete"].includes(countBy)) {
+      fail(`countBy must be "trophy", "game" or "complete"`);
+    }
+    const byGame = countBy !== "trophy";
     const games = new Set(c.pool.map((p) => p.slug)).size;
-    const cap = countBy === "game" ? games : c.pool.length;
+    const cap = byGame ? games : c.pool.length;
+
+    // "complete" means the whole base list and nothing else. A gap only warns: a
+    // list revised later must not break the build over a challenge of the past.
+    if (countBy === "complete") {
+      const inPool = new Set(c.pool.map((p) => `${p.slug}/${p.trophyId}`));
+      const extra = c.pool.filter((p) => !baseIds.get(p.slug).includes(p.trophyId));
+      if (extra.length) {
+        fail(`"complete" takes base trophies only, no DLC or platinum: ${extra.map((p) => `${p.slug}/${p.trophyId}`).join(", ")}`);
+      }
+      for (const slug of new Set(c.pool.map((p) => p.slug))) {
+        const missing = baseIds.get(slug).filter((id) => !inPool.has(`${slug}/${id}`));
+        if (missing.length) console.log(`  ⚠️  ${c.id} — ${slug} is missing ${missing.join(", ")}`);
+      }
+    }
     const { mortal, heroi, divino } = c.levels ?? {};
     // With an empty pool there is nothing to cap against yet.
     if (!(0 < mortal && mortal < heroi && heroi < divino && (!c.pool.length || divino <= cap))) {
-      fail(`levels must satisfy 0 < mortal < heroi < divino <= ${countBy === "game" ? "games" : "pool size"} (${cap})`);
+      fail(`levels must satisfy 0 < mortal < heroi < divino <= ${byGame ? "games" : "pool size"} (${cap})`);
     }
 
     challenges.push(c);
-    const unit = countBy === "game" ? `, counted by game (${games} games)` : "";
+    const unit = byGame ? `, counted by ${countBy === "complete" ? "completed " : ""}game (${games} games)` : "";
     const tips = suggested.length ? `, ${suggested.length} suggested games` : "";
     console.log(`  🎯 ${c.id} — ${c.title.en ?? c.title}, ${c.pool.length} trophies${unit}${tips}`);
   }
