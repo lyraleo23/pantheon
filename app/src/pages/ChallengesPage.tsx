@@ -68,6 +68,24 @@ function loadPick(): string | undefined {
 }
 
 /**
+ * Qual aba está aberta. Abrir um jogo a partir de um desafio desmonta a página,
+ * e voltar não pode jogar a pessoa de volta para os ativos. Fica fora do backup.
+ */
+type Tab = 'active' | 'unfinished' | 'upcoming' | 'finished'
+
+const TABS: Tab[] = ['active', 'unfinished', 'upcoming', 'finished']
+
+const TAB_KEY = 'pantheon-challenge-tab-v1'
+
+function loadTab(): Tab {
+  try {
+    return TABS.find((tab) => tab === localStorage.getItem(TAB_KEY)) ?? 'active'
+  } catch {
+    return 'active'
+  }
+}
+
+/**
  * Jogos com a lista aberta, por desafio. Começa tudo recolhido para o desafio
  * caber na tela como um índice de jogos; voltar de um jogo não pode fechar o
  * que estava aberto. Também fica fora do backup.
@@ -241,6 +259,15 @@ export function ChallengesPage() {
   }, [pick])
 
   const [confirming, setConfirming] = useState<Challenge>()
+  const [tab, setTab] = useState(loadTab)
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(TAB_KEY, tab)
+    } catch {
+      // Sem storage: a aba vale só enquanto a página está aberta.
+    }
+  }, [tab])
 
   const challenges =
     loading || error
@@ -260,9 +287,20 @@ export function ChallengesPage() {
   const active = [...current, ...resumedNow]
   // Mês sem desafio também libera: não há nada do mês para deixar de lado.
   const unlocked = !loading && active.every((c) => isConcluded(c, progress))
+  // Inacabado: passou sem chegar ao Divino e não está retomado agora (esse fica nos ativos).
   const resumable = past.filter(
     (c) => !isConcluded(c, progress) && !openResume(c, progress, now),
   )
+  const finished = past.filter((c) => isConcluded(c, progress))
+  const counts: Record<Tab, number> = {
+    active: active.length,
+    unfinished: resumable.length,
+    upcoming: upcoming.length,
+    finished: finished.length,
+  }
+  // "Em breve" só existe quando há desafio marcado para depois.
+  const tabs = TABS.filter((value) => value !== 'upcoming' || upcoming.length > 0)
+  const shown = tabs.includes(tab) ? tab : 'active'
 
   // Escolha de um mês que já passou não vale para o seguinte: volta ao primeiro.
   const open = active.find((c) => c.id === pick) ?? active[0]
@@ -272,6 +310,7 @@ export function ChallengesPage() {
     resumeChallenge(confirming.id, endOfMonth(Date.now()))
     setPick(confirming.id)
     setConfirming(undefined)
+    setTab('active')
     window.scrollTo({ top: 0 })
   }
 
@@ -311,7 +350,24 @@ export function ChallengesPage() {
           </div>
         )}
 
-        {unlocked && resumable.length > 0 && (
+        {!loading && !error && challenges.length > 0 && (
+          <div className="segmented" role="group" aria-label={t.challenges.tabsLabel} style={{ marginBottom: 12 }}>
+            {tabs.map((value) => (
+              <button
+                key={value}
+                type="button"
+                className={shown === value ? 'segmented__option is-active' : 'segmented__option'}
+                onClick={() => setTab(value)}
+                aria-pressed={shown === value}
+              >
+                <span className="segmented__label">{t.challenges.tabs[value]}</span>
+                <span className="segmented__count">{counts[value]}</span>
+              </button>
+            ))}
+          </div>
+        )}
+
+        {shown === 'active' && unlocked && resumable.length > 0 && (
           <div className="card stack" style={{ marginBottom: 12 }}>
             <div>
               <b>{current.length ? t.challenges.monthDone : t.challenges.noneNow}</b>
@@ -324,9 +380,10 @@ export function ChallengesPage() {
               <button
                 type="button"
                 className="btn btn--sm btn--primary"
-                onClick={() =>
-                  document.getElementById('anteriores')?.scrollIntoView({ behavior: 'smooth' })
-                }
+                onClick={() => {
+                  setTab('unfinished')
+                  window.scrollTo({ top: 0 })
+                }}
               >
                 {t.challenges.choose}
               </button>
@@ -334,7 +391,16 @@ export function ChallengesPage() {
           </div>
         )}
 
-        {active.length > 1 && (
+        {shown === 'active' && !loading && !error && challenges.length > 0 && active.length === 0 &&
+          !(unlocked && resumable.length > 0) && (
+            <div className="empty">
+              <div className="empty__icon">🎯</div>
+              <p className="empty__title">{t.challenges.noneActive}</p>
+              <p className="hint">{t.challenges.noneActiveHint}</p>
+            </div>
+          )}
+
+        {shown === 'active' && active.length > 1 && (
           <div className="segmented" style={{ marginBottom: 12 }}>
             {active.map((c) => {
               const done = countDone(c, progress)
@@ -362,7 +428,7 @@ export function ChallengesPage() {
           </div>
         )}
 
-        {open && (
+        {shown === 'active' && open && (
           <CurrentChallenge
             key={open.id}
             challenge={open}
@@ -372,61 +438,72 @@ export function ChallengesPage() {
           />
         )}
 
-        {upcoming.length > 0 && <h2 className="section-title">{t.challenges.upcoming}</h2>}
-        {upcoming.map((c) => (
-          <div key={c.id} className="card" style={{ marginBottom: 8 }}>
-            <b>{pickText(c.title, lang)}</b>
-            <p className="hint" style={{ margin: '4px 0 0' }}>
-              {pickText(c.condition, lang)} · {t.challenges.startsOn(formatDay(c.start, t.locale))}
-            </p>
-            {c.suggestions && (
-              <div style={{ marginTop: 12 }}>
-                <Suggestions suggestions={c.suggestions} />
-              </div>
-            )}
-          </div>
-        ))}
+        {shown === 'upcoming' &&
+          upcoming.map((c) => (
+            <div key={c.id} className="card" style={{ marginBottom: 8 }}>
+              <b>{pickText(c.title, lang)}</b>
+              <p className="hint" style={{ margin: '4px 0 0' }}>
+                {pickText(c.condition, lang)} · {t.challenges.startsOn(formatDay(c.start, t.locale))}
+              </p>
+              {c.suggestions && (
+                <div style={{ marginTop: 12 }}>
+                  <Suggestions suggestions={c.suggestions} />
+                </div>
+              )}
+            </div>
+          ))}
 
-        {past.length > 0 && (
-          <h2 id="anteriores" className="section-title">
-            {t.challenges.past}
-          </h2>
-        )}
-        {!loading && !unlocked && resumable.length > 0 && (
+        {shown === 'unfinished' && !loading && resumable.length > 0 && !unlocked && (
           <p className="hint" style={{ margin: '0 0 8px' }}>
             {t.challenges.pastHint}
           </p>
         )}
-        {past.map((c) => {
-          const done = countDone(c, progress)
-          const level = levelReached(c, done)
-          const resumes = progress.challenges?.[c.id]?.resumed?.length ?? 0
-          return (
-            <div key={c.id} className="card" style={{ marginBottom: 8 }}>
-              <b>
-                {c.start.slice(0, 7)} · {pickText(c.title, lang)}
-              </b>
-              <p className="hint" style={{ margin: '4px 0 0' }}>
-                {done}/{c.levels.divino} · {level ? `${level.icon} ${t.level[level.key]}` : t.challenges.noLevel}
-                {resumedNow.includes(c)
-                  ? t.challenges.resumedNow
-                  : resumes > 0
-                    ? t.challenges.resumedTimes(resumes)
-                    : ''}
+
+        {(shown === 'unfinished' || shown === 'finished') &&
+          !loading &&
+          (shown === 'unfinished' ? resumable : finished).length === 0 && (
+            <div className="empty">
+              <div className="empty__icon">{shown === 'unfinished' ? '⏳' : '⚡'}</div>
+              <p className="empty__title">
+                {shown === 'unfinished' ? t.challenges.noneUnfinished : t.challenges.noneFinished}
               </p>
-              {unlocked && resumable.includes(c) && (
-                <button
-                  type="button"
-                  className="btn btn--sm"
-                  style={{ marginTop: 10 }}
-                  onClick={() => setConfirming(c)}
-                >
-                  {t.challenges.resume}
-                </button>
-              )}
+              <p className="hint">
+                {shown === 'unfinished' ? t.challenges.noneUnfinishedHint : t.challenges.noneFinishedHint}
+              </p>
             </div>
-          )
-        })}
+          )}
+
+        {(shown === 'unfinished' || shown === 'finished') &&
+          (shown === 'unfinished' ? resumable : finished).map((c) => {
+            const done = countDone(c, progress)
+            const level = levelReached(c, done)
+            const resumes = progress.challenges?.[c.id]?.resumed?.length ?? 0
+            return (
+              <div key={c.id} className="card" style={{ marginBottom: 8 }}>
+                <b>
+                  {c.start.slice(0, 7)} · {pickText(c.title, lang)}
+                </b>
+                <p className="hint" style={{ margin: '4px 0 0' }}>
+                  {pickText(c.condition, lang)}
+                </p>
+                <p className="hint" style={{ margin: '4px 0 0' }}>
+                  {done}/{c.levels.divino} ·{' '}
+                  {level ? `${level.icon} ${t.level[level.key]}` : t.challenges.noLevel}
+                  {resumes > 0 ? t.challenges.resumedTimes(resumes) : ''}
+                </p>
+                {shown === 'unfinished' && unlocked && (
+                  <button
+                    type="button"
+                    className="btn btn--sm"
+                    style={{ marginTop: 10 }}
+                    onClick={() => setConfirming(c)}
+                  >
+                    {t.challenges.resume}
+                  </button>
+                )}
+              </div>
+            )
+          })}
       </div>
 
       {confirming && (
