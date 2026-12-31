@@ -9,7 +9,7 @@
 
 | | |
 |---|---|
-| **Genre** | Life Simulation |
+| **Genres** | Simulation, Sandbox |
 | **Release** | 2026 |
 | **Estimated difficulty** | 2/10 |
 | **Estimated time to Platinum** | 40-60h (base game + Bubbly Basin) |

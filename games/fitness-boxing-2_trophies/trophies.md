@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Imagineer |
 | **Publisher** | Nintendo |
-| **Genre** | Fitness, Rhythm |
+| **Genres** | Health & Fitness, Music & Rhythm |
 | **Release** | 2020 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 22-30h |

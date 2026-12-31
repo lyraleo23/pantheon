@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Ubisoft Milan / Ubisoft Paris |
 | **Publisher** | Ubisoft |
-| **Genre** | Turn-based tactics |
+| **Genres** | Strategy, Turn Based |
+| **Themes** | Comedy |
 | **Release** | 2022 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 35-45h (base game) |

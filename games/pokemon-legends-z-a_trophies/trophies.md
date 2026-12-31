@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Game Freak |
 | **Publisher** | The Pokémon Company / Nintendo |
-| **Genre** | Action RPG / Monster Collecting |
+| **Genres** | Action-RPG |
+| **Themes** | Fantasy |
 | **Release** | 2025 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 30-40h main story, 60h+ for full completion |

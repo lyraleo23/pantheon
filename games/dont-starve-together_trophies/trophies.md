@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Klei Entertainment |
 | **Publisher** | Klei Entertainment |
-| **Genre** | Survival sandbox |
+| **Genres** | Survival, Sandbox |
+| **Themes** | Fantasy |
 | **Release** | 2022 |
 | **Estimated difficulty** | 7/10 |
 | **Estimated time to Platinum** | 150-250h |

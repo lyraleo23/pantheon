@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Nintendo |
 | **Publisher** | Nintendo |
-| **Genre** | Action-Adventure |
+| **Genres** | Action-Adventure |
+| **Themes** | Fantasy |
 | **Release** | 2026 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 30-35h |

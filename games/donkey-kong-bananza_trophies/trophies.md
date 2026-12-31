@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | 3D Platformer |
+| **Genres** | Platformer |
 | **Release** | 2025 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 35-50h |

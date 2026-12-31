@@ -36,6 +36,21 @@ const CHALLENGES_DIR = join(ROOT, "challenges");
 
 const TIERS = ["bronze", "silver", "gold", "platinum"];
 
+// Lists keep only genre ids; the site gets each one with its name in both languages.
+const VOCABULARY = JSON.parse(readFileSync(join(ROOT, "schema", "genres.json"), "utf8"));
+
+function tags(ids, group, where) {
+  const known = new Map(VOCABULARY[group].map((g) => [g.id, g]));
+  return (ids ?? []).map((id) => {
+    const g = known.get(id);
+    if (!g) {
+      console.error(`  ❌ ${where}: "${id}" is not in schema/genres.json → ${group}`);
+      process.exit(1);
+    }
+    return { id, name: { en: g.en, pt: g.pt } };
+  });
+}
+
 function countTiers(trophies) {
   const counts = Object.fromEntries(TIERS.map((t) => [t, 0]));
   for (const t of trophies) counts[t.tier] = (counts[t.tier] || 0) + 1;
@@ -49,12 +64,14 @@ function countTiers(trophies) {
  */
 function publish({ game, trophies, dlc }) {
   const {
-    title, slug, code, targetPlatform, mode, developer, publisher, genre,
+    title, slug, code, targetPlatform, mode, developer, publisher,
     releaseYear, estimatedDifficulty, estimatedHours, listVersion, rulesetVersion,
   } = game;
   return {
     game: {
-      title, slug, code, targetPlatform, mode, developer, publisher, genre,
+      title, slug, code, targetPlatform, mode, developer, publisher,
+      genres: tags(game.genres, "genres", slug),
+      themes: tags(game.themes, "themes", slug),
       releaseYear, estimatedDifficulty, estimatedHours, listVersion, rulesetVersion,
     },
     trophies,
@@ -81,7 +98,8 @@ function summarise(data) {
     targetPlatform: game.targetPlatform,
     mode: game.mode,
     developer: game.developer,
-    genre: game.genre,
+    genres: tags(game.genres, "genres", game.slug),
+    themes: tags(game.themes, "themes", game.slug),
     releaseYear: game.releaseYear,
     estimatedDifficulty: game.estimatedDifficulty,
     estimatedHours: game.estimatedHours,

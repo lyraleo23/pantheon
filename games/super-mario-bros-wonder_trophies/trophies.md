@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Platformer |
+| **Genres** | Platformer |
 | **Release** | 2023 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 15-20h for the base list, +5-8h for the Meetup in Bellabel Park pack |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Nintendo, MAGES. |
 | **Publisher** | Nintendo |
-| **Genre** | Adventure |
+| **Genres** | Adventure, Visual Novel |
+| **Themes** | Mystery, Horror, Thriller |
 | **Release** | 2024 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 12-25h |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Omega Force |
 | **Publisher** | Nintendo |
-| **Genre** | Action RPG |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2022 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 35-50h |

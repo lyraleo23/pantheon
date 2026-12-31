@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Game Freak |
 | **Publisher** | Nintendo |
-| **Genre** | RPG |
+| **Genres** | Role Playing, Turn Based |
+| **Themes** | Fantasy |
 | **Release** | 2018 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 45-60h |

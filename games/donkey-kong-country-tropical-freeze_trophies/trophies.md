@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Retro Studios |
 | **Publisher** | Nintendo |
-| **Genre** | 2D Platformer |
+| **Genres** | Platformer |
 | **Release** | 2018 |
 | **Estimated difficulty** | 7/10 |
 | **Estimated time to Platinum** | 30-45h |

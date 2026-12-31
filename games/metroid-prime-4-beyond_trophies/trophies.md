@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Retro Studios |
 | **Publisher** | Nintendo |
-| **Genre** | First-Person Action-Adventure |
+| **Genres** | Action-Adventure, Shooter, First Person Shooter |
+| **Themes** | Science fiction |
 | **Release** | 2025 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 20-30h (35h+ for full completion) |

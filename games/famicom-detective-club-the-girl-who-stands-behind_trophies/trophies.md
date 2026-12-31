@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Nintendo, MAGES. |
 | **Publisher** | Nintendo |
-| **Genre** | Adventure |
+| **Genres** | Adventure, Visual Novel |
+| **Themes** | Mystery, Horror |
 | **Release** | 2021 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 7-14h |

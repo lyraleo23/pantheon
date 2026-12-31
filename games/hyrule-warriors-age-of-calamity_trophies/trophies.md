@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Omega Force / Koei Tecmo |
 | **Publisher** | Nintendo |
-| **Genre** | Hack-and-Slash / Musou |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2020 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 25-35h main story (80h+ for full completion) |

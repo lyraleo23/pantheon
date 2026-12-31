@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Koei Tecmo (Ruby Party) |
 | **Publisher** | Nintendo |
-| **Genre** | Adventure |
+| **Genres** | Adventure, Visual Novel |
+| **Themes** | Drama |
 | **Release** | 2021 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 40-50h |

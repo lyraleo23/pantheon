@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Fighting |
+| **Genres** | Fighting |
 | **Release** | 2017 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 15-25h (without the Full Roster block) |

@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Bandai Namco Studios / Sora Ltd. |
 | **Publisher** | Nintendo |
-| **Genre** | Platform fighter |
+| **Genres** | Fighting |
 | **Release** | 2018 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 50-70h for the base list, +8-10h for the DLC block |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | ILCA |
 | **Publisher** | The Pokémon Company / Nintendo |
-| **Genre** | Turn-Based RPG / Monster Collecting |
+| **Genres** | Role Playing, Turn Based |
+| **Themes** | Fantasy |
 | **Release** | 2021 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 25-30h main story, 45h+ for full completion |

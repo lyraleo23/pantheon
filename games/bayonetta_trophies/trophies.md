@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | PlatinumGames |
 | **Publisher** | SEGA / Nintendo (Wii U port) |
-| **Genre** | Action / Hack-and-Slash |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy |
 | **Release** | 2009 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 12-15h main story, +8-10h for full completion |

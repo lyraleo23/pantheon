@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | PlatinumGames |
 | **Publisher** | Nintendo |
-| **Genre** | Action-Adventure / Metroidvania |
+| **Genres** | Action-Adventure, Puzzle |
+| **Themes** | Fantasy |
 | **Release** | 2023 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 15-20h |

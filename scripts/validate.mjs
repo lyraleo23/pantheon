@@ -40,6 +40,33 @@ const warnings = [];
 const err = (msg) => errors.push(msg);
 const warn = (msg) => warnings.push(msg);
 
+const VOCABULARY = JSON.parse(
+  readFileSync(new URL("../schema/genres.json", import.meta.url), "utf8"),
+);
+
+/** `game.genres` / `game.themes`: known ids, no repeats, and not a pile of them. */
+function checkTags(ids, group, { required, soft }) {
+  if (ids === undefined) {
+    if (required) err(`game.${group} is required: one or more ids from schema/genres.json → ${group}`);
+    return;
+  }
+  if (!Array.isArray(ids)) {
+    err(`game.${group} must be an array of ids`);
+    return;
+  }
+  if (required && ids.length === 0) err(`game.${group} needs at least one id`);
+  const known = new Set(VOCABULARY[group].map((g) => g.id));
+  for (const id of ids) {
+    if (!known.has(id)) {
+      const other = group === "genres" ? "themes" : "genres";
+      const hint = VOCABULARY[other].some((g) => g.id === id) ? ` (it is one of the ${other})` : "";
+      err(`game.${group}: "${id}" is not in schema/genres.json → ${group}${hint}`);
+    }
+  }
+  if (new Set(ids).size !== ids.length) err(`game.${group} repeats an id`);
+  if (ids.length > soft) warn(`game.${group} has ${ids.length} entries: keep the ones a player would search for`);
+}
+
 function validate(data, label) {
   const game = data.game;
   const trophies = data.trophies;
@@ -72,6 +99,13 @@ function validate(data, label) {
   if (game.mode === "genesis" && game.sourcePlatform) {
     err("game.sourcePlatform must not be set in genesis mode");
   }
+
+  // ---- genres and themes (schema/genres.json, the TrueAchievements list) ----
+  if ("genre" in game) {
+    err("game.genre was replaced by game.genres: ids from schema/genres.json");
+  }
+  checkTags(game.genres, "genres", { required: true, soft: 4 });
+  checkTags(game.themes, "themes", { required: false, soft: 3 });
 
   // ---- per-trophy checks ---------------------------------------------
   // Shared across the base list and every DLC list, since Rule 17's mandatory

@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Puzzle |
+| **Genres** | Educational & Trivia, Puzzle, Party |
 | **Release** | 2021 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 10-20h |

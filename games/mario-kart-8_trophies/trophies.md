@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EAD |
 | **Publisher** | Nintendo |
-| **Genre** | Racing |
+| **Genres** | Racing, Arcade Racing |
 | **Release** | 2014 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 15-20h for the base list, +5-8h per DLC pack |

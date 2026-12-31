@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Nintendo EAD |
 | **Publisher** | Nintendo |
-| **Genre** | Action-Adventure |
+| **Genres** | Action-Adventure |
+| **Themes** | Fantasy |
 | **Release** | 2011 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 35-45h |

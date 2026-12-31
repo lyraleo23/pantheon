@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | HAL Laboratory |
 | **Publisher** | Nintendo |
-| **Genre** | Puzzle platformer |
+| **Genres** | Puzzle, Platformer |
 | **Release** | 2019 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 20-35h |

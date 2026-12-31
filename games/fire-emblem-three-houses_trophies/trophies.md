@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Intelligent Systems, Koei Tecmo Games |
 | **Publisher** | Nintendo |
-| **Genre** | Tactical RPG |
+| **Genres** | Role Playing, Strategy, Turn Based |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2019 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 50-80h |

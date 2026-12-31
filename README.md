@@ -110,6 +110,7 @@ A push to `main` validates the approved lists, runs the tests, builds the site a
 pantheon/
 ├── rules/pantheon_rules_v2.md        # the ruleset — 23 rules
 ├── schema/trophy_list.schema.json    # list structure
+├── schema/genres.json                # genres and themes (the TrueAchievements list)
 ├── scripts/
 │   ├── validate.mjs                  # deterministic checks
 │   ├── render.mjs                    # JSON → Markdown

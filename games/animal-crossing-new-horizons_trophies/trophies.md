@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Life simulation |
+| **Genres** | Simulation |
 | **Release** | 2020 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 100h+ (or about one real year without time travel) |

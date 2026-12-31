@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | PlatinumGames |
 | **Publisher** | Nintendo |
-| **Genre** | Action / Hack-and-Slash |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy |
 | **Release** | 2014 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 10-13h main story, +6-8h for full completion |

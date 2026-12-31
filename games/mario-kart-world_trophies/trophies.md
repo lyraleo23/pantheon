@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Racing |
+| **Genres** | Racing, Arcade Racing, Open World |
 | **Release** | 2025 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 20-30h |

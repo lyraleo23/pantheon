@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | PlatinumGames |
 | **Publisher** | Nintendo |
-| **Genre** | Action / Hack-and-slash |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy |
 | **Release** | 2022 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 20-25h |

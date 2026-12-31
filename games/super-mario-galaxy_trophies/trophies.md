@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EAD Tokyo |
 | **Publisher** | Nintendo |
-| **Genre** | 3D platformer |
+| **Genres** | Platformer |
 | **Release** | 2007 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 20-25h for the base list (Mario), +20h for the Luigi block |

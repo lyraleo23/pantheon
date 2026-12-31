@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo / indieszero |
 | **Publisher** | Nintendo |
-| **Genre** | Puzzle / Education |
+| **Genres** | Educational & Trivia, Puzzle |
 | **Release** | 2019 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 10-15h, over about 18 days |

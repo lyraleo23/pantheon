@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | WayForward |
 | **Publisher** | Nintendo |
-| **Genre** | Turn-based strategy |
+| **Genres** | Strategy, Turn Based |
+| **Themes** | Warfare |
 | **Release** | 2023 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 60-80h (without the Challenge campaigns) |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Arc System Works |
 | **Publisher** | Nintendo |
-| **Genre** | Adventure |
+| **Genres** | Adventure, Puzzle |
+| **Themes** | Mystery, Drama |
 | **Release** | 2024 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 15-20h |

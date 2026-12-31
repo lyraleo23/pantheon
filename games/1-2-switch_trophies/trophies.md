@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Party |
+| **Genres** | Party |
+| **Themes** | Comedy |
 | **Release** | 2017 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 3-5h |

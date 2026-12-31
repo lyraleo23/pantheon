@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Koei Tecmo (AAA Games Studio / Omega Force) |
 | **Publisher** | Nintendo |
-| **Genre** | Hack-and-Slash / Musou |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2025 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 20-25h main story (40h+ for full completion) |
