@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Intelligent Systems |
 | **Publisher** | Nintendo |
-| **Genre** | Tactical RPG |
+| **Genres** | Role Playing, Strategy, Turn Based |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2023 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 60-80h |

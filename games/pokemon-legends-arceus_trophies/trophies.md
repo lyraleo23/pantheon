@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Game Freak |
 | **Publisher** | The Pokémon Company / Nintendo |
-| **Genre** | Open-World Action RPG / Monster Collecting |
+| **Genres** | Action-RPG, Open World |
+| **Themes** | Fantasy |
 | **Release** | 2022 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 30-35h main story, 50h+ for full completion |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | WOWWOW Technology |
 | **Publisher** | WOWWOW Technology |
-| **Genre** | Sports |
+| **Genres** | Sports, Golf |
+| **Themes** | Drama |
 | **Release** | 2023 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 4-8h |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | PlatinumGames |
 | **Publisher** | Nintendo |
-| **Genre** | Action |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Science fiction |
 | **Release** | 2019 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 40-50h (without File 12) |

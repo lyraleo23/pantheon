@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Creatures Inc. |
 | **Publisher** | Nintendo |
-| **Genre** | Adventure |
+| **Genres** | Adventure, Puzzle |
+| **Themes** | Mystery, Comedy |
 | **Release** | 2023 |
 | **Estimated difficulty** | 1/10 |
 | **Estimated time to Platinum** | 10-15h |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Paladin Studios |
 | **Publisher** | Nintendo |
-| **Genre** | Puzzle, Action |
+| **Genres** | Puzzle |
+| **Themes** | Comedy, Business |
 | **Release** | 2020 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 15-25h |

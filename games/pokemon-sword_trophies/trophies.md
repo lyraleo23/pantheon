@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Game Freak |
 | **Publisher** | The Pokémon Company / Nintendo |
-| **Genre** | Monster Collecting RPG |
+| **Genres** | Role Playing, Turn Based |
+| **Themes** | Fantasy |
 | **Release** | 2019 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 25-35h main story, 50h+ for full base-game completion |

@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EAD Tokyo |
 | **Publisher** | Nintendo |
-| **Genre** | 3D platformer |
+| **Genres** | Platformer |
 | **Release** | 2010 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 20-25h for the base list, +25-30h for the Green Star block |

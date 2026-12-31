@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | TOYBOX |
 | **Publisher** | Nintendo |
-| **Genre** | Action |
+| **Genres** | Action-Adventure, Beat 'em up |
+| **Themes** | Comedy |
 | **Release** | 2021 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 20-30h |

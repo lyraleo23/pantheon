@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Bloober Team |
 | **Publisher** | Bloober Team |
-| **Genre** | Survival horror |
+| **Genres** | Survival Horror, Shooter, Third Person Shooter |
+| **Themes** | Horror, Science fiction |
 | **Release** | 2025 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 40-50h (at least 2-3 runs: first run, Hard, New Game+ with the other essence route) |

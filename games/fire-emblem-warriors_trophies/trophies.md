@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Omega Force, Team Ninja |
 | **Publisher** | Nintendo |
-| **Genre** | Action |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2017 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 50-70h |

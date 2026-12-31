@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Arika |
 | **Publisher** | Nintendo |
-| **Genre** | Adventure |
+| **Genres** | Adventure, Simulation |
 | **Release** | 2024 |
 | **Estimated difficulty** | 3/10 |
 | **Estimated time to Platinum** | 50-80h |

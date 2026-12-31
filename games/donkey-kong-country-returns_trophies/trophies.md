@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Forever Entertainment (original by Retro Studios) |
 | **Publisher** | Nintendo |
-| **Genre** | 2D platformer |
+| **Genres** | Platformer |
 | **Release** | 2025 |
 | **Estimated difficulty** | 7/10 |
 | **Estimated time to Platinum** | 25-35h for the base list, +10-15h for Mirror Mode |

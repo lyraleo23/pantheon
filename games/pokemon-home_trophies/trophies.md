@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Game Freak / The Pokémon Company |
 | **Publisher** | Nintendo / The Pokémon Company |
-| **Genre** | Cloud Storage / Companion Service App |
+| **Genres** | Role Playing |
 | **Release** | 2020 |
 | **Estimated difficulty** | 2/10 |
 | **Estimated time to Platinum** | Ongoing service app with no fixed completion time; this list reflects the app's state as of the October 2026 (v4.1.0) update. The base list is a few hours of setup against any one owned connected game; each DLC pack scales with whichever connected games you actually own. |

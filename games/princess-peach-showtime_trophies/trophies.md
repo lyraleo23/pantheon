@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Good-Feel |
 | **Publisher** | Nintendo |
-| **Genre** | Platformer / Action-Adventure |
+| **Genres** | Action-Adventure, Platformer |
 | **Release** | 2024 |
 | **Estimated difficulty** | 2/10 |
 | **Estimated time to Platinum** | 8-12h |

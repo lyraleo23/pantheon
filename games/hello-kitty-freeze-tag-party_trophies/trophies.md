@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Imagineer |
 | **Publisher** | Nighthawk Interactive (West), Imagineer (Japan) |
-| **Genre** | Party, Action |
+| **Genres** | Party, Action |
+| **Themes** | Kids |
 | **Release** | 2025 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 15-25h |

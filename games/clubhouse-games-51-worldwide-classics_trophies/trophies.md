@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | NDcube |
 | **Publisher** | Nintendo |
-| **Genre** | Tabletop and party |
+| **Genres** | Card & Board, Party |
 | **Release** | 2020 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 25-40h |

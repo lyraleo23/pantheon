@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EAD Tokyo |
 | **Publisher** | Nintendo |
-| **Genre** | Platformer |
+| **Genres** | Platformer |
 | **Release** | 2013 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 12-18h (25-35h for full completion) |

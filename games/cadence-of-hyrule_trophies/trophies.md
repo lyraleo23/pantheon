@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Brace Yourself Games |
 | **Publisher** | Nintendo |
-| **Genre** | Rhythm action-adventure |
+| **Genres** | Music & Rhythm, Action-Adventure, Roguelite |
+| **Themes** | Fantasy |
 | **Release** | 2019 |
 | **Estimated difficulty** | 7/10 |
 | **Estimated time to Platinum** | 25-40h |

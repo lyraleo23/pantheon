@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Bandai Namco Studios, Sora Ltd. |
 | **Publisher** | Nintendo |
-| **Genre** | Racing |
+| **Genres** | Racing, Arcade Racing |
 | **Release** | 2025 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 30-45h |

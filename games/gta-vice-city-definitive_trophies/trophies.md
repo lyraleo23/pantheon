@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Grapeshot Games / Rockstar Games |
 | **Publisher** | Rockstar Games |
-| **Genre** | Open-world action |
+| **Genres** | Action-Adventure, Open World |
 | **Release** | 2021 |
 | **Estimated difficulty** | 4/10 |
 | **Estimated time to Platinum** | 25-30h |

@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Nintendo EPD |
 | **Publisher** | Nintendo |
-| **Genre** | Action-Adventure / Open World |
+| **Genres** | Action-Adventure, Open World |
+| **Themes** | Fantasy |
 | **Release** | 2023 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 60-70h main story (150h+ for full completion) |

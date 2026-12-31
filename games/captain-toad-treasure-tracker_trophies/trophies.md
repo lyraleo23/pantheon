@@ -11,7 +11,7 @@
 |---|---|
 | **Developer** | Nintendo EPD and 1-Up Studio |
 | **Publisher** | Nintendo |
-| **Genre** | Puzzle |
+| **Genres** | Puzzle, Platformer |
 | **Release** | 2018 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 20-30h |

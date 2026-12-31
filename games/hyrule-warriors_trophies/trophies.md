@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Omega Force / Team Ninja |
 | **Publisher** | Nintendo / Koei Tecmo |
-| **Genre** | Hack-and-Slash / Musou |
+| **Genres** | Action, Hack & Slash |
+| **Themes** | Fantasy, Warfare |
 | **Release** | 2014 |
 | **Estimated difficulty** | 5/10 |
 | **Estimated time to Platinum** | 25-35h base game (100h+ for full completion across all DLC and Definitive Edition content) |

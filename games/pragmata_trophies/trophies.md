@@ -11,7 +11,8 @@
 |---|---|
 | **Developer** | Capcom |
 | **Publisher** | Capcom |
-| **Genre** | Action-adventure / third-person shooter |
+| **Genres** | Action-Adventure, Shooter, Third Person Shooter |
+| **Themes** | Science fiction |
 | **Release** | 2026 |
 | **Estimated difficulty** | 6/10 |
 | **Estimated time to Platinum** | 35-45h (two playthroughs: one any difficulty plus Unknown Signal, one Lunatic) |
