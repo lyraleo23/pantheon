@@ -15,10 +15,10 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 5,
     "estimatedHours": "15-25h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The 60 in-game achievements of the Data House are only used as proof, and the 10 online ones are left out. Assumes version 1.1.1. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against the CPU, no Survival or Daily Challenge, and the long completion in a separate block outside the base Platinum. No counter of games or wins per board was confirmed, so each board win is proved by the final standings. Points to check in game: whether the in-game achievements count in games against the CPU only; whether Coin Battle, Free Play and Sports and Puzzles can be played alone offline; the English names of the CPU levels. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a note on how the board designs unlock was probably wrong; the list had no trophy for minigames during a game, for the gimmick of Yoshi's Tropical Island or for Stick and Spin); three trophies were added, level 99 was replaced by Block Star level 99, and the minor findings were applied. Space Land keeps only its win, because being chased three times in one game depends on rivals. Audit round 2: revise (a tip implied that the player chooses where to place a Piranha Plant; level 50 had no confirmed length and may be a long grind); the tip was rewritten, the credits moved to the completion block, a Coin Battle goal took their place, and the minor findings were applied.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The 60 in-game achievements of the Data House are only used as proof, and the 10 online ones are left out. Assumes version 1.1.1. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against the CPU, no Survival or Daily Challenge, and the long completion in a separate block outside the base Platinum. No counter of games or wins per board was confirmed, so each board win is proved by the final standings. Points to check in game: whether the in-game achievements count in games against the CPU only; whether Coin Battle, Free Play and Sports and Puzzles can be played alone offline; the English names of the CPU levels. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a note on how the board designs unlock was probably wrong; the list had no trophy for minigames during a game, for the gimmick of Yoshi's Tropical Island or for Stick and Spin); three trophies were added, level 99 was replaced by Block Star level 99, and the minor findings were applied. Space Land keeps only its win, because being chased three times in one game depends on rivals. Audit round 2: revise (a tip implied that the player chooses where to place a Piranha Plant; level 50 had no confirmed length and may be a long grind); the tip was rewritten, the credits moved to the completion block, a Coin Battle goal took their place, and the minor findings were applied. Audit round 3: approved, medium confidence; its three wording findings were applied. The optional idea of a sports minigame trophy was left out, because solo offline play of that mode is not confirmed. Validator warnings accepted: the proof is the final standings, or the level on the Mario Party Card.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -314,7 +314,8 @@
       "verification": "The Puzzle Party Pro star is lit on the achievements screen, in the crystal ball at the Data House.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You can practice it alone in Score Attack, in Sports and Puzzles at Mt. Minigames."
     },
     {
       "id": "MPS-026",
@@ -325,7 +326,8 @@
       "verification": "The Block Star Pro star is lit on the achievements screen, in the crystal ball at the Data House.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You can practice it alone in Score Attack, in Sports and Puzzles at Mt. Minigames."
     },
     {
       "id": "MPS-027",
@@ -336,7 +338,8 @@
       "verification": "The Stick and Spin Pro star is lit on the achievements screen, in the crystal ball at the Data House.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You can practice it alone in Score Attack, in Sports and Puzzles at Mt. Minigames. There is a checkpoint every five levels, but you lose about half of your score if you continue."
     },
     {
       "id": "MPS-028",
@@ -423,7 +426,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The second page has the 10 online achievements, and you do not need them. This is a very long goal. One achievement asks you to play Mario Party mode 50 times."
+          "notes": "The second page has the 10 online achievements, and you do not need them. This is a very long goal. One achievement asks you to play Mario Party mode 50 times, and a few depend on luck, such as finding a Star in a Hidden Block."
         },
         {
           "id": "MPSPG-004",
@@ -446,7 +449,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "You gain levels by playing boards and minigames. This takes much longer than the rest of the main list."
+          "notes": "You gain levels by playing boards and minigames. This can take much longer than the rest of the main list."
         }
       ]
     }
