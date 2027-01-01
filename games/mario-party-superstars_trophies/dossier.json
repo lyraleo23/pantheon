@@ -1,0 +1,2305 @@
+{
+  "game": "Mario Party Superstars",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "conflicts": [
+    "In-game achievements: 60 (Data House wiki page, guide table after cleaning) vs 68 (completionism.ca, which adds fan-made ones). 60 is used.",
+    "Thwomp toll maximum on Yoshi's Tropical Island: 999 vs 50. Not used.",
+    "Level cap: shop unlocks up to level 99 vs guides that call 50 the maximum. Level 50 is used for the credits; level 99 only in the completion block.",
+    "Names of the constellations differ between sources. Not used in the list.",
+    "Music tracks: 140 vs 141. Not used.",
+    "Starlit Destiny / Star Finder and S-Rank Legend / S-Rank Master: names differ. Not used."
+  ],
+  "findings": [
+    {
+      "category": "meta",
+      "name": "Developer, publisher, release",
+      "detail": "Developer NDcube (additional work: CAProduction; Super Mario Wiki also lists WILL, SmileBoom, Magnum enter, T's MUSIC). Publisher Nintendo. Released 29 October 2021 worldwide.",
+      "trackable": "Staff Credits in the Data House (unlocked at Mario Party Card level 50).",
+      "confidence": "high",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_Party_Superstars",
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.nintendo.com/us/store/products/mario-party-superstars-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "meta",
+      "name": "No system-level native achievements",
+      "detail": "Switch is the only platform and has no system achievement list. This is scout recollection, not confirmed by a search. The game has its own in-game achievements (next entry).",
+      "trackable": "Not applicable.",
+      "confidence": "low",
+      "sources": [
+        "scout recollection"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "meta",
+      "name": "In-game achievements (60)",
+      "detail": "Stars on Kamek's crystal ball form constellations (Mt. Minigames/Mountain, Coin, Star, Warp Pipe/Chest, Dice Block, Crown). Completing them unlocks titles for the Mario Party Card. Constellation names differ between sources.",
+      "trackable": "Data House, Kamek's crystal ball.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Data_House",
+        "https://plannedallalong.blogspot.com/2024/04/mario-party-superstars.html",
+        "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-achievements/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievement (board-specific)",
+      "name": "Per-board in-game achievements",
+      "detail": "Titles and conditions as paraphrased by one guide: Greedy Gardener (Peach's Birthday Cake, your planted Piranha Plant steals a Star); Space Fugitive (Space Land, chased by a runaway spaceship 3 times in one adventure); Bringer of Night (Horror Land, switch day to night at the Mystery Mansion); Bountiful Harvest (Woody Woods, collect at least 3 fruit in one adventure); Cheep Chomp Trainer (Yoshi's Tropical Island, swap Toadette and Bowser in one adventure). Exact in-game wording not verified.",
+      "trackable": "Data House achievements screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-achievements/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "achievement (Mario Party mode)",
+      "name": "Party mode achievements relevant to this beat",
+      "detail": "One guide lists among others: Super Star (play Mario Party Mode 50 times), Minigame Pro (win all minigames in one game), Bonus Hoarder (get all bonus Stars in one adventure), The One to Beat (be the predicted winner at the homestretch), Starlit Destiny (Star from a Hidden Block; title taken from Super Mario Wiki), Coin Finder (coins from a Hidden Block), Deadly Duelist (win a duel), Galaxy Builder (hold at least 7 Stars), Conquered the King (win a Bowser minigame). Some thresholds are shown as '?' by the guide.",
+      "trackable": "Data House achievements screen. Whether progress counts are shown for cumulative ones is unknown.",
+      "confidence": "medium",
+      "sources": [
+        "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-achievements/",
+        "https://www.mariowiki.com/Hidden_Block_(Mario_Party_series)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board",
+      "name": "Five boards",
+      "detail": "Yoshi's Tropical Island (difficulty 1/5, from Mario Party), Space Land (2/5, Mario Party 2), Peach's Birthday Cake (3/5, Mario Party), Woody Woods (4/5, Mario Party 3), Horror Land (5/5, Mario Party 2).",
+      "trackable": "Board select screen; Data House encyclopedia, Boards section.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.nintendo.com/jp/switch/az82a/sugoroku/index.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board unlock",
+      "name": "No board needs unlocking",
+      "detail": "Wiki board infoboxes read 'Availability: Default' (confirmed in the extracts for Yoshi's Tropical Island and Space Land; no source mentions an unlock for the other three).",
+      "trackable": "Board select screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Yoshi%27s_Tropical_Island",
+        "https://www.mariowiki.com/Space_Land"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "star rule",
+      "name": "Standard Star purchase",
+      "detail": "Toadette sells a Star for 20 coins. A Lucky Space can halve the price of your next Star. A Double Star Card doubles the Stars received at a Star exchange.",
+      "trackable": "Star and coin counters on the in-match HUD.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1359293.html",
+        "https://www.mariowiki.com/Lucky_Space"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "star rule",
+      "name": "Golden Pipe and Boo",
+      "detail": "Golden Pipe (25 coins) warps to the Star. Boo steals coins for free or a Star for 50 coins on boards where Boo appears.",
+      "trackable": "Item slot / HUD counters.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Yoshi's Tropical Island",
+      "name": "Layout and Star rule",
+      "detail": "Two islands joined by two one-way toll bridges guarded by Thwomps. Toadette (Star) and Bowser sit one on each island. Landing on an Event Space makes a Cheep Chomp move Toadette to the other island, and Bowser takes her old spot. 55 spaces: Blue 23, Red 5, Event 7, Item 3, Chance Time 1, VS 2, Lucky 11, Bowser 3.",
+      "trackable": "Visible on the board; space counts are not known to be displayed in game.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Yoshi%27s_Tropical_Island",
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Yoshi's Tropical Island",
+      "name": "Thwomp toll",
+      "detail": "Starts at 1 coin; a payer sets a new, higher toll that cannot be lowered; the two bridges have separate tolls. Maximum conflicts: English Super Mario Wiki says 999, Japanese Wikipedia says 50. Do not use the maximum.",
+      "trackable": "Toll shown at the Thwomp prompt (inferred, not confirmed).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Yoshi%27s_Tropical_Island",
+        "https://play.nintendo.com/news-tips/tips-tricks/mario-party-superstars-tips-5-boards/",
+        "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Yoshi's Tropical Island",
+      "name": "Bowser on the path",
+      "detail": "Passing Bowser may force a purchase (e.g. a Cursed Dice Block for 11-20 coins, 5 coins for last place). Item Shop run by Yellow Toad.",
+      "trackable": "In-match dialogue and coin counter.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Yoshi%27s_Tropical_Island"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Space Land",
+      "name": "Star rule and Bowser Coin Beam",
+      "detail": "Toadette's Star moves among marked Star Spaces. A central countdown fires the Bowser Coin Beam at zero; players in its path lose all their coins. 95 spaces: Blue 40, Red 9, Event 5, VS 4, Chance Time 2, Item 15, Bank 2, Lucky 15, Bowser 3.",
+      "trackable": "Countdown visible at the board's central junction.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Space_Land",
+        "https://play.nintendo.com/news-tips/tips-tricks/mario-party-superstars-tips-5-boards/",
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Space Land",
+      "name": "Runaway spaceship / patrol",
+      "detail": "A paid patrol can be set to chase a player who lands on an Event Space, forcing them back. Price not found.",
+      "trackable": "Only via the Space Fugitive achievement; no counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/",
+        "https://www.nintendo.com/au/games/nintendo-switch/mario-party-superstars"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Peach's Birthday Cake",
+      "name": "Fixed Star and Piranha Plants",
+      "detail": "The Star Space is fixed at the top (20 coins). Event Spaces let a player plant a Piranha Plant: small 5 coins (steals coins from rivals who land), large 30 coins (steals a Star). No planting on the bottom floor (single source). The game terms vary by source (Piranha Pod / strawberry). 53 spaces: Blue 21, Red 6, Event 11, Chance Time 2, VS 2, Lucky 9, Bowser 2. No Item Spaces and no Boo.",
+      "trackable": "Planted plants are visible on the board; no lifetime counter confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://play.nintendo.com/news-tips/tips-tricks/mario-party-superstars-tips-5-boards/",
+        "https://www.mariowiki.com/Peach%27s_Birthday_Cake",
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Peach's Birthday Cake",
+      "name": "Flower Lottery",
+      "detail": "A Goomba runs a forced lottery costing 10 coins (or all coins if fewer). One outcome sends the player toward Bowser, the other toward the Star. Sources disagree on the wording of which result counts as 'winning', so do not rely on that.",
+      "trackable": "In-match prompt only.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Peach%27s_Birthday_Cake",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1359293.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Woody Woods",
+      "name": "Direction signs and Monty Mole",
+      "detail": "Arrow signs at junctions control the route and change during play. Monty Mole flips them for coins (variable price); Event Spaces also change them. 91 spaces: Blue 35, Red 7, Event 9, VS 3, Chance Time 2, Item 14, Bank 3, Lucky 15, Bowser 3. Two Item Shops; the second sells Plunder Chest (20) and, after the inventory update, Hidden-Block Card (40).",
+      "trackable": "Signs visible on the board.",
+      "confidence": "high",
+      "sources": [
+        "https://play.nintendo.com/news-tips/tips-tricks/mario-party-superstars-tips-5-boards/",
+        "https://www.mariowiki.com/Woody_Woods"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Woody Woods",
+      "name": "Two trees (fruit)",
+      "detail": "One tree gives extra coins or an extra dice roll; the other takes coins or moves the player back. One guide calls them front and back trees; the names Woody (good) and Evil Woody (bad) appear in wiki character lists, and the mapping is an inference.",
+      "trackable": "Fruit collection only via the Bountiful Harvest achievement; no counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/",
+        "https://www.mariowiki.com/Woody_Woods"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Horror Land",
+      "name": "Day and night",
+      "detail": "Alternates every 2 turns; Event Spaces, the Mansion and the piano can also change the time. Path guarded by a Whomp is usable only under certain time/payment conditions. 93 spaces: Blue 34, Red 8, Event 7, VS 4, Chance Time 2, Item 7, Bank 3, Lucky 24, Bowser 4.",
+      "trackable": "Sky/board state visible.",
+      "confidence": "high",
+      "sources": [
+        "https://game.watch.impress.co.jp/docs/review/rev1/1359293.html",
+        "https://samurai-gamers.com/mario-party-superstars/horror-land-board-guide/",
+        "https://play.nintendo.com/news-tips/tips-tricks/mario-party-superstars-tips-5-boards/",
+        "https://www.mariowiki.com/Horror_Land"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "board: Horror Land",
+      "name": "King Boo statue",
+      "detail": "Inert by day. At night a player passing it can pay 150 coins to steal a Star from every opponent. Behind a Skeleton Key gate (single source).",
+      "trackable": "HUD counters; no use counter confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.thegamer.com/mario-party-superstars-guide-to-every-board/",
+        "https://play.nintendo.com/news-tips/tips-tricks/mario-party-superstars-tips-5-boards/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "setting",
+      "name": "Turn count",
+      "detail": "10, 15, 20, 25 or 30 turns (about 30, 45, 60, 75, 90 minutes). Turns can be added once per game from the pause menu, up to 30 total (single source for the extension).",
+      "trackable": "Setup screen; turn counter on HUD.",
+      "confidence": "high",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "setting",
+      "name": "Bonus Star setting",
+      "detail": "Three choices: On/Standard (random categories: 2 stars for 10-25 turns, 3 for 30), Classic/Fixed (always Rich, Minigame and Eventful), or Off.",
+      "trackable": "Setup screen.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Star",
+        "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ",
+        "https://game.watch.impress.co.jp/docs/review/rev1/1359293.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "setting",
+      "name": "CPU difficulty",
+      "detail": "Easy, Normal, Hard, Master. In Mario Party mode each CPU can apparently be set separately (a review used three different levels). Empty seats are filled by CPU, so one human can play any board against three CPUs. No source mentions any difficulty or board needing an unlock.",
+      "trackable": "Setup screen. No record of which difficulty a board was won on is known.",
+      "confidence": "medium",
+      "sources": [
+        "https://plannedallalong.blogspot.com/2024/04/mario-party-superstars.html",
+        "https://www.imore.com/mario-party-superstars-nintendo-switch-ultimate-guide"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "setting",
+      "name": "Minigame packs",
+      "detail": "Six packs: Normal (all), Family, Action, Nintendo 64, GameCube, Skill (Japanese: ノーマル, ファミリー, アクション, NINTENDO 64, ゲームキューブ, テクニック). English labels are not verified against the game. Whether all are selectable solo vs CPU is unconfirmed (no source says otherwise).",
+      "trackable": "Setup screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://enpedia.rxy.jp/wiki/マリオパーティ_スーパースターズ (search snippet only; page did not load)",
+        "GameFAQs/review snippets via web search"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "setting",
+      "name": "Handicap",
+      "detail": "Players can be given Stars to start with. Maximum and whether CPUs can receive them: not found.",
+      "trackable": "Setup screen; HUD Star count.",
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/au/games/nintendo-switch/mario-party-superstars",
+        "https://www.imore.com/mario-party-superstars",
+        "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "setting",
+      "name": "Minigame explanation toggle and character/board choice",
+      "detail": "Also set before the match. Matches can be suspended and resume from the start of the interrupted turn.",
+      "trackable": "Setup and pause menus.",
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ",
+        "https://www.nintendo.com/jp/switch/az82a/sugoroku/index.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "items",
+      "name": "Shop items and prices",
+      "detail": "Skeleton Key 3, Mushroom 3, Cursed Dice Block 3, Double Dice 5, Chomp Call 7 (6 at the Woody Woods forest shop), Warp Block 7, Triple Dice 10, Custom Dice Block 12, Golden Pipe 25, Plunder Chest 20 and Hidden-Block Card 40 (forest shop only). Shop stock differs by board and changes partway through a match.",
+      "trackable": "Item Shop menu; held items on HUD.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.mariowiki.com/Woody_Woods",
+        "https://www.mariowiki.com/Space_Land"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "items",
+      "name": "Non-shop items and sources",
+      "detail": "Boo Bell, Dueling Glove, Super Warp Block, Double Star Card, Item Bag are not sold. Sources: Item Spaces (an item minigame; none on Peach's Birthday Cake, none on the final turn), Lucky Spaces (no items on the final turn; Item Bag only for 3rd/4th), and the homestretch gift. Item minigames: Roll Out the Barrels, Hammer Slammer, Bobbing Bow-loons, Swinging with Sharks, Winner's Wheel.",
+      "trackable": "HUD item slots. Item use is tallied for the Item Star.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Item_Space",
+        "https://www.mariowiki.com/Lucky_Space",
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames",
+        "https://www.mariowiki.com/Dueling_Glove"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "bonus star",
+      "name": "Nine bonus Star types",
+      "detail": "Minigame (most minigame wins); Eventful (most ? and ! spaces); Item (most items used); Sightseer (most spaces moved by Dice Block rolls); Shopping (most items bought); Unlucky (most Red Spaces); Slowpoke (lowest total rolled); Rich (most coins collected overall, including spent or stolen); Bowser Space (most Bowser Spaces).",
+      "trackable": "Announced at the end of the match.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Star"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "last turns event",
+      "name": "Homestretch (last 5 turns)",
+      "detail": "Standings are shown and a winner is predicted; the predicted player gets a random item (Hidden-Block Card, Warp Block, Super Warp Block, Triple Dice, Plunder Chest, Boo Bell or Golden Pipe) and may get 10 or 20 coins. Blue and Red Space coins double, players sharing a space duel, Koopa Bank pass fee rises from 3 to 5. Predictors: Cheep Cheep/Urchin (Yoshi's), Snifit/Whomp (Space), Lakitu/Goomba (Cake), Woody/Monty Mole (Woody Woods), Kamek by day or King Boo by night (Horror).",
+      "trackable": "Announcement screen with current standings.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Homestretch",
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.mariowiki.com/Koopa_Bank"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Duels",
+      "detail": "Triggered by a Dueling Glove or by two players on the same space in the last 5 turns. Coins are wagered. Duel minigames: Ticktock Hop, Vine with Me, Motor Rooter, Mass Meteor, Spin Doctor.",
+      "trackable": "Duel result screen; Deadly Duelist achievement.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://www.mariowiki.com/Dueling_Glove",
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Hidden blocks",
+      "detail": "Appear at non-fixed locations, containing coins or a Star; trailing players have better Star odds. Appear even with Bonus Stars off. Hidden-Block Card also relates to them.",
+      "trackable": "Only via the two hidden-block achievements; no counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Hidden_Block_(Mario_Party_series)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Chance Time",
+      "detail": "Three blocks decide a transfer: 3, 20 or 30 coins, 1 Star, or swapping all coins, all Stars or both.",
+      "trackable": "Landing count only via the Risk-Taker achievement (15 landings).",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Chance_Time"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "VS Space",
+      "detail": "Triggers a 4-player minigame with a coin pot (payout 70/20/10/0 percent) and then becomes a Blue Space. Wager amounts not verified.",
+      "trackable": "Minigame result screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/VS_Space",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Bowser Space",
+      "detail": "Roulette of penalties: coin loss, shared loss, Star loss, Bowser minigames (Face-Lift, Pit Boss, Dark 'n' Crispy), coin Revolution, position shuffle, or a fake gift.",
+      "trackable": "Counts toward the Bowser Space Star; Bowser's BFF achievement.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bowser_Space"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "event",
+      "name": "Lucky Space and Koopa Bank",
+      "detail": "Lucky Space: wheel of 5-20 coins, items or a half-price Star/toll. Koopa Bank: pass and pay 3 coins (5 in homestretch), land to collect; the bank's monitor shows its contents.",
+      "trackable": "Bank monitor on the board.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Lucky_Space",
+        "https://www.mariowiki.com/Koopa_Bank"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "turn structure",
+      "name": "Minigames per turn",
+      "detail": "Dice Block rolls 1-10; a minigame follows each round. Every 5th turn (except the last) pays double coins.",
+      "trackable": "HUD turn counter.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "results",
+      "name": "End of match",
+      "detail": "Bonus Stars are awarded, then placings are announced from last to first and the winner is named Super Star. Ranking: Stars, then coins, then a Dice Block roll. Each board has its own ending for the losers (e.g. Cheep Chomps, speeders, Piranha Plant, Woody's fruit, Mr. I).",
+      "trackable": "Final standings screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ",
+        "https://www.mariowiki.com/Horror_Land",
+        "https://www.mariowiki.com/Space_Land"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "results",
+      "name": "Match statistics charts",
+      "detail": "One review says charts show stats such as most coins earned, distance travelled and most minigames won. Full set of stats and whether they can be reopened later: unknown.",
+      "trackable": "Post-match charts (single source).",
+      "confidence": "low",
+      "sources": [
+        "https://www.imore.com/mario-party-superstars"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "No story ending; credits at level 50",
+      "detail": "Staff Credits (an interactive scrapbook) unlock at Mario Party Card level 50, not by finishing boards. No campaign or final board found.",
+      "trackable": "Data House; level on the Mario Party Card.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Data_House",
+        "https://samurai-gamers.com/mario-party-superstars/all-unlockables/",
+        "https://plannedallalong.blogspot.com/2024/04/mario-party-superstars.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Board-linked card designs",
+      "detail": "Some Mario Party Card designs appear in Toad's Shop only after clearing games on each of the five boards. Unclear whether one game per board suffices or whether winning is required.",
+      "trackable": "Toad's Shop inventory; no per-board clear marker confirmed.",
+      "confidence": "low",
+      "sources": [
+        "https://samurai-gamers.com/mario-party-superstars/all-unlockables/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode-access",
+      "name": "Mt. Minigames",
+      "detail": "Reached by boat from the Village Square. Seven modes: Free Play, Sports and Puzzles, Coin Battle, Tag Match, Trio Challenge, Survival, Daily Challenge.",
+      "trackable": "Mode menu at Mt. Minigames.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "online-requirement",
+      "name": "Online features",
+      "detail": "Nintendo Switch Online membership and Nintendo Account are required for online features. This gates Survival, Daily Challenge and online rankings.",
+      "trackable": "Not applicable.",
+      "confidence": "high",
+      "sources": [
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Free Play",
+      "detail": "Host Toad. Pick any of the 100 minigames (the 5 item minigames are not selectable). Y picks a random minigame. Groups include Free-for-All, 1 vs. 3, 2 vs. 2, Duel, Coin, Sports, Puzzles, High-Score and player favorites. 1-4 players. Offline solo against CPU: expected, but no source states it explicitly.",
+      "trackable": "Wins and losses are tallied only until you leave Free Play (session only).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Free Play Endless mode",
+      "detail": "Available for Hot Rope Jump, Booksquirm and Ticktock Hop. Runs until all players are out or the cap is reached.",
+      "trackable": "High score is recorded. Caps: Hot Rope Jump 9,999 jumps, Ticktock Hop 9,999 jumps (both medium), Booksquirm 999 pages (low to medium, one source). Exact screen where the endless record shows is not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://www.mariowiki.com/Hot_Rope_Jump",
+        "https://www.mariowiki.com/Booksquirm",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Sports and Puzzles",
+      "detail": "Host Toad. Beach Volley Folly (7, 14 or 21 match points), Ice Hockey (1, 3 or 5 minutes), Mario's Puzzle Party (point targets 100 to 1,000), Shell Soccer, Block Star, Stick and Spin (the last three have no custom rules). 1-4 players, online or local. Offline solo vs CPU for the versus games: expected, not explicitly sourced.",
+      "trackable": "Score Attack best scores (see below). A skill rank (D, C, B, A, S) that moves with wins and losses is reported by one search summary only; the screen is not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Score Attack (inside Sports and Puzzles)",
+      "detail": "Single-player, no opponents, for the Puzzle minigames: Mario's Puzzle Party, Block Star, Stick and Spin. Mario's Puzzle Party Score Attack is reported to run 3 minutes. Stick and Spin has levels up to 99 (clearing 99 repeats 99), checkpoints every 5 levels from level 6, and continuing costs about half the score; initial record 20 points.",
+      "trackable": "The highest score is recorded and shown when the Score Attack version is selected on the minigame menu.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://www.mariowiki.com/Stick_and_Spin",
+        "https://www.mariowiki.com/Mario%27s_Puzzle_Party"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Coin Battle",
+      "detail": "Host Lakitu. Minecart course of 5, 10 or 15 rounds. Mostly Free-for-All with occasional 1 vs. 3 (three players against the leader), 2 vs. 2 or Coin minigames. Free-for-All payout: 10 / 3 / 2 / 0 coins. The final round is a Bonus Minigame that doubles coins earned. 1-4 players, online or local. Offline alone with 3 CPUs: expected (Nintendo describes it as 'with three other players'), not explicitly sourced.",
+      "trackable": "The highest coin total for each round count (5, 10, 15) is shown before starting.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Tag Match",
+      "detail": "Host: red-shelled Koopa Paratroopa. 2 vs. 2 teams, Coin minigames excluded. First team to 3, 5 or 10 Stars wins. Round 1 minigame is chosen by roulette; later a member of the trailing team chooses. Playable offline including with CPUs; not available in online play without friends. Wiki table lists 2 or 4 players, local only.",
+      "trackable": "No persistent counter confirmed. Stars earned convert to coins (30 each).",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Trio Challenge",
+      "detail": "Host Kamek. 1 vs. 3 minigames. 6 stages of 5 minigames; all 5 must be won in a row, a loss restarts the stage. Stages 1-3: team side, up to 3 players. Stages 4-6: solo side, 1 player. Opponent CPU level rises from Easy to Master across a stage. Playable offline with CPU teammates; not available in online play without friends.",
+      "trackable": "Stage ranks exist (achievement for clearing a stage with an S rank). One weak summary of a GameFAQs guide says S is awarded for all A ranks in a stage. Where clears and ranks display (presumably the stage select) is not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Survival",
+      "detail": "Host Bowser Jr. ONLINE ONLY; there is no offline or CPU version. One player per system, matchmaking. Win minigames to build a streak; a loss resets it. Mostly 4-player minigames with a vote among 3 random options; occasionally a forced Duel drawn from 4 with no vote. You can leave and resume with the streak kept.",
+      "trackable": "Highest win streak (max 999) shown before the course starts. Mario Party Card also shows a Mt. Minigames survival score. Online leaderboard reported by a review, not confirmed in detail.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/",
+        "https://www.mariowiki.com/Data_House"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Daily Challenge",
+      "detail": "Host Lakitu. ONLINE ONLY; entrance closed in offline and local play. Choose 1 of 3 packs that rotate daily, 3 minigames each. Matchmaking starts with 4 players, or at least 2 when the timer expires. Each minigame won earns a Star (30 coins).",
+      "trackable": "Stars are shown per session; no persistent counter of packs or days confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames",
+        "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "date-locked",
+      "name": "Daily Challenge pack rotation",
+      "detail": "21 pack themes listed: Race It Out, Flee Your Foes, 1 vs. 3 Variety, Jump for It, Get Sporty, Fight for Coins, Watch Your Step, Be Precise, Run from Rivals, Make It to the End, Use Your Reflexes, Shoot 'em Up, Grab Everything, Pushy Pals, Just Survive, Stay Focused, Get First Place, Collect Coins, Battle to Survive, Think Hard, Duel It Out. Only 3 are offered on a given day. No other date-locked content was found.",
+      "trackable": "Pack select screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Mt._Minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-count",
+      "name": "100 selectable minigames plus 5 item minigames",
+      "detail": "53 four-player, 18 1 vs. 3, 18 2 vs. 2, 5 Duel, 6 Sports and Puzzles = 100. The 5 item minigames are not counted in the 100. The 10 Coin minigames are a subset inside the other categories, not an extra group.",
+      "trackable": "Free Play menu. All available from the start.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "4-Player",
+      "detail": "Examples: Mushroom Mix-Up, Bumper Balls, Hot Rope Jump, Shy Guy Says, Face-Lift, Booksquirm, Pokey Pummel, Rapid River Race, What Goes Up..., Snowball Summit, Honeycomb Havoc.",
+      "trackable": "Free Play.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "1 vs. 3 (18)",
+      "detail": "Piranha's Pursuit, Tug o' War, Archer-ival, Look Away, Quicksand Cache, Tidal Toss, Boulder Ball, Coconut Conk, Spotlight Swim, Hide-and-Sneak, River Raiders, GOOOOOOOAL!!, Money Belts, Squared Away, Tube It or Lose It, Pogo-a-Go-Go, Tackle Takedown, Skewer Scurry.",
+      "trackable": "Free Play.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "2 vs. 2 (18)",
+      "detail": "Bobsled Run, Handcar Havoc, Dungeon Dash, Speed Hockey, Balloon Burst, Cake Factory, Sky Pilots, Etch 'n' Catch, Picking Panic, Eatsa Pizza, Puddle Paddle, Dungeon Duos, Revers-a-Bomb, Burnstile, Rocky Road, Cashapult, Paint Misbehavin', Winner or Dinner.",
+      "trackable": "Free Play.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "Duel (5)",
+      "detail": "Ticktock Hop, Vine with Me, Motor Rooter, Mass Meteor, Spin Doctor.",
+      "trackable": "Free Play.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "Coin (10)",
+      "detail": "Hammer Drop, Cast Aways, Parasol Plummet, X-Ray Payday, Quicksand Cache, River Raiders, Money Belts, Puddle Paddle, Cashapult, Winner or Dinner.",
+      "trackable": "Free Play.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "Sports and Puzzles (6)",
+      "detail": "Beach Volley Folly, Ice Hockey, Shell Soccer, Mario's Puzzle Party, Block Star, Stick and Spin.",
+      "trackable": "Sports and Puzzles course and Free Play.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames",
+        "https://www.mariowiki.com/Mt._Minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame-names",
+      "name": "Item (5)",
+      "detail": "Roll Out the Barrels, Hammer Slammer, Bobbing Bow-loons, Swinging with Sharks, Winner's Wheel. Not playable in Free Play.",
+      "trackable": "Only in board play.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/List_of_Mario_Party_Superstars_minigames"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "record-minigames",
+      "name": "High score minigames (official Nintendo list, 17)",
+      "detail": "Hot Rope Jump, Mecha Marathon, Slot-Car Derby, Rockin' Raceway, Booksquirm, Dinger Derby, Leaf Leap, Later Skater, What Goes Up..., Snow Whirled, Pokey Pummel, Rapid River Race, Bobsled Run, Handcar Havoc, Sky Pilots, Dungeon Duos, Ticktock Hop. Measures differ: times, distance, height, count.",
+      "trackable": "Data House > Game Records (bulletin board: newest minigame records). Whether each record also shows on the Free Play tutorial screen is not confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://mariopartysuperstars.nintendo.com/minigames/high-score/",
+        "https://samurai-gamers.com/mario-party-superstars/high-score-minigames/",
+        "https://www.mariowiki.com/Data_House"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "record-defaults",
+      "name": "Known initial records",
+      "detail": "Pokey Pummel 0:10.00; Rapid River Race 1:00.00; Hot Rope Jump 5 jumps; Stick and Spin 20 points. What Goes Up... and Rapid River Race had no record system in their original games but do here.",
+      "trackable": "Records screen.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Pokey_Pummel",
+        "https://www.mariowiki.com/Rapid_River_Race",
+        "https://www.mariowiki.com/Hot_Rope_Jump",
+        "https://www.mariowiki.com/Stick_and_Spin"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "data-house",
+      "name": "Data House > Game Records",
+      "detail": "Kamek's Data House in Village Square. Bulletin board shows newest minigame records, minigame win percentage, Mt. Minigames records and recent photos. Online, you can check your minigame ranking (a community post says: records board, then the check-ranking option).",
+      "trackable": "This is the main in-game screen for records.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Data_House",
+        "https://gamefaqs.gamespot.com/boards/323655-mario-party-superstars/79736086"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "data-house",
+      "name": "Mario Party Card",
+      "detail": "Shows total play time, online claps received, coins collected, Mt. Minigames survival score, name, title, level and favorites.",
+      "trackable": "Data House > Mario Party Card.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Data_House"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "encyclopedia",
+      "name": "Encyclopedia",
+      "detail": "Book on a Data House shelf. Four sections: characters, Mario Party home console games (excluding Super Mario Party), boards, tips. Some entries are bought at Toad's Shop, some gated by Party Card level (60-99) or by playing boards. Achievement wording implies 49 character, 10 game and 5 board entries. It is NOT a minigame encyclopedia; no separate minigame collection screen was found.",
+      "trackable": "Data House > Encyclopedia. A completion count or percentage on screen is not confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Data_House",
+        "https://www.completionism.ca/games/64",
+        "https://mariopartylegacy.com/mario-party-superstars/unlockables-achievements-stickers-guide"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements",
+      "name": "Mt. Minigames constellation",
+      "detail": "Team Player (Tag Match, win without the opponents winning any); Continuous Winner (clear selected Trio Challenge stage); Peak Performer (clear selected stage with S rank); Coin-Collecting Champ / Golden Touch (win a Coin Battle with 50+ / 100+ coins); Puzzle Party Pro / Boss (300 / 600 points); Block Star Pro / Boss (level 50 / 99); Stick and Spin Pro / Boss (level 50 / 99). 'Selected stage' wording means the specific stage is not identified by these sources.",
+      "trackable": "Data House achievements (Kamek's crystal ball), shown as stars in constellations; 60 stars total.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Data_House",
+        "https://mariopartylegacy.com/mario-party-superstars/unlockables-achievements-stickers-guide",
+        "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-achievements/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "achievements",
+      "name": "Minigame-related achievements elsewhere",
+      "detail": "Survival: 5-Streak Master, 10-Streak Champion (5 / 10 wins in a row). Daily Challenge: Good Learner (3 Stars in one pack). Skill grade: A-Rank Master and S-Rank Legend (title reported as 'S-Rank Master' by two guides). Online ranking: Made the Ranks! (50,000th or better), a 10,000th tier (Diligent Gamer, or 'Rising Star' on one site), a 1,000th tier (Top-Tier Gamer, or 'Elite Ranking'). Minigame Master: win 100 minigames in total.",
+      "trackable": "Data House achievements.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Data_House",
+        "https://mariopartylegacy.com/mario-party-superstars/unlockables-achievements-stickers-guide",
+        "https://www.completionism.ca/games/64"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "characters",
+      "name": "10 playable characters, none unlockable",
+      "detail": "Mario, Luigi, Peach, Daisy, Wario, Waluigi, Yoshi, Rosalina, Donkey Kong, Birdo. All available from the first launch.",
+      "trackable": "Character select.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Mario_Party_Superstars",
+        "https://samurai-gamers.com/mario-party-superstars/all-playable-characters/",
+        "https://progameguides.com/mario-party-superstars/all-unlockable-characters-in-mario-party-superstars"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "system",
+      "name": "Data House",
+      "detail": "Hub for achievements (Kamek's crystal ball), Game Records (bulletin board), Mario Party Card (card on the shelf), music (gramophone/record player) and encyclopedia.",
+      "trackable": "Data House in Village Square.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement-system",
+      "name": "In-game achievements: 60 total, 6 constellations",
+      "detail": "Two pages. Page 1 has five constellations (Star 5, Coin 11, Chest/Warp Pipe 11 - sources name it differently, Dice Block 12, Mountain/Mt. Minigames 11). Page 2 is the Crown (10). Each achievement is a star; a completed constellation is revealed. Each achievement grants a Mario Party Card title of the same name. The SG_ACH table has 65 rows; removing 4 placeholder rows with '?' thresholds and 1 duplicate Minigame Pro gives 60, matching the wiki group counts. No reward for completing all 60 was found.",
+      "trackable": "Data House > Kamek's crystal ball; a star lights when completed.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Star",
+      "name": "Galaxy Builder",
+      "detail": "Get 7 or more Stars in one Mario Party adventure. Reward: title. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Star",
+      "name": "Minigame Pro",
+      "detail": "Win all minigames in one Mario Party game. Reward: title. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Star",
+      "name": "Super Star",
+      "detail": "Play Mario Party mode 50 times. Reward: title. Offline.",
+      "trackable": "Achievement star only; no games-played counter confirmed.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Star",
+      "name": "Coin Master",
+      "detail": "Collect 1,000 coins in total. Reward: title. Offline. Which coin sources count is not stated.",
+      "trackable": "Mario Party Card shows coins collected (not confirmed to be the same counter).",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Star",
+      "name": "Minigame Master",
+      "detail": "Win 100 minigames in total. Reward: title. Offline.",
+      "trackable": "Achievement star only; Game Records shows win percentage, no total-wins counter confirmed.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Star Collector",
+      "detail": "3 or more Stars in one adventure. Offline. Reward: title.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Celestial Compiler",
+      "detail": "5 or more Stars in one adventure. Offline. Reward: title.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Coin Collector",
+      "detail": "100 or more coins in one adventure. Offline. Reward: title.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Coin Enthusiast",
+      "detail": "150 or more coins in one adventure. Offline. Reward: title.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Coin Tycoon",
+      "detail": "200 or more coins in one adventure. Offline. Reward: title.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Star Thief",
+      "detail": "Steal 1 Star from a rival in one adventure. Offline. Reward: title.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Celestial Swindler",
+      "detail": "Steal 3 Stars from rivals in one adventure. SG_ACH mislabels this row 'Star Collector'; name taken from wiki. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Coin Thief",
+      "detail": "Steal 30 coins from rivals in one adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Persistent Pickpocket",
+      "detail": "Steal 50 coins from rivals in one adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Coin Finder",
+      "detail": "Find coins in a Hidden Block. Random. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Coin",
+      "name": "Starlit Destiny",
+      "detail": "Find a Star in a Hidden Block. Random. SG_ACH calls it 'Star Finder'; verify in-game name. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Troublemaker",
+      "detail": "Land on Event Spaces 30 times. SG_ACH does not say whether cumulative; presumably across games (not stated). Offline.",
+      "trackable": "Achievement star only; no space-landing counter found.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Challenge Seeker",
+      "detail": "Land on VS Spaces 15 times. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Risk-Taker",
+      "detail": "Land on Chance Time Spaces 15 times. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Bowser's BFF",
+      "detail": "Land on Bowser Spaces 15 times. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Rainmaker",
+      "detail": "Land on the Koopa Bank 15 times. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Generous Donor",
+      "detail": "Deposit coins into the Koopa Bank 50 times. Whether 'times' means deposits or coins should be verified in-game. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Greedy Gardener",
+      "detail": "Peach's Birthday Cake: plant a strawberry and have it steal a Star. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Space Fugitive",
+      "detail": "Space Land: be chased by a runaway spaceship 3 times in one adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Bringer of Night",
+      "detail": "Horror Land: switch day to night at the Mystery Mansion. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Bountiful Harvest",
+      "detail": "Woody Woods: take at least 3 fruit in one adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Chest",
+      "name": "Cheep Chomp Trainer",
+      "detail": "Yoshi's Tropical Island: switch Toadette's and Bowser's places in an adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Deadly Duelist",
+      "detail": "Win a duel. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Treasure Hunter",
+      "detail": "Use a special item. Which items count as 'special' is not stated. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Always Ready",
+      "detail": "Use items 8 times in one adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Doubles Champ",
+      "detail": "Roll doubles with the Double Dice. Random. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Treasured Friend",
+      "detail": "Keep a Skeleton Key until the adventure ends. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Bargain Shopper",
+      "detail": "Get a Star for half the usual price. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Star Doubler",
+      "detail": "Get 2 Stars in one turn. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Bonus Hoarder",
+      "detail": "Receive all Bonus Stars in one adventure. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Empty Pockets",
+      "detail": "Miss getting a Star for lack of coins. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "The One to Beat",
+      "detail": "Be nominated as the likely winner at the Homestretch. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Minigame Fan",
+      "detail": "Win half of all minigames in one game. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Dice Block",
+      "name": "Conquered the King",
+      "detail": "Win a Bowser minigame. Offline.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Team Player",
+      "detail": "Tag Match: win without letting the opponents win a single game. Offline with CPUs (online requires friends).",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Continuous Winner",
+      "detail": "Trio Challenge: clear the selected stage. Offline with CPU teammates.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Peak Performer",
+      "detail": "Trio Challenge: clear the selected stage with an S rank. Offline with CPU teammates.",
+      "trackable": "Achievement star only.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Coin-Collecting Champ",
+      "detail": "Coin Battle: win with 50 or more coins in one run. Offline.",
+      "trackable": "Game Records keeps highest Coin Battle coins per round count (5/10/15).",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Golden Touch",
+      "detail": "Coin Battle: win with 100 or more coins in one run. Offline.",
+      "trackable": "Coin Battle record.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Block Star Pro",
+      "detail": "Sports and Puzzles: reach level 50 in Block Star (an in-minigame level). Offline mode exists.",
+      "trackable": "Achievement star; Score Attack high scores are recorded.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Block Star Boss",
+      "detail": "Reach level 99 in Block Star.",
+      "trackable": "Achievement star.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Stick and Spin Pro",
+      "detail": "Reach level 50 in Stick and Spin.",
+      "trackable": "Achievement star.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Stick and Spin Boss",
+      "detail": "Reach level 99 in Stick and Spin.",
+      "trackable": "Achievement star.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Puzzle Party Pro",
+      "detail": "Score 300 points in Mario's Puzzle Party.",
+      "trackable": "Score record.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Mountain",
+      "name": "Puzzle Party Boss",
+      "detail": "Score 600 points in Mario's Puzzle Party.",
+      "trackable": "Score record.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "A-Rank Master",
+      "detail": "Earn skill grade A in a Sports and Puzzles minigame. ONLINE (grades move with online wins/losses against random opponents). Needs NSO and other players.",
+      "trackable": "Per-minigame rank meter D-C-B-A-S (single-source description).",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "search summary citing GameFAQs guide 80299"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "S-Rank Legend",
+      "detail": "Earn skill grade S. ONLINE. SG_ACH calls it 'S-Rank Master'; verify in-game name.",
+      "trackable": "Per-minigame rank meter.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "CPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "5-Streak Master",
+      "detail": "Win 5 in a row in Survival. ONLINE-only mode, single player.",
+      "trackable": "Highest Survival streak is recorded (max 999).",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT",
+        "NIN_MODES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "10-Streak Champion",
+      "detail": "Win 10 in a row in Survival. ONLINE, single player.",
+      "trackable": "Survival record.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "Good Learner",
+      "detail": "Earn 3 Stars in a single Daily Challenge pack. ONLINE, single player. Packs rotate daily.",
+      "trackable": "Achievement star.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "NIN_MODES"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "Made the Ranks!",
+      "detail": "Place 50,000th or better on a single minigame's online leaderboard. ONLINE, can be pursued solo.",
+      "trackable": "Ranking shown with Game Records when connected.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "https://www.cbr.com/how-to-unlock-mario-party-superstars-impossible-achievement/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "Diligent Gamer",
+      "detail": "Place 10,000th or better on a single minigame leaderboard. ONLINE.",
+      "trackable": "Online ranking.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "Top-Tier Gamer",
+      "detail": "Place 1,000th or better on a single minigame leaderboard. ONLINE. Depends on other players' scores, so difficulty rises over time.",
+      "trackable": "Online ranking.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "Crowd-Pleaser",
+      "detail": "Receive applause 1,000 times. ONLINE (claps given at end of online games); depends on others.",
+      "trackable": "Mario Party Card shows claps received.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "achievement",
+      "constellation": "Crown",
+      "name": "Making Friends of Foes",
+      "detail": "Receive applause 5,000 times. ONLINE; depends on others.",
+      "trackable": "Mario Party Card claps total.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "SG_ACH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistics",
+      "name": "Game Records (bulletin board)",
+      "detail": "Newest minigame records, minigame win percentage, Mt. Minigames records, most recent photos; online minigame record rankings when connected.",
+      "trackable": "Data House > bulletin board.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistics",
+      "name": "Mario Party Card",
+      "detail": "Name, title, level, total play time, claps received, coins collected, Mt. Minigames survival score; player-chosen favorite board, minigame and home console Mario Party game. Visible to others online.",
+      "trackable": "Data House > card on the shelf.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "statistics",
+      "name": "Mt. Minigames records",
+      "detail": "Coin Battle: highest coins per round count (5/10/15). Survival: highest win streak, max 999. Sports and Puzzles: Score Attack high scores for puzzle games. Free Play: wins/losses only until you exit; High-Score/Endless scores.",
+      "trackable": "Mt. Minigames / Game Records.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Mario Party Level",
+      "detail": "Rises by playing and winning boards and minigames. Gates Toad's Shop stock. Shown on the Mario Party Card.",
+      "trackable": "Mario Party Card.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_DH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Level cap",
+      "detail": "Levels reach at least 99 (shop unlocks at Lv 99 in two guides). That 99 is the hard cap is not officially confirmed; several guides call 50 the max, which conflicts with the Lv 60-99 unlocks.",
+      "trackable": "Mario Party Card.",
+      "confidence": "medium",
+      "sources": [
+        "MPL",
+        "SG_ENC"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Level unlock schedule",
+      "detail": "Lv5 five stickers; Lv10 Neon, Mushroom cards; Lv15 four stickers; Lv20 Illumination, Pipe cards; Lv25 four stickers; Lv30 Factory, Gorgeous, Premium cards; Lv35 and Lv40 four stickers each; Lv50 Staff Credits in Data House; Lv60/70/80/90/99 more character encyclopedia pages.",
+      "trackable": "Level on card; stock in Toad's Shop.",
+      "confidence": "medium",
+      "sources": [
+        "MPL",
+        "WIKI_STK",
+        "WIKI_DH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "shop",
+      "name": "Toad's Shop",
+      "detail": "Sells music, stickers, card designs and encyclopedia articles for coins. Stock depends on player level. Purchases of stickers are reported per account.",
+      "trackable": "Toad's Shop in Village Square. Owned/sold-out marking NOT confirmed.",
+      "confidence": "high",
+      "sources": [
+        "https://www.mariowiki.com/Toad%27s_Shop",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "shop",
+      "name": "Coin sources",
+      "detail": "Boards (stars/coins), Mt. Minigames and Daily Challenge. Coin Battle: 10/3/2/0 by placing, final Bonus Minigame doubles; Tag Match and Daily Challenge: each Star converts to 30 coins.",
+      "trackable": "Coins collected on Mario Party Card.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_MT",
+        "search summary of ag.hyperxgaming.com/article/12322"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Stickers: 67",
+      "detail": "43 available by default, 24 bought in Toad's Shop. Prices (coins): no level: BWAHAHA! 200, Cut it out! 20, You got this! 20. Lv5: Ticktock!, All me!, Grrr..., But...why? 50 each, You wouldn't! 200. Lv15: Yay!, Close one!, Can't wait!, Bad luck! 50 each. Lv25: Gehehheh!, Betrayal!, No way!, There it is! 50 each. Lv35: Now!, Next time!, Go, go!, You're on! 100 each. Lv40: Fweet!, Ding-ding!, Lucky!, Ready for this? 100 each. Sum of the 24 = 1,840 coins (computed).",
+      "trackable": "Shop/sticker selection; no owned-count screen confirmed.",
+      "confidence": "high",
+      "sources": [
+        "WIKI_STK",
+        "MPL",
+        "CPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Mario Party Card background designs: 15",
+      "detail": "Default Pop (1); free on first play of each of the 5 boards; bought: Retro 50, Digital 50, Neon 100 and Mushroom 100 (Lv10), Illumination 150 and Pipe 150 (Lv20), Factory 500, Gorgeous 500, Premium 999 (Lv30). Sum of bought = 2,599 (computed).",
+      "trackable": "Data House > card customization.",
+      "confidence": "medium",
+      "sources": [
+        "MPL",
+        "WIKI_DH",
+        "CPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "customization",
+      "name": "Player card customization",
+      "detail": "Background design, title (from achievements; 'Rookie' is the default), favorite board, minigame and home console Mario Party game.",
+      "trackable": "Data House > Mario Party Card.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-badges/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Music tracks: about 140-141",
+      "detail": "Wiki groups sum to 141: 12 from the start (6 modern board + 6 homestretch), 5 classic board tracks (play each board, then buy), 124 bought. A fan checklist says 140.",
+      "trackable": "Data House > gramophone; favorites with heart icon. No owned/total counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_MUS",
+        "CPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "shop",
+      "name": "Music shop prices (pack level)",
+      "detail": "Each of the 5 board packs 200 (after first play); Mario Party 270, MP2 420, MP3 390, MP4 150, MP5 180, MP6 210, MP7 150, MP8 60, MP9 120, MP10 90; Mt. Minigames 510; Village Square 540; Events 660; Everyone's a Super Star!, Name the World!, Millennial Star 999 each after watching the credits. Other guides give different MP7 figures (1,500).",
+      "trackable": "Toad's Shop.",
+      "confidence": "low",
+      "sources": [
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Encyclopedia: characters 49, games 10, boards 5, tips 34",
+      "detail": "Total 98 if the tips count is right. Characters: 22 buyable from start, then Lv60 +5, Lv70 +6, Lv80 +6, Lv90 +5, Lv99 +5; 100 coins each. Games 100 each; boards 100 each after playing the board; tips 40 or 60. SG_ENC lists only 37 characters (86 total), apparently missing the Lv60/70 tiers.",
+      "trackable": "Data House > encyclopedia. No completion counter confirmed.",
+      "confidence": "medium",
+      "sources": [
+        "MPL",
+        "CPL",
+        "SG_ENC"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Staff Credits",
+      "detail": "Added to the Data House at Level 50; watching them to the end unlocks three 999-coin credit themes in the shop.",
+      "trackable": "Data House.",
+      "confidence": "medium",
+      "sources": [
+        "WIKI_DH",
+        "MPL"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "online",
+      "name": "Online requirements",
+      "detail": "Online features need Nintendo Switch Online, a Nintendo Account and internet. Survival and Daily Challenge are online-only, one player. All modes playable online; up to 3 players on one system online.",
+      "trackable": "Mt. Minigames entrances (Daily Challenge shows closed offline).",
+      "confidence": "high",
+      "sources": [
+        "NIN_MODES",
+        "NIN_STORE",
+        "WIKI_MT"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "local",
+      "name": "Local play",
+      "detail": "Single system 1-4 players; local wireless 2-4; online 1-4.",
+      "trackable": "Nintendo store listing.",
+      "confidence": "high",
+      "sources": [
+        "NIN_STORE"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "Daily Challenge offers three themed packs that rotate daily; no date-exclusive reward was found. Online-dependent achievements rely on Nintendo's online service and other players; leaderboard places get harder over time.",
+      "trackable": "n/a",
+      "confidence": "low",
+      "sources": [
+        "NIN_MODES",
+        "WIKI_MT",
+        "https://www.cbr.com/how-to-unlock-mario-party-superstars-impossible-achievement/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "random",
+      "name": "Bonus Stars",
+      "detail": "Nine possible; two awarded, or three in games of 30+ turns. Classic option: Rich, Minigame, Eventful only. Random selection in Superstars implied, not explicitly confirmed. Affects Bonus Hoarder.",
+      "trackable": "End-of-game ceremony.",
+      "confidence": "medium",
+      "sources": [
+        "https://www.mariowiki.com/Bonus_Star"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "random",
+      "name": "Random elements affecting progression",
+      "detail": "Dice rolls, which minigame plays between rounds, Hidden Block contents, rotating Daily Challenge packs.",
+      "trackable": "n/a",
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mario_Party_Superstars",
+        "NIN_MODES",
+        "SG_ACH"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "time",
+      "name": "HowLongToBeat (as shown on Deku Deals)",
+      "detail": "Main 9 h; Main + Extra 21.5 h (another snapshot 22 h); Completionist 68 h. User-submitted; howlongtobeat.com not accessible. 68 h is hard to reconcile with 5,000 applause, so do not treat it as time for all 60.",
+      "trackable": "n/a",
+      "confidence": "medium",
+      "sources": [
+        "https://www.dekudeals.com/items/mario-party-superstars"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Stars, coins, held items, turn number, placing during a match",
+      "where": "In-match HUD",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "In-game achievements (60 stars in constellations)",
+      "where": "Data House, Kamek's crystal ball",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Total play time, coins collected, online claps, Survival score, level, title, favorite board and minigames",
+      "where": "Data House, Mario Party Card",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Minigame records, minigame win percentage, Mt. Minigames records, recent photos",
+      "where": "Data House, Game Records bulletin board. No per-board wins or games-played record is listed by the source.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Post-match charts (coins earned, distance, minigame wins)",
+      "where": "Results sequence",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-minigame records for high score minigames",
+      "where": "Data House > Game Records",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Minigame win percentage",
+      "where": "Data House > Game Records",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Mt. Minigames records",
+      "where": "Data House > Game Records",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Survival highest win streak (max 999)",
+      "where": "Shown before the Survival course; survival score also on Mario Party Card",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Coin Battle best coin total per round count (5/10/15)",
+      "where": "Shown before starting Coin Battle",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Score Attack best score (puzzle minigames)",
+      "where": "Minigame menu when the Score Attack version is selected",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Free Play wins and losses",
+      "where": "Free Play, cleared on leaving",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Online minigame ranking",
+      "where": "Data House > Game Records > check ranking (online)",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Achievements (60 stars)",
+      "where": "Data House crystal ball",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Total play time, coins collected, online claps, level",
+      "where": "Mario Party Card",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Achievements completed (lit stars, per constellation)",
+      "where": "Data House > Kamek's crystal ball",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Mario Party Level",
+      "where": "Mario Party Card",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Total play time",
+      "where": "Mario Party Card",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Claps received",
+      "where": "Mario Party Card",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Coins collected",
+      "where": "Mario Party Card",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Survival score / highest streak",
+      "where": "Mario Party Card; Game Records",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Minigame win percentage",
+      "where": "Data House > bulletin board (Game Records)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-minigame records and online rankings",
+      "where": "Data House > bulletin board (rankings need connection)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Coin Battle highest coins per round count",
+      "where": "Mt. Minigames records",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Sports and Puzzles high scores",
+      "where": "Mt. Minigames records",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Per-minigame skill rank D to S (online)",
+      "where": "Sports and Puzzles",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "classification": [
+    {
+      "source": "Nintendo US store page",
+      "genres": [
+        "Party",
+        "Tabletop board game"
+      ],
+      "themes": [],
+      "otherTags": [
+        "Action",
+        "Minigames",
+        "Compete online"
+      ],
+      "url": "https://www.nintendo.com/us/store/products/mario-party-superstars-switch/",
+      "scout": "a"
+    },
+    {
+      "source": "Nintendo Australia page",
+      "genres": [
+        "Party",
+        "Multiplayer"
+      ],
+      "themes": [],
+      "url": "https://www.nintendo.com/au/games/nintendo-switch/mario-party-superstars",
+      "scout": "a"
+    },
+    {
+      "source": "Wikipedia infobox (English)",
+      "genres": [
+        "Party"
+      ],
+      "themes": [],
+      "url": "https://en.wikipedia.org/wiki/Mario_Party_Superstars",
+      "scout": "a"
+    },
+    {
+      "source": "Japanese Wikipedia",
+      "genres": [
+        "パーティーゲーム (party game)"
+      ],
+      "themes": [],
+      "url": "https://ja.wikipedia.org/wiki/マリオパーティ_スーパースターズ",
+      "scout": "a"
+    },
+    {
+      "source": "Super Mario Wiki",
+      "genres": [
+        "Party"
+      ],
+      "themes": [],
+      "url": "https://www.mariowiki.com/Mario_Party_Superstars",
+      "scout": "a"
+    },
+    {
+      "source": "Wikipedia infobox",
+      "genres": [
+        "Party"
+      ],
+      "themes": [],
+      "url": "https://en.wikipedia.org/wiki/Mario_Party_Superstars",
+      "scout": "b"
+    },
+    {
+      "source": "Wikipedia infobox",
+      "genres": [
+        "Party"
+      ],
+      "themes": [],
+      "url": "https://en.wikipedia.org/wiki/Mario_Party_Superstars",
+      "scout": "c"
+    },
+    {
+      "source": "Super Mario Wiki infobox",
+      "genres": [
+        "Party"
+      ],
+      "themes": [],
+      "url": "https://www.mariowiki.com/Mario_Party_Superstars",
+      "scout": "c"
+    },
+    {
+      "source": "Nintendo US store",
+      "genres": [
+        "Action",
+        "Party",
+        "Tabletop"
+      ],
+      "themes": [],
+      "url": "https://www.nintendo.com/us/store/products/mario-party-superstars-switch/",
+      "scout": "c"
+    },
+    {
+      "source": "Deku Deals",
+      "genres": [
+        "Action",
+        "Party"
+      ],
+      "themes": [],
+      "url": "https://www.dekudeals.com/items/mario-party-superstars",
+      "scout": "c"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Latest version found is 1.1.1 (22-23 March 2022): bug fixes (Data House minigame rankings stall, several minigames not ending, Stick and Spin, Ice-Rink Risk). No board or content additions in any patch found. No 2025-2026 update found.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Nintendo's store lists Switch 2 compatibility as supported. No official Switch 2 Edition found (a Fandom page claiming one is not credible).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Switch is the only platform; no TrueAchievements/TrueTrophies page applies.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Latest version found is 1.1.1 (March 2022): fixed a progress block when viewing minigame rankings in the Data House; fixed minigames not ending in Ice-Rink Risk, Dizzy Dancing, Catch You Letter and Cheep Cheep Chase; fixed Stick and Spin slowing down at high scores. No later patch found as of 2027-01-01.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Version 1.1.0 (October 29, 2021) fixed an encyclopedia tab crash and made general improvements.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Latest version found: 1.1.1 (22 March 2022 NA, 23 March EU/JP). Fixed a freeze viewing minigame rankings in the Data House; confirmation before ending a Friend House session with B; minigames not ending in Ice-Rink Risk, Dizzy Dancing, Catch You Letter, Cheep Cheep Chase; Stick and Spin slowing down at high scores and forcing the game to end; Ice-Rink Risk out-of-bounds.",
+      "confidence": "high",
+      "sources": [
+        "PN_UPD",
+        "https://www.mariowiki.com/Mario_Party_Superstars"
+      ],
+      "scout": "c"
+    },
+    {
+      "note": "Version 1.1.0 (launch, late October 2021): fixed crash switching encyclopedia tabs with Urchin's page selected, other fixes. No content added by either update that any source mentions.",
+      "confidence": "high",
+      "sources": [
+        "PN_UPD"
+      ],
+      "scout": "c"
+    },
+    {
+      "note": "No Switch 2 Edition or newer patch found; Nintendo lists it as Switch 2 compatible.",
+      "confidence": "medium",
+      "sources": [
+        "NIN_STORE",
+        "https://www.nintendo.com/en-gb/Support/Nintendo-Switch/Game-Updates/How-to-Update-Mario-Party-Superstars-2070552.html"
+      ],
+      "scout": "c"
+    },
+    {
+      "note": "completionism.ca lists 68 'achievements' including fan-site ones (Sticker Collector, Superstar Soundtrack, Max Level, Living Encyclopedia etc.). These are not among the 60 in-game achievements.",
+      "confidence": "medium",
+      "sources": [
+        "CPL",
+        "WIKI_DH"
+      ],
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "No official source for the full setup menu. Exact English labels for bonus-star options, minigame packs and CPU levels are unverified.",
+    "Whether any setting (turns, bonus stars, packs, handicap, CPU level) is restricted or behaves differently when playing alone vs CPU. No source states a restriction.",
+    "Handicap range and whether it applies to CPUs.",
+    "Whether the game records board wins, games played per board, wins by CPU difficulty, or a per-board high score. None of the sources showed one; assume no trophy can depend on it until checked in game.",
+    "Whether cumulative achievements show a progress number (e.g. 12/50) or only completed/not completed.",
+    "Full contents of the post-match statistics screen.",
+    "Exact condition for the board-linked card designs (play vs win, turn length, CPU allowed).",
+    "Achievement wording and thresholds come from one third-party guide with some '?' values; constellation names differ between sources.",
+    "Whether achievements or records count when playing solo vs CPU, on Easy CPU, or with a handicap.",
+    "Yoshi's Tropical Island maximum Thwomp toll (999 vs 50).",
+    "Prices not found: Space Land patrol, Woody Woods Monty Mole (variable), Horror Land Boo/teleport/time-change fees.",
+    "When the shop inventory updates during a match.",
+    "Whether Boo appears with the same 50-coin Star price on every board other than Peach's Birthday Cake.",
+    "Themes: no source consulted lists any theme.",
+    "System-level achievement absence is from recollection only.",
+    "No source explicitly states that Free Play, Sports and Puzzles or Coin Battle can be played offline by one person against CPUs. It is expected from the 1-4 player listing but should be checked in game.",
+    "Whether Tag Match can be started by a single human (with CPU partner and CPU opponents) rests on the wiki's 'available in Offline Play with CPUs'; the same wiki table says 2 or 4 players. Verify the minimum human count in game.",
+    "Whether CPU difficulty is selectable in Free Play, Coin Battle, Tag Match and Sports and Puzzles, and whether achievements or records count against CPU or on Easy, is unknown.",
+    "Trio Challenge: the names or themes of the 6 stages, their minigame lists, where clears and ranks are displayed, the rank criteria, and which stage the 'selected stage' achievements refer to are all unconfirmed.",
+    "Skill grade (D to S): unconfirmed which screen shows it, whether it requires online play, and how it is earned. One guide set places it in Sports and Puzzles; achievement wording elsewhere just says 'in a minigame'. The online-only constellation placement suggests it may be earned only online.",
+    "Exact layout of Data House Game Records (whether it lists all 17 high-score minigames, Trio Challenge ranks, Coin Battle records) is unconfirmed; only a short wiki summary was found.",
+    "Whether high-score records can be set offline and with CPUs, and whether team (2 vs. 2) records are saved with a CPU partner, is unknown.",
+    "Whether Survival has its own online leaderboard, and whether the streak survives a disconnect, is unconfirmed.",
+    "Whether the encyclopedia shows a completion counter is unconfirmed. Achievement names for full encyclopedia sets come from one checklist site only.",
+    "Total achievement count: Data House wiki says 60 stars, completionism.ca says 68 items. The difference (possibly encyclopedia, level or other achievements) is unresolved.",
+    "GameFAQs, Fandom, Twinfinite and Nintendo Life pages refused automated access.",
+    "Whether achievements progress in games against CPUs only, at any CPU difficulty, or with other conditions (turn count, local multiplayer, which profile gets credit). No source states it.",
+    "Whether cumulative achievements (50 games, 100 minigame wins, space landings, Koopa Bank, 1,000 coins) show partial progress anywhere. None found; treat as no counter.",
+    "Whether the achievement screen shows a total (x/60) or only lit stars.",
+    "Any reward for completing all 60 achievements.",
+    "In-game names for Starlit Destiny/Star Finder, S-Rank Legend/S-Rank Master, and exact in-game condition wording.",
+    "Per-board statistics (times played, wins per board): none found. Number of Mario Party games played or won: no counter confirmed.",
+    "Whether Data House records are per Switch user profile or per save, and what guests/other local players accrue.",
+    "Official level cap and XP values per activity.",
+    "Whether Toad's Shop marks owned items, removes them, or shows an owned/total count.",
+    "Whether the encyclopedia, music list or sticker list display completion counts.",
+    "Tips entry count (34) and music prices rest on weak or conflicting sources; total coin cost of 100% not computed.",
+    "Whether CPUs can give applause, and whether friend-room games count toward claps.",
+    "Photos/album: Game Records shows recent photos, but no collectible photo set or count was found.",
+    "Any date-locked or event content: none found, not proven absent.",
+    "TrueAchievements/TrueTrophies not applicable (Switch only); no source gave themes."
+  ],
+  "sourceKeys": {
+    "c": {
+      "WIKI_DH": "https://www.mariowiki.com/Data_House",
+      "SG_ACH": "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-achievements/",
+      "MPL": "https://mariopartylegacy.com/mario-party-superstars/unlockables-achievements-stickers-guide",
+      "WIKI_MT": "https://www.mariowiki.com/Mt._Minigames",
+      "WIKI_STK": "https://www.mariowiki.com/List_of_stickers_in_Mario_Party_Superstars",
+      "WIKI_MUS": "https://www.mariowiki.com/Mario_Party_Superstars_sound_test",
+      "SG_ENC": "https://samurai-gamers.com/mario-party-superstars/how-to-unlock-all-encyclopedia-entries/",
+      "CPL": "https://www.completionism.ca/games/64",
+      "NIN_MODES": "https://mariopartysuperstars.nintendo.com/modes-and-multiplayer/",
+      "NIN_STORE": "https://www.nintendo.com/us/store/products/mario-party-superstars-switch/",
+      "PN_UPD": "https://www.perfectly-nintendo.com/mario-party-superstars-switch-software-updates/"
+    }
+  }
+}
