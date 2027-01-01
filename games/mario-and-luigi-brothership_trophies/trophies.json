@@ -15,7 +15,7 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 5,
     "estimatedHours": "45-60h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed. Audit round 2: revise (MLBRO-019 named the wrong quest for Petit Islet); replaced with A Vision in Pink, checked on the Super Mario Wiki, and the minor findings were applied (6 Expert challenges instead of 12 in the base list).",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -224,19 +224,19 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "About half of them are in the Soli-Tree, the last area. Look for them before the last battle."
+      "notes": "About half of them are in the final area. Look for them before the last battle."
     },
     {
       "id": "MLBRO-019",
-      "name": "Isle Be Back",
-      "description": "Complete the side quest Monster Mania: Level 1 on Petit Islet.",
+      "name": "Love Is in the Isle",
+      "description": "Complete the side quest A Vision in Pink.",
       "tier": "bronze",
       "type": "sidequest",
-      "verification": "Monster Mania: Level 1 shows as completed in the Side Quests list in the Adventure Log.",
+      "verification": "A Vision in Pink shows as completed in the Side Quests list in the Adventure Log.",
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Petit Islet is in the Brrrning Sea. You cannot link islets, so use the cannon to reach it. Finish the quest before the last battle."
+      "notes": "It starts on Merrygo Island and takes you to Dinkee Islet, which you can reach after you link Lottacoins Island. Break the rocks there. The quest disappears after you link Skorcheen Island."
     },
     {
       "id": "MLBRO-020",
@@ -359,14 +359,14 @@
     {
       "id": "MLBRO-030",
       "name": "Excellent Brothers",
-      "description": "Clear all 12 Expert challenges.",
-      "tier": "gold",
+      "description": "Clear 6 of the 12 Expert challenges.",
+      "tier": "silver",
       "type": "challenge",
-      "verification": "The ten Bros. Attack Expert challenges, Jump-Combo Expert and Hammer-Combo Expert show as cleared in Adventure Log, Challenges.",
+      "verification": "Six challenges with Expert in the name show as cleared in Adventure Log, Challenges.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each one asks for 30 EXCELLENT ratings. Use each attack as soon as you learn it, so they do not pile up at the end."
+      "notes": "Each one asks for 30 EXCELLENT ratings with one attack. There is one for each Bros. Attack, one for jumps and one for hammers."
     },
     {
       "id": "MLBRO-031",
@@ -396,7 +396,7 @@
       "id": "MLBRO-033",
       "name": "Not a Scratch",
       "description": "Clear the challenge Damage Dodger.",
-      "tier": "silver",
+      "tier": "gold",
       "type": "challenge",
       "verification": "The challenge Damage Dodger shows as cleared in Adventure Log, Challenges.",
       "missable": false,
@@ -442,7 +442,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Do It Yourself is easier against weak enemies, without wear, gloves or accessories."
+          "notes": "Work on Zokket Buster and Minion Buster as you go, because it is unconfirmed whether those enemies stay easy to find late in the game. Do It Yourself is easier against weak enemies."
         },
         {
           "id": "MLBROPG-003",
