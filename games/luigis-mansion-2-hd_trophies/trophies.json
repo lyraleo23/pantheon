@@ -14,7 +14,7 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 5,
     "estimatedHours": "20-28h",
-    "notes": "Genesis Mode: remaster of a 3DS game, on Switch only, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long ScareScraper completion (random ghosts) in a separate block outside the base Platinum. Exact 3-star targets, the total number of ghost types and the last ScareScraper boss are in conflict between sources and are not quoted. Mission names and several facts come from sources on the 3DS version; no content difference was reported for HD. Points to check in game: how mission select shows cleared and bonus missions; whether solo ScareScraper works with no connection; what the ScareScraper results screen shows. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: remaster of a 3DS game, on Switch only, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long ScareScraper completion (random ghosts) in a separate block outside the base Platinum. Exact 3-star targets, the total number of ghost types and the last ScareScraper boss are in conflict between sources and are not quoted. Mission names and several facts come from sources on the 3DS version; no content difference was reported for HD. Points to check in game: how mission select shows cleared and bonus missions; whether solo ScareScraper works with no connection; what the ScareScraper results screen shows. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (Surprise mode opens after one clear of each mode, not 25 floors, so it was no proof for LM2HDPG-002); fixed, and the minor findings were applied except for LM2HDPG-005, kept as the capstone of the block.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -111,14 +111,15 @@
     },
     {
       "id": "LM2HD-009",
-      "name": "Bigger They Come",
-      "description": "Defeat Big Boo.",
-      "tier": "silver",
-      "type": "boss",
-      "verification": "The Boo Canister in E. Gadd's Vault shows Big Boo under the mission Ambush Maneuver.",
+      "name": "Nothing to See Here",
+      "description": "Find a secret bonus room behind a hidden door.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "You enter the room, and there is treasure or a minigame inside.",
       "missable": false,
-      "secret": true,
-      "origin": "original"
+      "secret": false,
+      "origin": "original",
+      "notes": "Use the Dark-Light Device on walls that look too empty. The mission Visual Tricks has one in the Mudroom Exterior."
     },
     {
       "id": "LM2HD-010",
@@ -134,10 +135,10 @@
     {
       "id": "LM2HD-011",
       "name": "Fetch!",
-      "description": "Capture Polterpup.",
+      "description": "Catch Polterpup in the mission Doggone Key.",
       "tier": "bronze",
-      "type": "mechanic",
-      "verification": "Polterpup has an entry in the Ghost Container in E. Gadd's Vault.",
+      "type": "story",
+      "verification": "The mission Doggone Key shows as cleared on the mission select screen.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -169,14 +170,14 @@
     {
       "id": "LM2HD-014",
       "name": "Man's Best Ghost",
-      "description": "Let a Golden Bone save you after you lose all your health.",
+      "description": "Find a Golden Bone.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "Polterpup appears and revives Luigi.",
+      "verification": "Luigi picks up the Golden Bone during the mission.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The bone can turn up in empty furniture once you have collected some gold in the mission. You can only find one per attempt."
+      "notes": "It can turn up in empty furniture once you have collected some gold in the mission. If you lose all your health, Polterpup uses it to revive you."
     },
     {
       "id": "LM2HD-015",
@@ -194,7 +195,7 @@
       "id": "LM2HD-016",
       "name": "Spotless Record",
       "description": "Clear any mission with no health lost.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "challenge",
       "verification": "The results screen at the end of the mission shows no health lost.",
       "missable": false,
@@ -324,11 +325,11 @@
         },
         {
           "id": "LM2HDPG-002",
-          "name": "Full of Surprises",
+          "name": "Seventy-Five Floors Up",
           "description": "Clear 25 floors in Hunter, Rush and Polterpup modes.",
           "tier": "gold",
           "type": "challenge",
-          "verification": "Surprise mode opens in the host settings.",
+          "verification": "Endless opens for Hunter, Rush and Polterpup in the host settings.",
           "missable": false,
           "secret": false,
           "origin": "original",
@@ -356,7 +357,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "You need all gems, Boos and upgrades, and every type of ghost at least once. Many of them only appear in the ScareScraper as random bosses, so this takes a lot of runs."
+          "notes": "You need all gems, Boos and upgrades, and every type of ghost at least once. Many of them only appear in the ScareScraper as random bosses. The boss of the last floor is always the same, so choose runs of 10 floors or more, and expect dozens of them."
         },
         {
           "id": "LM2HDPG-005",
