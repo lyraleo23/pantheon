@@ -15,10 +15,10 @@
     "releaseYear": 2026,
     "estimatedDifficulty": 6,
     "estimatedHours": "15-22h",
-    "notes": "Genesis Mode: Switch 2 exclusive, no system achievements. The game has its own Achievements menu (five medals and the unlock conditions), which does not block this list: it is used only as proof. Assumes version 1.1.1, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no ranked match, and the long completion in a separate block outside the base Platinum. No lifetime statistics and no description of the post-match screen were found, so mechanic trophies are proved by what happens on the court. Points to check in game: which modes count as matches played; whether a clear of the Co-op Ring Shot with CPU players gives the unlock; whether the 1.1.0 Black Hole Racket counts for the ? Block Racket; whether Adventure can be revisited after the credits. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a serve trophy asked for less than its proof; Swing Mode had no trophy); both fixed, and the minor findings applied. The 100-match trophy was removed, because one of the five medals already needs it.",
+    "notes": "Genesis Mode: Switch 2 exclusive, no system achievements. The game has its own Achievements menu (five medals and the unlock conditions), which does not block this list: it is used only as proof. Assumes version 1.1.1, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no ranked match, and the long completion in a separate block outside the base Platinum. No lifetime statistics and no description of the post-match screen were found, so mechanic trophies are proved by what happens on the court. Points to check in game: which modes count as matches played; whether a clear of the Co-op Ring Shot with CPU players gives the unlock; whether the 1.1.0 Black Hole Racket counts for the ? Block Racket; whether Adventure can be revisited after the credits. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a serve trophy asked for less than its proof; Swing Mode had no trophy); both fixed, and the minor findings applied. The 100-match trophy was removed, because one of the five medals already needs it. Audit round 2: approved, medium confidence; all five minor findings applied, including a new bronze trophy for the Ring Shot match.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -31,7 +31,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each lesson teaches one type of shot, and the same controls work in the other modes."
+      "notes": "The lessons teach movement, serves and shots, and the same controls work in the other modes."
     },
     {
       "id": "MTF-002",
@@ -208,6 +208,18 @@
     },
     {
       "id": "MTF-017",
+      "name": "Through the Hoops",
+      "description": "Win a Ring Shot match in Mix It Up.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The match ends with you as the winner.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Hit the ball through the rings to score before the time ends."
+    },
+    {
+      "id": "MTF-018",
       "name": "Feeding Time",
       "description": "Win a Forest Court Match.",
       "tier": "bronze",
@@ -219,7 +231,7 @@
       "notes": "Feed the Piranha Plants to make the court larger on your rival's side."
     },
     {
-      "id": "MTF-018",
+      "id": "MTF-019",
       "name": "Extra Ball",
       "description": "Win a Pinball Match.",
       "tier": "bronze",
@@ -230,7 +242,7 @@
       "origin": "original"
     },
     {
-      "id": "MTF-019",
+      "id": "MTF-020",
       "name": "Factory Settings",
       "description": "Win a Racket Factory Match.",
       "tier": "bronze",
@@ -242,7 +254,7 @@
       "notes": "New Fever Rackets arrive on the court during the match."
     },
     {
-      "id": "MTF-020",
+      "id": "MTF-021",
       "name": "Flower Power Play",
       "description": "Win a Wonder Court Match.",
       "tier": "bronze",
@@ -254,7 +266,7 @@
       "notes": "Hit the Wonder Flowers to start their effects."
     },
     {
-      "id": "MTF-021",
+      "id": "MTF-022",
       "name": "Out of Orbit",
       "description": "Win a Galaxy Court Match.",
       "tier": "bronze",
@@ -266,7 +278,7 @@
       "notes": "This match is part of a free update, so install the latest version."
     },
     {
-      "id": "MTF-022",
+      "id": "MTF-023",
       "name": "Pest Control",
       "description": "Clear the Piranha Plant Challenge on Advanced.",
       "tier": "silver",
@@ -278,7 +290,7 @@
       "notes": "Clear Beginner and Intermediate first. Three misses end the challenge."
     },
     {
-      "id": "MTF-023",
+      "id": "MTF-024",
       "name": "Ringmaster",
       "description": "Clear the 2P Co-op Ring Shot on Advanced.",
       "tier": "silver",
@@ -287,10 +299,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Clear Beginner and Intermediate first."
+      "notes": "Clear Beginner and Intermediate first. You can add a CPU partner, but if Wiggler does not appear after the clear, try with a second player."
     },
     {
-      "id": "MTF-024",
+      "id": "MTF-025",
       "name": "Panel Beater",
       "description": "Clear Auto Tennis on Advanced.",
       "tier": "silver",
@@ -302,7 +314,7 @@
       "notes": "Clear Beginner and Intermediate first. Yellow panels give more points than blue ones."
     },
     {
-      "id": "MTF-025",
+      "id": "MTF-026",
       "name": "Running a Fever",
       "description": "Win a point with a Fever Shot.",
       "tier": "bronze",
@@ -314,7 +326,7 @@
       "notes": "You start each match with one Fever Shot ready."
     },
     {
-      "id": "MTF-026",
+      "id": "MTF-027",
       "name": "Take Your Medicine",
       "description": "Return a rival's Fever Shot before it bounces and win the point.",
       "tier": "silver",
@@ -326,7 +338,7 @@
       "notes": "Choose a rival with the Flame, Ice or Mud Racket. Their effects start where the ball bounces, so you can see that you stopped them."
     },
     {
-      "id": "MTF-027",
+      "id": "MTF-028",
       "name": "Court Casualty",
       "description": "Take a rival's HP to zero in a doubles match.",
       "tier": "bronze",
@@ -338,7 +350,7 @@
       "notes": "Rackets with fire, such as the Flame Racket, can hurt rivals."
     },
     {
-      "id": "MTF-028",
+      "id": "MTF-029",
       "name": "Shooting Star",
       "description": "Win a point with a Star Shot.",
       "tier": "bronze",
@@ -350,7 +362,7 @@
       "notes": "Hit a flat shot while you stand on a star point."
     },
     {
-      "id": "MTF-029",
+      "id": "MTF-030",
       "name": "Nice One",
       "description": "Win a point with a Nice serve that your rival does not return.",
       "tier": "bronze",
@@ -362,7 +374,7 @@
       "notes": "Hit the ball at the highest point of the toss. An easy CPU level helps."
     },
     {
-      "id": "MTF-030",
+      "id": "MTF-031",
       "name": "Old School",
       "description": "Win a Free Play match with no Fever Rackets.",
       "tier": "bronze",
@@ -373,7 +385,7 @@
       "origin": "original"
     },
     {
-      "id": "MTF-031",
+      "id": "MTF-032",
       "name": "Full Swing",
       "description": "Win a Swing Mode match.",
       "tier": "bronze",
@@ -385,7 +397,7 @@
       "notes": "You swing a Joy-Con 2 or a Joy-Con like a racket. You can play against the CPU."
     },
     {
-      "id": "MTF-032",
+      "id": "MTF-033",
       "name": "Chained to the Court",
       "description": "Play 20 matches and unlock Chain Chomp.",
       "tier": "silver",
@@ -397,7 +409,7 @@
       "notes": "Wins and losses count. Quick Play is the fastest option."
     },
     {
-      "id": "MTF-033",
+      "id": "MTF-034",
       "name": "Going Pro",
       "description": "Beat a Pro CPU in a singles match in Free Play.",
       "tier": "silver",
@@ -409,7 +421,7 @@
       "notes": "Beat an Intermediate CPU and then an Expert CPU to open this level."
     },
     {
-      "id": "MTF-034",
+      "id": "MTF-035",
       "name": "Cure for the Fever",
       "description": "Beat an Ace CPU in a singles match in Free Play.",
       "tier": "gold",
@@ -421,7 +433,7 @@
       "notes": "To open this level, beat a Pro CPU and earn at least one of the five medals in the Achievements menu."
     },
     {
-      "id": "MTF-035",
+      "id": "MTF-036",
       "name": "Temperature Rising",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -491,7 +503,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "One medal needs the 4P Co-op Ring Shot on Advanced. You can add CPU players to fill the team."
+          "notes": "The medals are for finishing Adventure, winning every tournament, earning every star in All Trials, clearing all four Score Challenges on Advanced and playing 100 matches. You can add CPU players to the 4P Co-op Ring Shot, but if the medal does not appear, try with more people."
         }
       ]
     }
