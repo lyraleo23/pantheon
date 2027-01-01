@@ -14,8 +14,8 @@
     "themes": [],
     "releaseYear": 2021,
     "estimatedDifficulty": 5,
-    "estimatedHours": "25-35h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The 60 in-game achievements of the Data House are only used as proof, and the 10 online ones are left out. Assumes version 1.1.1. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against the CPU, no Survival or Daily Challenge, and the long completion in a separate block outside the base Platinum. No counter of games or wins per board was confirmed, so each board win is proved by the final standings. Points to check in game: whether the in-game achievements count in games against the CPU only; whether Coin Battle, Free Play and Sports and Puzzles can be played alone offline; the English names of the CPU levels. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a note on how the board designs unlock was probably wrong; the list had no trophy for minigames during a game, for the gimmick of Yoshi's Tropical Island or for Stick and Spin); three trophies were added, level 99 was replaced by Block Star level 99, and the minor findings were applied. Space Land keeps only its win, because being chased three times in one game depends on rivals.",
+    "estimatedHours": "15-25h",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The 60 in-game achievements of the Data House are only used as proof, and the 10 online ones are left out. Assumes version 1.1.1. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against the CPU, no Survival or Daily Challenge, and the long completion in a separate block outside the base Platinum. No counter of games or wins per board was confirmed, so each board win is proved by the final standings. Points to check in game: whether the in-game achievements count in games against the CPU only; whether Coin Battle, Free Play and Sports and Puzzles can be played alone offline; the English names of the CPU levels. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a note on how the board designs unlock was probably wrong; the list had no trophy for minigames during a game, for the gimmick of Yoshi's Tropical Island or for Stick and Spin); three trophies were added, level 99 was replaced by Block Star level 99, and the minor findings were applied. Space Land keeps only its win, because being chased three times in one game depends on rivals. Audit round 2: revise (a tip implied that the player chooses where to place a Piranha Plant; level 50 had no confirmed length and may be a long grind); the tip was rewritten, the credits moved to the completion block, a Coin Battle goal took their place, and the minor findings were applied.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -219,7 +219,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Only the large plant steals Stars, and it costs 30 coins. Place it on a space that rivals often reach."
+      "notes": "Only the large plant steals Stars, and it costs 30 coins. You plant it on the Event Space where you land. You cannot plant anything on the bottom floor."
     },
     {
       "id": "MPS-018",
@@ -279,7 +279,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You play on the side of one in the last three stages."
+      "notes": "You play on the side of one in the last three stages. You may have to clear the earlier stages first."
     },
     {
       "id": "MPS-023",
@@ -364,15 +364,15 @@
     },
     {
       "id": "MPS-030",
-      "name": "Scrapbook of Memories",
-      "description": "Reach level 50 and watch the Staff Credits to the end.",
+      "name": "Gold Rush Hour",
+      "description": "Win a Coin Battle with 100 coins or more.",
       "tier": "gold",
-      "type": "challenge",
-      "verification": "Your Mario Party Card shows level 50 or higher, and the Staff Credits play to the end at the Data House.",
+      "type": "minigame",
+      "verification": "The Golden Touch star is lit on the achievements screen, in the crystal ball at the Data House.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You gain levels by playing boards and minigames."
+      "notes": "Choose the longest course, with 15 rounds. The last round is a bonus minigame that doubles the coins you earn in it."
     },
     {
       "id": "MPS-031",
@@ -423,7 +423,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The second page has the 10 online achievements, and you do not need them."
+          "notes": "The second page has the 10 online achievements, and you do not need them. This is a very long goal. One achievement asks you to play Mario Party mode 50 times."
         },
         {
           "id": "MPSPG-004",
@@ -435,6 +435,18 @@
           "missable": false,
           "secret": false,
           "origin": "original"
+        },
+        {
+          "id": "MPSPG-005",
+          "name": "Scrapbook of Memories",
+          "description": "Reach level 50 and watch the Staff Credits to the end.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "Your Mario Party Card shows level 50 or higher, and the Staff Credits play to the end at the Data House.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "You gain levels by playing boards and minigames. This takes much longer than the rest of the main list."
         }
       ]
     }
