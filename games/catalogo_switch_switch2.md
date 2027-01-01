@@ -2338,7 +2338,7 @@
 | Dragon's Lair Trilogy | true | false | false | alta | false | - |
 | Dragon Spira | true | true | false | baixa | ? | 119,95 |
 | Dragon Star Varnir | true | false | false | média | false | - |
-| Drag x Drive | false | true | false | alta | true | 109,90 |
+| Drag x Drive | false | true | true | alta | true | 109,90 |
 | Drainus | true | false | false | média | false | 59,99 |
 | Drawful 2 | true | false | false | alta | ? | 54,99 |
 | Draw King | false | true | false | baixa | ? | 30,70 |

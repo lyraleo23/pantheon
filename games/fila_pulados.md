@@ -5,7 +5,6 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 | nome | motivo |
 |---|---|
 | Super Mario Bros. 35 | Encerrado em 2021, não dá mais para jogar |
-| Drag x Drive | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (local de dois time trials) foi corrigido, falta auditar de novo |
 | Fire Emblem: Shadow Dragon and the Blade of Light | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (faltava avisar que as três armas lendárias quebram com o uso) foi corrigido, falta auditar de novo |
 | Fitness Boxing 3: Your Personal Trainer | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (como comprovar os 30 dias de treino e a falta de um troféu de alongamento) foram corrigidos, falta auditar de novo |
 | Flip Wars | Lista em rascunho: não aprovada depois de duas rodadas de revisão. Os últimos apontamentos (área verde sem troféu e contagem de nocautes sem confirmação offline) foram corrigidos, falta auditar de novo |
