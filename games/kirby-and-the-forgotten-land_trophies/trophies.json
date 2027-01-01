@@ -1,0 +1,433 @@
+{
+  "game": {
+    "title": "Kirby and the Forgotten Land",
+    "slug": "kirby-and-the-forgotten-land",
+    "code": "KFL",
+    "targetPlatform": "Nintendo Switch",
+    "mode": "genesis",
+    "developer": "HAL Laboratory",
+    "publisher": "Nintendo",
+    "genres": [
+      "platformer",
+      "action-adventure"
+    ],
+    "themes": [],
+    "releaseYear": 2022,
+    "estimatedDifficulty": 4,
+    "estimatedHours": "20-28h",
+    "notes": "Genesis Mode: released only on Nintendo consoles, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, only facts confirmed by the scouts, and repetitive post-game completion in a separate block outside the base Platinum. Star-Crossed World is left out because it exists only in the Nintendo Switch 2 Edition and the target is the Nintendo Switch version. Most completion proofs lean on rare figures awarded by the game, which stay in the Figure Collection. Points to check in game: exact mission wording (paraphrased from wiki text); how a cleared stage is drawn on the map; the layout of the Treasure Road results screen; whether Extra Hard boards count for the Game-Shop Waddle Dee figure (not relied on). Estimated hours and difficulty are editorial guesses.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "draft"
+  },
+  "trophies": [
+    {
+      "id": "KFL-001",
+      "name": "Mall Brawler",
+      "description": "Clear The Brawl at the Mall, the boss stage of Natural Plains.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "The stage shows as cleared on the map, and the Weapons Shop opens in Waddle Dee Town.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-002",
+      "name": "Royal Ambush",
+      "description": "Clear An Unexpected Beast King, the boss stage of Winter Horns.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "The stage shows as cleared on the map and the way to Originull Wasteland opens.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-003",
+      "name": "The Mask Comes Off",
+      "description": "Clear In the Presence of the King, the boss stage of Redgar Forbidden Lands.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The stage shows as cleared on the map and Lab Discovera opens.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-004",
+      "name": "A Star Between Two Worlds",
+      "description": "Clear Lab Discovera and see the credits.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The credits roll, and the Isolated Isles: Forgo Dreams open afterwards.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-005",
+      "name": "A Town Worth Rebuilding",
+      "description": "Rescue 50 Waddle Dees.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The total of rescued Waddle Dees shows at the top of the screen in Waddle Dee Town, and Kirby's House opens there.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-006",
+      "name": "Plains Without a Cage",
+      "description": "Clear every mission in every stage of Natural Plains that has missions.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "Each Natural Plains stage shows all of its missions cleared on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Point of Arrival has no missions. Clearing a stage reveals some of the missions you missed, so replay it to finish the rest."
+    },
+    {
+      "id": "KFL-007",
+      "name": "No Dee Left Behind",
+      "description": "Rescue all 300 Waddle Dees of the main story.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The total of rescued Waddle Dees at the top of the screen in Waddle Dee Town reads 300.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The number on each stage of the map tells you how many are still missing there. Every stage can be replayed."
+    },
+    {
+      "id": "KFL-008",
+      "name": "Duckling Escort",
+      "description": "In Welcome to Wondaria, lead the lost ducklings back to their mother.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The mission is marked as cleared in the mission list of Welcome to Wondaria on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-009",
+      "name": "Pole Position",
+      "description": "In Circuit Speedway, finish the first race within 20 seconds.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The mission is marked as cleared in the mission list of Circuit Speedway on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-010",
+      "name": "Insert Kirby, Dispense Justice",
+      "description": "In Invasion at the House of Horrors, destroy the 13 aliens with Vending Mouth.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The mission is marked as cleared in the mission list of Invasion at the House of Horrors on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-011",
+      "name": "A Mouthful for Every Hole",
+      "description": "In Alivel Mall (Staff Side), fit through all the holes in the walls using Mouthful Mode.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The mission is marked as cleared in the mission list of Alivel Mall (Staff Side) on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-012",
+      "name": "Bare-Handed Lumberjack",
+      "description": "Defeat Tropic Woods in The Tropical Terror without using a Copy Ability.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The mission is marked as cleared in the mission list of The Tropical Terror on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-013",
+      "name": "Nine Lives in Ninety Seconds",
+      "description": "Defeat Clawroline in Danger under the Big Top within 1 minute and 30 seconds.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The mission is marked as cleared in the mission list of Danger under the Big Top on the stage select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Come back later with an evolved ability if the time is too tight."
+    },
+    {
+      "id": "KFL-014",
+      "name": "Off the Beaten Path",
+      "description": "Clear your first Treasure Road stage.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The stage gives you its Rare Stone, which is added to your total.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-015",
+      "name": "Seven Seconds Flat",
+      "description": "Beat the target time of 0:07 in the Treasure Road stage Stop Time! Slow-World Scramble.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The results screen shows your time next to the target time and pays the bonus Star Coins for beating it.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The stage is in Winter Horns. You can retry it as often as you like."
+    },
+    {
+      "id": "KFL-016",
+      "name": "Every Stone Unturned",
+      "description": "Clear all 57 Treasure Road stages.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "You receive the Rare-Stone Master figure, kept in the Figure Collection.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The target times are not needed."
+    },
+    {
+      "id": "KFL-017",
+      "name": "Back to the Drawing Board",
+      "description": "Evolve a Copy Ability at Waddle Dee's Weapons Shop.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The evolved ability can be picked at the Weapons Shop.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-018",
+      "name": "Master of the Arsenal",
+      "description": "Unlock every evolved Copy Ability.",
+      "tier": "gold",
+      "type": "mechanic",
+      "verification": "You receive the Weapons-Shop Waddle Dee figure, kept in the Figure Collection.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Two blueprints come from outside the normal stages: one from the Meta Knight Cup and one from the last post-game stage. Wise Waddle Dee gives hints about blueprints you missed. Attack power upgrades are not needed."
+    },
+    {
+      "id": "KFL-019",
+      "name": "Luck of the Capsule",
+      "description": "Own at least one figure from each of the four volumes.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The Figure Collection shows at least one figure in Vol. 1, Vol. 2, Vol. 3 and Vol. 4.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-020",
+      "name": "Apron On",
+      "description": "Complete the Easy Gig of Help Wanted! at the Waddle Dee Café.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The results screen appears at the end of the gig, and the harder gigs open.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-021",
+      "name": "Employee of the Month",
+      "description": "Complete the Frenzy Gig of Help Wanted! at the Waddle Dee Café.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "You receive the Café-Staff Kirby figure, kept in the Figure Collection.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-022",
+      "name": "Steady Hands",
+      "description": "Clear the three normal boards of Tilt-and-Roll Kirby.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "The Extra Hard boards open in the Game Parlor.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The Game Parlor opens once you have rescued 180 Waddle Dees."
+    },
+    {
+      "id": "KFL-023",
+      "name": "The One That Glittered",
+      "description": "Catch a Bling Blipper in Flash Fishing.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "You receive the Fishing-Pond Kirby figure, kept in the Figure Collection, and the catch goes on the board at the end of the pond.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Which fish bites is down to chance, but each cast is quick."
+    },
+    {
+      "id": "KFL-024",
+      "name": "Encore at the Corner Stage",
+      "description": "Upgrade the Waddle Live! Corner Stage as far as it goes.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "You receive the figure of The Deedly Dees, kept in the Figure Collection.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The stage opens after the main story. Tip the band with Star Coins."
+    },
+    {
+      "id": "KFL-025",
+      "name": "Duel with the Masked Knight",
+      "description": "Win the Meta Knight Cup at the Colosseum.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Colosseum shows a best time for the Meta Knight Cup.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-026",
+      "name": "Ultimate Contender",
+      "description": "Win The Ultimate Cup at the Colosseum.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Colosseum shows a best time for The Ultimate Cup.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Opens after the Meta Knight Cup and the main story."
+    },
+    {
+      "id": "KFL-027",
+      "name": "Where Dreams Go to Wander",
+      "description": "Clear Forgo Plains in the Isolated Isles: Forgo Dreams.",
+      "tier": "bronze",
+      "type": "postgame",
+      "verification": "The stage shows as cleared and Forgo Bay opens.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "KFL-028",
+      "name": "Wake the Dreaming Lion",
+      "description": "Clear Forgo Land, the last stage of the Isolated Isles: Forgo Dreams.",
+      "tier": "gold",
+      "type": "postgame",
+      "verification": "Forgo Land shows as cleared, and The Ultimate Cup Z opens at the Colosseum once you have also won The Ultimate Cup.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Forgo Land opens with 250 soul pieces, so look for them in every stage before it."
+    },
+    {
+      "id": "KFL-029",
+      "name": "Last One Standing",
+      "description": "Win The Ultimate Cup Z at the Colosseum.",
+      "tier": "gold",
+      "type": "boss",
+      "verification": "The Colosseum shows a best time for The Ultimate Cup Z.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Attack power upgrades from the Weapons Shop and items from the Item Shop help a lot."
+    },
+    {
+      "id": "KFL-030",
+      "name": "Home Is Where the Stars Are",
+      "description": "Earn every other trophy.",
+      "tier": "platinum",
+      "type": "challenge",
+      "verification": "Every other trophy in the base list is earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Full Completion (post-game)",
+      "trophies": [
+        {
+          "id": "KFLPG-001",
+          "name": "A Soul Made Whole",
+          "description": "Collect all 300 pieces of Leon's Soul in the Isolated Isles: Forgo Dreams.",
+          "tier": "silver",
+          "type": "collection",
+          "verification": "You receive the Leon & Carol figure, kept in the Figure Collection.",
+          "missable": false,
+          "secret": true,
+          "origin": "original",
+          "notes": "Elfilin tells you how many pieces are left in an area when you return to it."
+        },
+        {
+          "id": "KFLPG-002",
+          "name": "Extra Hard, Extra Steady",
+          "description": "Clear the three Extra Hard boards of Tilt-and-Roll Kirby.",
+          "tier": "silver",
+          "type": "minigame",
+          "verification": "Clearing all three pays 3 Rare Stones.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "KFLPG-003",
+          "name": "Shelves Full of Memories",
+          "description": "Collect all 256 figures.",
+          "tier": "gold",
+          "type": "collection",
+          "verification": "The Figure Collection has no empty slots in any of the four volumes.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Most figures come from the Gotcha Machines, so expect many repeats near the end. You do not need multiple copies."
+        },
+        {
+          "id": "KFLPG-004",
+          "name": "Wild to the End",
+          "description": "Win The Ultimate Cup Z at the Colosseum in Wild Mode.",
+          "tier": "gold",
+          "type": "boss",
+          "verification": "The Colosseum's best time for The Ultimate Cup Z is labelled as Wild Mode.",
+          "missable": false,
+          "secret": true,
+          "origin": "original",
+          "notes": "You can change the difficulty at any time outside a stage."
+        },
+        {
+          "id": "KFLPG-005",
+          "name": "The Whole Wide Forgotten World",
+          "description": "Reach 100% completion on your save file.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The game shows its 100% completion screen, and the Kirby icon on the save file turns rainbow-coloured.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Treasure Road target times, attack power upgrades and the Extra Hard boards are not needed."
+        }
+      ]
+    }
+  ]
+}
