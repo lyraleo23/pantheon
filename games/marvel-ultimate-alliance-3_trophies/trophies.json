@@ -8,6 +8,8 @@
     "developer": "Team Ninja",
     "publisher": "Nintendo",
     "genres": [
+      "action",
+      "role-playing",
       "action-rpg",
       "beat-em-up"
     ],
@@ -15,7 +17,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 6,
     "estimatedHours": "25-35h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.1, the last free update (Cyclops, Colossus, the Phi rift and the Depot are free). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no limited-time event, the long completion and the paid Expansion Pass in separate blocks outside the base Platinum. No statistics page and no description of the results screens were found. Points to check in game: whether the save file shows the stars for Superior, Ultimate, the grid and the rifts; which outfits the Gamma stars give; the Gallery counter; what opens Superior and the Lambda rift. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.1, the last free update (Cyclops, Colossus, the Phi rift and the Depot are free). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no limited-time event, the long completion and the paid Expansion Pass in separate blocks outside the base Platinum. No statistics page and no description of the results screens were found. Points to check in game: whether the save file shows the stars for Superior, Ultimate, the grid and the rifts; which outfits the Gamma stars give; the Gallery counter; what opens Superior and the Lambda rift. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the trophy for the first team was automatic with the first boss; Phoenix came together with the other X-Men); both fixed, and the minor findings applied: two chapter trophies removed, two ISO-8 crystals instead of three, level 150 instead of 300, broad genres added.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -23,17 +25,6 @@
   "trophies": [
     {
       "id": "MUA3-001",
-      "name": "Hostile Takeover",
-      "description": "Defeat Ronan the Accuser on the Kree ship.",
-      "tier": "bronze",
-      "type": "boss",
-      "verification": "Ronan is defeated, and the story continues.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "MUA3-002",
       "name": "Lockdown",
       "description": "Defeat the Green Goblin at the Raft.",
       "tier": "bronze",
@@ -44,7 +35,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-003",
+      "id": "MUA3-002",
       "name": "Crown of Shadows",
       "description": "Defeat Kingpin in Shadowland.",
       "tier": "bronze",
@@ -55,7 +46,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-004",
+      "id": "MUA3-003",
       "name": "No Strings Left",
       "description": "Defeat Ultron at Avengers Tower.",
       "tier": "bronze",
@@ -66,7 +57,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-005",
+      "id": "MUA3-004",
       "name": "School's Out",
       "description": "Finish the Xavier Institute chapter.",
       "tier": "bronze",
@@ -78,7 +69,7 @@
       "notes": "Near the end, you meet two members of the Black Order. You do not have to win that fight."
     },
     {
-      "id": "MUA3-006",
+      "id": "MUA3-005",
       "name": "Strange Bargain",
       "description": "Defeat Dormammu in the Dark Dimension.",
       "tier": "bronze",
@@ -89,18 +80,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-007",
-      "name": "Royal Pardon Denied",
-      "description": "Defeat Maximus in Attilan.",
-      "tier": "bronze",
-      "type": "boss",
-      "verification": "Maximus is defeated, and the story continues.",
-      "missable": false,
-      "secret": false,
-      "origin": "original"
-    },
-    {
-      "id": "MUA3-008",
+      "id": "MUA3-006",
       "name": "Big Head, Small Chance",
       "description": "Defeat M.O.D.O.K. in Wakanda.",
       "tier": "bronze",
@@ -111,7 +91,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-009",
+      "id": "MUA3-007",
       "name": "Queen Without a Throne",
       "description": "Defeat Hela in Asgard.",
       "tier": "bronze",
@@ -122,7 +102,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-010",
+      "id": "MUA3-008",
       "name": "The Heart of Infinity",
       "description": "Defeat the last boss and finish the story.",
       "tier": "gold",
@@ -134,7 +114,7 @@
       "notes": "There are two battles in a row, so go in with strong heroes. Watch the scene after the credits."
     },
     {
-      "id": "MUA3-011",
+      "id": "MUA3-009",
       "name": "Crack in Reality",
       "description": "Find an Infinity Rift portal in a story chapter.",
       "tier": "bronze",
@@ -146,7 +126,7 @@
       "notes": "The first one is at the Raft, near the S.H.I.E.L.D. point where you meet Nick Fury. You can go back with Chapter Select."
     },
     {
-      "id": "MUA3-012",
+      "id": "MUA3-010",
       "name": "Trial Run",
       "description": "Clear an Infinity Trial.",
       "tier": "bronze",
@@ -157,7 +137,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-013",
+      "id": "MUA3-011",
       "name": "Triple Star",
       "description": "Earn all three stars in one Infinity Trial.",
       "tier": "bronze",
@@ -169,7 +149,7 @@
       "notes": "Each star has its own objective. Come back with stronger heroes if one is too hard."
     },
     {
-      "id": "MUA3-014",
+      "id": "MUA3-012",
       "name": "Sai of Relief",
       "description": "Unlock Elektra.",
       "tier": "silver",
@@ -181,7 +161,7 @@
       "notes": "Clear the trial Ultimate: Bad Business on the Gamma rift."
     },
     {
-      "id": "MUA3-015",
+      "id": "MUA3-013",
       "name": "Opposites Attract",
       "description": "Unlock Magneto.",
       "tier": "silver",
@@ -193,7 +173,7 @@
       "notes": "Clear the trial Defeat Klaw & 2 Bosses on the Psi rift."
     },
     {
-      "id": "MUA3-016",
+      "id": "MUA3-014",
       "name": "Steel Recruit",
       "description": "Unlock Colossus.",
       "tier": "silver",
@@ -205,7 +185,7 @@
       "notes": "Clear the trial Towering Terror on the Phi rift."
     },
     {
-      "id": "MUA3-017",
+      "id": "MUA3-015",
       "name": "Eyes on the Team",
       "description": "Unlock Cyclops.",
       "tier": "silver",
@@ -217,7 +197,7 @@
       "notes": "Clear the trial Extermination Protocol on the Phi rift."
     },
     {
-      "id": "MUA3-018",
+      "id": "MUA3-016",
       "name": "Trickster's Price",
       "description": "Unlock Loki.",
       "tier": "gold",
@@ -229,7 +209,7 @@
       "notes": "Clear the trial Defeat Ebony Maw & 4 Bosses on the Sigma rift. The recommended level is 45."
     },
     {
-      "id": "MUA3-019",
+      "id": "MUA3-017",
       "name": "Widow's Wardrobe",
       "description": "Earn 16 stars on the Gamma rift.",
       "tier": "silver",
@@ -240,7 +220,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-020",
+      "id": "MUA3-018",
       "name": "Higher, Further, Brighter",
       "description": "Earn 32 stars on the Gamma rift.",
       "tier": "gold",
@@ -251,7 +231,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-021",
+      "id": "MUA3-019",
       "name": "Rising Hero",
       "description": "Raise a hero to level 30.",
       "tier": "bronze",
@@ -262,7 +242,7 @@
       "origin": "original"
     },
     {
-      "id": "MUA3-022",
+      "id": "MUA3-020",
       "name": "Strike Force",
       "description": "Have four heroes at level 50.",
       "tier": "silver",
@@ -274,7 +254,7 @@
       "notes": "Use XP Cubes on heroes you do not play often."
     },
     {
-      "id": "MUA3-023",
+      "id": "MUA3-021",
       "name": "Power Within",
       "description": "Upgrade an ability with Ability Orbs.",
       "tier": "bronze",
@@ -286,19 +266,19 @@
       "notes": "The first upgrade of an ability needs only Ability Points. The next ones also need orbs."
     },
     {
-      "id": "MUA3-024",
+      "id": "MUA3-022",
       "name": "Crystal Clear",
-      "description": "Equip three ISO-8 crystals on one hero.",
+      "description": "Equip two ISO-8 crystals on one hero.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The ISO-8 screen of the hero shows three filled slots.",
+      "verification": "The ISO-8 screen of the hero shows two filled slots.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The first three slots open as the hero gains levels."
+      "notes": "The slots open as the hero gains levels."
     },
     {
-      "id": "MUA3-025",
+      "id": "MUA3-023",
       "name": "Honeycomb Alliance",
       "description": "Complete one full hexagon on the Alliance Enhancement grid.",
       "tier": "silver",
@@ -310,7 +290,7 @@
       "notes": "The bonuses help all your heroes, so start early."
     },
     {
-      "id": "MUA3-026",
+      "id": "MUA3-024",
       "name": "Birds of a Feather",
       "description": "Form a team with at least three team bonuses.",
       "tier": "bronze",
@@ -322,19 +302,19 @@
       "notes": "Press L to see the bonuses of your team, and Y to see all of them."
     },
     {
-      "id": "MUA3-027",
+      "id": "MUA3-025",
       "name": "Back to the Old Crew",
-      "description": "Defeat a boss with Star-Lord, Gamora, Drax, and Rocket and Groot.",
-      "tier": "bronze",
+      "description": "Defeat Thanos at Knowhere with Star-Lord, Gamora, Drax, and Rocket and Groot.",
+      "tier": "silver",
       "type": "challenge",
-      "verification": "The boss is defeated while the four heroes are your team.",
+      "verification": "Thanos is defeated while the four heroes are your team.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "This is your first team, so you can do it on the Kree ship."
+      "notes": "Keep your first team strong until the last chapter, or play Knowhere again with Chapter Select."
     },
     {
-      "id": "MUA3-028",
+      "id": "MUA3-026",
       "name": "Web of Four",
       "description": "Defeat the Green Goblin with Spider-Man, Miles Morales, Spider-Gwen and Venom.",
       "tier": "silver",
@@ -346,7 +326,7 @@
       "notes": "If they were not on your team the first time, play the Raft again with Chapter Select."
     },
     {
-      "id": "MUA3-029",
+      "id": "MUA3-027",
       "name": "Earth's Mightiest",
       "description": "Defeat Ultron with Captain America, Iron Man, Thor and Hulk.",
       "tier": "silver",
@@ -358,7 +338,7 @@
       "notes": "You can play Avengers Tower again with Chapter Select."
     },
     {
-      "id": "MUA3-030",
+      "id": "MUA3-028",
       "name": "Better Together",
       "description": "Hit an enemy with a Synergy Attack.",
       "tier": "bronze",
@@ -370,7 +350,7 @@
       "notes": "Hold ZR and use an ability near an ally. Abilities that do not combine are gray."
     },
     {
-      "id": "MUA3-031",
+      "id": "MUA3-029",
       "name": "Everyone at Once",
       "description": "Use an Alliance Extreme with all four heroes.",
       "tier": "silver",
@@ -382,7 +362,7 @@
       "notes": "Wait until the yellow ring is full on the four portraits. Press L and R together, then press them again to call the others."
     },
     {
-      "id": "MUA3-032",
+      "id": "MUA3-030",
       "name": "Off Balance",
       "description": "Stagger a boss.",
       "tier": "bronze",
@@ -394,7 +374,7 @@
       "notes": "Charged abilities empty the gauge faster."
     },
     {
-      "id": "MUA3-033",
+      "id": "MUA3-031",
       "name": "Art Dealer",
       "description": "Own 50 items in the Gallery.",
       "tier": "bronze",
@@ -406,7 +386,7 @@
       "notes": "Chests in the story chapters give new art. Look behind walls that you can break."
     },
     {
-      "id": "MUA3-034",
+      "id": "MUA3-032",
       "name": "The Seventh Stone",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -495,13 +475,14 @@
         {
           "id": "MUA3PG-007",
           "name": "Beyond Mortal Limits",
-          "description": "Raise a hero to level 300.",
-          "tier": "gold",
+          "description": "Raise a hero to level 150.",
+          "tier": "silver",
           "type": "postgame",
-          "verification": "The Team menu shows the hero at level 300.",
+          "verification": "The Team menu shows the hero at level 150 or higher.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "XP Cubes are the fastest option."
         }
       ]
     },
@@ -534,15 +515,15 @@
         },
         {
           "id": "MUA3XP-003",
-          "name": "From the Ashes",
-          "description": "Unlock Phoenix.",
+          "name": "Cool Under Pressure",
+          "description": "Unlock Iceman.",
           "tier": "bronze",
           "type": "challenge",
-          "verification": "Phoenix is available on the Hero Select screen.",
+          "verification": "Iceman is available on the Hero Select screen.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "She is the reward of a Gauntlet in Rise of the Phoenix."
+          "notes": "He is the reward of the first Gauntlet of Rise of the Phoenix."
         },
         {
           "id": "MUA3XP-004",
