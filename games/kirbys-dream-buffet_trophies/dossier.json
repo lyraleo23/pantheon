@@ -1,0 +1,1068 @@
+{
+  "game": "Kirby's Dream Buffet",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "conflicts": [
+    "Character Treats per match: number per mode and placement differs between sources, including whether a single Minigame gives one.",
+    "Victory count: one review says it is tracked; scouts A and B found no screen that shows it. Treated as unconfirmed.",
+    "Costumes: 24 unlockable (WiKirby) vs 25 in one guide, which probably counts the normal look.",
+    "Copy Food item names vary between sites (Tornado Frosting vs Tornado Cupcake).",
+    "Rank-unlocked music: 66 tracks (scout B, by subtraction) vs about 85 (scout C, automated count of another guide)."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "No story campaign",
+      "detail": "Multiplayer-focused party/racing game with no dedicated single-player or story mode. Main menu hub is the Home Table, where modes and options are chosen and collected Character Treats decorate a cake. Game modes are Gourmet Grand Prix, Race, Minigame, Battle Royale, plus the sandbox Free Rolling.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby%27s_Dream_Buffet",
+        "https://wikirby.com/wiki/Multiplayer",
+        "https://www.nintendo.com/us/store/products/kirbys-dream-buffet-switch/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Battle Mode",
+      "detail": "Same-console mode for 1-2 players (split screen), CPUs filling the other of 4 slots. Offers Gourmet Grand Prix, Single Race, Single Minigame, Single Battle Royale and Free Rolling (CPUs cannot enter Free Rolling). Works fully offline and solo.",
+      "trackable": "Gourmet Points from results add to Gourmet Rank.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby%27s_Dream_Buffet",
+        "https://kirby.fandom.com/wiki/Kirby's_Dream_Buffet (via search summary)",
+        "https://wikirby.com/wiki/Free_Rolling",
+        "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Kirby-s-Dream-Buffet-2238462.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Local Play",
+      "detail": "Local wireless with multiple consoles, 2-4 players (official). Each player needs their own copy per search summary. Whether CPUs fill empty slots here was not directly confirmed.",
+      "trackable": "Not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/kirbys-dream-buffet-switch/",
+        "https://gamerjournalist.com/how-does-multiplayer-work-in-kirby-dream-buffet/ (via search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Online: Random Match",
+      "detail": "Requires paid Nintendo Switch Online. Only Gourmet Grand Prix is playable. Up to 4 humans, empty slots filled by CPUs (CPU names shown in white, humans in red). A disconnected player is replaced by a CPU. Matchmaking wait up to 1 minute.",
+      "trackable": "Skill Lv. (separate from Gourmet Rank), starts at 15,000 points and rises or falls with placement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/w/index.php?title=Online_features&mobileaction=toggle_view_desktop",
+        "https://gamingboulevard.com/2022/08/review-kirbys-dream-buffet/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Online: Password Match",
+      "detail": "Matching passwords join the same game; up to 2 minutes to join. Free Rolling is also available here. Skill Lv. does not apply.",
+      "trackable": "Gourmet Points (online x1.80).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/w/index.php?title=Online_features&mobileaction=toggle_view_desktop",
+        "https://wikirby.com/wiki/Free_Rolling"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Gourmet Grand Prix",
+      "detail": "Four events in order: Race, Minigame (20 s), Race, Battle Royale. Strawberries and held Copy Foods carry over; a results screen appears between events. In race 2 the leaders start further back and 3rd/4th start closer to the front. Battle Royale may go to 15 s overtime. Winner is the Kirby with most strawberries after end bonuses. Stages are chosen automatically.",
+      "trackable": "Between-event results and final results screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix",
+        "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Buffet"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Single Race",
+      "detail": "One race. No mission fruit, no results bonuses, smaller Strawberry Mountains. Completing it always grants a Character Treat (may be a duplicate).",
+      "trackable": "Result screen; no confirmed time record.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Race_(Kirby%27s_Dream_Buffet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Single Minigame",
+      "detail": "One minigame, 30 s (vs 20 s in the Grand Prix), Kirbys start one size larger. No Character Treat and no results bonuses.",
+      "trackable": "Result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Minigame",
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Single Battle Royale",
+      "detail": "One Battle Royale, match length 1:10, no overtime, no results bonuses. Awards a Character Treat.",
+      "trackable": "Result screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Free Rolling",
+      "detail": "Open sandbox. Accessible from the Home Table, Battle Mode, Local Play and password online. No time limit solo, 60 minutes in multiplayer. CPUs cannot enter. Defeating another player uses Battle Royale rules (steal strawberries). Any player can end it by eating the Strawberry Mountain.",
+      "trackable": "No progress tracking found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Free_Rolling"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "cpu",
+      "name": "CPU difficulty: Sweet, Normal, Spicy, Extra Spicy",
+      "detail": "Four levels. Spicy gives x1.20 and Extra Spicy x1.25 Gourmet Points; higher difficulty also gives more Character Treats. No unlock requirement found in the retail game (Extra Spicy is locked only in the demo).",
+      "trackable": "Game does not appear to record wins per difficulty (unconfirmed).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://kirby.fandom.com/wiki/Kirby's_Dream_Buffet (via search summary)",
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://www.gamespew.com/2022/08/kirbys-dream-buffet-review/",
+        "https://gamingboulevard.com/2022/08/review-kirbys-dream-buffet/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "course",
+      "name": "Race courses (8): Baumkuchen, Cake Rolls, Chocolate Fountain, Doughnuts, Hamburgers, Ice Cream, Pancakes, Shortcake",
+      "detail": "Six available from start: Baumkuchen, Cake Rolls, Doughnuts, Hamburgers, Pancakes, Shortcake. Ice Cream unlocks at Gourmet Rank 17, Chocolate Fountain at Rank 47. Each has four color variants. Picked automatically (player does not choose). Three Strawberry Mountains at the finish, one per racer, first come first served.",
+      "trackable": "Unlocks follow Gourmet Rank. No in-game list of courses played was found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Race_(Kirby%27s_Dream_Buffet)",
+        "https://wikirby.com/wiki/Gourmet_Rank"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "minigame",
+      "name": "Minigame boards (8): Cheese Fondue, Chiffon Cake, Cupcakes, Elfilin Cake, Kirby Cake, Pie, Teatime, Waffle",
+      "detail": "Six available from start; Kirby Cake unlocks at Rank 10 and Elfilin Cake at Rank 28. Rules: collect the most strawberries on a small board before time runs out, knocking rivals away. Styles by board: Battle (defeat strawberry-carrying enemies), Crates (break crates), Drop (falling strawberries); some have bombs or Copy Foods. Which board has which style was not confirmed. Picked automatically.",
+      "trackable": "No per-board record found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Minigame",
+        "https://wikirby.com/wiki/Kirby%27s_Dream_Buffet",
+        "https://wikirby.com/wiki/Gourmet_Rank"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "arena",
+      "name": "Battle Royale stages (8): BBQ, Frozen Treats, Magolor Cake, Puddings a la Mode, Sandwiches, Sheet Cake, Whispy Stage Cake, Whole Cakes",
+      "detail": "From start: Puddings a la Mode (accented 'à' in game: Puddings à la Mode), Sandwiches, Sheet Cake, Whole Cakes. Rank unlocks: BBQ 19, Whispy Stage Cake 33, Frozen Treats 42, Magolor Cake 50. Most have three variants; Magolor Cake and Whispy Stage Cake have one. Picked automatically. 24 stages total across race, minigame and battle.",
+      "trackable": "No per-arena record found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)",
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://wikirby.com/wiki/Kirby%27s_Dream_Buffet"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "rules",
+      "name": "Battle Royale rules",
+      "detail": "Most strawberries wins. Rivals can be defeated or knocked off with Copy Food abilities to take strawberries. Server Hands intervene with a strawberry basket, Tongs (grab a Kirby, usually a leader) and Dream Fork (lifts a piece of stage).",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "scoring",
+      "name": "Grand Prix end bonuses (3 awarded, 40 strawberries each)",
+      "detail": "One drawn from each group. Group 1: 'Most blueberries bitten', 'Most cherries chomped', 'Most raspberries munched'. Group 2: 'Most cookie walls crumbled' (last hit counts), 'Most enemies defeated', 'Most five-stack race strawberries', 'Most minigame strawberries', 'Most race strawberries'. Group 3: 'Most Copy Food Abilities used', 'Most time spent hovering'. Ties all receive the bonus; nothing if all four tie at 0. The winner of a bonus is decided randomly only in which bonus is drawn, so a specific bonus cannot be forced.",
+      "trackable": "Announced on the Grand Prix results screen only; no lifetime count of bonuses found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix",
+        "https://goombastomp.com/kirbys-dream-buffet-tips-and-tricks-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "scoring",
+      "name": "Mission fruit and Strawberry Mountains",
+      "detail": "In Grand Prix races blueberries, cherries and raspberries replace some five-strawberry piles. Grand Prix Strawberry Mountains are worth 50/20/10 (Single Race: 20/10/10).",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "progression",
+      "name": "Gourmet Points and Gourmet Rank (max 135)",
+      "detail": "Each strawberry collected is 1 Gourmet Point, multiplied at results: Grand Prix x1.05, Spicy x1.20, Extra Spicy x1.25, Online x1.80 (stacking). Rank 135 needs 100,000 cumulative points; points keep accumulating after but give no rewards. Ranks unlock colors, costumes, music and the 8 locked stages. Points never reset.",
+      "trackable": "Gourmet Rank and points shown after matches when strawberries are cashed in; exact menu location of the rank display not confirmed by a source.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Buffet"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "No final boss, final course or story ending found",
+      "detail": "No Dedede cake course or boss stage exists in the 24-stage list (King Dedede appears as a costume at Gourmet Rank 21). The last stage unlock is Magolor Cake at Rank 50. A staff credits theme, 'Chefs of the Dream Buffet', exists, but how or when the credits are reached is unconfirmed; one unattributed search snippet says the hub lets you view them.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://wikirby.com/wiki/I%27m_a_Hungry_Pink_Puffball!",
+        "https://www.supercheats.com/kirbys-dream-buffet-cheats-tips (via search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "results",
+      "name": "Result screens",
+      "detail": "Grand Prix: per-event results, then the bonus ceremony (Kirbys grow by bonus strawberries), then winner announcement; strawberries are then converted to Gourmet Points with multipliers. A first place online or against harder CPUs can earn up to three Character Treats.",
+      "trackable": "Points and rank progress; Character Treats awarded. No match history or best-score record found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix",
+        "https://en.namu.wiki (via search summary)"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "progression",
+      "name": "Gourmet Rank",
+      "detail": "Main progression. Starts at 1, maximum 135 at 100,000 cumulative Gourmet Points. 1 strawberry collected = 1 point. Points accumulate and do not reset; they keep accumulating past 135 with no further rewards. Milestones: rank 2 = 100, 5 = 600, 10 = 1,750, 20 = 4,250, 50 = 14,000, 100 = 55,000, 135 = 100,000.",
+      "trackable": "Rewards menu (left of the Home Table) shows current rank, XP needed to rank up and unlocked rewards (guide claim relayed through search; see trackableStats).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://en.wikipedia.org/wiki/Kirby's_Dream_Buffet",
+        "https://exionvault.com/kirby-dream-buffet-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "point-multiplier",
+      "name": "Gourmet Point multipliers",
+      "detail": "Grand Prix x1.05, Spicy CPU x1.20, Extra-Spicy CPU x1.25, online x1.80. Bonuses appear to be added together rather than multiplied (Grand Prix + Extra-Spicy shown as x1.30). Free Rolling strawberries do not count toward Gourmet Rank.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://wikirby.com/wiki/Free_Rolling",
+        "https://wikirby.com/wiki/Tasty_Tidbit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "unlock-totals",
+      "name": "Gourmet Rank reward breakdown",
+      "detail": "Every rank from 2 to 135 gives one reward (134 rewards): 24 costumes, 36 colors (plus 4 default = 40 colors), 8 stages, and by subtraction 66 race music tracks (plus 4 default = 70). The counts were tallied by this scout from the WiKirby table as returned by an automated summarizer, not stated by a source.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "costumes",
+      "name": "Costumes (24 unlockable), name and rank",
+      "detail": "Whipped Cream 2, Bandana Waddle Dee 5, Kirby Burger 8, Car-Mouth Cake 12, King Dedede 21, Meta Knight 24, Elfilin 30, Rick 35, Kine 37, Coo 39, Waddle Doo 45, Chef Kawasaki 53, Marx 57, Adeleine & Ribbon 62, Gooey 68, Chuchu 71, Daroach 75, Magolor 79, Taranza 83, Susie 88, Francisca 91, Flamberge 93, Zan Partizanne 95, Morpho Knight 99. All costumes are owned at rank 99. One guide counts 25, probably including no costume.",
+      "trackable": "Rewards menu. Costumes are changed at the section to the right of the Main Menu in the hub, and the game also offers to change after a mode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://www.supercheats.com/kirbys-dream-buffet-cheats-tips",
+        "https://gamerant.com/kirbys-dream-buffet-new-costumes-colors-get-change-how-where/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "colors",
+      "name": "Colors (40 total), name and rank",
+      "detail": "Default: Kirby Pink, Keeby Yellow, Ice Blue, Tea Green. By rank: Fire Red 3, Dee Orange 6, Burger Brown 9, Driving Sky 13, Strawberry 15, Dedede Blue 22, Meta Navy 25, Chocolate 27, Elfilin Peacock 31, Rick Cream 36, Kine Aqua 38, Coo Purple 40, Mint Chocolate 43, Doo Ketchup 46, Kawasaki Sunset 54, Marx Lilac 58, Adeleine Peach 63, Grape 65, Gooey Cobalt 69, Chuchu Rosy 72, Daroach Gray 76, Magolor Umber 80, Taranza Chestnut 84, Susie White 89, Francisca Frost 92, Flamberge Scarlet 94, Zan Lightning 96, Morpho Midnight 100, Kiwi 104, Pumpkin 108, Custard Pudding 112, Cherry 116, Citrus 120, Orange 124, Shadow Kirby 128, Retro Tone 133.",
+      "trackable": "Rewards menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "stages",
+      "name": "Rank-unlocked stages (8 of 24)",
+      "detail": "Kirby Cake (minigame) 10, Ice Cream (race) 17, BBQ (battle) 19, Elfilin Cake (minigame) 28, Whispy Stage Cake (battle) 33, Frozen Treats (battle) 42, Chocolate Fountain (race) 47, Magolor Cake (battle) 50. The other 16 are available from the start (6 per mode).",
+      "trackable": "Rewards menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby's_Dream_Buffet",
+        "https://wikirby.com/wiki/Gourmet_Rank"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "music",
+      "name": "Rank-unlocked and default music",
+      "detail": "Rank rewards are race music, mostly named '<Game>: Memorial Song N', plus named tracks (e.g. rank 4 Caramel Country Western, rank 60 I'm a Hungry Pink Puffball! (Ver. 2)). Rank 135 gives 'Kirby 30th Music Fest: HAL Laboratory Dream Band Song'. The last track selected in the Rewards menu plays on the Home Table and in Free Rolling; holding Y before an offline race plays it there.",
+      "trackable": "Rewards menu.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://wikirby.com/wiki/Tasty_Tidbit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion-reward",
+      "name": "Afternoon Tea",
+      "detail": "Home Table music unlocked by reaching Gourmet Rank 135 and returning to the Home Table. Separate from the rank 135 race music reward.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://wikirby.com/wiki/Kirby's_Dream_Buffet_(theme)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion-reward",
+      "name": "Kirby's Ultra-Gourmet Memories",
+      "detail": "Menu music unlocked by collecting all 256 Character Treats and returning to the Home Table. Plays on the Character Treats menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://wikirby.com/wiki/Character_Treat",
+        "https://gamedrive.jp/news/1662542027"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Character Treats (256)",
+      "detail": "256 cookie/sweet figures of series characters and objects. No rarity tiers or special rare or gold treats were found. Which treat drops appears to be random.",
+      "trackable": "Character Treats Collection, to the left of the main menu in the hub. Lists each treat's name and source game, sorted by release date, with rotate and zoom. Whether it shows an owned/256 counter is NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Character_Treat",
+        "https://wikirby.com/wiki/Tasty_Tidbit",
+        "https://exionvault.com/kirby-dream-buffet-100-completion/",
+        "https://gamingboulevard.com/2022/08/review-kirbys-dream-buffet/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-acquisition",
+      "name": "How Character Treats are earned",
+      "detail": "Earned when finishing matches, up to 3 at once. In-game tidbit: one treat each time you complete a Gourmet Grand Prix, and an extra one for finishing first online. WiKirby: up to three for winning a Grand Prix online or against harder CPUs. A Japanese source says single Race, Minigame and Battle Royale give 1, Grand Prix gives 2 with Spicy or harder CPU or online, plus 1 for online first place. WiKirby's treat page names only Race and Battle Royale, so whether single Minigame gives treats conflicts between sources.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Character_Treat",
+        "https://wikirby.com/wiki/Tasty_Tidbit",
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix",
+        "Japanese blog surfaced in search results (exact page not verified)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-duplicates",
+      "name": "Treat duplicates",
+      "detail": "Up to 9 copies of each treat. When two or more are earned at once and the collection is incomplete, at least one is new.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Character_Treat"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible-duplicates",
+      "name": "Crown at 9 copies",
+      "detail": "A treat held 9 times is reportedly marked with a crown.",
+      "trackable": "Presumably visible in the Collection screen; unverified.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "Japanese blog surfaced in search results (exact page not verified)"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "decoration",
+      "name": "Home Table cake decoration",
+      "detail": "Treats decorate a cake on the Home Table. The treat on the very top becomes the player's starting block in races. One search summary mentioned up to 10 cakes; not verified. Decorating unlocks nothing that was found.",
+      "trackable": "Visible on the Home Table only; no counter found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Character_Treat",
+        "https://wikirby.com/wiki/Tasty_Tidbit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "match-bonus",
+      "name": "Gourmet Grand Prix end-of-match bonuses (10 categories)",
+      "detail": "Exact names: Bonus 1: 'Most blueberries bitten', 'Most cherries chomped', 'Most raspberries munched'. Bonus 2: 'Most cookie walls crumbled', 'Most enemies defeated', 'Most five-stack race strawberries', 'Most minigame strawberries', 'Most race strawberries'. Bonus 3: 'Most Copy Food Abilities used', 'Most time spent hovering'. Three are awarded semi-randomly, 40 strawberries each; tied players all receive it; nothing if all four are at 0. These are per-match awards, not a persistent objective list.",
+      "trackable": "Shown at the end of the match. No cumulative record of bonuses won was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Grand_Prix",
+        "https://hard-drive.net/guides/kirbys-dream-buffet/how-to-win-the-gourmet-grand-prix-kirbys-dream-buffet-guide/",
+        "https://gamerant.com/kirbys-dream-buffet-how-increase-level-up-gourmet-rank-fast-max-level-cap/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "in-game-objective-list",
+      "name": "No mission, challenge or achievement list found",
+      "detail": "No source mentions any in-game mission, challenge, stamp or achievement list. Guides describe only Gourmet Rank and Character Treats as long-term goals, and one states there are no optional tasks. Absence of evidence, not an official statement.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://exionvault.com/kirby-dream-buffet-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion",
+      "name": "100% completion",
+      "detail": "The game has no formal completion percentage or 100% marker. Community definition: all 256 Character Treats and Gourmet Rank 135 (which includes all costumes, colors, rank stages and rank music). Save-data bonus songs do not count.",
+      "trackable": "No percentage. Only the two unlock jingles/tracks above mark each goal.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://exionvault.com/kirby-dream-buffet-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "save-data-bonus",
+      "name": "Bonus songs from other Kirby games (12)",
+      "detail": "3 tracks each for save data of Kirby Star Allies, Super Kirby Clash, Kirby Fighters 2, and Kirby and the Forgotten Land on the same Switch. Reported claim step: play at least one game, then return to the Home Table. Requires owning/having played other titles.",
+      "trackable": "Appear in the Rewards menu.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2022/08/18/kirbys-dream-buffet-bonus-tracks/",
+        "https://wikirby.com/wiki/Kirby's_Dream_Buffet",
+        "https://wikirby.com/wiki/Tasty_Tidbit"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "hidden-secret",
+      "name": "HAL cookies in Free Rolling",
+      "detail": "Three hidden cookies lettered H, A, L. H: pancake area, left of the honey pancakes. A: strawberry pile area, inside a large cracked box. L: pudding parfait area, behind the Kirby Star Allies key-art cookie. No unlock or reward found. Free Rolling is reached offline or via Password Match, not Random Match.",
+      "trackable": "Not tracked anywhere that was found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamedrive.jp/news/1662542027",
+        "https://wikirby.com/wiki/Free_Rolling"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "free-rolling",
+      "name": "Free Rolling strawberry counter",
+      "detail": "On-screen strawberry counter caps at 999 and can be reset with the - button. Does not affect Gourmet Rank. Eating the 50-strawberry mountain ends the mode.",
+      "trackable": "On screen during Free Rolling only.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Free_Rolling"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "server-dependent",
+      "name": "Online Skill Lv.",
+      "detail": "Random Match only, starts at 15,000 and goes up or down with placement. Separate from Gourmet Rank, used for matchmaking, unlocks nothing. Online requires Nintendo Switch Online. No unlockable requires online play; online only speeds up points and treats.",
+      "trackable": "Shown for Random Match (exact screen not confirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/w/index.php?title=Online_features&mobileaction=toggle_view_desktop",
+        "https://en.wikipedia.org/wiki/Kirby's_Dream_Buffet"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "No amiibo support found",
+      "detail": "Neither the Nintendo store page nor the wiki mentions amiibo.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/kirbys-dream-buffet-switch/",
+        "https://wikirby.com/wiki/Kirby's_Dream_Buffet"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "updates",
+      "name": "Ver. 1.0.0a is the only update; no added content",
+      "detail": "Released June 3, 2025 (some pages say June 4) for Nintendo Switch 2 compatibility adjustments. No free content updates or time-limited in-game events were found. (Nintendo Music added 115 tracks of the soundtrack in November 2025; that is outside the game.)",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://miketendo64.com/2025/06/04/kirbys-dream-buffet-update-history/",
+        "https://wikirby.com/wiki/Kirby's_Dream_Buffet",
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68579/~/how-to-update-kirbys-dream-buffet"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "copy-food",
+      "name": "Copy Food list (8)",
+      "detail": "Burning Pepper (Burning; all modes), Wheel Doughnut (Wheel; all modes), Tornado Frosting (Tornado; Race and Battle Royale), Jiggling Jelly (Jelly; Race and Battle Royale), Hi-Jump Gummy (Hi-Jump; Race only), Drill Carrot (Drill; Battle Royale only), Needle Candy (Needle; Battle Royale only), Stone Chocolate (Stone; Battle Royale only). Some sites call Tornado Frosting 'Tornado Cupcake', Needle Candy by a variant name, or Wheel Doughnut 'Wheel Donut'. Verify the in-game spelling before quoting item names; ability names are consistent.",
+      "trackable": "No per-ability usage statistic found. 'Most Copy Food Abilities used' exists only as a random end-of-Grand-Prix bonus.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Copy_Food",
+        "https://wikirby.com/wiki/Kirby%27s_Dream_Buffet"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "copy-food-effects",
+      "name": "Copy Food use and effects",
+      "detail": "Activated with R. Up to 3 charges of the same food can be held; a different food replaces it. A held food carries between Grand Prix rounds. Burning: rocket forward dash. Wheel: turn into a rolling wheel (chargeable, slower while charging). Jelly: pass under or through cookie walls and evade attacks. Hi-Jump: high jump with aimable landing. Tornado, Needle, Stone, Drill: attacks in Battle Royale. Sources: Food Boxes, Battle Royale respawn Mix, Free Rolling.",
+      "trackable": "Not tracked.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Copy_Food",
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)",
+        "https://hard-drive.net/guides/kirbys-dream-buffet/how-to-win-the-gourmet-grand-prix-kirbys-dream-buffet-guide/",
+        "https://www.thegamer.com/kirbys-dream-buffet-begginner-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Weight and strawberries",
+      "detail": "Strawberries are the score and make Kirby bigger during a match. Bigger Kirby is reported to roll faster and hit harder, but hovers less. Downhill gains momentum, uphill loses it. Size resets after the match. No numeric weight value was found to be displayed; the visible number is the strawberry count.",
+      "trackable": "Strawberry count shown per match and on results. No lifetime strawberry total confirmed (see Gourmet Rank).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Buffet",
+        "https://www.thegamer.com/kirbys-dream-buffet-begginner-tips/",
+        "https://goombastomp.com/kirbys-dream-buffet-tips-and-tricks-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Knocking off and strawberry loss",
+      "detail": "In Battle Royale, knocking rivals off the arena with offensive Copy Foods lets you take their strawberries. Server hands intervene: strawberry basket (drifts to last place), tongs (go for leaders, defeat the grabbed Kirby), Dream Fork (lifts a stage piece). Falling off is reported to cost up to 30 strawberries (single source).",
+      "trackable": "No knockout counter found. 'Most enemies defeated' and 'most cookie walls broken' are only random bonuses.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)",
+        "https://www.thegamer.com/kirbys-dream-buffet-begginner-tips/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Modes",
+      "detail": "Gourmet Grand Prix (Race, Minigame, Race, Battle Royale), single Race, single Minigame, single Battle Royale, and Free Rolling. Minigame is 30 s single, 20 s in Grand Prix. Battle Royale is 1:10, with possible 15 s overtime only in Grand Prix. The first Race finisher gets the largest cake (reported 50 strawberries in Grand Prix).",
+      "trackable": "No per-mode play or win counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/w/index.php?title=Gourmet_Grand_Prix&mobileaction=toggle_view_desktop",
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)",
+        "https://wikirby.com/wiki/Minigame"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "progression",
+      "name": "Gourmet Rank (max 135)",
+      "detail": "1 strawberry = 1 Gourmet Point before multipliers. Rank 135 needs 100,000 points; points keep accumulating after that with no further rewards. Sample thresholds: rank 10 = 1,750; 50 = 14,000; 100 = 55,000. Multipliers: Grand Prix x1.05, Spicy CPU x1.20, Extra-Spicy CPU x1.25, Online x1.80 (they appear to combine additively, e.g. Grand Prix + Extra-Spicy shows x1.30). Free Rolling gives nothing.",
+      "trackable": "Yes. Rank is the main progression display; the Reward Menu on the left side of the Home Table lists unlocked rewards and shows the next five. Whether the lifetime point total is shown as a number is not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://www.thegamer.com/kirbys-dream-buffet-begginner-tips/",
+        "https://gamedrive.jp/news/1662370068",
+        "https://exionvault.com/kirby-dream-buffet-100-completion/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Character Treats (256)",
+      "detail": "256 treats, numbered No.1 to 256. Earned from Grand Prix, single Race and single Battle Royale (not single Minigame or Free Rolling). Grand Prix 1st place gives more (2 per one source; up to 3 online or against hard CPUs per WiKirby). With multiple drops at least one is new while the set is incomplete. Duplicates up to 9 of each. Completing all unlocks the menu song 'Kirby's Ultra-Gourmet Memories'.",
+      "trackable": "Yes, there is a Character Treats Collection menu listing name and source with a rotatable model; treats also populate Free Rolling. An 'X/256' numeric counter on that screen is not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Character_Treat",
+        "https://gamedrive.jp/news/1662467642",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Rank rewards: costumes, colors, stages, music",
+      "detail": "40 colors (incl. default). 25 costumes counting the normal look (24 unlockable). 8 unlockable stages: Kirby Cake (rank 10), Elfilin Cake (28), Ice Cream (17), Chocolate Fountain (47), BBQ (19), Whispy Stage Cake (33), Frozen Treats (42), Magolor Cake (50). Music count of about 85 tracks is an automated count of one guide's table and is low confidence. All costumes and colors are obtained by rank 135 automatically.",
+      "trackable": "Reward Menu shows obtained and upcoming rewards. No percentage or numeric total confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamedrive.jp/news/1662370068",
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)",
+        "https://wikirby.com/wiki/Race_(Kirby%27s_Dream_Buffet)",
+        "https://wikirby.com/wiki/Minigame",
+        "Gamepur costume list (via search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Non-rank bonus songs",
+      "detail": "3 race songs for each of Kirby Star Allies, Super Kirby Clash, Kirby Fighters 2 and Kirby and the Forgotten Land (12 total), from having save data / having played those full games. 'Kirby's Ultra-Gourmet Memories' for all 256 treats. 'Elegant Afternoon Tea Time' (Afternoon Tea) for rank 135, on returning to the Home Table. WiKirby also mentions a song for finishing the first Gourmet Grand Prix. The 12 save-data songs require other games, so they are not obtainable from Dream Buffet alone.",
+      "trackable": "Appear in the Reward Menu / music lists.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://gamedrive.jp/news/1662370068",
+        "https://wikirby.com/wiki/Gourmet_Rank",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "record",
+      "name": "Online Skill Lv",
+      "detail": "Rating used only in Random Match (not Password Match). Starts at 15,000, rises or falls by placement; near 20,000+ even 2nd place loses points. Separate from Gourmet Rank.",
+      "trackable": "A visible value in online play; exact screen not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/w/index.php?title=Online_features&mobileaction=toggle_view_desktop",
+        "https://mynintendonews.com/2022/08/24/bite-sized-review-kirbys-dream-buffet/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "record",
+      "name": "Victory count",
+      "detail": "One review states 'Your exact number of victories is tracked'. Player posts citing about 65 and 69 wins are consistent with this. Unknown: which screen shows it, and whether it counts online only, Grand Prix only, or CPU games too.",
+      "trackable": "Reportedly yes; location and scope unconfirmed. Do not build on this without in-game verification.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "https://mynintendonews.com/2022/08/24/bite-sized-review-kirbys-dream-buffet/",
+        "https://gamefaqs.gamespot.com/boards/372690-kirbys-dream-buffet (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "free-rolling",
+      "name": "Free Rolling",
+      "detail": "Open sandbox board with no objectives. No time limit when started solo from the Home Table; 60 minutes in Battle, Local or Password Online multiplayer. Eating the 50-pile Strawberry Mountain ends it. Strawberry counter caps at 999 and the - button resets it; those strawberries give no Gourmet Points. CPUs cannot join. Contains all 8 Copy Foods, three hidden Cappys (5 strawberries each), two flagged teacups and Whispy Woods rewards, hidden cookies spelling HAL, and game-logo cookies. No course time records, medals or target times were found.",
+      "trackable": "Only the session strawberry counter. No saved record of any Free Rolling achievement found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Free_Rolling"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "cpu",
+      "name": "CPU levels (4)",
+      "detail": "Sweet, Normal, Spicy, Extra Spicy (Japanese: あまい, ふつう, カラい, ゲキカラ). One level applies to all CPUs. Chosen before picking the event and carries over via Change Event Type until returning to the Home Table. Harder CPUs attack and shove human players more. Spicy x1.20 and Extra Spicy x1.25 strawberry bonus. Reviewers disagree on how hard Extra Spicy is. Solo play against CPUs earns Gourmet Rank and treats.",
+      "trackable": "No record of wins per CPU level found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Difficulty",
+        "https://www.gamespew.com/2022/08/kirbys-dream-buffet-review/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Grand Prix end bonuses",
+      "detail": "Three random bonuses of 40 strawberries each after the final round. Per WiKirby: (1) most blueberries / cherries / raspberries; (2) most cookie walls broken (last hit), enemies defeated, race five-stacks, minigame strawberries, or race strawberries; (3) most Copy Food Abilities used or most time hovering. Ties all get the bonus; none if all four have 0. Up to 120 strawberries swing, enough to turn 3rd or 4th into 1st.",
+      "trackable": "Shown on the results screen only.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/w/index.php?title=Gourmet_Grand_Prix&mobileaction=toggle_view_desktop",
+        "https://goombastomp.com/kirbys-dream-buffet-tips-and-tricks-guide/",
+        "https://hard-drive.net/guides/kirbys-dream-buffet/how-to-win-the-gourmet-grand-prix-kirbys-dream-buffet-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Random stage selection",
+      "detail": "The player cannot choose courses or stages. Race: 8 courses (Baumkuchen, Cake Rolls, Doughnuts, Hamburgers, Pancakes, Shortcake, Ice Cream, Chocolate Fountain), 4 variants each. Minigame: 8 stages, 37 variants. Battle Royale: 8 stages (BBQ, Frozen Treats, Magolor Cake, Puddings a la Mode, Sandwiches, Sheet Cake, Whispy Stage Cake, Whole Cakes), about 20 variants. Food Box contents and Character Treat drops are also random. A trophy requiring a specific stage depends on luck.",
+      "trackable": "No stage-played checklist found.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Race_(Kirby%27s_Dream_Buffet)",
+        "https://wikirby.com/wiki/Minigame",
+        "https://wikirby.com/wiki/Battle_Royale_(Kirby%27s_Dream_Buffet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "time-to-complete",
+      "name": "Full unlock: rank 135 plus 256 treats",
+      "detail": "HowLongToBeat figures as shown by DekuDeals: main 2 h, main+extra 13 h, completionist 29 h. One Japanese blogger: about 25 h total including max rank. A Japanese review estimates about 250 matches at roughly 400 points each for 100,000. Beyond the first several hours it is essentially repetition of the same three event types; online x1.8 is the fastest route.",
+      "trackable": "Via Gourmet Rank and treat collection.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://dekudeals.com/items/kirbys-dream-buffet-switch",
+        "https://wairu-game.hatenablog.jp/entry/2023/04/02/220415",
+        "Japanese search results (individual estimate)",
+        "https://gamerant.com/kirbys-dream-buffet-how-increase-level-up-gourmet-rank-fast-max-level-cap/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No missable content found",
+      "detail": "Rank rewards and treats are permanently earnable offline against CPUs. No time-limited events found. Online is not required for completion. Possible caveat: a source suggests save-data bonus songs should be present on the system before first starting Dream Buffet; other sources do not mention this restriction.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://exionvault.com/kirby-dream-buffet-100-completion/",
+        "https://gamedrive.jp/news/1662370068"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "multiplayer",
+      "name": "Single console, local wireless, online",
+      "detail": "Up to 4 players. One Switch: 1-2 players (CPUs fill the rest). Local wireless: 2-4 players on nearby systems, each with system and software. Online: 1-4 players, requires Nintendo Switch Online; Random Match (Grand Prix only, uses Skill Lv, 1 minute lobby) and Password Match (Grand Prix or Free Rolling, 2 minute lobby). D-pad emotes are online only. Save data cloud is an NSO feature. Four players cannot play on one console.",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.nintendo.com/us/store/products/kirbys-dream-buffet-switch/",
+        "https://wikirby.com/w/index.php?title=Online_features&mobileaction=toggle_view_desktop"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Gourmet Rank (1-135) and Gourmet Points",
+      "where": "Shown when points are cashed in after matches (hub display location not confirmed)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Character Treats collection (256 total per the WiKirby speedrunning page; a review says 'over 250')",
+      "where": "Decorate the Home Table cake; a dedicated collection screen or counter was not confirmed (systems beat)",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Online Skill Lv. (starts at 15,000), Random Match only",
+      "where": "Online Random Match",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Per-course best times, win counts, matches played, minigame or arena records, bonuses earned",
+      "where": "No source shows that the game records any of these",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Current Gourmet Rank and points needed for next rank",
+      "where": "Rewards menu, left side of the hub near the Home Table",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Unlocked rewards (costumes, colors, stages, music) and what remains",
+      "where": "Rewards menu",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Character Treats owned (list view; numeric counter unconfirmed)",
+      "where": "Character Treats Collection, in the hub",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Online Skill Lv. (Random Match)",
+      "where": "Online Random Match",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Free Rolling strawberry count (caps at 999, resettable, not persistent progress)",
+      "where": "On screen in Free Rolling",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Gourmet Rank (1-135)",
+      "where": "Home Table / Reward Menu; rank-up after each match",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Obtained and upcoming rank rewards",
+      "where": "Reward Menu on the left side of the Home Table (next five shown)",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Character Treats owned (of 256)",
+      "where": "Character Treats Collection menu; also displayed in Free Rolling. Numeric counter unconfirmed",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Online Skill Lv (starts 15,000)",
+      "where": "Online Random Match; exact screen unconfirmed",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Number of victories",
+      "where": "Unknown screen",
+      "confidence": "low",
+      "scout": "c"
+    },
+    {
+      "stat": "Match strawberry count, placement and bonus awards",
+      "where": "In-match HUD and results screens; not kept as history",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Free Rolling session strawberries (max 999, resettable)",
+      "where": "Free Rolling HUD",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "classification": [
+    {
+      "source": "Wikipedia infobox",
+      "genres": [
+        "Racing",
+        "party",
+        "battle royale",
+        "action"
+      ],
+      "themes": [],
+      "modes": [
+        "Single-player",
+        "multiplayer"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Kirby%27s_Dream_Buffet",
+      "scout": "a"
+    },
+    {
+      "source": "Nintendo US store page",
+      "genres": [
+        "Action",
+        "Racing",
+        "Platformer"
+      ],
+      "themes": [],
+      "url": "https://www.nintendo.com/us/store/products/kirbys-dream-buffet-switch/",
+      "scout": "a"
+    },
+    {
+      "source": "Nintendo UK page",
+      "genres": [
+        "Party",
+        "Platformer"
+      ],
+      "themes": [],
+      "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Kirby-s-Dream-Buffet-2238462.html",
+      "scout": "a"
+    },
+    {
+      "source": "Nintendo AU page",
+      "genres": [
+        "Party",
+        "Multiplayer"
+      ],
+      "themes": [],
+      "url": "https://www.nintendo.com/au/games/nintendo-switch/kirbys-dream-buffet/",
+      "scout": "a"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Nintendo Switch exclusive, digital only (eShop / download card), released worldwide August 17, 2022. Not on Xbox, PlayStation or PC, so no native achievements or trophies exist anywhere.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Playable on Switch 2. Update Ver. 1.0.0a (June 2025) for Switch 2 compatibility; title screen still shows 1.0.0. No Switch 2 Edition or added content found.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Still listed for sale at US$14.99 on the Nintendo US store page as fetched; no delisting reports found.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "A kiosk demo exists with restrictions (e.g. Extra Spicy CPU unavailable, no Home Table).",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "note": "Some bonus music depends on save data of other Kirby games (Star Allies, Super Kirby Clash, Kirby Fighters 2, Forgotten Land).",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Online features depend on Nintendo's servers and a paid Switch Online membership; online-only elements (Skill Lv.) are unavailable offline. Save Data Cloud backup is not supported.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch-only release (August 17, 2022, eShop). Runs on Switch 2 with the 1.0.0a compatibility update; no Switch 2 content additions found.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "A demo exists with no costumes and a fixed player color (Kirby Pink).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Player limits: 1-2 on one system, 2-4 local wireless, 1-4 online. Only one player can customize in local matches.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Released digitally worldwide on August 17, 2022 (Ver. 1.0.0). Download-only, about 1.2 GB.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "Ver. 1.0.0a (June 3, 2025): adjustments for Nintendo Switch 2 compatibility only; title screen still reads 1.0.0. Required for online play. No other update found as of this search; no content added, no GameShare found.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "A demo version is mentioned by WiKirby (boots to mode select, skips Home Table, Online and Local Play and Extra-Spicy greyed out or locked). Availability and whether progress carries over are unconfirmed.",
+      "confidence": "low",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "How and when the staff credits play or are viewed; whether there is any ending trigger.",
+    "Whether the game shows any lifetime statistics (wins, matches played, per-mode or per-CPU-level results, best race times, bonus counts). No source showed such a screen.",
+    "Where exactly Gourmet Rank and points are displayed in menus.",
+    "Whether Character Treats have a counter or collection screen.",
+    "Whether CPUs fill empty slots in Local Play (wireless), and whether CPU difficulty can be chosen there or online.",
+    "Whether any stage can be chosen manually in any mode; sources say selection is automatic.",
+    "Which minigame board uses which style (Battle/Crates/Drop).",
+    "Whether Gourmet Points are awarded in Free Rolling.",
+    "Exact on-screen wording of the end bonuses comes mainly from WiKirby.",
+    "kirby.fandom.com, namu.wiki, Nintendo Life and several review sites refused fetches; TrueAchievements/TrueTrophies do not apply (Switch only).",
+    "Could not confirm whether the Character Treats Collection shows a numeric owned/256 counter. This decides whether intermediate treat-count trophies are checkable in game.",
+    "Rewards menu showing rank, points to next rank and remaining rewards comes from guide text relayed by search (likely Gamepur / Dotesports, which refused direct fetch); no screenshot or official source verified.",
+    "No evidence of any lifetime statistics screen (wins, matches played, Grand Prix wins, enemies defeated, total strawberries, bonuses won, best times or records). None was found, and none was explicitly ruled out.",
+    "Whether total cumulative Gourmet Points are displayed is unconfirmed.",
+    "Exact number of treats per mode, placement and CPU difficulty is inconsistent between sources, including whether single Minigame gives a treat.",
+    "Crown marker at 9 copies and whether the copy count is shown per treat: unverified.",
+    "Maximum number of decoratable cakes or treat slots on the Home Table: unverified.",
+    "No in-game mission or achievement list was found, but no source explicitly states that none exists.",
+    "Color and race-music counts were tallied from a summarized reading of the WiKirby table; spot-check before using exact totals (40 colors, 70 race tracks).",
+    "Names of the 12 save-data bonus songs and of the 256 treats were not captured.",
+    "nintendowire, gamepur, dotesports, supercheats (on retry), kirby.fandom.com, NamuWiki and several Japanese pages refused automated access.",
+    "No lifetime statistics screen was found for total strawberries eaten, matches played, knockouts, Copy Foods used or wins per mode. Absence in sources is not proof of absence; check in game.",
+    "Victory count: one review says it is tracked, but the screen and what it counts are unknown.",
+    "Whether there is a player card or profile screen, and what it shows to other online players, is unknown.",
+    "Whether the Character Treats Collection or Reward Menu shows a numeric 'X/Y' or percentage.",
+    "Whether the total Gourmet Points number is displayed, or only rank and progress to next rank.",
+    "No race times, best-score records or minigame high scores were found; no source positively states that none are saved.",
+    "Full control mapping is unconfirmed (jump button, hover, whether any dash or spin exists without a Copy Food). No dedicated dash move was found in sources.",
+    "Exact strawberry losses on being defeated in Battle Royale and exact goal values for 2nd to 4th place in races.",
+    "Exact in-game number of music tracks.",
+    "Exact English in-game names of Copy Food items should be checked (sources vary between e.g. Tornado Frosting and Tornado Cupcake).",
+    "Whether CPU level affects Character Treat count in a precise way (sources differ: 2 for Grand Prix 1st vs up to 3 online or hard CPUs).",
+    "Whether the save-data bonus songs require the other game's save to exist before the first boot.",
+    "Whether Free Rolling interactions (hidden Cappys, HAL cookies) are recorded anywhere; none found.",
+    "Not accessible: kirby.fandom.com (HTTP 402), namu.wiki, nintendowire, gamepur, Nintendo Life, aniwota wiki (403), ja.wikipedia (timeout). tcrf.net page returned text containing instructions aimed at AI agents; it was ignored and not used."
+  ]
+}
