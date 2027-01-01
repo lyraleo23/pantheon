@@ -15,10 +15,10 @@
     "releaseYear": 2022,
     "estimatedDifficulty": 6,
     "estimatedHours": "12-18h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 1.3.2, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no Strikers Club, season or ranking trophy, and the long completion in a separate block outside the base Platinum. No lifetime statistics or trophy room was confirmed, so each trophy is proved by the match, the cup or a menu. Points to check in game: whether the Cup Battles menu marks the cups you have won; the names of the CPU levels; whether training lessons are marked. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the bracket did not prove a cup without losses, because the upper team can lose the first game of the final; no trophy used items); the proof now uses the result of every match, an item trophy was added, and the minor findings were applied. Audit round 2: revise (a note on the team tackle put the condition on the wrong player; draws were not covered in the cups without losses); both were fixed.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 1.3.2, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no Strikers Club, season or ranking trophy, and the long completion in a separate block outside the base Platinum. No lifetime statistics or trophy room was confirmed, so each trophy is proved by the match, the cup or a menu. Points to check in game: whether the Cup Battles menu marks the cups you have won; the names of the CPU levels; whether training lessons are marked. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the bracket did not prove a cup without losses, because the upper team can lose the first game of the final; no trophy used items); the proof now uses the result of every match, an item trophy was added, and the minor findings were applied. Audit round 2: revise (a note on the team tackle put the condition on the wrong player; draws were not covered in the cups without losses); both were fixed. Audit round 3: approved, medium confidence; the notes on draws and the tier of MSBLPG-002 were adjusted. The optional idea of more character trophies was left out. Validator warning accepted: the completion block is short on purpose.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -197,7 +197,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The overtime lasts two minutes. If nobody scores, the match is a draw."
+      "notes": "The overtime lasts two minutes. If nobody scores, the match is a draw. In Cup Battles, a drawn match is played again."
     },
     {
       "id": "MSBL-016",
@@ -329,7 +329,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Any of the Galactic cups counts. A draw does not count as a loss. If the final needs a second game because you lost the first one, the run does not count."
+      "notes": "Any of the Galactic cups counts. A drawn match is played again and does not count as a loss. If the final needs a second game because you lost the first one, the run does not count."
     },
     {
       "id": "MSBL-027",
@@ -374,7 +374,7 @@
           "id": "MSBLPG-002",
           "name": "Bare Essentials",
           "description": "Win a cup in Galactic Mode with a team that wears no gear.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "postgame",
           "verification": "The gear menu shows no gear on your four characters, and you win the final of the cup.",
           "missable": false,
@@ -404,7 +404,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "A draw does not count as a loss. If the final needs a second game because you lost the first one, the run does not count."
+          "notes": "A drawn match is played again and does not count as a loss. If the final needs a second game because you lost the first one, the run does not count."
         }
       ]
     }
