@@ -15,7 +15,7 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 5,
     "estimatedHours": "25-35h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The 60 in-game achievements of the Data House are only used as proof, and the 10 online ones are left out. Assumes version 1.1.1. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against the CPU, no Survival or Daily Challenge, and the long completion in a separate block outside the base Platinum. No counter of games or wins per board was confirmed, so each board win is proved by the final standings. Points to check in game: whether the in-game achievements count in games against the CPU only; whether Coin Battle, Free Play and Sports and Puzzles can be played alone offline; the English names of the CPU levels; the level cap (99 or 50). Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The 60 in-game achievements of the Data House are only used as proof, and the 10 online ones are left out. Assumes version 1.1.1. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against the CPU, no Survival or Daily Challenge, and the long completion in a separate block outside the base Platinum. No counter of games or wins per board was confirmed, so each board win is proved by the final standings. Points to check in game: whether the in-game achievements count in games against the CPU only; whether Coin Battle, Free Play and Sports and Puzzles can be played alone offline; the English names of the CPU levels. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a note on how the board designs unlock was probably wrong; the list had no trophy for minigames during a game, for the gimmick of Yoshi's Tropical Island or for Stick and Spin); three trophies were added, level 99 was replaced by Block Star level 99, and the minor findings were applied. Space Land keeps only its win, because being chased three times in one game depends on rivals.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -119,6 +119,18 @@
     },
     {
       "id": "MPS-009",
+      "name": "Island Swap",
+      "description": "Make Toadette and Bowser trade places on Yoshi's Tropical Island.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The Cheep Chomp Trainer star is lit on the achievements screen, in the crystal ball at the Data House.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Land on an Event Space."
+    },
+    {
+      "id": "MPS-010",
       "name": "Fruit Salad",
       "description": "Take 3 fruit in one game on Woody Woods.",
       "tier": "bronze",
@@ -129,7 +141,7 @@
       "origin": "original"
     },
     {
-      "id": "MPS-010",
+      "id": "MPS-011",
       "name": "Lights Out",
       "description": "Turn day into night at the Mystery Mansion on Horror Land.",
       "tier": "bronze",
@@ -140,7 +152,7 @@
       "origin": "original"
     },
     {
-      "id": "MPS-011",
+      "id": "MPS-012",
       "name": "Plus One",
       "description": "Win a Tag Match.",
       "tier": "bronze",
@@ -152,7 +164,7 @@
       "notes": "You can play offline with a CPU partner."
     },
     {
-      "id": "MPS-012",
+      "id": "MPS-013",
       "name": "Minecart Millionaire",
       "description": "Win a Coin Battle.",
       "tier": "bronze",
@@ -163,7 +175,7 @@
       "origin": "original"
     },
     {
-      "id": "MPS-013",
+      "id": "MPS-014",
       "name": "Three's a Crowd",
       "description": "Clear a stage of Trio Challenge.",
       "tier": "bronze",
@@ -175,7 +187,7 @@
       "notes": "One loss takes you back to the start of the stage."
     },
     {
-      "id": "MPS-014",
+      "id": "MPS-015",
       "name": "For the Record Books",
       "description": "Set a new record in a high-score minigame.",
       "tier": "bronze",
@@ -187,7 +199,7 @@
       "notes": "Rapid River Race, Pokey Pummel and Hot Rope Jump are good ones to start with."
     },
     {
-      "id": "MPS-015",
+      "id": "MPS-016",
       "name": "Calling Card",
       "description": "Buy a new design at Toad's Shop and use it on your Mario Party Card.",
       "tier": "bronze",
@@ -198,7 +210,7 @@
       "origin": "original"
     },
     {
-      "id": "MPS-016",
+      "id": "MPS-017",
       "name": "Green Thumb, Sharp Teeth",
       "description": "Steal a Star with a Piranha Plant that you planted on Peach's Birthday Cake.",
       "tier": "silver",
@@ -210,7 +222,7 @@
       "notes": "Only the large plant steals Stars, and it costs 30 coins. Place it on a space that rivals often reach."
     },
     {
-      "id": "MPS-017",
+      "id": "MPS-018",
       "name": "Five-Star Evening",
       "description": "Hold 5 Stars in one game.",
       "tier": "silver",
@@ -222,19 +234,31 @@
       "notes": "A longer game gives you more chances."
     },
     {
-      "id": "MPS-018",
+      "id": "MPS-019",
       "name": "The King's Favor",
-      "description": "Pay King Boo to steal a Star from every rival on Horror Land.",
+      "description": "Pay King Boo to steal Stars from your rivals on Horror Land.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "Your Star counter goes up after King Boo steals from your rivals.",
+      "verification": "King Boo takes the Stars, and your Star counter goes up.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "It costs 150 coins and only works at night. Carry a Skeleton Key to reach him."
     },
     {
-      "id": "MPS-019",
+      "id": "MPS-020",
+      "name": "Game Night Regular",
+      "description": "Win at least half of the minigames in one game in Mario Party mode.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Minigame Fan star is lit on the achievements screen, in the crystal ball at the Data House.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "A short game has fewer minigames, so you need fewer wins."
+    },
+    {
+      "id": "MPS-021",
       "name": "Hard to Please",
       "description": "Win a game of at least 15 turns against three Hard CPU players.",
       "tier": "silver",
@@ -246,7 +270,7 @@
       "notes": "Choose the level of each CPU player before the game starts."
     },
     {
-      "id": "MPS-020",
+      "id": "MPS-022",
       "name": "Solo Act",
       "description": "Clear a Trio Challenge stage where you play alone against a team of three.",
       "tier": "silver",
@@ -258,7 +282,7 @@
       "notes": "You play on the side of one in the last three stages."
     },
     {
-      "id": "MPS-021",
+      "id": "MPS-023",
       "name": "Clean Sheet",
       "description": "Win a Tag Match without letting the other team win a minigame.",
       "tier": "silver",
@@ -270,7 +294,7 @@
       "notes": "Choose the shortest match, which ends at 3 Stars."
     },
     {
-      "id": "MPS-022",
+      "id": "MPS-024",
       "name": "Full Cart",
       "description": "Win a Coin Battle with 50 coins or more.",
       "tier": "silver",
@@ -282,7 +306,7 @@
       "notes": "A course with more rounds gives you more coins."
     },
     {
-      "id": "MPS-023",
+      "id": "MPS-025",
       "name": "Falling into Place",
       "description": "Score 300 points in Mario's Puzzle Party.",
       "tier": "silver",
@@ -293,7 +317,7 @@
       "origin": "original"
     },
     {
-      "id": "MPS-024",
+      "id": "MPS-026",
       "name": "Block Party",
       "description": "Reach level 50 in Block Star.",
       "tier": "silver",
@@ -304,7 +328,18 @@
       "origin": "original"
     },
     {
-      "id": "MPS-025",
+      "id": "MPS-027",
+      "name": "Head Spinner",
+      "description": "Reach level 50 in Stick and Spin.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "The Stick and Spin Pro star is lit on the achievements screen, in the crystal ball at the Data House.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPS-028",
       "name": "Seven Wonders",
       "description": "Hold 7 Stars in one game.",
       "tier": "gold",
@@ -313,10 +348,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play 30 turns with Bonus Stars on. They count at the end."
+      "notes": "Play 30 turns to have more time. The Bonus Stars at the end may not count, so aim for 7 before the last turn."
     },
     {
-      "id": "MPS-026",
+      "id": "MPS-029",
       "name": "Master of Horror",
       "description": "Win a game of at least 20 turns on Horror Land against three Master CPU players.",
       "tier": "gold",
@@ -328,19 +363,19 @@
       "notes": "Choose the level of each CPU player before the game starts."
     },
     {
-      "id": "MPS-027",
+      "id": "MPS-030",
       "name": "Scrapbook of Memories",
       "description": "Reach level 50 and watch the Staff Credits to the end.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "Your Mario Party Card shows level 50 or higher, and the Staff Credits play at the Data House.",
+      "verification": "Your Mario Party Card shows level 50 or higher, and the Staff Credits play to the end at the Data House.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You gain levels in every mode."
+      "notes": "You gain levels by playing boards and minigames."
     },
     {
-      "id": "MPS-028",
+      "id": "MPS-031",
       "name": "Superstar Among Superstars",
       "description": "Earn every other trophy.",
       "tier": "platinum",
@@ -365,7 +400,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "You get one for the first game on each of the five boards. Toad's Shop sells the rest, and the last ones appear at level 30."
+          "notes": "The first game on each of the five boards makes its design available. Look for it at Toad's Shop, which also sells the other designs. The last ones appear at level 30."
         },
         {
           "id": "MPSPG-002",
@@ -392,11 +427,11 @@
         },
         {
           "id": "MPSPG-004",
-          "name": "Old Friends, New Tricks",
-          "description": "Reach level 99.",
+          "name": "Solid as a Block",
+          "description": "Reach level 99 in Block Star.",
           "tier": "gold",
-          "type": "postgame",
-          "verification": "Your Mario Party Card shows level 99.",
+          "type": "minigame",
+          "verification": "The Block Star Boss star is lit on the achievements screen, in the crystal ball at the Data House.",
           "missable": false,
           "secret": false,
           "origin": "original"
