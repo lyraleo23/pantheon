@@ -15,7 +15,7 @@
     "releaseYear": 2023,
     "estimatedDifficulty": 5,
     "estimatedHours": "18-25h",
-    "notes": "Genesis Mode: the Deluxe version is a Switch exclusive, no native list anywhere. Facts that are only true of the 2011 Wii original were left out (for instance its 70% rule for Extra Mode). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and repetitive completion (Extra Mode collectibles, 100 and 120 Magoland missions, 100%) in a separate block outside the base Platinum. Mission names come from a guide read through a summarizer, so the list describes conditions and never quotes them. Points to check in game: how the Merry Magoland mission list looks; whether Challenge Stage medals stay visible on their doors; where Arena times are kept. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: the Deluxe version is a Switch exclusive, no native list anywhere. Facts that are only true of the 2011 Wii original were left out (for instance its 70% rule for Extra Mode). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and repetitive completion (Extra Mode collectibles, 100 and 120 Magoland missions, 100%) in a separate block outside the base Platinum. Mission names come from a guide read through a summarizer, so the list describes conditions and never quotes them. Points to check in game: how the Merry Magoland mission list looks; whether Challenge Stage medals stay visible on their doors; where Arena times are kept. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (wrong healing tip for The True Arena, incomplete unlock condition for the Extra Stage, three proofs leaning on unconfirmed screens); all findings addressed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -142,7 +142,7 @@
       "description": "Find a HAL Room.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "You enter a hidden room with blocks that spell HAL, and its music is added to the Jukebox.",
+      "verification": "You enter a hidden room with blocks that spell HAL. Its music is also added to the Jukebox, which opens after you finish Story Mode.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -234,7 +234,7 @@
       "description": "Defeat Electricky Dooter in Magolor Epilogue.",
       "tier": "bronze",
       "type": "boss",
-      "verification": "You receive a Fruit Fragment, and the Aerogree Dimension shows as cleared.",
+      "verification": "You receive a Fruit Fragment, which lights a torch at the Ethereal Altar.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -272,7 +272,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It opens once you have a Gold medal or better on the other stages that give medals. Keep your combo going to score more Magic Points."
+      "notes": "It opens once you have cleared the final stage and hold a Gold medal or better on every earlier stage that gives medals. Keep your combo going to score more Magic Points."
     },
     {
       "id": "KRTDL-023",
@@ -280,7 +280,7 @@
       "description": "Clear The Arena.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The results screen shows your clear time, and you can then choose other characters for the mode.",
+      "verification": "You win the final battle. When you go back to the mode, Player 1 can choose King Dedede, Meta Knight or Bandana Waddle Dee.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -303,11 +303,11 @@
       "description": "Clear The True Arena.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The results screen shows your clear time.",
+      "verification": "You win the final battle of The True Arena and the run ends as cleared.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It opens after you clear both Extra Mode and Magolor Epilogue. You only get three Maxim Tomatoes for the whole run, so save them for the end."
+      "notes": "It opens after you clear both Extra Mode and Magolor Epilogue. You get three Maxim Tomatoes for the whole run. The boxed one cannot be taken into the last six battles, so use it before then."
     },
     {
       "id": "KRTDL-026",
