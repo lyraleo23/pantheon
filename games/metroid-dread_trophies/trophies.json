@@ -1,0 +1,448 @@
+{
+  "game": {
+    "title": "Metroid Dread",
+    "slug": "metroid-dread",
+    "code": "MDRD",
+    "targetPlatform": "Nintendo Switch",
+    "mode": "genesis",
+    "developer": "MercurySteam",
+    "publisher": "Nintendo",
+    "genres": [
+      "action-adventure",
+      "metroidvania"
+    ],
+    "themes": [
+      "science-fiction"
+    ],
+    "releaseYear": 2021,
+    "estimatedDifficulty": 7,
+    "estimatedHours": "14-20h",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 2.1.0, the last free update; files started before version 2.0.0 do not show the new results screen details. Built with --auto, so the defaults were not confirmed by the player: Hard, Dread Mode, the 4-hour clears and Dread Rush are in a separate block outside the base Platinum. No boss log and no counter for Melee Counters or E.M.M.I. escapes were found, so those trophies are proved by what happens on the screen. Points to check in game: whether a Rookie clear gives the Ending Rewards; whether the gold Robot Chozo Soldiers in Burenia stay available (marked missable to be safe); how the map shows the percentage of each area. Estimated hours and difficulty are editorial guesses.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "draft"
+  },
+  "trophies": [
+    {
+      "id": "MDRD-001",
+      "name": "Borrowed Firepower",
+      "description": "Destroy the first E.M.M.I. with the Omega Cannon.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "The E.M.M.I. is destroyed in Artaria, and its zone is safe.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-002",
+      "name": "Sticky Situation",
+      "description": "Take the Spider Magnet from an E.M.M.I.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "Samus gets the Spider Magnet and can climb blue walls.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-003",
+      "name": "Now You See Me",
+      "description": "Defeat Corpius in Artaria.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "Corpius is defeated, and Samus gets the Phantom Cloak.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-004",
+      "name": "Old Friend, New Cage",
+      "description": "Defeat Kraid in Cataris.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "Kraid is defeated, and the way out of his room is open.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-005",
+      "name": "Draining Experience",
+      "description": "Defeat Drogyga in Burenia.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "Drogyga is defeated in the water tank.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-006",
+      "name": "The Last Honest Chozo",
+      "description": "Meet Quiet Robe in Ferenia.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "Quiet Robe speaks to Samus and explains what happened on ZDR.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-007",
+      "name": "Storm Warning",
+      "description": "Defeat Escue in Ferenia.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "Escue is defeated, and Samus gets the Storm Missile.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-008",
+      "name": "Failed Experiment",
+      "description": "Defeat Experiment No. Z-57 in Cataris.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Experiment No. Z-57 is defeated, and the frozen parts of Artaria are warm again.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-009",
+      "name": "X Marks the Beast",
+      "description": "Defeat Golzuna in Ghavoran.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Golzuna is defeated, and Samus gets the Cross Bomb.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-010",
+      "name": "Seven Down",
+      "description": "Defeat the last E.M.M.I. in Hanubia.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The seventh E.M.M.I. is defeated, and Samus gets the Power Bomb.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-011",
+      "name": "See You Next Mission",
+      "description": "Escape from ZDR and finish the game.",
+      "tier": "gold",
+      "type": "story",
+      "verification": "The credits roll, and the results screen appears.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "After the credits, your file continues from before the last battle, so you can still look for items."
+    },
+    {
+      "id": "MDRD-012",
+      "name": "Clean Sweep",
+      "description": "Collect every item in one area.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The map shows 100% for the area, and the Gallery has a new Chozo Archive image.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Elun and Hanubia have the smallest number of items."
+    },
+    {
+      "id": "MDRD-013",
+      "name": "Half the Archive",
+      "description": "Unlock four area images in the Chozo Archives.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The Chozo Archives in the Gallery show four area images.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Open the Gallery from Extras on your save file. Each image needs 100% of the items in one area."
+    },
+    {
+      "id": "MDRD-014",
+      "name": "Memory of the Thoha",
+      "description": "Unlock all nine images in the Chozo Archives.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The Chozo Archives in the Gallery show all nine images.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Eight images are for the areas, and the last one is for all the items on ZDR. Use the Power Bomb and the Pulse Radar to find hidden blocks."
+    },
+    {
+      "id": "MDRD-015",
+      "name": "Some Assembly Required",
+      "description": "Collect four Energy Parts.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The energy display shows one more Energy Tank after the fourth part.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-016",
+      "name": "Heavy Payload",
+      "description": "Collect a Power Bomb Tank.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The maximum number of Power Bombs on the screen goes up.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-017",
+      "name": "Full Magazine",
+      "description": "Reach a maximum of 150 missiles.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The missile counter on the screen shows a maximum of 150 or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "A Missile+ Tank gives 10 missiles, and a normal Missile Tank gives 2."
+    },
+    {
+      "id": "MDRD-018",
+      "name": "Deep Breath",
+      "description": "Get the Gravity Suit.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "Samus wears the Gravity Suit and moves freely under water.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "With this suit, you can also cross very cold rooms and lava."
+    },
+    {
+      "id": "MDRD-019",
+      "name": "Spin Cycle",
+      "description": "Defeat an enemy with the Screw Attack.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Samus touches the enemy during a spin jump, and the enemy is defeated.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-020",
+      "name": "Ready for My Close-Up",
+      "description": "Start a grab sequence against a boss with a Melee Counter.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The camera moves closer, and you can fire at the boss during the scene.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Look for the flash before the attack, and press X at that moment."
+    },
+    {
+      "id": "MDRD-021",
+      "name": "Not Today",
+      "description": "Escape from an E.M.M.I. that has caught you.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "The E.M.M.I. is stunned after your Melee Counter, and Samus is free.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The moment to press X is very short. If you fail, you start again just outside the zone, so you can try many times."
+    },
+    {
+      "id": "MDRD-022",
+      "name": "Breathe Quietly",
+      "description": "Use the Phantom Cloak to let an E.M.M.I. pass by.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The E.M.M.I. comes near Samus and goes away without seeing her.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Stand still, because movement uses more of the Aeion gauge."
+    },
+    {
+      "id": "MDRD-023",
+      "name": "Lost Signal",
+      "description": "Escape from an E.M.M.I. that is chasing you.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The light of the E.M.M.I. is no longer red, and the zone doors open again.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-024",
+      "name": "Human Comet",
+      "description": "Collect an item with a Shinespark.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "Samus breaks the blocks with the Shinespark and collects the item behind them.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Press down while the Speed Booster is active to store the energy, then press B and choose a direction."
+    },
+    {
+      "id": "MDRD-025",
+      "name": "Five-Star Forecast",
+      "description": "Defeat an enemy with Storm Missiles.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The missiles lock on to the enemy, and it is defeated.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-026",
+      "name": "Ice Breaker",
+      "description": "Freeze an enemy with an Ice Missile and break it with a melee attack.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The frozen enemy breaks into pieces.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MDRD-027",
+      "name": "Gold Rush",
+      "description": "Defeat the two gold Robot Chozo Soldiers in Burenia.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Both gold soldiers are defeated.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "This battle is optional. Look for it in Burenia after you get the Screw Attack, and do it before you go to the last boss."
+    },
+    {
+      "id": "MDRD-028",
+      "name": "On the Clock",
+      "description": "Finish the game on Normal in less than 8 hours.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The Ending Rewards in the Gallery show the image for a Normal clear in less than 8 hours.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The clock stops on the map screen, and failed attempts after a Game Over do not count."
+    },
+    {
+      "id": "MDRD-029",
+      "name": "Rush Hour",
+      "description": "Complete Boss Rush.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The Boss Rush screen shows your best time.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Boss Rush opens after you finish the game. Press R on the Samus Files screen. You can practice each boss alone."
+    },
+    {
+      "id": "MDRD-030",
+      "name": "The Last Metroid",
+      "description": "Earn every other trophy in the base list.",
+      "tier": "platinum",
+      "type": "challenge",
+      "verification": "Every other trophy in the base list is marked as earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Full Completion (post-game)",
+      "trophies": [
+        {
+          "id": "MDRDPG-001",
+          "name": "Hard Landing",
+          "description": "Finish the game on Hard.",
+          "tier": "silver",
+          "type": "postgame",
+          "verification": "The Ending Rewards in the Gallery show the image for a Hard clear.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Hard opens after you finish the game on Normal."
+        },
+        {
+          "id": "MDRDPG-002",
+          "name": "Speed Hunter",
+          "description": "Finish the game on Normal in less than 4 hours.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "The Ending Rewards in the Gallery show the image for a Normal clear in less than 4 hours.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Skip the items that you do not need. They do not change the reward."
+        },
+        {
+          "id": "MDRDPG-003",
+          "name": "Every Ending Counts",
+          "description": "Unlock all seven images in the Ending Rewards.",
+          "tier": "gold",
+          "type": "challenge",
+          "verification": "The Ending Rewards in the Gallery show all seven images.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Use the same save file, because each file has its own Gallery. You need a clear in less than 4 hours on Normal and another on Hard."
+        },
+        {
+          "id": "MDRDPG-004",
+          "name": "Inside Job",
+          "description": "Defeat Kraid from the inside with Bombs.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "Samus enters Kraid's belly and destroys him with Bombs.",
+          "missable": true,
+          "secret": false,
+          "origin": "original",
+          "notes": "Get the Bombs in Dairon before you fight Kraid. In the second part of the battle, enter the small opening low on the left wall."
+        },
+        {
+          "id": "MDRDPG-005",
+          "name": "One Hit from Oblivion",
+          "description": "Finish the game in Dread Mode.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The results screen shows Dread Mode, and Dread Rush opens.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Dread Mode opens after you finish the game on Hard. Any hit is a Game Over."
+        },
+        {
+          "id": "MDRDPG-006",
+          "name": "Untouched",
+          "description": "Complete Dread Rush.",
+          "tier": "gold",
+          "type": "challenge",
+          "verification": "All the bosses are defeated, and the run ends with your time.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}
