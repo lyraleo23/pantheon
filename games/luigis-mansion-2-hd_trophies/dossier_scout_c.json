@@ -1,0 +1,238 @@
+{
+  "beat": "systems",
+  "game": "Luigi's Mansion 2 HD",
+  "platform": "Nintendo Switch",
+  "versionTagKey": "Each detail ends with [HD] (a source about the Switch version), [3DS] (known only from the 3DS version or a 3DS-era page), or [both/unspecified].",
+  "findings": [
+    {
+      "category": "upgrade",
+      "name": "Poltergust 5000 and Dark-Light Device thresholds",
+      "detail": "Cumulative total treasure, applied automatically: 2,000 G Poltergust Level 2 (green Power Surge); 4,000 G Dark-Light Level 2 (longer meter); 7,000 G Poltergust Level 3 (red Surge); 10,000 G Dark-Light Level 3; 20,000 G Super Poltergust (fills the surge bar and drains ghost HP faster). Five upgrades in total. [HD]",
+      "trackable": "E. Gadd's Vault: the Unlockables section lists upgrades and the gold needed for the next ones; the Bank Vault shows the treasure total. Total treasure is also stored in the title-screen save summary.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Poltergust_5000", "https://game8.co/games/Luigis-Mansion-2/archives/458281", "https://www.mariowiki.com/E._Gadd%27s_Vault"]
+    },
+    {
+      "category": "upgrade",
+      "name": "Dual Scream",
+      "detail": "The Dual Scream is E. Gadd's communicator/map device. No upgrade tier for it was found in any source, and the save editor's upgrade fields list only Poltergust, Dark-Light and Super Poltergust. Do not assume Dual Scream upgrades exist. [both/unspecified]",
+      "trackable": "None found.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://github.com/TollyH/LM2_SaveEditor", "recollection (identity of the device)"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Strobulb",
+      "detail": "Obtained in A-1. Stuns ghosts; holding A charges it and widens its reach. Wiki states it stuns up to five ghosts, of which only three can be captured (single source, verify before using a number). Ghosts wearing sunglasses or goggles need the eyewear vacuumed off first. No Strobulb upgrade tier found. [both/unspecified]",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Poltergust_5000", "https://game8.co/games/Luigis-Mansion-2/archives/458208"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Dark-Light Device",
+      "detail": "Obtained in A-4 (Visual Tricks). Reveals invisible objects and doors and is required to find Boos, so the Boos of earlier missions (Boogie Woogie in A-1, BaBoon in A-2; some guides also cite A-3) need a replay. [HD]",
+      "trackable": "Meter shown over Luigi in HD (top-right on 3DS).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://nintendoeverything.com/boo-locations-guide-luigis-mansion-2-hd/", "https://www.mariowiki.com/Luigi's_Mansion_2_HD", "https://en.wikipedia.org/wiki/Luigi's_Mansion_2_HD"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Power Surge",
+      "detail": "While vacuuming, charge the meter and press A. Blue/green/red surge drains 10/20/50 health. A ghost finished with a blue/green/red surge drops 3 coins / 1 gold bar / 3 gold bars. Green needs Poltergust Level 2, red needs Level 3. Required against some enemies (Creepers, paranormal shields, Possessor bosses). [both/unspecified]",
+      "trackable": "Surge meter on screen during capture only. No surge counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Poltergust_5000", "https://game8.co/games/Luigis-Mansion-2/archives/457823"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Multi-ghost capture",
+      "detail": "Vacuuming several ghosts at once fills the surge meter faster, a surge damages all of them, and each drops an extra gold bar. Sources differ slightly on the bonus amount. [both/unspecified]",
+      "trackable": "NOT confirmed as tracked anywhere: no multi-capture counter or record found in the Vault, results records or save-data fields. A trophy based on it would have no in-game counter.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Poltergust_5000", "https://luigi-mansion.fandom.com/wiki/Poltergust_5000", "https://github.com/TollyH/LM2_SaveEditor"]
+    },
+    {
+      "category": "results",
+      "name": "Mission results screen and star rank",
+      "detail": "Each mission ends with clear time, ghosts captured, health lost and treasure collected, and a rank of 1 star (bronze), 2 (silver) or 3 (gold). The rank is based on a single run. [HD]",
+      "trackable": "Results screen after each mission. Rank also listed on the mission select screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://samurai-gamers.com/luigis-mansion-2-hd/darkmoon-tips-to-get-3-star-clear/", "https://game8.co/games/Luigis-Mansion-2/archives/457492", "https://www.qualbert.com/reviews/luigis-mansion-2-hd-review-switch/"]
+    },
+    {
+      "category": "results",
+      "name": "Per-mission best records",
+      "detail": "The save stores, per mission: grade, Boo captured, best clear time, most ghosts captured, least damage taken, most treasure collected. Community record boards use the same four categories (Fastest Time, Most Ghosts Captured, Least Health Lost, Most Treasure Collected). The save fields apply to 3DS and Switch. Where exactly the four bests are displayed in HD is not confirmed by a screen description. [both/unspecified]",
+      "trackable": "Stored in the save. Mission select confirmed to show rank, Boos and Gems; display of the four bests there is probable but unverified.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://github.com/TollyH/LM2_SaveEditor", "https://warioforums.com/threads/luigis-mansion-2-dark-moon-records.3659/", "https://www.qualbert.com/reviews/luigis-mansion-2-hd-review-switch/"]
+    },
+    {
+      "category": "no-damage",
+      "name": "Zero health lost on a mission",
+      "detail": "Health lost is a results-screen stat and a stored per-mission best (least damage), so a no-damage mission is verifiable. Taking no damage is not a stated requirement for 3 stars on every mission (published targets allow damage on most), despite some guides advising it. [both/unspecified]",
+      "trackable": "'Health lost' on the results screen; least-damage record in the save.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://github.com/TollyH/LM2_SaveEditor", "https://samurai-gamers.com/luigis-mansion-2-hd/darkmoon-tips-to-get-3-star-clear/"]
+    },
+    {
+      "category": "results",
+      "name": "3-star targets (DO NOT quote numbers without verification)",
+      "detail": "Per-mission targets are published by Samurai Gamers and Game8 for HD but they disagree (A-4: Samurai 20:26, 12-15 ghosts, 15 health, 804-1410 G; Game8 18:55, 12 ghosts, 20 health, 1200 G). The Samurai table also has a typo (C-Ghost '4:302'). A 3DS guide says the rank comes from a score, ghosts x 120 + treasure - seconds - health lost x 6 (so it is a combined score, not four separate cutoffs); the formula is unverified for HD. [HD tables / 3DS formula]",
+      "trackable": "Only the resulting star rank and the four stats are shown; no source shows the game displaying the targets.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["https://samurai-gamers.com/luigis-mansion-2-hd/darkmoon-tips-to-get-3-star-clear/", "https://game8.co/games/Luigis-Mansion-2/archives/457429", "https://gamefaqs.gamespot.com/3ds/632930-luigis-mansion-dark-moon/faqs/66895"]
+    },
+    {
+      "category": "completion",
+      "name": "Three E. Gadd Medals",
+      "detail": "Three medals, one each for: (1) clearing the Dark Moon Quest (defeat King Boo); (2) 3 stars on every mission, including boss and bonus missions (so all Boos are needed first); (3) completing the Vault (all Boos, all Gems, all ghost types including ScareScraper ones, all upgrades). All three turn the save file gold and sparkly. Sources number medals 2 and 3 in different orders, and Nintendo Everything mislabels medal 1; cite them by condition, not number. [HD]",
+      "trackable": "Title screen / save file.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Luigi%27s_Mansion:_Dark_Moon", "https://gamerant.com/luigis-mansion-2-how-get-e-gadd-medals-rewards/", "https://exionvault.com/luigi-mansion-2-hd-100-completion/", "https://nintendoeverything.com/luigis-mansion-2-hd-100-percent-completion-guide"]
+    },
+    {
+      "category": "collectible",
+      "name": "Boos",
+      "detail": "32 in the total: 22 individual Boos plus Big Boo (E-4), which counts as 10. Per mansion: Gloomy Manor 5, Haunted Towers 5, Old Clockworks 5, Secret Mine 3, Treacherous Mansion 14 (including Big Boo's 10). One per main mission. King Boo is not counted. Catching all Boos of a mansion unlocks its bonus mission. Boodonkulous, Boopa Troopa and Big Boo are unavoidable fights. [HD]",
+      "trackable": "Boo Canister in the Vault (per mission and total); mission select shows caught Boos; total in the title-screen save summary.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/List_of_Boos_in_Luigi%27s_Mansion:_Dark_Moon", "https://nintendoeverything.com/boo-locations-guide-luigis-mansion-2-hd/", "https://www.mariowiki.com/Boo_Canister", "https://www.qualbert.com/reviews/luigis-mansion-2-hd-review-switch/"]
+    },
+    {
+      "category": "collectible",
+      "name": "Gems",
+      "detail": "65 total, 13 per mansion across five mansions. All 13 of a mansion unlock a statue in the Vault. Some gems can only be obtained on specific missions. (The save file reserves 78 gem flags; that is not the gem count.) [HD]",
+      "trackable": "Gem Collection in the Vault (per mansion); mission select shows gem progress.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/E._Gadd%27s_Vault", "https://exionvault.com/luigi-mansion-2-hd-100-completion/", "https://www.qualbert.com/reviews/luigis-mansion-2-hd-review-switch/"]
+    },
+    {
+      "category": "collectible",
+      "name": "Ghost Container (ghost types)",
+      "detail": "Each entry shows a model, research notes, highest Spectral Mass (W) caught and number caught (caps at 99). One guide gives 72 ghost types for Vault completion, of which 45 are ScareScraper-exclusive (the 45 figure is also given by Nintendo Everything). The 72 total rests on a single source. Big Boo and King Boo have no entry. [HD / both]",
+      "trackable": "Ghost Container in the Vault. Whether it shows an 'X of Y' total is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/E._Gadd%27s_Vault", "https://exionvault.com/luigi-mansion-2-hd-100-completion/", "https://nintendoeverything.com/luigis-mansion-2-hd-100-percent-completion-guide"]
+    },
+    {
+      "category": "collectible",
+      "name": "Gold Bone (Golden Bone)",
+      "detail": "Revives Luigi once instead of restarting. Appears in otherwise empty furniture after 200 G has been collected; only one per mission attempt. [3DS wiki page; Wikipedia for the revive]",
+      "trackable": "No cumulative counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Luigi%27s_Mansion:_Dark_Moon", "https://en.wikipedia.org/wiki/Luigi's_Mansion_2_HD"]
+    },
+    {
+      "category": "missable",
+      "name": "No permanent missables found",
+      "detail": "Completed missions can be replayed as often as wanted; missed Gems, Boos and ranks are recovered by replaying. No source reports anything permanently unavailable. Caveat: there is no mid-mission save; progress is written only after the mission ends, so quitting or dying without a Gold Bone loses that attempt's pickups. Online ScareScraper depends on Nintendo's servers. [HD]",
+      "trackable": "Mission select (rank, Boos, Gems).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://samurai-gamers.com/luigis-mansion-2-hd/darkmoon-tips-to-get-3-star-clear/", "https://www.qualbert.com/reviews/luigis-mansion-2-hd-review-switch/", "https://www.cubed3.com/games/reviews/nintendo-switch/luigis-mansion-2-hd"]
+    },
+    {
+      "category": "scarescraper",
+      "name": "ScareScraper structure",
+      "detail": "Unlocks after A-4. Modes Hunter, Rush, Polterpup, Surprise; 5, 10, 25 floors or Endless; Normal, Hard, Expert. Clearing 25 floors of a mode (Hunter/Polterpup/Rush) unlocks its Endless; clearing all three unlocks Surprise; clearing 25 floors of Surprise unlocks Endless Surprise. Floors are randomly generated. [HD]",
+      "trackable": "Save stores best clear time per mode/floor/difficulty (36 used combinations) and highest floor reached; highest floor is in the title-screen summary. Where best times are shown in menus is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendoeverything.com/luigis-mansion-2-hd-100-percent-completion-guide", "https://www.mariowiki.com/Luigi%27s_Mansion:_Dark_Moon", "https://github.com/TollyH/LM2_SaveEditor", "https://en.wikipedia.org/wiki/Luigi's_Mansion_2_HD"]
+    },
+    {
+      "category": "scarescraper",
+      "name": "Players, online and solo requirements",
+      "detail": "1-4 players via local wireless or online. Online requires a paid Nintendo Switch Online membership; local does not. Solo play is possible. Local multiplayer reportedly needs one console and copy per player. Whether solo ScareScraper works with no network connection was not confirmed. [HD]",
+      "trackable": "n/a",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Luigi-s-Mansion-2-HD-2442032.html", "https://samurai-gamers.com/luigis-mansion-2-hd/darkmoon-multiplayer-guide/", "https://play.nintendo.com/news-tips/tips-tricks/luigis-mansion-2-multiplayer-tips/"]
+    },
+    {
+      "category": "random",
+      "name": "Random elements",
+      "detail": "ScareScraper floors are random; every 5th floor has a boss drawn at random, including from the 45 exclusive ghosts, with no improved odds for unseen ones. The final floor boss is always an Ancient Poltergeist, so 5-floor runs never give exclusives. After floor 25 Endless draws only from 5 types. Completing the ghost collection is therefore luck-based and very grindy. In the campaign, one reader comment claims MaraBoo (E-5) has a random location; the guide itself gives a fixed spot, so treat as unverified. [HD]",
+      "trackable": "Ghost Container.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://nintendoeverything.com/luigis-mansion-2-hd-100-percent-completion-guide", "https://exionvault.com/luigi-mansion-2-hd-100-completion/", "https://gamerant.com/luigis-mansion-2-hd-dark-moon-treacherous-mansion-boo-locations/"]
+    },
+    {
+      "category": "playtime",
+      "name": "Time to beat and completion",
+      "detail": "HowLongToBeat figures as relayed by Deku Deals: Main 14 h, Main+Extras 18 h, Completionist 28.5 h (HLTB not read directly). Game8 estimates 10+ h story and about 40 h for 100%; Exion Vault about 60 h. The spread at 100% reflects ScareScraper luck. [HD]",
+      "trackable": "Total playtime is in the title-screen save summary.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.dekudeals.com/items/luigis-mansion-2-hd", "https://game8.co/games/Luigis-Mansion-2/archives/458501", "https://exionvault.com/luigi-mansion-2-hd-100-completion/"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Total treasure (G)", "where": "Vault Bank Vault; title-screen save summary. In-game value capped at 999,999", "confidence": "high" },
+    { "stat": "Boos captured (total and per mission)", "where": "Vault Boo Canister; mission select; title-screen summary", "confidence": "high" },
+    { "stat": "Gems collected per mansion", "where": "Vault Gem Collection; mission select", "confidence": "high" },
+    { "stat": "Per ghost type: number caught (max 99) and highest Spectral Mass", "where": "Vault Ghost Container", "confidence": "high" },
+    { "stat": "Upgrades and next threshold", "where": "Vault Unlockables", "confidence": "high" },
+    { "stat": "Star rank per mission", "where": "Results screen; mission select", "confidence": "high" },
+    { "stat": "Clear time, ghosts captured, health lost, treasure (this run)", "where": "Mission results screen", "confidence": "high" },
+    { "stat": "Best clear time, most ghosts, least damage, most treasure per mission", "where": "Stored in save; on-screen location (likely mission select) not verified", "confidence": "medium" },
+    { "stat": "E. Gadd Medals (0-3)", "where": "Title screen / save file", "confidence": "high" },
+    { "stat": "Total ghost weight (Spectral Mass)", "where": "Stored in save; community boards list it under the Vault", "confidence": "medium" },
+    { "stat": "Total ghosts captured", "where": "Community boards list it under the Vault; on-screen display not verified", "confidence": "low" },
+    { "stat": "Total playtime", "where": "Title-screen save summary (stored there per save editor)", "confidence": "medium" },
+    { "stat": "Highest ScareScraper floor reached", "where": "Title-screen save summary (stored there per save editor)", "confidence": "medium" },
+    { "stat": "ScareScraper best clear time per mode/floor/difficulty", "where": "Stored in save; menu location not verified", "confidence": "medium" },
+    { "stat": "Overall completion percentage", "where": "None found. Medals are the only whole-save completion indicator confirmed", "confidence": "medium" }
+  ],
+  "classification": [
+    { "source": "Wikipedia infobox", "genres": ["Action-adventure"], "themes": [], "url": "https://en.wikipedia.org/wiki/Luigi's_Mansion_2_HD" },
+    { "source": "Nintendo UK store page", "genres": ["Action", "Adventure"], "themes": [], "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-games/Luigi-s-Mansion-2-HD-2442032.html" }
+  ],
+  "versionNotes": [
+    { "note": "Released on Switch worldwide 27 June 2024; 3DS original (Dark Moon) released March 2013.", "confidence": "high" },
+    { "note": "HD: map in the top-right corner instead of a bottom screen; Dark-Light meter shown over Luigi; touch 'Over here!' ScareScraper signal removed; no stereoscopic 3D; 30 fps lock; 1080p; redrawn assets; HD Rumble.", "confidence": "high" },
+    { "note": "HD controls: right stick look/aim, X resets camera in first-person, optional gyro, adjustable sensitivity and axis inversion, minimap can be hidden.", "confidence": "high" },
+    { "note": "HD: ScareScraper Rush starting time limit raised from 30 to 45 seconds.", "confidence": "medium" },
+    { "note": "HD: a Boo in the mission Sticky Situation renamed from Ooga Booga to Boothoven; some dialogue differs.", "confidence": "medium" },
+    { "note": "HD: online play needs Nintendo Switch Online (3DS used Nintendo Network).", "confidence": "high" },
+    { "note": "3DS offered Download Play for ScareScraper from a single copy. Sources indicate HD local play needs one copy per player; no source explicitly states Download Play was removed.", "confidence": "low" },
+    { "note": "StreetPass: a data-mining wiki says the 3DS original never supported StreetPass (despite an internal folder named 'streetpass' holding ScareScraper ghosts), so there is nothing to remove in HD.", "confidence": "low" },
+    { "note": "HD does not support Nintendo Switch Online Save Data Cloud backup.", "confidence": "high" },
+    { "note": "Updates: one update-history listing shows only version 1.0.0 with no patch notes. No later patch found.", "confidence": "low" },
+    { "note": "No source found stating that 3-star thresholds or upgrade thresholds changed between 3DS and HD.", "confidence": "low" }
+  ],
+  "gaps": [
+    "Exact on-screen layout of mission select: confirmed (one review) that it shows star ranks, Boos and Gems; not confirmed that it displays best time, most ghosts, least damage and most treasure.",
+    "Exact 3-star requirements per mission: HD sources disagree and may be guide estimates; the scoring formula is only known from a 3DS guide.",
+    "Whether multi-ghost captures, Power Surges or Strobulb stuns are counted or displayed anywhere: no counter found.",
+    "Maximum number of ghosts capturable at once: only one wiki statement (three), unverified.",
+    "Whether the Ghost Container shows an 'X of Y' total; the 72 ghost-type total comes from one source.",
+    "Whether any menu shows total ghosts captured, total Spectral Mass, ScareScraper records (community boards suggest yes, unverified on HD).",
+    "Whether the Vault-completion medal requires anything beyond Boos, Gems, ghost types and upgrades (such as ghost weight targets; the save has a 'Ghost Weight Requirement' field of unknown purpose).",
+    "Whether solo ScareScraper works fully offline, and whether ghost collection progress counts when the run is failed or abandoned.",
+    "ScareScraper guest/lobby detail: Nintendo Everything says any ghost defeated is granted to all players; single source.",
+    "Polterpup or Gold Bone cumulative statistics: none found.",
+    "Any 'Completion Tracker' added in HD: one search summary mentioned it without a traceable source; not confirmed, do not use.",
+    "Dual Scream upgrades: none found.",
+    "TrueAchievements/TrueTrophies: not applicable (Nintendo exclusive). HowLongToBeat not read directly.",
+    "GameFAQs Switch walkthrough and most Game8 pages refused direct access; Game8 facts come from search summaries."
+  ]
+}
