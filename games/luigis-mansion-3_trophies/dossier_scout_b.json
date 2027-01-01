@@ -1,0 +1,273 @@
+{
+  "beat": "collectibles, side content, multiplayer, DLC",
+  "game": "Luigi's Mansion 3",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "MW": "https://www.mariowiki.com/Luigi%27s_Mansion_3",
+    "MW-Boos": "https://www.mariowiki.com/List_of_Boos_in_Luigi%27s_Mansion_3",
+    "MW-SS": "https://www.mariowiki.com/ScareScraper",
+    "MW-SP": "https://www.mariowiki.com/ScreamPark",
+    "MW-Lab": "https://www.mariowiki.com/Professor_E._Gadd%27s_Lab",
+    "MW-Suction": "https://www.mariowiki.com/Suction_Shot",
+    "UB": "https://underbuffed.com/luigis-mansion-3/achievements/",
+    "HTR": "https://holdtoreset.com/luigis-mansion-3-achievements-list/",
+    "MT64": "https://miketendo64.com/2020/08/12/luigis-mansion-3-achievements-guide",
+    "CC-col": "https://www.chaptercheats.com/cheat/switch/424337/luigis-mansion-3/unlocks/83731",
+    "CC-all": "https://www.chaptercheats.com/cheats/switch/424337/luigis-mansion-3-cheat-codes",
+    "NIN-MP": "https://luigismansion3.nintendo.com/multiplayer/",
+    "iMore-rare": "https://www.imore.com/how-capture-rare-ghosts-luigis-mansion-3"
+  },
+  "findings": [
+    {
+      "category": "gems",
+      "name": "Gems: 102 total, 6 on each of 17 floors (B2, B1, 1F-15F)",
+      "detail": "Each floor has its own gem shape. Story mode only. Collection achievements exist per floor (17) plus one for the whole hotel.",
+      "trackable": "The E. Gadd's lab Gallery shows collected gems (MW-Lab). Per-floor and hotel-wide achievements in the Log. A per-floor gem readout on the in-game map was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["MW", "UB", "CC-col", "MW-Lab"]
+    },
+    {
+      "category": "gems-reward",
+      "name": "All 102 gems: alternate Suction Shot (cosmetic, diamond plunger)",
+      "detail": "CONFLICT on the name: the MW rewards list and ChapterCheats say Suction Shot Type-C; MW-Suction describes the diamond plunger as Type-B. Do not put the letter in a trophy description. Toggled in E. Gadd's lab.",
+      "trackable": "Equipment option in E. Gadd's lab.",
+      "confidence": "medium",
+      "sources": ["MW", "MW-Suction", "https://www.chaptercheats.com/cheat/switch/424337/luigis-mansion-3/unlocks/83730"]
+    },
+    {
+      "category": "boos",
+      "name": "16 Boos, one per floor from B2 to 14F (none on 15F, the Master Suite)",
+      "detail": "B2 ComBooster, B1 Boosement, 1F GumBoo, 2F Booigi, 3F Kung Boo, 4F Boogie, 5F Boolldog, 6F Boo-at-Arms, 7F Bootanist, 8F Booducer, 9F Boones, 10F AnuBoo, 11F Boofuddler, 12F Booccaneer, 13F Boodybuilder, 14F Boosician. Names from MW-Boos; floor numbers mapped from the floor names using UB. King Boo and Boolossus are not part of the 16.",
+      "trackable": "Achievement 'Captured all Boos in the hotel' in the Log. A Boo count or Boo screen was NOT confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["MW-Boos", "MW", "UB"]
+    },
+    {
+      "category": "boos-availability",
+      "name": "A floor's Boo can appear only after that floor's elevator button is obtained",
+      "detail": "Leave the floor and return. The hiding room is randomized among fixed candidates. Boosement is the first and serves as the tutorial. The story point where Boo hunting unlocks globally is NOT settled: one search summary says after the 4F Great Stage button (Chef Soulffle), another guide says after the 2F Mezzanine.",
+      "trackable": "None confirmed beyond the achievement.",
+      "confidence": "medium",
+      "sources": ["MW-Boos", "https://www.imore.com/tips-and-tricks-finding-every-boo-luigis-mansion-3"]
+    },
+    {
+      "category": "boos-reward",
+      "name": "All Boos: Flashlight Type-B (Strobulb with a Boo image)",
+      "detail": "Cosmetic. ChapterCheats calls it 'Strobe light type-B'.",
+      "trackable": "Equipment option in E. Gadd's lab (toggle location for this one is by analogy with the Suction Shot).",
+      "confidence": "high",
+      "sources": ["MW", "https://www.chaptercheats.com/cheat/switch/424337/luigis-mansion-3/unlocks/83730"]
+    },
+    {
+      "category": "gallery",
+      "name": "Gallery in E. Gadd's lab",
+      "detail": "Shows the ghosts and gems Luigi has collected. Includes a Rare Ghosts section that stays empty until captures. Special Content inside the Gallery: Albums (music, added 1.3.0) and Art Viewer (added 1.4.0), path Story > Gallery > Special Content. Whether it also lists Boos, and the exact ghost entry totals, were not confirmed.",
+      "trackable": "E. Gadd's lab > Gallery. Whether it shows an X/Y counter or percentage was not confirmed.",
+      "confidence": "medium",
+      "sources": ["MW-Lab", "MW", "iMore-rare"]
+    },
+    {
+      "category": "achievements-structure",
+      "name": "53 in-game achievements: Collection 23, Hotel 17, Battle 7, ScareScraper 6",
+      "detail": "View: talk to E. Gadd (in the lab, or via the Virtual Boo's E. Gadd Hotline), choose LOG instead of TALK, then press R. Some entries show as '???' until progress begins. The strings below are the condition texts as UB and ChapterCheats report them; they appear to be what the game displays. The short labels on ChapterCheats ('Floor 1 Gems' etc.) look like the site's own and should not be treated as in-game names. No ScreamPark achievement and no paid-DLC achievement appears in any list.",
+      "trackable": "Log screen, R to the Achievements list.",
+      "confidence": "high",
+      "sources": ["MW", "HTR", "MT64", "UB", "https://gamefaqs.gamespot.com/boards/248065-luigis-mansion-3/78118565"]
+    },
+    {
+      "category": "achievements-collection",
+      "name": "Money (4)",
+      "detail": "'Collected a total of 10,000 coins' (story or ScareScraper, per MT64); 'Collected a total of 6,000 bills'; 'Collected a total of 3,000 gold bars' (ScareScraper gold bars count); 'Collected a total of 150 pearls'. None strictly needs other players or DLC.",
+      "trackable": "Log > Achievements. A visible running tally for these was not confirmed.",
+      "confidence": "high",
+      "sources": ["UB", "CC-col", "HTR", "MT64"]
+    },
+    {
+      "category": "achievements-collection",
+      "name": "Gems by area (18) and Boos (1)",
+      "detail": "'Collected all gems in the hotel'; '...in the basement' (B1); '...in the boilerworks' (B2); '...in the Grand Lobby' (1F); '...in the mezzanine' (2F); '...in the hotel shops' (3F); '...in the Great Stage' (4F); '...in the RIP Suites' (5F); '...in Castle MacFrights' (6F); '...in the Garden Suites' (7F); '...in Paranormal Productions' (8F); '...in the Unnatural History Museum' (9F); '...in the Tomb Suites' (10F); '...in the Twisted Suites' (11F); '...in The Spectral Catch' (12F); '...in the fitness center' (13F); '...in the dance hall' (14F); '...in the master suite' (15F); 'Captured all Boos in the hotel'. (ChapterCheats swaps the 2F/3F labels; UB's 2F mezzanine / 3F shops is used here.) Story mode only.",
+      "trackable": "Log > Achievements; Gallery for gems.",
+      "confidence": "high",
+      "sources": ["UB", "CC-col", "HTR"]
+    },
+    {
+      "category": "achievements-hotel",
+      "name": "Hotel (17), all story mode",
+      "detail": "1 'Rode the elevator 50 times'. 2 'Found all haunted objects in the 2F dressing room' (three Dark-Light spots). 3 'Removed all spiders and webs behind 5F laundry room'. 4 'Sucked up all merchandise in the hotel shops' (3F, five shops including the coffee shop fridge). 5 'Cleared billiards table in the 2F entertainment room'. 6 'Found and defeated the ghost orchestra on 4F'. 7 'Found the royal coffers in Castle MacFrights' (6F). 8 'Used the Strobulb on all Strobe Flowers in the Garden Suites' (7F, 18 flowers). 9 'Captured the director ghost in Paranormal Productions' (8F). 10 'Destroyed all exhibits in the Unnatural History Museum' (9F, 11 exhibits). 11 'Played music in the boilerworks observation room' (B2). 12 'Found and popped the beach ball in Tomb Suites' (10F). 13 'Cleaned up all stuffed bunnies in Twisted Suites' (11F, four bunnies). 14 'Shot down the moon from the Spectral Catch' (12F). 15 'Got all mice in the fitness center locker room' (13F). 16 'Snuck into the hidden vault in the dance hall' (14F). 17 'Found the Golden Goobs in the master bathroom' (15F, create steam). Sub-counts (18 flowers, 11 exhibits, 4 bunnies, five shops, three spots) rest on UB alone (medium).",
+      "trackable": "Log > Achievements. Sub-counts are not confirmed to be shown anywhere.",
+      "confidence": "high",
+      "sources": ["UB", "HTR", "CC-all"]
+    },
+    {
+      "category": "achievements-battle",
+      "name": "Battle (7)",
+      "detail": "'Defeated 500 total pests'; 'Captured 999 total ghosts'; 'Captured 500 Mini Ghosts'; 'Defeated a ghost by slamming it into another ghost'; 'Destroyed a Hammer using a single tether'; 'Defeated 6 ghosts at once'; 'Slammed a ghost 7 times in a row'. No list marks any as requiring other players or DLC. Whether ScareScraper captures count toward the totals was not confirmed.",
+      "trackable": "Log > Achievements. Running tallies not confirmed.",
+      "confidence": "high",
+      "sources": ["UB", "HTR", "CC-all"]
+    },
+    {
+      "category": "achievements-scarescraper",
+      "name": "ScareScraper (6), all need ScareScraper",
+      "detail": "'Cleared the 5-floor ScareScraper'; 'Cleared the 10-floor ScareScraper'; 'Defeated 40 rare ghosts in ScareScraper'; 'Revived teammates 20 times in ScareScraper' (needs other players); 'Completed 100 total floors in ScareScraper'; 'Defeated Boolossus 20 times in ScareScraper'. The other five are playable solo as far as the mode allows solo play; no source explicitly confirms solo runs credit each one. None needs the paid DLC.",
+      "trackable": "Log > Achievements. Running tallies (x/40, x/100, x/20) not confirmed.",
+      "confidence": "high",
+      "sources": ["UB", "HTR", "CC-all", "NIN-MP"]
+    },
+    {
+      "category": "achievements-reward",
+      "name": "All 53 achievements: Poltergust Type-G",
+      "detail": "Cosmetic replacement for the G-00. The only achievement-linked rewards found are this one, the Boo Flashlight and the gem Suction Shot; individual achievements have no reported rewards.",
+      "trackable": "Log > Achievements (full list).",
+      "confidence": "high",
+      "sources": ["MW", "https://www.mariowiki.com/Poltergust_G-00", "https://gamefaqs.gamespot.com/switch/248065-luigis-mansion-3/cheats"]
+    },
+    {
+      "category": "rare-ghosts-story",
+      "name": "Golden Goob and Jewel Rausuto",
+      "detail": "Money ghosts in the story-mode hotel. Golden Goobs vanish if not captured; Jewel Rausuto respawn after leaving and returning to a floor. The 15F 'Golden Goobs' achievement is tied to them.",
+      "trackable": "No collection counter confirmed.",
+      "confidence": "medium",
+      "sources": ["MW"]
+    },
+    {
+      "category": "rare-ghosts-scarescraper",
+      "name": "19 ScareScraper rare ghosts",
+      "detail": "Speed Goob/Hammer/Oozer; Bomb Goob/Hammer/Oozer; Regen Goob/Hammer/Slinker; Lethal Goob/Hammer/Oozer/Slinker; Thieving Slinker; Medic Goob; Electric Oozer; Diffusing Goob/Hammer; Warp Slinker. 9 at launch (Speed, Bomb, Regen), 5 more in 1.3.0, 5 more in 1.4.0. They appear on every fifth floor of 10- and 20-floor runs (none in 5-floor runs). The 40-rare-ghost achievement counts captures, not distinct types.",
+      "trackable": "Gallery > Rare Ghosts section; reported to register only if the player personally makes the capture. No reward for completing it (iMore).",
+      "confidence": "medium",
+      "sources": ["MW-SS", "https://www.mariowiki.com/Boss_Ghost", "iMore-rare", "MW"]
+    },
+    {
+      "category": "shop",
+      "name": "Gold Bone, Boo Finder, Gem Finder: 1,000G each",
+      "detail": "E. Gadd's Shopping Network. Gold Bone revives Luigi once (via Polterpup). Each Finder is consumable and reveals one Boo or one gem on the map. The shop opens after an early elevator button (MW-Lab says the fourth floor's button, obtained in the Mezzanine; wording ambiguous).",
+      "trackable": "Shopping Network menu; the revealed location appears on the map.",
+      "confidence": "high",
+      "sources": ["MW", "MW-Lab", "https://www.mariowiki.com/Gem_Finder"]
+    },
+    {
+      "category": "shop",
+      "name": "Gold Bone carry cap rises from 3 to 10 after clearing the game",
+      "detail": "After reloading the cleared save.",
+      "trackable": "Shopping Network.",
+      "confidence": "low",
+      "sources": ["https://www.chaptercheats.com/cheat/switch/424337/luigis-mansion-3/unlocks/83733"]
+    },
+    {
+      "category": "missable",
+      "name": "Gems and Boos remain collectable after beating King Boo",
+      "detail": "Reload the save and return to any floor. No source reports a permanently missable collectible. Missability of the one-off Hotel achievement objects (beach ball, moon, director ghost, billiards and so on) was not specifically confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://www.nintendolife.com/forums/nintendo-switch/luigi_mansion_3_completion", "https://cyberpost.co/can-you-play-luigis-mansion-3-after-beating-it/"]
+    },
+    {
+      "category": "scarescraper",
+      "name": "ScareScraper: 5, 10, 20 or random (2-20) floors",
+      "detail": "Up to 8 players online or local wireless, 1-2 per system; solo supported. Online needs Nintendo Switch Online. Five minutes per floor, ten for the Rooftop Boolossus fight. 20-floor option added by update (1.3.0 per MW main page; the ScareScraper page says 1.3.1). Reachable from the title menu or E. Gadd's lab.",
+      "trackable": "Per-floor and end-of-run results: ghosts captured, treasure, HP drained, KOs, damage, curses, traps, player rank.",
+      "confidence": "high",
+      "sources": ["NIN-MP", "MW-SS", "MW", "MW-Lab"]
+    },
+    {
+      "category": "scarescraper",
+      "name": "Floor objectives: Capture the Ghosts!, Collect the Money!, Find the Toads!, Defeat the Crows!",
+      "detail": "Money targets by player count 1/2/3/4: 4,500 / 6,000 / 7,500 / 10,000G (targets for 5+ players not retrieved). Toads are red, blue, yellow, green. Boss floor every fifth floor in 10/20 runs, with a key needed to progress.",
+      "trackable": "On-screen objective counter per floor.",
+      "confidence": "medium",
+      "sources": ["MW-SS"]
+    },
+    {
+      "category": "scarescraper",
+      "name": "ScareScraper-only items",
+      "detail": "Hyper Strobulb, Super Poltergust, Trap Detector, Super Star, Dark-Light Goggles, Map, Timer. Last until the next floor.",
+      "trackable": "No collection screen.",
+      "confidence": "medium",
+      "sources": ["MW-SS", "MW"]
+    },
+    {
+      "category": "screampark",
+      "name": "ScreamPark base minigames: Ghost Hunt, Coin Floating, Cannon Barrage",
+      "detail": "Team Luigi vs Team Gooigi, 2-8 players on one Switch (up to 4 per team). Available from the start. MW says version 1.3.0 added solo play/practice; Nintendo's page states 2-8 players. Round lengths differ between MW pages (Cannon Barrage 2 or 3 minutes).",
+      "trackable": "No records, high scores or unlocks found. No achievements reference it.",
+      "confidence": "high",
+      "sources": ["NIN-MP", "MW-SP", "MW"]
+    },
+    {
+      "category": "amiibo",
+      "name": "No amiibo support",
+      "detail": "Stated by Nintendo Treehouse in 2019; no later reversal found.",
+      "confidence": "high",
+      "sources": ["https://imore.com/does-luigis-mansion-3-support-amiibo", "https://miketendo64.com/2019/06/19/luigis-mansion-3-wont-be-compatible-with-amiibo"]
+    },
+    {
+      "category": "dlc",
+      "name": "Multiplayer Pack (paid), US$9.99, Parts 1 and 2 sold only as one bundle",
+      "detail": "Multiplayer only: ScreamPark minigames, ScareScraper costumes, floor themes and themed ghosts. No story content. Buyers also get Flashlight Type-P (MW only, medium).",
+      "trackable": "Title menu Downloadable Content button (added 1.2.0).",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/luigis-mansion-3-multiplayer-pack-70070000009532-switch/", "MW"]
+    },
+    {
+      "category": "dlc",
+      "name": "Part 1 (March 2020)",
+      "detail": "Minigames: Tricky Ghost Hunt, DodgeBrawl, River Bank. Costumes: The Green Knight, Mummigi, Groovigi. Three matching floor themes and six themed ghosts.",
+      "confidence": "medium",
+      "sources": ["MW", "MW-SP", "https://play.nintendo.com/news-tips/news/luigis-mansion-3-multiplayer-pack-paid-dlc-details"]
+    },
+    {
+      "category": "dlc",
+      "name": "Part 2 (April 30, 2020)",
+      "detail": "Minigames: PuckStravaganza, Floaty Frenzy, Desperate Measures. Costumes: The Amazing Luigi, Paleontoluigist, Cap'n Weegee. Three matching floor themes and six themed ghosts.",
+      "confidence": "medium",
+      "sources": ["MW", "https://play.nintendo.com/news-tips/news/luigis-mansion-3-multiplayer-pack-paid-dlc-details", "MW-SP"]
+    },
+    {
+      "category": "dlc",
+      "name": "DLC floor themes and themed ghost names",
+      "detail": "Themes: Tomb Suites, Castle MacFrights, Dance Hall, Spectral Catch, Twisted Suites, Unnatural History Museum. Ghost names reported: Tutankhammer, Agoobis, Slabhammer, Sir Goob, Disco Hammer, Neon Goob, Mergoob, Swabbie Goob, Goob the Magnificent, Pantogoob, Hammersaurus Rex, Skelegoob. Which part added which ghost was not confirmed, nor whether they register in the Gallery or count toward the 40 rare ghosts.",
+      "confidence": "low",
+      "sources": ["MW-SS", "https://gamerant.com/luigis-mansion-3-how-to-catch-rare-ghosts/ (seen only as a search summary)"]
+    },
+    {
+      "category": "free-update",
+      "name": "Free updates",
+      "detail": "1.1.0 (2019-10-31) gameplay adjustments; 1.2.0 (2019-12-17) DLC button and fixes; 1.2.1 (2020-01-19) fixed issues that could block achievement unlocks; 1.3.0 (2020-03-04) solo ScreamPark practice, 20-floor ScareScraper, 5 rare ghosts, Albums, Boolossus attack changes; 1.4.0 (2020-04-30) 5 rare ghosts, Art Viewer, fixes.",
+      "confidence": "medium",
+      "sources": ["MW"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "In-game achievements (53), with unearned ones partly hidden as ???", "where": "E. Gadd (lab or Virtual Boo Hotline) > LOG > press R", "confidence": "high" },
+    { "stat": "Gems collected", "where": "E. Gadd's lab > Gallery", "confidence": "medium" },
+    { "stat": "Ghosts collected, including a Rare Ghosts section", "where": "E. Gadd's lab > Gallery", "confidence": "medium" },
+    { "stat": "ScareScraper run results (ghosts, treasure, damage, KOs, traps, rank)", "where": "Between floors and end of run; not confirmed as stored afterwards", "confidence": "medium" },
+    { "stat": "Boos captured count", "where": "NOT CONFIRMED anywhere; only the all-Boos achievement is certain", "confidence": "low" },
+    { "stat": "Numeric progress toward cumulative achievements (999 ghosts, 500 pests, 50 elevator rides, 100 floors etc.)", "where": "NOT CONFIRMED that any counter is shown", "confidence": "low" }
+  ],
+  "classification": [
+    { "source": "Wikipedia article text", "genres": ["action-adventure"], "themes": [], "url": "https://en.wikipedia.org/wiki/Luigi%27s_Mansion_3" }
+  ],
+  "versionNotes": [
+    { "note": "Switch exclusive; no platform differences to account for. Content differs by update version and by whether the paid Multiplayer Pack is owned.", "confidence": "high" }
+  ],
+  "gaps": [
+    "Whether the game gives achievements short titles of their own, or only the condition text. No official or MarioWiki full table was reachable (the dedicated page returned 404; Fandom returned 402).",
+    "Whether the achievements screen shows numeric progress (x/999 etc.) for cumulative entries.",
+    "Whether any screen shows a Boo count (Gallery, map, lab). Verify in game before designing a partial-Boo trophy.",
+    "Exact layout of the Gallery: ghost entry totals, whether boss ghosts, normal ghosts, Boos and gems each have their own section, and any completion counter.",
+    "Whether the map shows per-floor gem progress.",
+    "Whether Golden Goob and Jewel Rausuto appear in the Gallery.",
+    "Exact story point where Boo hunting and the shop unlock (sources conflict).",
+    "Whether solo ScareScraper runs credit every ScareScraper achievement, and whether local two-player story co-op or Gooigi affects 'Revived teammates'.",
+    "Whether ScareScraper captures count toward the 999-ghost, 500 Mini Ghost and pest totals.",
+    "Whether any Hotel achievement object can be permanently lost after its story moment.",
+    "DLC themed ghosts: split by part, Gallery registration, and whether they count as rare ghosts.",
+    "Which ScreamPark modes allow solo play, and whether ScreamPark stores any record.",
+    "Mapping of Suction Shot Type-B vs Type-C.",
+    "End-of-game money rank thresholds (campaign/systems matter): only weak sources (about 70,000G for Rank A)."
+  ]
+}
