@@ -15,7 +15,7 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 5,
     "estimatedHours": "20-30h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.0, the last free update. The medals it added to the Main Menu are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online or Ranked Match trophy, and the long completion in a separate block outside the base Platinum. Counters that were not confirmed (longest drive, chip-ins, wins against the CPU) are not used. Points to check in game: the conditions of the medals, which come only from community posts; how Play Stats shows Score Attack, Time Attack and One-On, One-Putt results; which modes accept CPU opponents. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.0, the last free update. The medals it added to the Main Menu are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online or Ranked Match trophy, and the long completion in a separate block outside the base Platinum. Counters that were not confirmed (longest drive, chip-ins, wins against the CPU) are not used. Points to check in game: the conditions of the medals, which come only from community posts; how Play Stats shows Score Attack, Time Attack and One-On, One-Putt results; which modes accept CPU opponents. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the Fire Gem comes before the fight, so it was no proof for MGSR-005; MGSR-025 and MGSR-028 leaned on medals with unconfirmed conditions); all six findings addressed, and the base list no longer depends on the medals.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -72,7 +72,7 @@
       "description": "Defeat the Sacred Flamebeast.",
       "tier": "bronze",
       "type": "boss",
-      "verification": "You receive the Fire Gem.",
+      "verification": "The beast is defeated, and you gain the Power of Flame.",
       "missable": false,
       "secret": true,
       "origin": "original"
@@ -174,7 +174,7 @@
       "description": "Finish 18 holes under par in Score Attack.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The result for that course in Play Stats, Score Attack, is under par.",
+      "verification": "The final scorecard of the run shows a total under par.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -182,14 +182,14 @@
     {
       "id": "MGSR-015",
       "name": "Clubhouse Leader",
-      "description": "Finish 18 holes at 10 under par or better in Score Attack.",
+      "description": "Finish 18 holes at 10 under par or better on a par 72 course in Score Attack.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The result for that course in Play Stats, Score Attack, is 10 under par or better.",
+      "verification": "The final scorecard of the run shows a total of 62 strokes or fewer.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Any course counts. Pick a character whose shots you can control, and learn where the wind changes."
+      "notes": "New Donk City and Shelltop Sanctuary do not count, because they are par 54. Pick a character whose shots you can control, and watch the wind."
     },
     {
       "id": "MGSR-016",
@@ -258,7 +258,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Golf Adventure opens them. You can also play 18 holes on a course to open the next one. Update the game first, because five courses came with free updates."
+      "notes": "Golf Adventure opens the original courses. You can also play 18 holes on one of them to open the next. The other five courses come with the free updates, so update the game first."
     },
     {
       "id": "MGSR-022",
@@ -302,19 +302,19 @@
       "description": "Score 800 points or more on all three Target Golf courses in Solo Challenge.",
       "tier": "gold",
       "type": "minigame",
-      "verification": "The medal for this shows on the Main Menu.",
+      "verification": "The result at the end of the run shows 800 points or more on each of the three courses.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play with button controls, because the medal asks for them."
+      "notes": "Keep a screenshot of each result, because Play Stats does not keep Target Golf scores."
     },
     {
       "id": "MGSR-026",
       "name": "City Slicker",
       "description": "Clear the Amateur course of New Donk City in One-On, One-Putt.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "challenge",
-      "verification": "The record for that course shows as cleared in Play Stats.",
+      "verification": "You finish all 18 holes, and the run ends as cleared.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -326,7 +326,7 @@
       "description": "Clear the Amateur course of Shelltop Sanctuary in One-On, One-Putt.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The record for that course shows as cleared in Play Stats.",
+      "verification": "You finish all 18 holes, and the run ends as cleared.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -337,11 +337,11 @@
       "description": "Clear all five One-On, One-Putt courses.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The medal for this shows on the Main Menu.",
+      "verification": "Each of the five runs ends as cleared after all 18 holes.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Play with button controls, because the medal asks for them. The Special course of Shelltop Sanctuary opens after you clear its Pro course."
+      "notes": "There are two courses in New Donk City and three in Shelltop Sanctuary. The Pro courses open after the Amateur ones, and the Special course opens after you clear Pro in Shelltop Sanctuary."
     },
     {
       "id": "MGSR-029",
@@ -391,15 +391,15 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Play with button controls, because the medal asks for them. Check its details on the Main Menu to see which holes count."
+          "notes": "Players report that this medal asks for button controls and counts many courses, but the exact conditions are unconfirmed. Check its details on the Main Menu before you start."
         },
         {
           "id": "MGSRPG-004",
           "name": "All-Star Roster",
-          "description": "Unlock the Super Star Club Set for every character.",
+          "description": "Unlock the Super Star Club Set for every character except your Mii.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "The medal for this shows on the Main Menu.",
+          "verification": "You can choose the Super Star Club Set for each of them on the character select screen.",
           "missable": false,
           "secret": false,
           "origin": "original",
@@ -414,7 +414,8 @@
           "verification": "Every medal shows as earned on the Main Menu.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "The medals came with the free update 4.0.0. Check their details on the Main Menu, and play with button controls to be safe, because players report that some of them ask for it."
         }
       ]
     }
