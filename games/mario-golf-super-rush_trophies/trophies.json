@@ -15,10 +15,10 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 5,
     "estimatedHours": "20-30h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.0, the last free update. The medals it added to the Main Menu are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online or Ranked Match trophy, and the long completion in a separate block outside the base Platinum. Counters that were not confirmed (longest drive, chip-ins, wins against the CPU) are not used. Points to check in game: the conditions of the medals, which come only from community posts; how Play Stats shows Score Attack, Time Attack and One-On, One-Putt results; which modes accept CPU opponents. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the Fire Gem comes before the fight, so it was no proof for MGSR-005; MGSR-025 and MGSR-028 leaned on medals with unconfirmed conditions); all six findings addressed, and the base list no longer depends on the medals.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.0, the last free update. The medals it added to the Main Menu are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online or Ranked Match trophy, and the long completion in a separate block outside the base Platinum. Counters that were not confirmed (longest drive, chip-ins, wins against the CPU) are not used. Points to check in game: the conditions of the medals, which come only from community posts; how Play Stats shows Score Attack, Time Attack and One-On, One-Putt results; which modes accept CPU opponents. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the Fire Gem comes before the fight, so it was no proof for MGSR-005; MGSR-025 and MGSR-028 leaned on medals with unconfirmed conditions); all six findings addressed, and the base list no longer depends on the medals. Audit round 2: approved, medium confidence; three of its four minor findings were applied, and the fourth (whether the game shows a best score for Target Golf) has to be checked in game. Validator warnings accepted: the proof is the scorecard or the result at the end of each run.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -227,7 +227,7 @@
     {
       "id": "MGSR-019",
       "name": "Three Flags Up",
-      "description": "Win a Battle Golf match in the Strategic stadium.",
+      "description": "Win a Battle Golf match on the Strategic course.",
       "tier": "bronze",
       "type": "minigame",
       "verification": "You claim three flags, and the results screen shows you in 1st place.",
@@ -239,7 +239,7 @@
     {
       "id": "MGSR-020",
       "name": "Stadium Regular",
-      "description": "Win a Battle Golf match in the Technical stadium.",
+      "description": "Win a Battle Golf match on the Technical course.",
       "tier": "bronze",
       "type": "minigame",
       "verification": "You claim three flags, and the results screen shows you in 1st place.",
@@ -318,7 +318,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "This mode came with the free update 4.0.0. Reach the green with the first shot and sink the ball with the second. If you fail, you can continue from that hole up to 10 times."
+      "notes": "This mode came with the free update 4.0.0. Reach the green with the first shot and sink the ball with the second. If you fail after the first hole, you can continue from that hole, up to 10 times."
     },
     {
       "id": "MGSR-027",
@@ -403,7 +403,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Each character needs 3,000 Character Points. A local match with several players gives points to each character that is played."
+          "notes": "Each character needs 3,000 Character Points, so this takes far longer than anything else in the list. A local match with several players gives points to each character that is played."
         },
         {
           "id": "MGSRPG-005",
