@@ -15,10 +15,10 @@
     "releaseYear": 2023,
     "estimatedDifficulty": 5,
     "estimatedHours": "18-25h",
-    "notes": "Genesis Mode: the Deluxe version is a Switch exclusive, no native list anywhere. Facts that are only true of the 2011 Wii original were left out (for instance its 70% rule for Extra Mode). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and repetitive completion (Extra Mode collectibles, 100 and 120 Magoland missions, 100%) in a separate block outside the base Platinum. Mission names come from a guide read through a summarizer, so the list describes conditions and never quotes them. Points to check in game: how the Merry Magoland mission list looks; whether Challenge Stage medals stay visible on their doors; where Arena times are kept. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (wrong healing tip for The True Arena, incomplete unlock condition for the Extra Stage, three proofs leaning on unconfirmed screens); all findings addressed.",
+    "notes": "Genesis Mode: the Deluxe version is a Switch exclusive, no native list anywhere. Facts that are only true of the 2011 Wii original were left out (for instance its 70% rule for Extra Mode). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and repetitive completion (Extra Mode collectibles, 100 and 120 Magoland missions, 100%) in a separate block outside the base Platinum. Mission names come from a guide read through a summarizer, so the list describes conditions and never quotes them. Points to check in game: how the Merry Magoland mission list looks; whether Challenge Stage medals stay visible on their doors; where Arena times are kept. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (wrong healing tip for The True Arena, incomplete unlock condition for the Extra Stage, three proofs leaning on unconfirmed screens); all findings addressed. Audit round 2: approved, medium confidence; four of its five minor suggestions were applied. KRTDL-009 stays silver although it needs the 120 Energy Spheres, because KRTDL-007 already rewards collecting them. Validator warnings accepted: sphere icons on the stage doors and the crown on the save file are the proof.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -75,7 +75,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Look for Super Ability enemies with a strong glow. The rift appears near the end of the section where you can use the power."
+      "notes": "Enemies that give a Super Ability are marked with stars. Use the power on everything in your way until the rift opens."
     },
     {
       "id": "KRTDL-006",
@@ -245,11 +245,11 @@
       "description": "Clear an Ordeal Door stage in Magolor Epilogue.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The stage clear appears at the end of the Ordeal Door stage.",
+      "verification": "You reach the end of the stage, and the game shows it as cleared.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Each door needs a certain level in one skill. Magic Sphere at level 2 opens the first one."
+      "notes": "Each door needs a certain level in one skill. The first one opens with Magic Sphere at level 2, after you clear stage 1-1."
     },
     {
       "id": "KRTDL-021",
@@ -264,7 +264,7 @@
     },
     {
       "id": "KRTDL-022",
-      "name": "Golden Redemption",
+      "name": "Golden Traveler",
       "description": "Clear the Extra Stage of Magolor Epilogue.",
       "tier": "gold",
       "type": "challenge",
@@ -345,7 +345,8 @@
           "verification": "The results screen of each challenge shows your medal.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "The doors open with Energy Spheres, and the Item Challenge needs all 120. It is unconfirmed whether Extra Mode counts only its own spheres, but plan to collect them again."
         },
         {
           "id": "KRTDLPG-003",
@@ -357,7 +358,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "One mission asks for 50 Stamp Rally cards, so play a variety of sub-games and bring Stamp Tickets from the stages."
+          "notes": "One mission asks for 50 Stamp Rally cards, which is 750 stamps. Performance bonuses, the three Hidden Magolors of each day and the Stamp Tickets found in stages speed it up."
         },
         {
           "id": "KRTDLPG-004",
