@@ -2706,7 +2706,7 @@
 | Gal Gun: Double Peace | true | false | false | média | false | 203,95 |
 | Gal Gun Returns | true | false | false | média | false | 250,00 |
 | Gal Metal | true | false | false | baixa | ? | - |
-| Game Builder Garage | true | false | false | alta | true | 164,90 |
+| Game Builder Garage | true | false | true | alta | true | 164,90 |
 | Gamedec | true | false | false | baixa | ? | 149,00 |
 | Game Dev Story | true | true | false | média | false | 70,00 |
 | Game Dev Tycoon | true | false | false | média | false | - |
