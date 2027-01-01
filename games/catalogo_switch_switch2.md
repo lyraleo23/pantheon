@@ -2697,7 +2697,7 @@
 | Futago Usagi no Gokinjo Turismo | true | false | false | baixa | ? | ? |
 | Fuyu Kiss | true | false | false | baixa | ? | ? |
 | Fuyuzono Sacrifice | true | false | false | baixa | ? | ? |
-| F-Zero 99 | true | false | false | alta | true | 0,00 |
+| F-Zero 99 | true | false | true | alta | true | 0,00 |
 | FZ: Formation Z | false | true | false | média | false | 149,00 |
 | Galak-Z: Variant S | true | false | false | baixa | ? | - |
 | Galaxy of Pen & Paper +1 Edition | true | false | false | média | false | - |
