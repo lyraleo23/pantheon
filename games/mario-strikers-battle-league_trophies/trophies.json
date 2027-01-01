@@ -15,7 +15,7 @@
     "releaseYear": 2022,
     "estimatedDifficulty": 6,
     "estimatedHours": "12-18h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 1.3.2, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no Strikers Club, season or ranking trophy, and the long completion in a separate block outside the base Platinum. No lifetime statistics or trophy room was confirmed, so each trophy is proved by the match, the cup or a menu. Points to check in game: whether the Cup Battles menu marks the cups you have won; the names of the CPU levels; whether training lessons are marked. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the bracket did not prove a cup without losses, because the upper team can lose the first game of the final; no trophy used items); the proof now uses the result of every match, an item trophy was added, and the minor findings were applied.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 1.3.2, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no Strikers Club, season or ranking trophy, and the long completion in a separate block outside the base Platinum. No lifetime statistics or trophy room was confirmed, so each trophy is proved by the match, the cup or a menu. Points to check in game: whether the Cup Battles menu marks the cups you have won; the names of the CPU levels; whether training lessons are marked. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the bracket did not prove a cup without losses, because the upper team can lose the first game of the final; no trophy used items); the proof now uses the result of every match, an item trophy was added, and the minor findings were applied. Audit round 2: revise (a note on the team tackle put the condition on the wrong player; draws were not covered in the cups without losses); both were fixed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -149,7 +149,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Tackle toward a teammate who does not have the ball."
+      "notes": "Press the tackle button toward a teammate while your own player does not have the ball."
     },
     {
       "id": "MSBL-012",
@@ -325,11 +325,11 @@
       "description": "Win a Galactic cup without losing a match.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "Every match of the cup, with the final, ends with your team as the winner.",
+      "verification": "No match of the cup ends with the other team as the winner, and you win the final.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Any of the Galactic cups counts. If the final needs a second game, you lost one, and the run does not count."
+      "notes": "Any of the Galactic cups counts. A draw does not count as a loss. If the final needs a second game because you lost the first one, the run does not count."
     },
     {
       "id": "MSBL-027",
@@ -400,11 +400,11 @@
           "description": "Win the Galactic Championship Cup without losing a match.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "Every match of the cup, with the final, ends with your team as the winner.",
+          "verification": "No match of the cup ends with the other team as the winner, and you win the final.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "If the final needs a second game, you lost one, and the run does not count."
+          "notes": "A draw does not count as a loss. If the final needs a second game because you lost the first one, the run does not count."
         }
       ]
     }
