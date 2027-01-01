@@ -15,7 +15,7 @@
     "releaseYear": 2022,
     "estimatedDifficulty": 4,
     "estimatedHours": "20-28h",
-    "notes": "Genesis Mode: released only on Nintendo consoles, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, only facts confirmed by the scouts, and repetitive post-game completion in a separate block outside the base Platinum. Star-Crossed World is left out because it exists only in the Nintendo Switch 2 Edition and the target is the Nintendo Switch version. Most completion proofs lean on rare figures awarded by the game, which stay in the Figure Collection. Points to check in game: exact mission wording (paraphrased from wiki text); how a cleared stage is drawn on the map; the layout of the Treasure Road results screen; whether Extra Hard boards count for the Game-Shop Waddle Dee figure (not relied on). Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: released only on Nintendo consoles, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, only facts confirmed by the scouts, and repetitive post-game completion in a separate block outside the base Platinum. Star-Crossed World is left out because it exists only in the Nintendo Switch 2 Edition and the target is the Nintendo Switch version. Most completion proofs lean on rare figures awarded by the game, which stay in the Figure Collection. Points to check in game: exact mission wording (paraphrased from wiki text); how a cleared stage is drawn on the map; the layout of the Treasure Road results screen; whether Extra Hard boards count for the Game-Shop Waddle Dee figure (not relied on). Estimated hours and difficulty are editorial guesses. Audit round 1: revise (wrong blueprint hint, two proofs leaning on unconfirmed screens, Vol. 4 figures too late for a bronze, two notes completed); all findings addressed. To check in game: whether the Colosseum keeps one best time per cup or one per difficulty.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -184,7 +184,7 @@
       "description": "Beat the target time of 0:07 in the Treasure Road stage Stop Time! Slow-World Scramble.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The results screen shows your time next to the target time and pays the bonus Star Coins for beating it.",
+      "verification": "The first time you finish the stage within 0:07, you are paid the bonus of 50 Star Coins for beating the target time.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -223,18 +223,19 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Two blueprints come from outside the normal stages: one from the Meta Knight Cup and one from the last post-game stage. Wise Waddle Dee gives hints about blueprints you missed. Attack power upgrades are not needed."
+      "notes": "Not every blueprint is found in a stage. After the credits, talk to Minion Waddle Dee in Waddle Dee Town; also win the Meta Knight Cup and clear the last post-game stage. For blueprints you missed inside stages, ask Wise Waddle Dee for hints. Attack power upgrades are not needed."
     },
     {
       "id": "KFL-019",
       "name": "Luck of the Capsule",
-      "description": "Own at least one figure from each of the four volumes.",
+      "description": "Own at least one figure from Vol. 1 and one from Vol. 2.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The Figure Collection shows at least one figure in Vol. 1, Vol. 2, Vol. 3 and Vol. 4.",
+      "verification": "The Figure Collection shows at least one figure in Vol. 1 and one in Vol. 2.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "The Gotcha Machines open in Waddle Dee Town as you clear worlds."
     },
     {
       "id": "KFL-020",
@@ -280,7 +281,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Which fish bites is down to chance, but each cast is quick."
+      "notes": "Which fish bites is partly down to chance. Keep catching without a miss: a streak makes bigger fish more likely."
     },
     {
       "id": "KFL-024",
@@ -401,7 +402,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Most figures come from the Gotcha Machines, so expect many repeats near the end. You do not need multiple copies."
+          "notes": "Most figures come from the Gotcha Machines, so expect many repeats near the end; you do not need multiple copies. A few come from things done in town, such as entering the Present Codes you find there, talking to Wise Waddle Dee, and spending at the Café and the Item Shop."
         },
         {
           "id": "KFLPG-004",
@@ -409,11 +410,11 @@
           "description": "Win The Ultimate Cup Z at the Colosseum in Wild Mode.",
           "tier": "gold",
           "type": "boss",
-          "verification": "The Colosseum's best time for The Ultimate Cup Z is labelled as Wild Mode.",
+          "verification": "You win the cup with the game set to Wild Mode. The Colosseum labels a saved best time with its difficulty, red for Wild Mode.",
           "missable": false,
           "secret": true,
           "origin": "original",
-          "notes": "You can change the difficulty at any time outside a stage."
+          "notes": "You can change the difficulty at any time outside a stage. If you already have a faster time in Spring-Breeze Mode, the saved record may not change, so the win itself is what counts."
         },
         {
           "id": "KFLPG-005",
