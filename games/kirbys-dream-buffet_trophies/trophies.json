@@ -15,7 +15,7 @@
     "releaseYear": 2022,
     "estimatedDifficulty": 3,
     "estimatedHours": "6-10h",
-    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Small party game with no campaign, so the list is short. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against CPU opponents (online matches and Skill Lv. left out), and the repetitive completion (Gourmet Rank 99 and 135, 256 Character Treats) in a separate block outside the base Platinum. That block has only 3 trophies because the game has no other long-term goal. Courses and stages are picked at random, so no trophy asks for a specific one. No source shows saved wins, times or records, so match trophies are proved by the results screen. Points to check in game: how the Reward Menu marks obtained rewards; how copy charges are shown. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Small party game with no campaign, so the list is short. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against CPU opponents (online matches and Skill Lv. left out), and the repetitive completion (Gourmet Rank 99 and 135, 256 Character Treats) in a separate block outside the base Platinum. That block has only 3 trophies because the game has no other long-term goal. Courses and stages are picked at random, so no trophy asks for a specific one. No source shows saved wins, times or records, so match trophies are proved by the results screen. Points to check in game: how the Rewards Menu marks obtained rewards; how copy charges are shown. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (holding three charges of a Copy Food depended on a lucky box and was replaced by carrying one between events; the costume trophy went up to gold; the menu is now called Rewards Menu).",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -158,15 +158,15 @@
     },
     {
       "id": "KDB-013",
-      "name": "Triple Portion",
-      "description": "Hold three charges of the same Copy Food at once.",
+      "name": "Doggy Bag",
+      "description": "Carry an unused Copy Food from one event of a Gourmet Grand Prix into the next.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The screen shows three charges of the Copy Food during the match.",
+      "verification": "The screen still shows the Copy Food in your possession when the next event starts.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Picking up a different Copy Food replaces the one you hold."
+      "notes": "The first Race is a good place to save one. Some Copy Foods only appear in certain events."
     },
     {
       "id": "KDB-014",
@@ -210,11 +210,11 @@
       "description": "Unlock the King Dedede and Meta Knight costumes.",
       "tier": "silver",
       "type": "collection",
-      "verification": "Both costumes appear as obtained in the Reward Menu.",
+      "verification": "Both costumes appear as obtained in the Rewards Menu.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "They come at Gourmet Rank 21 and 24."
+      "notes": "They come at Gourmet Rank 21 and 24. The Rewards Menu is on the left side of the Home Table."
     },
     {
       "id": "KDB-018",
@@ -222,7 +222,7 @@
       "description": "Unlock every stage.",
       "tier": "gold",
       "type": "exploration",
-      "verification": "Magolor Cake, the last of the 8 stages you unlock, appears as obtained in the Reward Menu.",
+      "verification": "Magolor Cake, the last of the 8 stages you unlock, appears as obtained in the Rewards Menu.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -248,9 +248,9 @@
           "id": "KDBPG-001",
           "name": "A Costume for Every Course",
           "description": "Unlock all 24 costumes.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "collection",
-          "verification": "Morpho Knight, the last costume, appears as obtained in the Reward Menu.",
+          "verification": "Morpho Knight, the last costume, appears as obtained in the Rewards Menu.",
           "missable": false,
           "secret": false,
           "origin": "original",
@@ -262,7 +262,7 @@
           "description": "Reach Gourmet Rank 135.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "The Reward Menu shows Gourmet Rank 135.",
+          "verification": "The Rewards Menu shows Gourmet Rank 135.",
           "missable": false,
           "secret": false,
           "origin": "original",
