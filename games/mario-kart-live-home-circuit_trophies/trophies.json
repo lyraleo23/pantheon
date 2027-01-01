@@ -15,7 +15,7 @@
     "releaseYear": 2020,
     "estimatedDifficulty": 4,
     "estimatedHours": "10-15h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Needs a physical kart (Mario or Luigi set); everything in the list can be done with one kart and one console. Still playable: the free software is on the US store, there are no online features, and Nintendo lists it as supported on Switch 2; the Brazilian eShop was not checked. Assumes version 2.0.0. Built with --auto, so the defaults were not confirmed by the player: solo play, no Relay Race, Split Screen or Local Wireless trophy, and the long completion in a separate block outside the base Platinum. The driver's licence stickers are not used, because sources conflict on their conditions. No coin total or win counter was confirmed, so none is used. Points to check in game: whether the cup select screen shows trophies per class; whether the menus show locked items; the condition of the Gold Suit (gold in all 150cc cups, or 30 trophies); how the 5, 10 and 15 cups for 150cc, 200cc and Mirror Mode are counted. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (three verifications of the completion block assumed that the menus show locked items); they now name the 16 environments, 16 gate features and 18 outfits, karts and horns were dropped from MKLHCPG-003, and the minor findings were applied. Audit round 2: revise (one published note quoted a conflict between sources; the 200cc goal on four cups had no confirmed way to see progress); the note was rewritten, that goal became a Mirror Mode one that fits one session, and a trophy for a new environment was added. IDs were renumbered before publication.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Needs a physical kart (Mario or Luigi set); everything in the list can be done with one kart and one console. Still playable: the free software is on the US store, there are no online features, and Nintendo lists it as supported on Switch 2; the Brazilian eShop was not checked. Assumes version 2.0.0. Built with --auto, so the defaults were not confirmed by the player: solo play, no Relay Race, Split Screen or Local Wireless trophy, and the long completion in a separate block outside the base Platinum. The driver's licence stickers are not used, because sources conflict on their conditions. No coin total or win counter was confirmed, so none is used. Points to check in game: whether the cup select screen shows trophies per class; whether the menus show locked items; the condition of the Gold Suit (gold in all 150cc cups, or 30 trophies); how the 5, 10 and 15 cups for 150cc, 200cc and Mirror Mode are counted. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (three verifications of the completion block assumed that the menus show locked items); they now name the 16 environments, 16 gate features and 18 outfits, karts and horns were dropped from MKLHCPG-003, and the minor findings were applied. Audit round 2: revise (one published note quoted a conflict between sources; the 200cc goal on four cups had no confirmed way to see progress); the note was rewritten, that goal became a Mirror Mode one that fits one session, and a trophy for a new environment was added. IDs were renumbered before publication. Audit round 3: revise, medium confidence (the ten-cup 200cc goal had no confirmed way to see progress; no trophy used an item). Both were fixed, but that fix was not audited. Audit: not approved after two revision rounds, so this list is a draft until someone reviews it. IDs quoted in older audit notes may have moved.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -57,6 +57,17 @@
     },
     {
       "id": "MKLHC-004",
+      "name": "Shell Delivery",
+      "description": "Hit a rival with a Red Shell.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The Red Shell hits the rival on screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MKLHC-005",
       "name": "Home Advantage",
       "description": "Win a Custom Race.",
       "tier": "bronze",
@@ -67,7 +78,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-005",
+      "id": "MKLHC-006",
       "name": "Ghost in the Hallway",
       "description": "Beat your own ghost in Time Trial.",
       "tier": "bronze",
@@ -79,7 +90,7 @@
       "notes": "The ghost appears after your first run. Do both runs in one sitting and do not change the course between them, because the game may not keep the ghost."
     },
     {
-      "id": "MKLHC-006",
+      "id": "MKLHC-007",
       "name": "Four Kinds of Trouble",
       "description": "Win a Custom Race with a different feature on each of the four gates.",
       "tier": "bronze",
@@ -90,7 +101,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-007",
+      "id": "MKLHC-008",
       "name": "Crossroads at the Coffee Table",
       "description": "Win a Custom Race on a course that goes through the same gate twice in one lap.",
       "tier": "bronze",
@@ -102,7 +113,7 @@
       "notes": "A course in the shape of an eight is an easy way to do it."
     },
     {
-      "id": "MKLHC-008",
+      "id": "MKLHC-009",
       "name": "Trophy on the Shelf",
       "description": "Finish a Grand Prix cup in 3rd place or better.",
       "tier": "bronze",
@@ -113,7 +124,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-009",
+      "id": "MKLHC-010",
       "name": "Solid Gold Houseguest",
       "description": "Win a gold trophy in any Grand Prix cup.",
       "tier": "bronze",
@@ -124,7 +135,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-010",
+      "id": "MKLHC-011",
       "name": "Storming the Castle at Home",
       "description": "Win the race on Bowser's Castle in the Shell Cup.",
       "tier": "bronze",
@@ -135,7 +146,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-011",
+      "id": "MKLHC-012",
       "name": "Change of Scenery",
       "description": "Finish a Custom Race in an environment that you unlocked in Grand Prix.",
       "tier": "bronze",
@@ -147,7 +158,7 @@
       "notes": "Each environment changes how the kart drives. Choose it when you set up the race."
     },
     {
-      "id": "MKLHC-012",
+      "id": "MKLHC-013",
       "name": "New in the Garage",
       "description": "Unlock an outfit, a kart or a horn with coins.",
       "tier": "bronze",
@@ -159,7 +170,7 @@
       "notes": "The coins you collect in races unlock them. The order is random."
     },
     {
-      "id": "MKLHC-013",
+      "id": "MKLHC-014",
       "name": "Hatched at Home",
       "description": "Unlock the Super Yoshi kart.",
       "tier": "bronze",
@@ -171,7 +182,7 @@
       "notes": "Finish the Mario Cup in the top 3. The cup came with a free update."
     },
     {
-      "id": "MKLHC-014",
+      "id": "MKLHC-015",
       "name": "Who You Gonna Race?",
       "description": "Unlock the Poltergust G-00 kart.",
       "tier": "bronze",
@@ -183,7 +194,7 @@
       "notes": "Finish the Luigi Cup in the top 3. The cup came with a free update."
     },
     {
-      "id": "MKLHC-015",
+      "id": "MKLHC-016",
       "name": "Speeding Indoors",
       "description": "Unlock the 150cc class.",
       "tier": "bronze",
@@ -195,7 +206,7 @@
       "notes": "Win trophies in 5 cups. 50cc and 100cc are open from the start."
     },
     {
-      "id": "MKLHC-016",
+      "id": "MKLHC-017",
       "name": "Mind the Furniture",
       "description": "Unlock the 200cc class.",
       "tier": "silver",
@@ -207,7 +218,7 @@
       "notes": "Win trophies in 10 cups. The same cup in another class seems to count again."
     },
     {
-      "id": "MKLHC-017",
+      "id": "MKLHC-018",
       "name": "Clean Sweep",
       "description": "Win all three races of a cup at 100cc or faster.",
       "tier": "silver",
@@ -218,7 +229,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-018",
+      "id": "MKLHC-019",
       "name": "Rainbow Rug",
       "description": "Win the race on Rainbow Road at 150cc or faster.",
       "tier": "silver",
@@ -230,7 +241,7 @@
       "notes": "It is the last race of the Special Cup."
     },
     {
-      "id": "MKLHC-019",
+      "id": "MKLHC-020",
       "name": "Expect the Unexpected",
       "description": "Finish 1st overall in the Random Cup.",
       "tier": "silver",
@@ -242,7 +253,7 @@
       "notes": "The environments and the gate features change each time."
     },
     {
-      "id": "MKLHC-020",
+      "id": "MKLHC-021",
       "name": "Silver Lining",
       "description": "Unlock the Silver Suit.",
       "tier": "silver",
@@ -254,7 +265,7 @@
       "notes": "Win a gold trophy in all the 100cc cups. Include the Mario Cup, the Luigi Cup and the Random Cup to be safe."
     },
     {
-      "id": "MKLHC-021",
+      "id": "MKLHC-022",
       "name": "Too Fast for the Hallway",
       "description": "Win a gold trophy in any cup at 200cc.",
       "tier": "silver",
@@ -266,7 +277,7 @@
       "notes": "A wide course with soft corners is much easier to control at this speed."
     },
     {
-      "id": "MKLHC-022",
+      "id": "MKLHC-023",
       "name": "Left Is the New Right",
       "description": "Win a race in Mirror Mode.",
       "tier": "silver",
@@ -278,7 +289,7 @@
       "notes": "You need trophies from 15 cups to unlock this mode. The same cup in another class seems to count again."
     },
     {
-      "id": "MKLHC-023",
+      "id": "MKLHC-024",
       "name": "Worth Its Weight in Suit",
       "description": "Unlock the Gold Suit.",
       "tier": "gold",
@@ -290,7 +301,7 @@
       "notes": "Win a gold trophy in all the 150cc cups. Include the Mario Cup, the Luigi Cup and the Random Cup to be safe. If the suit does not appear, keep winning cup trophies in the other classes."
     },
     {
-      "id": "MKLHC-024",
+      "id": "MKLHC-025",
       "name": "House Record",
       "description": "Win all three races of the Special Cup at 200cc.",
       "tier": "gold",
@@ -301,7 +312,7 @@
       "origin": "original"
     },
     {
-      "id": "MKLHC-025",
+      "id": "MKLHC-026",
       "name": "Reflections of Victory",
       "description": "Win all three races of a cup in Mirror Mode.",
       "tier": "gold",
@@ -313,7 +324,7 @@
       "notes": "Any cup and any speed count. It helps to know the course well before you flip it."
     },
     {
-      "id": "MKLHC-026",
+      "id": "MKLHC-027",
       "name": "King of the Home Circuit",
       "description": "Earn every other trophy.",
       "tier": "platinum",
@@ -366,15 +377,15 @@
         },
         {
           "id": "MKLHCPG-004",
-          "name": "Nobody Beats the Homeowner",
-          "description": "Win a gold trophy in all 10 named cups at 200cc.",
+          "name": "Haunted House Rules",
+          "description": "Win all three races of the Luigi Cup at 200cc.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "You receive a gold trophy at the end of each of the 10 cups at 200cc.",
+          "verification": "The results screen shows you in 1st place in each of the three races.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The Random Cup is not needed. The game may not show which cups you have already won in this class, so take them in order. The whole set is ten cups of three races."
+          "notes": "The cup came with a free update. Its last race is King Boo's Courtyard."
         }
       ]
     }
