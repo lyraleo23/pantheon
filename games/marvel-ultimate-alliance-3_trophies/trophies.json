@@ -17,10 +17,10 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 6,
     "estimatedHours": "25-35h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.1, the last free update (Cyclops, Colossus, the Phi rift and the Depot are free). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no limited-time event, the long completion and the paid Expansion Pass in separate blocks outside the base Platinum. No statistics page and no description of the results screens were found. Points to check in game: whether the save file shows the stars for Superior, Ultimate, the grid and the rifts; which outfits the Gamma stars give; the Gallery counter; what opens Superior and the Lambda rift. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the trophy for the first team was automatic with the first boss; Phoenix came together with the other X-Men); both fixed, and the minor findings applied: two chapter trophies removed, two ISO-8 crystals instead of three, level 150 instead of 300, broad genres added. Audit round 2: revise (Hela is not a boss that the player can fight); replaced with Surtur, and a note was added about the grid nodes from updates.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.1, the last free update (Cyclops, Colossus, the Phi rift and the Depot are free). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no limited-time event, the long completion and the paid Expansion Pass in separate blocks outside the base Platinum. No statistics page and no description of the results screens were found. Points to check in game: whether the save file shows the stars for Superior, Ultimate, the grid and the rifts; which outfits the Gamma stars give; the Gallery counter; what opens Superior and the Lambda rift. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the trophy for the first team was automatic with the first boss; Phoenix came together with the other X-Men); both fixed, and the minor findings applied: two chapter trophies removed, two ISO-8 crystals instead of three, level 150 instead of 300, broad genres added. Audit round 2: revise (Hela is not a boss that the player can fight); replaced with Surtur, and a note was added about the grid nodes from updates. Audit round 3: approved, medium confidence; the four minor findings were applied (Gauntlet stage names, the free Danger Room moved out of the paid block, the art counter, the save file stars).",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -131,7 +131,7 @@
       "description": "Clear an Infinity Trial.",
       "tier": "bronze",
       "type": "challenge",
-      "verification": "The Infinity menu shows at least one star on the trial.",
+      "verification": "The trial ends with a clear, and you get its reward.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -376,10 +376,10 @@
     {
       "id": "MUA3-031",
       "name": "Art Dealer",
-      "description": "Own 50 items in the Gallery.",
+      "description": "Own 50 pieces of art in the Gallery.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The counter in the Gallery shows 50 or more.",
+      "verification": "The art counter in the Gallery shows 50 or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -403,30 +403,42 @@
       "trophies": [
         {
           "id": "MUA3PG-001",
+          "name": "Danger Close",
+          "description": "Win a battle in the Danger Room.",
+          "tier": "bronze",
+          "type": "minigame",
+          "verification": "The battle ends with your team as the winner.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "The first part of the Danger Room is free, so you do not need the Expansion Pass."
+        },
+        {
+          "id": "MUA3PG-002",
           "name": "Superior Force",
           "description": "Finish the story on Superior.",
           "tier": "silver",
           "type": "postgame",
-          "verification": "The save file shows the star for Superior.",
+          "verification": "A new star appears next to the save file.",
           "missable": false,
           "secret": false,
           "origin": "original",
           "notes": "Superior opens after you finish the story. Finish it on Mighty to be safe."
         },
         {
-          "id": "MUA3PG-002",
+          "id": "MUA3PG-003",
           "name": "Ultimate Alliance",
           "description": "Finish the story on Ultimate.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "The save file shows the star for Ultimate.",
+          "verification": "A new star appears next to the save file.",
           "missable": false,
           "secret": false,
           "origin": "original",
           "notes": "Ultimate opens after you finish the story on Superior."
         },
         {
-          "id": "MUA3PG-003",
+          "id": "MUA3PG-004",
           "name": "Balance of Power",
           "description": "Unlock Thanos.",
           "tier": "silver",
@@ -438,7 +450,7 @@
           "notes": "Clear the trial Ultimate: The Black Order on the Lambda rift, which opens after the story. The recommended level is 65."
         },
         {
-          "id": "MUA3PG-004",
+          "id": "MUA3PG-005",
           "name": "Window Shopping",
           "description": "Buy an outfit in the S.H.I.E.L.D. Depot.",
           "tier": "silver",
@@ -450,31 +462,31 @@
           "notes": "You earn S.H.I.E.L.D. Tokens in Nightmare mode and in the Gauntlet."
         },
         {
-          "id": "MUA3PG-005",
+          "id": "MUA3PG-006",
           "name": "Every Star in the Rift",
           "description": "Earn every star in the Gamma, Psi, Sigma, Lambda and Omega rifts.",
           "tier": "gold",
           "type": "collection",
-          "verification": "The save file shows the star for the Infinity Rifts.",
+          "verification": "A new star appears next to the save file.",
           "missable": false,
           "secret": false,
           "origin": "original",
           "notes": "Omega opens after you finish the story on Superior."
         },
         {
-          "id": "MUA3PG-006",
+          "id": "MUA3PG-007",
           "name": "Perfect Alliance",
-          "description": "Complete the Alliance Enhancement grid.",
+          "description": "Earn the save file star for the Alliance Enhancement grid.",
           "tier": "gold",
           "type": "collection",
-          "verification": "The save file shows the star for the Alliance Enhancement grid.",
+          "verification": "A new star appears next to the save file.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Updates added new nodes to the grid. Look at the save file as you go, because the star may appear before you open all of them."
+          "notes": "Open the nodes of the grid in the Lab. Updates added new nodes, so the star may appear before you open all of them."
         },
         {
-          "id": "MUA3PG-007",
+          "id": "MUA3PG-008",
           "name": "Beyond Mortal Limits",
           "description": "Raise a hero to level 150.",
           "tier": "silver",
@@ -500,7 +512,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Clear the Gauntlet Deadliest Prey."
+          "notes": "Clear the Deadliest Prey stage of the Curse Unleashed Gauntlet."
         },
         {
           "id": "MUA3XP-002",
@@ -512,7 +524,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Each hero has a Gauntlet in Curse of the Vampire."
+          "notes": "Each hero is the reward of one stage of the Curse Unleashed Gauntlet."
         },
         {
           "id": "MUA3XP-003",
@@ -524,7 +536,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "He is the reward of the first Gauntlet of Rise of the Phoenix."
+          "notes": "He is the reward of the first stage of the Certain Danger Gauntlet."
         },
         {
           "id": "MUA3XP-004",
@@ -536,21 +548,10 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Each hero has a Gauntlet in Rise of the Phoenix."
+          "notes": "Each hero is the reward of one stage of the Certain Danger Gauntlet."
         },
         {
           "id": "MUA3XP-005",
-          "name": "Danger Close",
-          "description": "Win a battle in the Danger Room.",
-          "tier": "bronze",
-          "type": "minigame",
-          "verification": "The battle ends with your team as the winner.",
-          "missable": false,
-          "secret": false,
-          "origin": "original"
-        },
-        {
-          "id": "MUA3XP-006",
           "name": "Family Business",
           "description": "Recruit the Fantastic Four in Shadow of Doom.",
           "tier": "bronze",
@@ -562,7 +563,7 @@
           "notes": "Finish the main story to open this part."
         },
         {
-          "id": "MUA3XP-007",
+          "id": "MUA3XP-006",
           "name": "Doom Undone",
           "description": "Finish Shadow of Doom and unlock Doctor Doom.",
           "tier": "gold",
