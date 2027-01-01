@@ -15,7 +15,7 @@
     "releaseYear": 2026,
     "estimatedDifficulty": 6,
     "estimatedHours": "15-22h",
-    "notes": "Genesis Mode: Switch 2 exclusive, no system achievements. The game has its own Achievements menu (five medals and the unlock conditions), which does not block this list: it is used only as proof. Assumes version 1.1.1, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no ranked match, and the long completion in a separate block outside the base Platinum. No lifetime statistics and no description of the post-match screen were found, so mechanic trophies are proved by what happens on the court. Points to check in game: which modes count as matches played; whether one player can play the 2P and 4P Co-op Ring Shot with a CPU; whether the 1.1.0 Black Hole Racket counts for the ? Block Racket; whether Adventure can be revisited after the credits. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch 2 exclusive, no system achievements. The game has its own Achievements menu (five medals and the unlock conditions), which does not block this list: it is used only as proof. Assumes version 1.1.1, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no ranked match, and the long completion in a separate block outside the base Platinum. No lifetime statistics and no description of the post-match screen were found, so mechanic trophies are proved by what happens on the court. Points to check in game: which modes count as matches played; whether a clear of the Co-op Ring Shot with CPU players gives the unlock; whether the 1.1.0 Black Hole Racket counts for the ? Block Racket; whether Adventure can be revisited after the credits. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (a serve trophy asked for less than its proof; Swing Mode had no trophy); both fixed, and the minor findings applied. The 100-match trophy was removed, because one of the five medals already needs it.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -198,7 +198,7 @@
       "id": "MTF-016",
       "name": "Perfect Trial",
       "description": "Earn all three stars in one trial of All Trials.",
-      "tier": "bronze",
+      "tier": "silver",
       "type": "challenge",
       "verification": "The trial shows three stars in the All Trials list.",
       "missable": false,
@@ -316,14 +316,14 @@
     {
       "id": "MTF-026",
       "name": "Take Your Medicine",
-      "description": "Return a Fever Shot before it bounces and win the point.",
+      "description": "Return a rival's Fever Shot before it bounces and win the point.",
       "tier": "silver",
       "type": "mechanic",
-      "verification": "The Fever Shot has no effect on your side of the court, and the point goes to you.",
+      "verification": "You hit the Fever Shot in the air, before it touches your side of the court, and the point goes to you.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Look at the rival's gauge. When it is full, move forward and be ready to hit the ball in the air."
+      "notes": "Choose a rival with the Flame, Ice or Mud Racket. Their effects start where the ball bounces, so you can see that you stopped them."
     },
     {
       "id": "MTF-027",
@@ -352,7 +352,7 @@
     {
       "id": "MTF-029",
       "name": "Nice One",
-      "description": "Win a point with a serve that your rival does not return.",
+      "description": "Win a point with a Nice serve that your rival does not return.",
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The text Nice appears on your serve, and the point goes to you.",
@@ -374,18 +374,30 @@
     },
     {
       "id": "MTF-031",
+      "name": "Full Swing",
+      "description": "Win a Swing Mode match.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The match ends with you as the winner.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You swing a Joy-Con 2 or a Joy-Con like a racket. You can play against the CPU."
+    },
+    {
+      "id": "MTF-032",
       "name": "Chained to the Court",
-      "description": "Play enough matches to unlock Chain Chomp.",
+      "description": "Play 20 matches and unlock Chain Chomp.",
       "tier": "silver",
       "type": "collection",
       "verification": "Chain Chomp is available on the character select screen.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It opens after 20 matches, wins or losses. Quick Play is the fastest option."
+      "notes": "Wins and losses count. Quick Play is the fastest option."
     },
     {
-      "id": "MTF-032",
+      "id": "MTF-033",
       "name": "Going Pro",
       "description": "Beat a Pro CPU in a singles match in Free Play.",
       "tier": "silver",
@@ -397,7 +409,7 @@
       "notes": "Beat an Intermediate CPU and then an Expert CPU to open this level."
     },
     {
-      "id": "MTF-033",
+      "id": "MTF-034",
       "name": "Cure for the Fever",
       "description": "Beat an Ace CPU in a singles match in Free Play.",
       "tier": "gold",
@@ -409,7 +421,7 @@
       "notes": "To open this level, beat a Pro CPU and earn at least one of the five medals in the Achievements menu."
     },
     {
-      "id": "MTF-034",
+      "id": "MTF-035",
       "name": "Temperature Rising",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -438,18 +450,6 @@
         },
         {
           "id": "MTFPG-002",
-          "name": "Orange Crush",
-          "description": "Play enough matches to unlock the orange Shy Guy.",
-          "tier": "gold",
-          "type": "postgame",
-          "verification": "The orange color is available for Shy Guy on the character select screen.",
-          "missable": false,
-          "secret": false,
-          "origin": "original",
-          "notes": "It opens after 100 matches, wins or losses."
-        },
-        {
-          "id": "MTFPG-003",
           "name": "Red Alert",
           "description": "Get an S rank in the Score Attack of the Piranha Plant Challenge.",
           "tier": "silver",
@@ -460,7 +460,7 @@
           "origin": "original"
         },
         {
-          "id": "MTFPG-004",
+          "id": "MTFPG-003",
           "name": "Mellow Yellow",
           "description": "Get an S rank in the Score Attack of Auto Tennis.",
           "tier": "silver",
@@ -471,7 +471,7 @@
           "origin": "original"
         },
         {
-          "id": "MTFPG-005",
+          "id": "MTFPG-004",
           "name": "Three Hundred Lights",
           "description": "Earn every star in All Trials.",
           "tier": "gold",
@@ -482,7 +482,7 @@
           "origin": "original"
         },
         {
-          "id": "MTFPG-006",
+          "id": "MTFPG-005",
           "name": "Dressed Like the Old Days",
           "description": "Collect all five medals and unlock Mario's classic outfit.",
           "tier": "gold",
@@ -491,7 +491,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "One medal needs the 4P Co-op Ring Shot on Advanced, so you may need other players."
+          "notes": "One medal needs the 4P Co-op Ring Shot on Advanced. You can add CPU players to fill the team."
         }
       ]
     }
