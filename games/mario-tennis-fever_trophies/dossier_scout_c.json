@@ -1,0 +1,220 @@
+{
+  "beat": "systems",
+  "game": "Mario Tennis Fever",
+  "platform": "Nintendo Switch 2",
+  "latestVersion": "1.1.1 (2026-08-31), per Nintendo Support as read on 2027-01-01",
+  "findings": [
+    {
+      "category": "record-screen",
+      "name": "Achievements (main menu)",
+      "detail": "Main-menu section holding the medals and the unlock conditions for characters, colours, courts, Fever Rackets and CPU levels. Screen Rant places it in the lower right of the main menu, with a characters sub-section. Japanese name: アチーブメント.",
+      "trackable": "Achievements menu. Whether each locked condition shows current progress (for example matches played out of 100) is NOT confirmed.",
+      "confidence": "high",
+      "sources": ["https://mynintendonews.com/2026/02/10/review-mario-tennis-fever/", "https://screenrant.com/mario-tennis-fever-guide-unlock-every-character/", "https://tennis.mtwildwood.net/en-gb/modes/", "https://t-rend.hatenablog.com/entry/mariotennisfever-cpu"]
+    },
+    {
+      "category": "medals",
+      "name": "Five medals",
+      "detail": "(1) Clear Adventure. (2) Win every tournament. (3) Earn every star in All Trials (Trial Towers). (4) Clear all Score Challenge games on Advanced. (5) Play 100 total matches in different modes. These are paraphrases from a fan wiki; the official medal names were not found. A GameFAQs answer (search snippet only, page returned 403) says 'every tournament' means all cups in both singles and doubles.",
+      "trackable": "Achievements menu on the main menu.",
+      "confidence": "medium",
+      "sources": ["https://tennis.mtwildwood.net/en-gb/how-to-play/", "https://gamefaqs.gamespot.com/switch-2/559167-mario-tennis-fever/answers/659836-are-there-any-achievements-in-this-game"]
+    },
+    {
+      "category": "medals",
+      "name": "Reward for all five medals: Mario's classic (overalls) outfit",
+      "detail": "Added in Ver. 1.1.0.",
+      "trackable": "Selectable outfit on character select.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/68671/~/how-to-update-mario-tennis-fever", "https://www.mariowiki.com/Mario_Tennis_Fever"]
+    },
+    {
+      "category": "stat",
+      "name": "Total tennis matches played (drives unlocks)",
+      "detail": "Many characters, colours and rackets unlock at match totals, from 1 (Kamek) up to 100 (Orange Shy Guy). One guide says the count is shared by Singles, Doubles and Special Matches and counts wins and losses. A review says Adventure matches do not count. A Japanese blog says Score Attack may not count (unverified).",
+      "trackable": "Unlock conditions are listed in Achievements. No screen showing the current match total was confirmed.",
+      "confidence": "high for the unlock thresholds; low for what counts toward the total",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://www.nintendo-insider.com/mario-tennis-fever-full-character-unlock-guide-full-game/", "https://games.gg/mario-tennis-fever/guides/mario-tennis-fever-how-to-unlock-everything/", "https://www.thegamer.com/mario-tennis-fever-review/", "https://pokemonza.hatenablog.jp/entry/2026/02/15/025139"]
+    },
+    {
+      "category": "mode-record",
+      "name": "Trial Towers and All Trials",
+      "detail": "Three towers (Growth, Resolve, Trickery) of 10 floors each, with three hearts; losing all three restarts the tower. Clearing all three opens 100 further trials, each with three objectives (stars), 300 in total. One search summary mentions only two sub-challenges, which conflicts with the other sources.",
+      "trackable": "Stars per trial in All Trials. The exact display of a total star count is not confirmed.",
+      "confidence": "high for structure; medium for 300 stars",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://mynintendonews.com/2026/02/10/review-mario-tennis-fever/", "https://myvgbc.com/2026/02/20/i-got-mario-tennis-fever/", "https://tennis.mtwildwood.net/en-gb/adventure/trial-towers/"]
+    },
+    {
+      "category": "mode-record",
+      "name": "Score Challenges (2P Co-op Ring Shot, 4P Co-op Ring Shot, Piranha Plant Challenge, Auto Tennis)",
+      "detail": "Under Mix It Up. Difficulties: Beginner, Intermediate, Advanced, and Score Attack with letter ranks up to S. In Score Attack the target is the player's own high score (Piranha Plant starts at 20), so a best score is stored. In Piranha Plant the goal must be reached before three misses. A single YouTube description (seen only as a search snippet) gives S rank as 2000 points for 2P Ring Shot and 2500 for 4P: treat as unverified.",
+      "trackable": "High score used as the target in Score Attack; where else it and the rank are shown is not confirmed.",
+      "confidence": "high for the four challenges; medium for stored high score; low for S-rank point values",
+      "sources": ["https://www.mariowiki.com/Piranha_Plant_Challenge", "https://www.mariowiki.com/Mario_Tennis_Fever", "https://tennis.mtwildwood.net/en-gb/how-to-play/", "https://www.youtube.com/watch?v=yVmMwz_EXYI"]
+    },
+    {
+      "category": "mode-record",
+      "name": "Tournament cups",
+      "detail": "Mushroom Cup (grass), Flower Cup (clay), Star Cup (hard), 8-player brackets, singles and doubles; Flower and Star unlock in sequence. Sets of 2 games: Mushroom 1 set every round; Flower 1 set in round 1, 3 sets in semis and final; Star 3 sets in round 1 and semis, 5 sets in the final.",
+      "trackable": "Cup unlock state; winning each cup unlocks a baby character or Nabbit. A trophy display screen is not confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever"]
+    },
+    {
+      "category": "online",
+      "name": "Ranked Match (online only, needs Nintendo Switch Online)",
+      "detail": "Worldwide rating and leaderboard in four categories: singles and doubles, each with and without Fever Rackets. Matches are tiebreak-only (one review). Rankings are recalculated monthly on the 1st at 5 P.M. Pacific (1.0.2 and 1.0.3 notes). Player videos show letter tiers such as S and S+ and a world ranking number. Ver. 1.1.0 added Galaxy Court to the rotation.",
+      "trackable": "Rank and world ranking are visible to the player; whether a win/loss record or win streak is shown is not confirmed.",
+      "confidence": "high that it exists and resets monthly; medium for four categories; low for tier names",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/68671/~/how-to-update-mario-tennis-fever", "https://www.youtube.com/live/rcH2--LeMnM", "https://www.youtube.com/watch?v=z8a-MmMVtfs"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Fever Gauge (FV Gauge) and Fever Shot",
+      "detail": "Gauge fills during rallies. Each player starts with one Fever Shot ready and can hold two; the second charges more slowly. X when full; aim the landing point with the left stick. The effect depends on the equipped racket (self boost or court obstacle). Activating one too far from the ball gives a speed boost, and the gauge is not spent if the ball still cannot be reached. Doubles partners can hit one together.",
+      "trackable": "Gauge visible in the match HUD, including the opponent's. No lifetime count of Fever Shots was found.",
+      "confidence": "high for the basics; medium for the edge cases",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://game.watch.impress.co.jp/docs/review/rev1/2083107.html"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Fever Shot Counter (return before the bounce)",
+      "detail": "Volleying a Fever Shot before it touches the ground cancels its effect on your side and can send the effect back to the opponent.",
+      "trackable": "Visible only in play. The exact on-screen text or effect was not found. No counter of counters was found. Some All Trials objectives reportedly require countering every Fever Shot.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://en.wikipedia.org/wiki/Mario_Tennis_Fever", "https://game.watch.impress.co.jp/docs/review/rev1/2083107.html", "https://myvgbc.com/2026/02/20/i-got-mario-tennis-fever/"]
+    },
+    {
+      "category": "mechanic",
+      "name": "HP gauge and KO",
+      "detail": "HP drops from Fever Shot effects, body shots and court hazards. At zero in singles the character moves more slowly; in doubles the character is knocked out, leaves the court to recover, and later rejoins.",
+      "trackable": "HP gauge in the match HUD. No KO count statistic was found. Some All Trials objectives reportedly require knocking out the opponent.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://en.wikipedia.org/wiki/Mario_Tennis_Fever", "https://game.watch.impress.co.jp/docs/review/rev1/2083107.html"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Star Shot",
+      "detail": "A Flat shot hit while over a star point becomes a Star Shot. Lobs can create star points. Since Ver. 1.1.1, pressing Flat twice on a returned high ball also produces a Star Shot without a star point.",
+      "trackable": "Star marker on the court. No lifetime count found.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68671/~/how-to-update-mario-tennis-fever"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Super Charge Shot and charged shots",
+      "detail": "Holding before contact charges the shot. Holding a button combination slows the character to prepare a stronger Super Charge Shot that can push the opponent back.",
+      "trackable": "Visible in play only; on-screen indicator not described.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://tennis.mtwildwood.net/en-gb/how-to-play/"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Slides, dives and leap shots",
+      "detail": "When the ball is far, the character slides or dives automatically. Leap shots exist; how to trigger them was not confirmed. Since Ver. 1.0.2, cancelling a charge no longer causes a slide or leap.",
+      "trackable": "Animation only. No count found. At least one All Trials objective reportedly restricts leaping.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://en.wikipedia.org/wiki/Mario_Tennis_Fever", "https://myvgbc.com/2026/02/20/i-got-mario-tennis-fever/"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Serve timing ('Nice' serve), aces and taunt",
+      "detail": "Hitting the serve at the toss's peak gives a stronger serve marked 'Nice'. Service and return aces score a point as normal. A receiver can taunt before the opponent's hit to boost the next shot.",
+      "trackable": "'Nice' text on serve. No ace popup and no ace statistic were confirmed.",
+      "confidence": "medium",
+      "sources": ["https://tennis.mtwildwood.net/en-gb/how-to-play/", "https://www.mariowiki.com/Mario_Tennis_Fever"]
+    },
+    {
+      "category": "match-settings",
+      "name": "Free Play and Online Room match settings",
+      "detail": "Singles or doubles; 0, 1 or 2 Fever Rackets (none = classic tennis). Length: Quick Play (first to 7 points), Extended Play (1 set of 2 games), or Custom with tiebreak on/off. Also court, ball speed (Slow, Standard, High-Speed), camera (Standard or Raised), characters, CPU strength, rackets. Ver. 1.1.0 added a Random racket option.",
+      "trackable": "Match setup screens.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://tennis.mtwildwood.net/en-gb/how-to-play/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68671/~/how-to-update-mario-tennis-fever"]
+    },
+    {
+      "category": "match-settings",
+      "name": "Custom length values",
+      "detail": "Mario Wiki as read: 1, 3 or 5 games per set and 2, 4 or 6 sets. This looks possibly swapped (games 2/4/6, sets 1/3/5 would match the Tournament formats). Do not use these numbers without checking the menu.",
+      "trackable": "Match setup screen.",
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever"]
+    },
+    {
+      "category": "cpu-levels",
+      "name": "Novice, Intermediate, Expert, Pro, Ace",
+      "detail": "Japanese: よわい, ふつう, つよい, かなりつよい, さいきょう. Expert: beat an Intermediate CPU in singles Free Play. Pro: beat Expert. Ace: beat Pro and hold at least one medal. The sources disagree slightly on whether Intermediate needs an unlock (one Japanese blog says any Free Play win).",
+      "trackable": "CPU strength selector; conditions listed in Achievements.",
+      "confidence": "high for names and the Ace condition",
+      "sources": ["https://www.mariowiki.com/Mario_Tennis_Fever", "https://t-rend.hatenablog.com/entry/mariotennisfever-cpu", "https://www.ndw.jp/mariotennisfever-game-260223/"]
+    },
+    {
+      "category": "assists",
+      "name": "Swing Mode auto-movement and button-mode options",
+      "detail": "In Swing Mode the character moves to the ball automatically (manual movement also possible). P1 settings include button mapping, racket hand, lobs and drop shots, charge cancel; Ver. 1.1.0 added an option to disable the simultaneous A+B flat shot. No source says any assist or setting blocks a medal or unlock.",
+      "trackable": "Settings menu.",
+      "confidence": "medium for the options; no data on blocking",
+      "sources": ["https://tennis.mtwildwood.net/en-gb/how-to-play/", "https://tennis.mtwildwood.net/en-gb/controls/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68671/~/how-to-update-mario-tennis-fever"]
+    },
+    {
+      "category": "random",
+      "name": "Random elements",
+      "detail": "Star points appear on court; Galaxy Court Match has three kinds of Prankster Comets; ? Block Racket (effects include Black Hole Shots since 1.1.0); Tower of Trickery rotates three lineups between runs (not random as described); Random racket option; Ranked 'Search All Modes' picks a mode at random.",
+      "trackable": "Not applicable.",
+      "confidence": "medium",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/68671/~/how-to-update-mario-tennis-fever", "https://tennis.mtwildwood.net/en-gb/adventure/trial-towers/", "https://www.mariowiki.com/Mario_Tennis_Fever"]
+    },
+    {
+      "category": "online-or-hardware-only",
+      "name": "Content needing online, extra players or extra hardware",
+      "detail": "Ranked Match and Online Rooms need Nintendo Switch Online. Boomerang Racket is Swing Mode only. amiibo give cosmetic ball designs only. Score Challenges include 2P and 4P co-op Ring Shot, which are part of the Advanced medal; whether CPUs can fill the co-op slots is not confirmed. No limited-time or permanently missable content was found.",
+      "trackable": "Not applicable.",
+      "confidence": "medium",
+      "sources": ["https://www.nintendo.com/us/store/products/mario-tennis-fever-switch-2/", "https://www.mariowiki.com/Mario_Tennis_Fever", "https://en.wikipedia.org/wiki/Mario_Tennis_Fever"]
+    },
+    {
+      "category": "time-to-beat",
+      "name": "HowLongToBeat",
+      "detail": "Average 5.5 hours to beat, 14.5 hours for completionists, from HowLongToBeat's X post (early March 2026, before Ver. 1.1.0; seen as a search snippet). Reviewers report Adventure at about 3 to 6 hours.",
+      "trackable": "Not applicable.",
+      "confidence": "medium",
+      "sources": ["https://x.com/HowLongToBeat/status/2028490810824556757", "https://myvgbc.com/2026/02/20/i-got-mario-tennis-fever/", "https://ladiesgamers.com/mario-tennis-fever-review/", "https://game8.co/articles/reviews/mario-tennis-fever-review"]
+    }
+  ],
+  "trackableStats": [
+    {"stat": "Medals earned (out of 5)", "where": "Achievements on the main menu", "confidence": "high"},
+    {"stat": "Unlock conditions for characters, colours, courts, rackets, CPU levels", "where": "Achievements on the main menu", "confidence": "high"},
+    {"stat": "All Trials stars (3 per trial, 100 trials)", "where": "Trial Towers / All Trials; total-count display not confirmed", "confidence": "medium"},
+    {"stat": "Score Challenge high score and rank", "where": "Score Attack (high score is the target); exact display not confirmed", "confidence": "medium"},
+    {"stat": "Online rank and world ranking", "where": "Ranked Match; resets or recalculates monthly", "confidence": "medium"},
+    {"stat": "Total matches played", "where": "Used by unlock conditions; NO confirmed on-screen counter", "confidence": "low"},
+    {"stat": "Lifetime wins, longest rally, aces, Fever Shots, counters, KOs, Star Shots, win streak", "where": "NOT FOUND in any source; do not assume they exist", "confidence": "low"}
+  ],
+  "classification": [
+    {"source": "Wikipedia infobox", "genres": ["Sports"], "themes": [], "url": "https://en.wikipedia.org/wiki/Mario_Tennis_Fever"},
+    {"source": "Nintendo US store", "genres": ["Sports", "Party"], "themes": [], "url": "https://www.nintendo.com/us/store/products/mario-tennis-fever-switch-2/"}
+  ],
+  "versionNotes": [
+    {"note": "1.0.1 (2026-02-11): unspecified fixes.", "confidence": "high"},
+    {"note": "1.0.2 (2026-03-26): character and Fever Racket balance, no slide/leap on charge cancel, rating and Adventure progression fixes.", "confidence": "high"},
+    {"note": "1.0.3 (2026-04-22): monthly ranking adjustment fix.", "confidence": "high"},
+    {"note": "1.1.0 (2026-07-15): Black Hole Racket, Galaxy Court and Galaxy Court Match, selectable Academy Court (Grass/Hard/Clay), five Luma colours, Mario classic outfit for 5 medals, GameShare and Play via GameChat additions, Random racket option, Star Point easier to use, balance changes, Galaxy Court in Ranked.", "confidence": "high"},
+    {"note": "1.1.1 (2026-08-31): Flat pressed twice on a returned high ball gives a Star Shot without a star point; Amp Racket fix.", "confidence": "high"},
+    {"note": "Guides written before 1.1.0 list 30 Fever Rackets; the current count is 31. The 38 character total is reported both by launch sources and current ones.", "confidence": "medium"}
+  ],
+  "gaps": [
+    "Post-match results screen: no source describes it. Unknown whether it shows points, aces, longest rally, Fever Shots or anything else. Needs in-game check or video.",
+    "No play record / statistics screen (wins, losses, rallies, points, character usage) was found. Absence is not proven.",
+    "Whether Achievements shows progress numbers (e.g. matches played out of 100) is unconfirmed. This decides whether match-count trophies are trackable.",
+    "Official English names and exact requirement text of the five medals not found.",
+    "Whether the All Trials medal needs all 300 stars or only the main objective of each trial: sources say 'every star' but a GameFAQs user question leaves this open.",
+    "Whether CPU level affects the tournament or Score Challenge medals, and whether any assist or setting (Swing Mode, CPU partners) blocks unlocks or medals.",
+    "Score Challenge S-rank point thresholds and where ranks and best scores are displayed.",
+    "Custom match values (games per set, number of sets) possibly swapped in the only source.",
+    "On-screen feedback for a Fever Shot Counter, Star Shot, ace, KO or leap shot.",
+    "Ranked Match tier names, thresholds, visible win/loss record, win streak and any rank rewards.",
+    "Whether matches in Ranked, Online Room, Swing Mode, Tournament and Trial Towers count toward the match total.",
+    "TrueAchievements/TrueTrophies do not apply (Switch 2 only). GameFAQs pages refused access (403); its content here comes from search snippets only.",
+    "No HowLongToBeat figure updated after Ver. 1.1.0 was found."
+  ]
+}
