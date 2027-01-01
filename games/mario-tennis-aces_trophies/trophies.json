@@ -15,7 +15,7 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 6,
     "estimatedHours": "12-18h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 3.1.1, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online tournament, Co-op Challenge, monthly costume or color, and the long completion in a separate block outside the base Platinum. No lifetime statistics screen and no description of the post-match screen were found, so mechanic trophies are proved by what happens on the court. Points to check in game: whether the trial spots in the Ruins of Trials also turn blue; where the Lucien replica is selected; whether one player can play the offline Yoshi's Ring Shot with a COM; whether skipped optional challenges stay open after the ending. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 3.1.1, the last free update. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online tournament, Co-op Challenge, monthly costume or color, and the long completion in a separate block outside the base Platinum. No lifetime statistics screen and no description of the post-match screen were found, so mechanic trophies are proved by what happens on the court. Points to check in game: whether the trial spots in the Ruins of Trials also turn blue; where the Lucien replica is selected; whether one player can play the offline Yoshi's Ring Shot with a COM; whether skipped optional challenges stay open after the ending. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the Bonus option exists before the ending, so it proved nothing; a note said that Special Shots cannot break Dry Bowser's racket; optional challenges and rackets were counted several times); all fixed. The Flame Racket trophy and the all-challenges trophy were removed, and the no-broken-racket trophy moved to the separate block.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -166,7 +166,7 @@
       "description": "Defeat Bowcien and finish Adventure Mode.",
       "tier": "gold",
       "type": "boss",
-      "verification": "The credits roll, and the Bonus option appears in the Adventure Mode menu.",
+      "verification": "The credits roll, and the Ruins of Trials open.",
       "missable": false,
       "secret": true,
       "origin": "original",
@@ -209,18 +209,6 @@
     },
     {
       "id": "MTA-017",
-      "name": "Playing with Fire",
-      "description": "Get the Flame Racket.",
-      "tier": "silver",
-      "type": "collection",
-      "verification": "The Flame Racket appears in the racket list of the Adventure Mode Stats menu.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "It is the reward of the Panel Challenge (Advanced) on Inferno Island."
-    },
-    {
-      "id": "MTA-018",
       "name": "Full Racket Bag",
       "description": "Own all six Adventure Mode rackets at the same time.",
       "tier": "gold",
@@ -232,19 +220,19 @@
       "notes": "Five rackets come from optional challenges: Sure Shot (Beginner), Rally (Intermediate), Panel (Intermediate), Rally (Advanced) and Panel (Advanced). Do not choose Start from Beginning, because it removes them."
     },
     {
-      "id": "MTA-019",
+      "id": "MTA-018",
       "name": "Four-Color Exam",
       "description": "Complete the Red, Green, Blue and Yellow Trials in the Ruins of Trials.",
       "tier": "silver",
       "type": "postgame",
-      "verification": "Each of the four trials ends with the message that you cleared it.",
+      "verification": "Each of the four trials ends with a score above its target.",
       "missable": false,
       "secret": false,
       "origin": "original",
       "notes": "The ruins open after you finish Adventure Mode. All-Out Energy is not available there."
     },
     {
-      "id": "MTA-020",
+      "id": "MTA-019",
       "name": "Heir to the Ruins",
       "description": "Complete the Last Trial and get the Lucien replica.",
       "tier": "gold",
@@ -256,7 +244,7 @@
       "notes": "You face the bosses of Adventure Mode again. The time left at the end of each battle adds to your score."
     },
     {
-      "id": "MTA-021",
+      "id": "MTA-020",
       "name": "Mushroom Champion",
       "description": "Win the Mushroom Cup in the COM Tournament.",
       "tier": "bronze",
@@ -267,7 +255,7 @@
       "origin": "original"
     },
     {
-      "id": "MTA-022",
+      "id": "MTA-021",
       "name": "Flower Champion",
       "description": "Win the Flower Cup in the COM Tournament.",
       "tier": "silver",
@@ -279,7 +267,7 @@
       "notes": "Win the Mushroom Cup first."
     },
     {
-      "id": "MTA-023",
+      "id": "MTA-022",
       "name": "Star Champion",
       "description": "Win the Star Cup in the COM Tournament.",
       "tier": "gold",
@@ -288,10 +276,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Win the Flower Cup first. Keep some energy to block Zone Shots, because a player with no rackets left loses the match."
+      "notes": "Win the Flower Cup first. Keep some energy for Zone Speed, because it makes blocks easier. A player with no rackets left loses the match."
     },
     {
-      "id": "MTA-024",
+      "id": "MTA-023",
       "name": "In the Zone",
       "description": "Win a point with a Zone Shot.",
       "tier": "bronze",
@@ -303,7 +291,7 @@
       "notes": "Stand on the star marker when your energy gauge is at least one third full."
     },
     {
-      "id": "MTA-025",
+      "id": "MTA-024",
       "name": "Snapped Strings",
       "description": "Break a rival's racket with a Special Shot.",
       "tier": "bronze",
@@ -312,10 +300,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You need a full energy gauge. Do not choose Dry Bowser as the rival, because his racket cannot break."
+      "notes": "You need a full energy gauge. The rival can block the shot, so aim away from them."
     },
     {
-      "id": "MTA-026",
+      "id": "MTA-025",
       "name": "Return to Sender",
       "description": "Block a Special Shot without damage to your racket.",
       "tier": "silver",
@@ -327,7 +315,7 @@
       "notes": "Hold the Zone Speed button to slow time, then press the shot button when the ball reaches you."
     },
     {
-      "id": "MTA-027",
+      "id": "MTA-026",
       "name": "Showboat",
       "description": "Return the ball with a Trick Shot and win the point.",
       "tier": "bronze",
@@ -339,7 +327,7 @@
       "notes": "Flick the right stick toward a distant ball. Good timing also fills your energy gauge."
     },
     {
-      "id": "MTA-028",
+      "id": "MTA-027",
       "name": "Time to Spare",
       "description": "Use Zone Speed to reach a ball and win the point.",
       "tier": "bronze",
@@ -350,7 +338,7 @@
       "origin": "original"
     },
     {
-      "id": "MTA-029",
+      "id": "MTA-028",
       "name": "Out of Rackets",
       "description": "Win a singles match by KO.",
       "tier": "silver",
@@ -359,22 +347,10 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Turn KO Loss on in Free Play. Special Shots break a racket in one hit if the rival does not block them."
+      "notes": "Turn KO Loss on in Free Play. Special Shots break a racket in one hit if the rival does not block them. Against Dry Bowser, only Special Shots can break the racket."
     },
     {
-      "id": "MTA-030",
-      "name": "Mint Condition",
-      "description": "Win a Free Play match against a Pro or Ace COM without a broken racket.",
-      "tier": "silver",
-      "type": "challenge",
-      "verification": "At match point, you still have all the rackets you had at the start.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "Save energy for Zone Speed, because it makes blocks easier."
-    },
-    {
-      "id": "MTA-031",
+      "id": "MTA-029",
       "name": "Ace of Aces",
       "description": "Win a singles match against an Ace COM in Free Play.",
       "tier": "silver",
@@ -385,7 +361,7 @@
       "origin": "original"
     },
     {
-      "id": "MTA-032",
+      "id": "MTA-030",
       "name": "Better Together",
       "description": "Win a doubles match with a COM partner.",
       "tier": "bronze",
@@ -396,7 +372,7 @@
       "origin": "original"
     },
     {
-      "id": "MTA-033",
+      "id": "MTA-031",
       "name": "Hazard Pay",
       "description": "Win a Free Play match on the Inferno Island court with hazards on.",
       "tier": "bronze",
@@ -408,7 +384,7 @@
       "notes": "This court opens when you defeat the Bowser Statue in Adventure Mode."
     },
     {
-      "id": "MTA-034",
+      "id": "MTA-032",
       "name": "Plain Tennis",
       "description": "Win a Free Play match with Simple rules.",
       "tier": "bronze",
@@ -420,7 +396,7 @@
       "notes": "There are no Zone Shots, Special Shots or Trick Shots, so your position decides the match."
     },
     {
-      "id": "MTA-035",
+      "id": "MTA-033",
       "name": "Shrinking Feeling",
       "description": "Keep a rally going in the Swing Mode Rally Challenge until the ball shrinks.",
       "tier": "bronze",
@@ -432,7 +408,7 @@
       "notes": "Swing Mode uses motion controls, so you need a Joy-Con."
     },
     {
-      "id": "MTA-036",
+      "id": "MTA-034",
       "name": "The Racket That Needs No Curse",
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
@@ -449,15 +425,15 @@
       "trophies": [
         {
           "id": "MTAPG-001",
-          "name": "No Stone Unserved",
-          "description": "Complete all nine optional challenges of the Adventure Mode story.",
-          "tier": "gold",
-          "type": "sidequest",
-          "verification": "On the Adventure Mode map, the spots of the Rally, Sure Shot and Panel Challenges (Beginner, Intermediate and Advanced) are all blue.",
+          "name": "Mint Condition",
+          "description": "Win a Free Play match against an Ace COM with KO Loss on and without a broken racket.",
+          "tier": "silver",
+          "type": "challenge",
+          "verification": "The Free Play setup shows the Ace level and KO Loss on. At match point, you still have all the rackets you had at the start.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Each type of challenge has three levels. Do not choose Start from Beginning, because it resets the map."
+          "notes": "Save energy for Zone Speed, because it makes blocks easier."
         },
         {
           "id": "MTAPG-002",
@@ -469,7 +445,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The added characters are Koopa Troopa, Blooper, Diddy Kong, Birdo, Koopa Paratroopa, Petey Piranha, Shy Guy, Luma, Boom Boom, Pauline, Kamek, Dry Bones, Fire Piranha Plant and Dry Bowser."
+          "notes": "The added characters are Koopa Troopa, Blooper, Diddy Kong, Birdo, Koopa Paratroopa, Petey Piranha, Shy Guy, Luma, Boom Boom, Pauline, Kamek, Dry Bones, Fire Piranha Plant and Dry Bowser. This character may have to win the Mushroom and Flower Cups first."
         },
         {
           "id": "MTAPG-003",
@@ -481,7 +457,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The crowns stay on that screen, so you do not need to keep count."
+          "notes": "The crowns stay on that screen, so you do not need to keep count. A new character may have to win the Mushroom and Flower Cups first."
         },
         {
           "id": "MTAPG-004",
@@ -504,7 +480,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Clear the Advanced VS Challenge in the offline Yoshi's Ring Shot."
+          "notes": "Clear the Advanced VS Challenge in the offline Yoshi's Ring Shot. You may need a COM or a second player for it."
         }
       ]
     }
