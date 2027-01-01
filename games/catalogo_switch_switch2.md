@@ -2601,7 +2601,7 @@
 | Final Zone | true | false | false | média | false | 36,99 |
 | Fire Emblem Engage | true | false | true | alta | true | 329,90 |
 | Fire Emblem: Fortune's Weave | false | true | true | alta | true | 389,90 |
-| Fire Emblem: Shadow Dragon and the Blade of Light | true | false | false | alta | true | - |
+| Fire Emblem: Shadow Dragon and the Blade of Light | true | false | true | alta | true | - |
 | Fire Emblem: Three Houses | true | false | true | alta | true | 329,90 |
 | Fire Emblem Warriors | true | false | true | alta | true | 329,90 |
 | Fire Emblem Warriors: Three Hopes | true | false | true | alta | true | 329,90 |

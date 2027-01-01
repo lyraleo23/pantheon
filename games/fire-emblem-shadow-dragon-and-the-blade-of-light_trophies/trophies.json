@@ -7,15 +7,22 @@
     "mode": "genesis",
     "developer": "Intelligent Systems",
     "publisher": "Nintendo",
-    "genres": ["role-playing", "strategy", "turn-based"],
-    "themes": ["fantasy", "warfare"],
+    "genres": [
+      "role-playing",
+      "strategy",
+      "turn-based"
+    ],
+    "themes": [
+      "fantasy",
+      "warfare"
+    ],
     "releaseYear": 2020,
     "estimatedDifficulty": 5,
     "estimatedHours": "15-30h",
-    "notes": "Genesis Mode: this is the 1990 Famicom game in its official English version for Nintendo Switch, not the 2008 remake for Nintendo DS. Neither version has achievements. The game was sold only until 31 March 2021, but owners can still download it and play it. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for this version. The game keeps almost no records: there are no counters for villages, chests, arena wins, defeated enemies or recruited characters. For this reason every trophy is proven by a unit, an item or an event on screen, and there is no trophy for recruiting everyone. The Aum staff also has no trophy, because it needs a dead ally. There is also no trophy for finishing without losses, because Turn Rewind and bookmarks can undo a loss and the game does not record it. Many trophies are missable, because the 25 chapters are played once, in order, and a lost unit does not return. Turn Rewind and a save kept from an earlier chapter are the ways to recover.",
+    "notes": "Genesis Mode: this is the 1990 Famicom game in its official English version for Nintendo Switch, not the 2008 remake for Nintendo DS. Neither version has achievements. The game was sold only until 31 March 2021, but owners can still download it and play it. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed for this version. The game keeps almost no records: there are no counters for villages, chests, arena wins, defeated enemies or recruited characters. For this reason every trophy is proven by a unit, an item or an event on screen, and there is no trophy for recruiting everyone. The Aum staff also has no trophy, because it needs a dead ally. There is also no trophy for finishing without losses, because Turn Rewind and bookmarks can undo a loss and the game does not record it. Many trophies are missable, because the 25 chapters are played once, in order, and a lost unit does not return. Turn Rewind and a save kept from an earlier chapter are the ways to recover. Audit: after two revision rounds without approval, a new full audit on 2027-01-01 approved the list (medium confidence), and its text findings were applied. To check in game: whether Marth can start the talk with Minerva or she must come to him.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -169,7 +176,7 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "In Chapter 10, talk to Maria with Marth, and then to Minerva."
+      "notes": "In Chapter 10, talk to Maria with Marth first. Then bring Marth and Minerva together, and do not attack her. If Marth cannot talk to her, wait for Minerva to come and talk to him."
     },
     {
       "id": "FEBL-014",
@@ -181,7 +188,7 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Talk to Palla and Catria in Chapter 14, and to Est in Chapter 18, with Marth. You must recruit Minerva in Chapter 10 and keep her alive, or the sisters do not appear. Est arrives on turn 6 of Chapter 18, so do not take the castle before that. All three must be alive at the same time."
+      "notes": "Talk to Palla and Catria in Chapter 14, and to Est in Chapter 18, with Marth. You must recruit Maria and then Minerva in Chapter 10 and keep Minerva alive, or the sisters do not appear. Est arrives on turn 6 of Chapter 18, so do not take the castle before that. All three must be alive at the same time."
     },
     {
       "id": "FEBL-015",
@@ -193,7 +200,7 @@
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "A unit with the VIP Card must stand on a hidden tile. Defeat the enemy Curate in Chapter 17 who drops the card. There are secret shops in Chapters 17, 21, 23 and 24. In Chapters 17 and 23 the tile is north of the throne."
+      "notes": "A unit with the VIP Card must stand on a hidden tile. Defeat the enemy Curate in Chapter 17 who drops the card. There are secret shops in Chapters 17, 21, 23 and 24. In Chapters 17 and 23, open the door north of the throne and stand on that tile."
     },
     {
       "id": "FEBL-016",
@@ -228,7 +235,7 @@
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "Get the Starsphere from a chest and the Lightsphere from a thief in Chapter 19. In Chapter 22, Marth must carry both when he visits the village. An enemy thief goes for that village, so stop the thief or get there first."
+      "notes": "Get the Starsphere from a chest and the Lightsphere from a thief in Chapter 19. Enemy thieves also go for the chests there, so stop them before they reach the Starsphere. In Chapter 22, Marth must carry both when he visits the village. An enemy thief goes for that village, so stop the thief or get there first."
     },
     {
       "id": "FEBL-019",
@@ -274,7 +281,7 @@
       "missable": true,
       "secret": true,
       "origin": "original",
-      "notes": "Parthia comes from the story at the end of Chapter 12. Est brings Mercurius in Chapter 18, but she appears only if you recruited Minerva in Chapter 10 and she is alive. Est arrives on turn 6, so do not take the castle before that. Camus drops Gradivus in Chapter 20. These weapons break and cannot be repaired, so do not use them up before you have all three."
+      "notes": "Parthia comes from the story at the end of Chapter 12. Est brings Mercurius in Chapter 18, but she appears only if you recruited Maria and then Minerva in Chapter 10 and Minerva is alive. Est arrives on turn 6, so do not take the castle before that. Camus drops Gradivus in Chapter 20. These weapons break and cannot be repaired, so do not use them up before you have all three."
     },
     {
       "id": "FEBL-023",
@@ -305,7 +312,7 @@
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
       "type": "postgame",
-      "verification": "Every other base trophy on this list is marked complete in progress.md.",
+      "verification": "Every other trophy in the base list is marked as earned.",
       "missable": false,
       "secret": false,
       "origin": "original"
