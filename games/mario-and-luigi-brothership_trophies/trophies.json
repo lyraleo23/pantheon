@@ -15,7 +15,7 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 5,
     "estimatedHours": "45-60h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; whether the sea map marks visited islets; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -229,26 +229,26 @@
     {
       "id": "MLBRO-019",
       "name": "Isle Be Back",
-      "description": "Visit an islet in each of the five seas.",
+      "description": "Complete the side quest Monster Mania: Level 1 on Petit Islet.",
       "tier": "bronze",
-      "type": "exploration",
-      "verification": "The sea map shows the islets you visited in all five seas.",
-      "missable": false,
+      "type": "sidequest",
+      "verification": "Monster Mania: Level 1 shows as completed in the Side Quests list in the Adventure Log.",
+      "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Islets are small islands that you cannot link. You reach them with the cannon."
+      "notes": "Petit Islet is in the Brrrning Sea. You cannot link islets, so use the cannon to reach it. Finish the quest before the last battle."
     },
     {
       "id": "MLBRO-020",
-      "name": "Something in the Water",
-      "description": "Get the Battle Plug Seedle-ize.",
+      "name": "Made to Order",
+      "description": "Craft a piece of gear in the Workshop on Shipshape Island.",
       "tier": "bronze",
-      "type": "sidequest",
-      "verification": "Seedle-ize shows in the Battle Plug menu.",
+      "type": "mechanic",
+      "verification": "The new gear shows in the equipment menu.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Someone in the oasis on Allsand Island wants items. Throw them into the water. This request does not show in the Side Quests list."
+      "notes": "The Workshop opens when you find Billdit or Maykit. The one you find first runs it for the whole game, and you cannot get the gear of the other."
     },
     {
       "id": "MLBRO-021",
@@ -291,10 +291,10 @@
       "tier": "silver",
       "type": "sidequest",
       "verification": "The Side Quests list in the Adventure Log shows 20 completed quests.",
-      "missable": false,
+      "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Quests marked in red disappear if you go on with the story, so do those first."
+      "notes": "Most side quests disappear as the story goes on, and few stay open near the end, so do them as you travel. Quests marked in red are about to expire."
     },
     {
       "id": "MLBRO-025",
@@ -474,11 +474,11 @@
           "description": "Reach 100 hits in the Hammer-Rally Endless Challenge.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "You receive the Luck Charm DX.",
+          "verification": "The Hammer-Rally machine gives you a Luck Charm DX as the prize for 100 hits.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Update the game first, because version 1.0.0 did not give the prize."
+          "notes": "The number on the machine stops at 99, so keep going until you get the prize. The Luck Charm DX from the challenge Lucky Star does not count. Update the game first, because version 1.0.0 did not give the prize."
         }
       ]
     }
