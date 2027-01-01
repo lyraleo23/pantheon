@@ -15,7 +15,7 @@
     "releaseYear": 2020,
     "estimatedDifficulty": 4,
     "estimatedHours": "10-15h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Needs a physical kart (Mario or Luigi set); everything in the list can be done with one kart and one console. Still playable: the free software is on the US store, there are no online features, and Nintendo lists it as supported on Switch 2; the Brazilian eShop was not checked. Assumes version 2.0.0. Built with --auto, so the defaults were not confirmed by the player: solo play, no Relay Race, Split Screen or Local Wireless trophy, and the long completion in a separate block outside the base Platinum. The driver's licence stickers are not used, because sources conflict on their conditions. No coin total or win counter was confirmed, so none is used. Points to check in game: whether the cup select screen shows trophies per class; whether the menus show locked items; the condition of the Gold Suit (gold in all 150cc cups, or 30 trophies); how the 5, 10 and 15 cups for 150cc, 200cc and Mirror Mode are counted. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Needs a physical kart (Mario or Luigi set); everything in the list can be done with one kart and one console. Still playable: the free software is on the US store, there are no online features, and Nintendo lists it as supported on Switch 2; the Brazilian eShop was not checked. Assumes version 2.0.0. Built with --auto, so the defaults were not confirmed by the player: solo play, no Relay Race, Split Screen or Local Wireless trophy, and the long completion in a separate block outside the base Platinum. The driver's licence stickers are not used, because sources conflict on their conditions. No coin total or win counter was confirmed, so none is used. Points to check in game: whether the cup select screen shows trophies per class; whether the menus show locked items; the condition of the Gold Suit (gold in all 150cc cups, or 30 trophies); how the 5, 10 and 15 cups for 150cc, 200cc and Mirror Mode are counted. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (three verifications of the completion block assumed that the menus show locked items); they now name the 16 environments, 16 gate features and 18 outfits, karts and horns were dropped from MKLHCPG-003, and the minor findings were applied.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -76,7 +76,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The ghost appears after your first run. Do not change the course between the two runs, or you lose it."
+      "notes": "The ghost appears after your first run. Do both runs in one sitting and do not change the course between them, because the game may not keep the ghost."
     },
     {
       "id": "MKLHC-006",
@@ -180,7 +180,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Win trophies in the 50cc and 100cc cups to unlock it."
+      "notes": "Win trophies in 5 cups. 50cc and 100cc are open from the start."
     },
     {
       "id": "MKLHC-015",
@@ -192,7 +192,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Keep winning cup trophies. The same cup in another class seems to count again."
+      "notes": "Win trophies in 10 cups. The same cup in another class seems to count again."
     },
     {
       "id": "MKLHC-016",
@@ -239,7 +239,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Win a gold trophy in all the 100cc cups."
+      "notes": "Win a gold trophy in all the 100cc cups. Include the Mario Cup and the Luigi Cup to be safe."
     },
     {
       "id": "MKLHC-020",
@@ -275,7 +275,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Win a gold trophy in all the 150cc cups."
+      "notes": "Win a gold trophy in all the 150cc cups. Include the Mario Cup and the Luigi Cup to be safe. One early guide says that it takes 30 cup trophies instead."
     },
     {
       "id": "MKLHC-023",
@@ -297,7 +297,8 @@
       "verification": "You receive a gold trophy at the end of each of the four cups at 200cc.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "The game may not show which cups you have already won in this class, so take them in order."
     },
     {
       "id": "MKLHC-025",
@@ -318,38 +319,38 @@
         {
           "id": "MKLHCPG-001",
           "name": "All Kinds of Weather",
-          "description": "Unlock every environment.",
+          "description": "Unlock all 16 environments.",
           "tier": "silver",
           "type": "collection",
-          "verification": "The environment list shows no locked environment.",
+          "verification": "You can select all 16 in the environment list when you set up a race.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "You unlock them in Grand Prix. The Mario Cup and the Luigi Cup have some of them."
+          "notes": "They are Sunshine, Rain, Snow, Sandstorm, Spooky, Underwater, Rainbow, Lava, Jungle, Blizzard, Retro, Oil Slicks, Barrels, Geysers, Meadows and Xylophone Keys. You unlock them in Grand Prix, and some come from the Mario Cup and the Luigi Cup."
         },
         {
           "id": "MKLHCPG-002",
           "name": "Gatekeeper",
-          "description": "Unlock every gate feature.",
+          "description": "Unlock all 16 gate features.",
           "tier": "silver",
           "type": "collection",
-          "verification": "The list of gate features shows no locked feature.",
+          "verification": "You can select all 16 in the list of gate features when you set up a gate.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "You unlock them in Grand Prix. The Mario Cup and the Luigi Cup have some of them."
+          "notes": "They are Item Box, Boost, Magnet, P Switch, Piranha Plant, Amp, Item Pipe, Chain Chomp, Music Note, Magikoopa, Fire Bar, Thwomp, Dino Roar, Windmill, Music Bash and King Boo. You unlock them in Grand Prix, and some come from the Mario Cup and the Luigi Cup."
         },
         {
           "id": "MKLHCPG-003",
-          "name": "Full Garage, Full Wardrobe",
-          "description": "Unlock every outfit, kart and horn.",
+          "name": "Full Wardrobe",
+          "description": "Unlock all 18 outfits.",
           "tier": "gold",
           "type": "collection",
-          "verification": "The customization menu shows no locked item.",
+          "verification": "You can select all 18 in the outfit list of the customization menu.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Most of them come from coins, in a random order, so keep racing. The rest come from the Mario Cup, the Luigi Cup, the Silver Suit and the Gold Suit."
+          "notes": "They are Classic, Cowboy, Pirate, Explorer, Swimwear, Space Suit, Santa, Builder, Chef, Painter, Baseball Uniform, Football Uniform, Snow Suit, Doctor, Knight Armor, Pumpkin Costume, Silver Suit and Gold Suit. Most come from coins, mixed with karts and horns in a random order. This is the longest goal in the list and can take more than a hundred races."
         },
         {
           "id": "MKLHCPG-004",
@@ -361,7 +362,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The Random Cup is not needed."
+          "notes": "The Random Cup is not needed. The game may not show which cups you have already won in this class, so take them in order."
         }
       ]
     }
