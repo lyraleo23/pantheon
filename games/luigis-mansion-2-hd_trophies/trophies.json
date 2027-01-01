@@ -14,7 +14,7 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 5,
     "estimatedHours": "20-28h",
-    "notes": "Genesis Mode: remaster of a 3DS game, on Switch only, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long ScareScraper completion (random ghosts) in a separate block outside the base Platinum. Exact 3-star targets, the total number of ghost types and the last ScareScraper boss are in conflict between sources and are not quoted. Mission names and several facts come from sources on the 3DS version; no content difference was reported for HD. Points to check in game: how mission select shows cleared and bonus missions; whether solo ScareScraper works with no connection; what the ScareScraper results screen shows. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (Surprise mode opens after one clear of each mode, not 25 floors, so it was no proof for LM2HDPG-002); fixed, and the minor findings were applied except for LM2HDPG-005, kept as the capstone of the block.",
+    "notes": "Genesis Mode: remaster of a 3DS game, on Switch only, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long ScareScraper completion (random ghosts) in a separate block outside the base Platinum. Exact 3-star targets, the total number of ghost types and the last ScareScraper boss are in conflict between sources and are not quoted. Mission names and several facts come from sources on the 3DS version; no content difference was reported for HD. Points to check in game: how mission select shows cleared and bonus missions; whether solo ScareScraper works with no connection; what the ScareScraper results screen shows. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (Surprise mode opens after one clear of each mode, not 25 floors, so it was no proof for LM2HDPG-002); fixed, and the minor findings were applied except for LM2HDPG-005, kept as the capstone of the block. Audit round 2: revise (the tip for LM2HD-009 pointed to the wrong place); both findings fixed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -112,25 +112,26 @@
     {
       "id": "LM2HD-009",
       "name": "Nothing to See Here",
-      "description": "Find a secret bonus room behind a hidden door.",
+      "description": "Find a secret bonus room.",
       "tier": "bronze",
       "type": "exploration",
       "verification": "You enter the room, and there is treasure or a minigame inside.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Use the Dark-Light Device on walls that look too empty. The mission Visual Tricks has one in the Mudroom Exterior."
+      "notes": "The Dark-Light Device reveals the way in. In Visual Tricks, go to the Mudroom Exterior, shine it on the ground in the center, beat the spirit ball and enter the doghouse."
     },
     {
       "id": "LM2HD-010",
       "name": "Sisterhood of the Graveyard",
       "description": "Capture all three ghost sisters: Lucinda, Belinda and Herlinda.",
       "tier": "bronze",
-      "type": "mechanic",
+      "type": "boss",
       "verification": "All three sisters have an entry in the Ghost Container in E. Gadd's Vault.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You face the three of them together in the mission Graveyard Shift."
     },
     {
       "id": "LM2HD-011",
