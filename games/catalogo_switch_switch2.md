@@ -3442,7 +3442,7 @@
 | Mario + Rabbids Sparks of Hope | true | false | true | alta | true | 299,99 |
 | Mario & Sonic at the Olympic Games Tokyo 2020 | true | false | false | média | false | - |
 | Mario Strikers: Battle League | true | false | false | alta | true | 329,90 |
-| Mario Tennis Aces | true | false | false | alta | true | 329,90 |
+| Mario Tennis Aces | true | false | true | alta | true | 329,90 |
 | Mario Tennis Fever | false | true | false | alta | true | 389,90 |
 | Mario vs. Donkey Kong | true | false | false | alta | true | 279,90 |
 | Marisa and Alice's Trap Tower | true | false | false | baixa | ? | ? |
