@@ -15,7 +15,7 @@
     "releaseYear": 2017,
     "estimatedDifficulty": 6,
     "estimatedHours": "25-35h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. This is a separate list from Mario Kart 8 (Wii U), which has different content and unlock rules. Assumes the latest version (4.0.1). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online trophy and no amiibo; the paid Booster Course Pass and the long completion (Gold Tires, Gold Glider, three stars everywhere) in separate blocks outside the base Platinum. Wins, Rocket Starts and beaten ghosts have no confirmed counter, so their proof is the result on screen. The credits are not used, because sources conflict on how to see them. Points to check in game: whether the cup select screen shows trophies and stars per class, also for the cups of the pass; the name and contents of the statistics screen; whether a beaten staff ghost is marked. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. This is a separate list from Mario Kart 8 (Wii U), which has different content and unlock rules. Assumes the latest version (4.0.1). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online trophy and no amiibo; the paid Booster Course Pass and the long completion (Gold Tires, Gold Glider, three stars everywhere) in separate blocks outside the base Platinum. Wins, Rocket Starts and beaten ghosts have no confirmed counter, so their proof is the result on screen. The credits are not used, because sources conflict on how to see them. Points to check in game: whether the cup select screen shows trophies and stars per class, also for the cups of the pass; the name and contents of the statistics screen; whether a beaten staff ghost is marked. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (MK8D-017 and MK8D-022 made the player keep a tally that the game does not record); both replaced, the trophies on several courses now fit one VS Race set, and the other findings were applied.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -50,7 +50,7 @@
       "description": "Use an Ultra Mini-Turbo.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The drift sparks turn purple, and you get a boost when you let go. The statistics screen also counts them.",
+      "verification": "The drift sparks turn purple, and you get a boost when you let go.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -208,27 +208,27 @@
     },
     {
       "id": "MK8D-017",
-      "name": "Arena Tour",
-      "description": "Win a battle in each of the eight battle arenas.",
-      "tier": "silver",
-      "type": "minigame",
-      "verification": "The results screen shows you, or your team, as the winner in each arena.",
+      "name": "Bumper Crop",
+      "description": "Get a Spin Boost by bumping into another racer.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Both karts spin and speed up after the bump.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Any battle type counts. The game keeps no list of your wins, so tick off each arena as you go."
+      "notes": "It only works on the anti-gravity parts of a course, where your wheels turn sideways."
     },
     {
       "id": "MK8D-018",
       "name": "Somewhere Over Three Rainbows",
-      "description": "Win a race on Rainbow Road, SNES Rainbow Road and N64 Rainbow Road at 150cc or faster.",
+      "description": "Win a race on Rainbow Road, SNES Rainbow Road and N64 Rainbow Road in one VS Race set at 150cc or faster.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The results screen shows you in 1st place on each of the three courses.",
+      "verification": "The results of each race in the set show you in 1st place on the three courses.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "They are in the Special, Triforce and Lightning Cups. Mirror and 200cc count too."
+      "notes": "In the race rules, set the course order so that you choose each course. A set has at least 4 races, so you need one more course, which you do not have to win."
     },
     {
       "id": "MK8D-019",
@@ -268,15 +268,15 @@
     },
     {
       "id": "MK8D-022",
-      "name": "A Ghost in Every Cup",
-      "description": "Beat the 150cc staff ghost on one course of each of the 12 base cups.",
+      "name": "Haunted House Party",
+      "description": "Win a battle against Hard CPU racers in GCN Luigi's Mansion.",
       "tier": "silver",
-      "type": "challenge",
-      "verification": "On each of the 12 courses, your time at the end of the race is better than the time of the staff ghost.",
+      "type": "minigame",
+      "verification": "The results screen shows you, or your team, as the winner.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Pick the easiest course of each cup for you, and keep a list of the ones you beat."
+      "notes": "Any battle type counts. Choose the CPU difficulty and the arena before the battle."
     },
     {
       "id": "MK8D-023",
@@ -378,26 +378,26 @@
         {
           "id": "MK8DBCP-003",
           "name": "City Breaker",
-          "description": "Win a race on Tour Paris Promenade, Tour Tokyo Blur and Tour New York Minute.",
+          "description": "Win a race on Tour Paris Promenade, Tour Tokyo Blur, Tour New York Minute and Tour London Loop in one VS Race set.",
           "tier": "bronze",
           "type": "challenge",
-          "verification": "The results screen shows you in 1st place on each of the three courses.",
+          "verification": "The results of each race in the set show you in 1st place on the four courses.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "They are in the Golden Dash, Lucky Cat and Turnip Cups."
+          "notes": "In the race rules, set the course order so that you choose each course."
         },
         {
           "id": "MK8DBCP-004",
           "name": "Double Rainbow",
-          "description": "Win a race on 3DS Rainbow Road and Wii Rainbow Road at 150cc or faster.",
+          "description": "Win a race on 3DS Rainbow Road and Wii Rainbow Road in one VS Race set at 150cc or faster.",
           "tier": "silver",
           "type": "challenge",
-          "verification": "The results screen shows you in 1st place on both courses.",
+          "verification": "The results of each race in the set show you in 1st place on both courses.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "They are in the Moon and Spiny Cups."
+          "notes": "In the race rules, set the course order so that you choose each course. The other races of the set do not need a win."
         },
         {
           "id": "MK8DBCP-005",
@@ -430,7 +430,7 @@
           "id": "MK8DPG-001",
           "name": "Every Class Act",
           "description": "Win a gold trophy in all 12 base cups in all five engine classes.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "postgame",
           "verification": "The cup select screen in Grand Prix shows a gold trophy on the 12 base cups at 50cc, 100cc, 150cc, 200cc and Mirror.",
           "missable": false,
