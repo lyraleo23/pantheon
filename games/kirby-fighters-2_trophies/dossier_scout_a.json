@@ -1,0 +1,216 @@
+{
+  "beat": "campaign",
+  "game": "Kirby Fighters 2",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "mode",
+      "name": "Story Mode: The Destined Rivals",
+      "detail": "Climb the Buddy Fighters Tower floor by floor against CPU opponents with a buddy. 5 chapters, unlocked in sequence: 4 numbered chapters plus the Final Chapter (the Japanese version calls it Chapter 5). 5 + 10 + 15 + 30 + 50 = 110 floors in total. There is no separate difficulty selector; the chapters act as the difficulty steps.",
+      "trackable": "Chapter select screen exists. What it records per chapter is not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846", "https://en.wikipedia.org/wiki/Kirby_Fighters_2"]
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 1: Buddy Match Debut",
+      "detail": "5 floors. Boss: Twin Woods on floor 5. Clearing it unlocks Single-Handed Mode.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846", "https://wikirby.com/wiki/Single-Handed_Mode"]
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 2: Secret of the Substitutes",
+      "detail": "10 floors. Duo Edge on floor 5. Floor 10 summit is King Dedede & Meta Knight, who turn out to be impostors (Waddle Dees in disguise).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 3: Challenge from the King and His Knight",
+      "detail": "15 floors. Twin Woods on floor 7, King Dedede & Meta Knight on floor 15. Floors 6, 11 and 14 are special-effect rooms. Once cleared (and Chapter 4 opens), player 1 may pick a Buddy character and the buddy slot may be Kirby.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "chapter",
+      "name": "Chapter 4: Showdown with Destined Rivals",
+      "detail": "30 floors. Duo Edge on floor 10, Shadow Kirby on floor 20, King Dedede & Meta Knight on floor 30. Clearing it rolls the first credits and unlocks the Final Chapter, Meta Knight, the Stage of Destined Rivals and its secret song. A Fandom boss page names only Ignite Edge on floor 10; WiKirby and the Japanese wiki say the Duo Edge.",
+      "trackable": "Per a Japanese wiki, clearing it adds a mark to the ability/character used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "chapter",
+      "name": "Final Chapter: The Partners Who Shook the Heavens",
+      "detail": "50 floors. Twin Woods on floors 6 and 30, Duo Edge on floors 12 and 40, Shadow Kirby on floors 25 and 45, King Dedede & Meta Knight on floor 50, which then transitions into the masked final bosses. Three defeats is Game Over and sends the team back to floor 1. Clearing it shows an epilogue and second credits and unlocks King Dedede, the Stage of the Partners and its secret song.",
+      "trackable": "Per a Japanese wiki, clearing it adds a fancier mark than Chapter 4's to the ability/character used.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "boss",
+      "name": "Twin Woods",
+      "detail": "Chapter 1 floor 5, Chapter 3 floor 7, Final Chapter floors 6 and 30.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Kirby_Fighters_2", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "boss",
+      "name": "Duo Edge",
+      "detail": "The pair Gigant Edge and Ignite Edge. Chapter 2 floor 5, Chapter 4 floor 10, Final Chapter floors 12 and 40.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Kirby_Fighters_2", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "boss",
+      "name": "Shadow Kirby",
+      "detail": "Chapter 4 floor 20, Final Chapter floors 25 and 45. Also the last round of Single-Handed Mode. Copies an ability from the player's team.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Kirby_Fighters_2", "https://wikirby.com/wiki/Single-Handed_Mode", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "boss",
+      "name": "King Dedede & Meta Knight",
+      "detail": "Summit fight of Chapter 3, Chapter 4 and the Final Chapter (Chapter 2's is the disguised Waddle Dee version).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Kirby_Fighters_2", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "final boss",
+      "name": "Waning Crescent Masked Dedede & Waxing Crescent Masked Meta Knight",
+      "detail": "True final boss, Final Chapter floor 50, after the Mask of Dark Bonds is donned. Fought only there.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Kirby_Fighters_2", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "run rules",
+      "name": "Between-floor healing and Story Items",
+      "detail": "After each battle the team heals at least 20 HP (30 in the Final Chapter) and chooses one of three or more random Story Items. Items last until the chapter ends. Tiers: Common, Rare, Super Rare; many gated by Fighters Rank.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://play.nintendo.com/news-tips/tips-tricks/kirby-fighters-2-tips-and-tricks/", "https://wikirby.com/wiki/List_of_Kirby_Fighters_2_loading_screen_tips"]
+    },
+    {
+      "category": "run rules",
+      "name": "Defeat, retries and Bookmark Save",
+      "detail": "Chapters 1-4: unlimited retries; a defeat costs 3% of current score and restarts that battle. Final Chapter: 3 failed battles = Game Over, back to floor 1, and the total score is halved before conversion to Fighters Points. A run can be suspended with a Bookmark Save and resumed, even with a different number of players.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://en.wikipedia.org/wiki/Kirby_Fighters_2", "https://wikirby.com/wiki/List_of_Kirby_Fighters_2_loading_screen_tips"]
+    },
+    {
+      "category": "co-op",
+      "name": "Buddy: second player or CPU",
+      "detail": "Story Mode is 1 or 2 players; without a second player the buddy is CPU controlled. A KO'd fighter becomes a ghost and the fight continues while the partner stands.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wikirby.com/wiki/List_of_Kirby_Fighters_2_loading_screen_tips", "https://www.nintendo.com/au/games/nintendo-switch/kirby-fighters-2/"]
+    },
+    {
+      "category": "score medals",
+      "name": "Story Mode chapter score medals",
+      "detail": "Bronze/Silver/Gold/Platinum score thresholds. Ch1: 1400/2200/3000/3800. Ch2: 2000/3500/5000/6500. Ch3: 3500/6500/9500/12500. Ch4: 7000/14000/21000/28000. Final: 20000/27500/35000/42000. A Japanese source says scoring below Bronze yields a dull blue medal. Medals are not listed among the 100% requirements.",
+      "trackable": "Medal awarded at chapter clear. Whether the best medal/score is kept on the chapter select screen is not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals"]
+    },
+    {
+      "category": "unlock",
+      "name": "Story Mode clear rewards",
+      "detail": "Chapter 1: Single-Handed Mode. Chapter 3: Kirby selectable as buddy and Buddy characters selectable by player 1 (from Chapter 4). Chapter 4: Final Chapter, Meta Knight, Stage of Destined Rivals + secret song. Final Chapter: King Dedede, Stage of the Partners + secret song. Several guide sites (TheGamer, GamePur) misstate which chapter unlocks whom.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846", "https://wikirby.com/wiki/Single-Handed_Mode"]
+    },
+    {
+      "category": "ending",
+      "name": "Two credit sequences, no branching endings",
+      "detail": "First credits after Chapter 4; epilogue and second credits after the Final Chapter, where the rivals return empowered by a cursed artifact and the team disables it. No other secret or extra story chapter was found beyond the Final Chapter.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Story_Mode:_The_Destined_Rivals", "https://wiki3.jp/kirby/page/846"]
+    },
+    {
+      "category": "mode",
+      "name": "Single-Handed Mode",
+      "detail": "Solo time attack of 9 rounds (called rounds, not floors), health restored between battles. Opponents mostly random; King Dedede and Meta Knight never appear as opponents. Round 9 (Final Round) is Shadow Kirby on Decisive Battlefield with no items; it copies your chosen character. No Twin Woods or Duo Edge. Round 1 is one Kirby on Green Gardens; round 5 is a single tough opponent on Gourmet Go Go.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Single-Handed_Mode", "https://wikirby.com/wiki/Kirby_Fighters_2"]
+    },
+    {
+      "category": "difficulty",
+      "name": "Single-Handed Mode: Easy, Normal, Hard, Very Hard",
+      "detail": "Very Hard unlocks after Hard is cleared once. Very Hard uses the secret songs, lets opponent Kirbys wear Rare Hats and changes Shadow Kirby's music. Retries are unlimited but the clock does not stop.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/Single-Handed_Mode", "https://wikirby.com/wiki/List_of_Kirby_Fighters_2_loading_screen_tips"]
+    },
+    {
+      "category": "record",
+      "name": "Single-Handed clear time per character and difficulty",
+      "detail": "Official loading tip: 'Each character and difficulty's clear times are tracked separately. Try for a platinum medal with every character!' Medal cutoffs (under), same for every character, Bronze/Silver/Gold/Platinum. Easy 7:30/6:30/5:30/5:00. Normal 8:00/7:00/6:00/5:30. Hard 12:00/10:00/8:30/8:00. Very Hard 13:30/11:30/9:30/9:00.",
+      "trackable": "Best times are kept per character per difficulty. Exact screen where they are shown is not confirmed. A forum claim says a Very Hard clear adds a platinum badge on the character (low).",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/List_of_Kirby_Fighters_2_loading_screen_tips", "https://wikirby.com/wiki/Single-Handed_Mode", "https://gamefaqs.gamespot.com/boards/301574-kirby-fighters-2/79024370"]
+    },
+    {
+      "category": "completion",
+      "name": "100% completion requirements (campaign-relevant)",
+      "detail": "All Story Mode chapters cleared; Single-Handed cleared on all 4 difficulties at least once; Chapter 4 or Final Chapter cleared with every Copy Ability and Buddy; Single-Handed on Hard or higher with every Copy Ability and Buddy; Fighters Rank 100. The Final Chapter only needs to be cleared once. Medals not required. Reaching 100% shows a fanfare screen.",
+      "trackable": "Completion percentage reportedly on the main menu screen; per-character clear marks on character selection.",
+      "missable": false,
+      "confidence": "high",
+      "sources": ["https://wikirby.com/wiki/100%25_completion", "https://wiki3.jp/kirby/page/846", "https://chapter-final.hatenablog.jp/entry/fighters2/4"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Completion percentage", "where": "Reportedly the main menu screen (NamuWiki via search snippet; forum players quote percentages such as 53%)", "confidence": "medium" },
+    { "stat": "Chapter 4 clear mark per Copy Ability / Buddy; fancier mark for Final Chapter", "where": "On the ability/character, presumably the character select screen", "confidence": "medium" },
+    { "stat": "Single-Handed best clear time per character per difficulty", "where": "Tracked per the official loading tip; display screen not confirmed", "confidence": "high" },
+    { "stat": "Single-Handed platinum badge on a character after Very Hard clear", "where": "Character icon (single forum claim)", "confidence": "low" },
+    { "stat": "Story Mode chapter score medal", "where": "Awarded at chapter clear; persistent display not confirmed", "confidence": "low" },
+    { "stat": "Fighters Rank (fed by chapter score and Single-Handed clear time)", "where": "Fighters Rank display", "confidence": "high" },
+    { "stat": "Win-streak record ('If you keep winning without any defeats, your win-streak record will be displayed!'); which modes it applies to is unknown", "where": "Not specified", "confidence": "low" }
+  ],
+  "classification": [
+    { "source": "Wikipedia infobox", "genres": ["Fighting"], "themes": [], "url": "https://en.wikipedia.org/wiki/Kirby_Fighters_2" },
+    { "source": "Nintendo US store page", "genres": ["Fighting"], "themes": [], "url": "https://www.nintendo.com/us/store/products/kirby-fighters-2-switch/" },
+    { "source": "Nintendo Australia store page", "genres": ["Fighting"], "themes": [], "url": "https://www.nintendo.com/au/games/nintendo-switch/kirby-fighters-2/" },
+    { "source": "Nintendo Malaysia page (search snippet only)", "genres": ["Action", "Multiplayer"], "themes": [], "url": "https://www.nintendo.com/my/games/detail.html?id=70010000109740" },
+    { "source": "GameFAQs (search snippet only)", "genres": ["Action", "Fighting", "2D"], "themes": [], "url": "https://gamefaqs.gamespot.com/switch/301574-kirby-fighters-2/data" }
+  ],
+  "versionNotes": [
+    { "note": "Released only on Nintendo Switch (digital, eShop), September 23, 2020 (September 24 listed in Australia). No other platform found. Listed as compatible with Nintendo Switch 2.", "confidence": "high" },
+    { "note": "Still on sale as of this research: US store page offers purchase at $19.99; Australian page offers 'Get digital' and a demo.", "confidence": "high" },
+    { "note": "No native achievement system exists for it anywhere: Switch has none and there is no other platform release.", "confidence": "high" },
+    { "note": "Do not confuse with Kirby Fighters Deluxe (3DS, 2014). Single-Handed Mode is modeled on that game's solo mode.", "confidence": "high" },
+    { "note": "Rare Hats obtained from Kirby Star Allies or Super Kirby Clash save data do not count toward completion.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Could not confirm what the chapter select screen records per chapter (best score, best medal, clear flag).",
+    "Could not confirm where Single-Handed best times and medals are displayed, or whether a medal icon per character and difficulty appears on character select.",
+    "Chapter 4 / Final Chapter per-character clear marks rest on one Japanese wiki (wiki3.jp) plus a blog search snippet; exact appearance and screen not seen.",
+    "Completion percentage location comes only from search snippets (NamuWiki refused direct fetch). No official source.",
+    "Could not confirm whether the marks are awarded only to player 1's character or also to the buddy / player 2's character.",
+    "Could not confirm whether King Dedede and Meta Knight can themselves be used in Story Mode and whether they count in the 'every character' requirement.",
+    "Whether 'clear Single-Handed on Hard or higher with every character' and the Chapter 4 requirement are exactly as stated has no official confirmation; forum users disagree on what raises the percentage.",
+    "Could not confirm any recorded clear time, death count or no-damage flag for Story Mode; none was found.",
+    "Fandom Story Mode page (HTTP 402), GameFAQs, NamuWiki, StrategyWiki and Nintendo Life (HTTP 403) were not fetched directly.",
+    "TrueAchievements/TrueTrophies pages do not apply (Switch-only game). No theme tags found in any source."
+  ]
+}
