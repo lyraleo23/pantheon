@@ -6,7 +6,6 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 |---|---|
 | Super Mario Bros. 35 | Encerrado em 2021, não dá mais para jogar |
 | Drag x Drive | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (local de dois time trials) foi corrigido, falta auditar de novo |
-| Everybody 1-2-Switch! | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (faltava o minigame Bingo no bloco de celular) foi corrigido, falta auditar de novo |
 | F-Zero 99 | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (faltava um troféu do modo Practice) foi corrigido, falta auditar de novo |
 | Fire Emblem: Fortune's Weave | não aprovada após duas rodadas de revisão: o fim da Parte II estava descrito errado; corrigido depois, mas sem nova auditoria. Lista em `draft` |
 | Fire Emblem: Shadow Dragon and the Blade of Light | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (faltava avisar que as três armas lendárias quebram com o uso) foi corrigido, falta auditar de novo |

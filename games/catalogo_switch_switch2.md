@@ -2481,7 +2481,7 @@
 | Everhood 2 | true | false | false | média | false | 59,99 |
 | Everspace | true | false | false | média | false | ? |
 | Everspace 2 - Galactic Edition | false | true | false | média | false | 199,00 |
-| Everybody 1-2-Switch! | true | false | false | alta | true | 164,90 |
+| Everybody 1-2-Switch! | true | false | true | alta | true | 164,90 |
 | Everybody’s Golf: Hot Shots | true | false | false | baixa | ? | 199,50 |
 | Everyday Today's Menu for the Emiya Family | true | false | false | baixa | ? | - |
 | Everything | true | false | false | média | false | - |
