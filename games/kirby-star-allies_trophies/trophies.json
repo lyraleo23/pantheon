@@ -15,7 +15,7 @@
     "releaseYear": 2018,
     "estimatedDifficulty": 5,
     "estimatedHours": "15-20h",
-    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Written for Ver. 4.0.0, the last content update, which is free; Heroes in Another Dimension and Soul Melter EX need it. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and repetitive or luck-based completion in a separate block outside the base Platinum. Completing all 18 Celebration Pictures was left out (Rule 21: pieces land on random spaces). The save file crown is not used because sources disagree on what it needs. 13 Big Switches are counted: a 14th in Extra Planet δ unlocks nothing. Points to check in game: how the stage card shows switches and rare pieces; the layout of the minigame results screens. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Written for Ver. 4.0.0, the last content update, which is free; Heroes in Another Dimension and Soul Melter EX need it. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and repetitive or luck-based completion in a separate block outside the base Platinum. Completing all 18 Celebration Pictures was left out (Rule 21: pieces land on random spaces). The save file crown (KSAPG-005) needs 100%, 120 Friend Hearts and Soul Melter EX according to WiKirby and a Japanese guide; a TV Tropes summary adds more, so its note stays open. 13 Big Switches are counted: a 14th in Extra Planet δ unlocks nothing. Points to check in game: how the stage card shows switches and rare pieces; the layout of the minigame results screens. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (Ability Planet cannot be cleared and was removed, with the IDs renumbered before publication; one wrong name; one wrong note; four minor fixes); all findings addressed.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -87,7 +87,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Sword, Hammer, Cutter, Bomb, Ninja, Staff, Whip and Yo-Yo can all take an element. Fire, Water, Ice, Plasma and Wing are some of the friends who can give one."
+      "notes": "Hold up your weapon and let a friend hit it with an elemental attack. Sword, Hammer, Cutter, Bomb, Ninja, Staff, Whip and Yo-Yo can all take an element. Fire, Water, Ice, Plasma and Wing are some of the friends who can give one."
     },
     {
       "id": "KSA-007",
@@ -115,13 +115,13 @@
     },
     {
       "id": "KSA-009",
-      "name": "Mother of All Moles",
+      "name": "Mama Meets the Friend Star",
       "description": "Clear Grott Moon.",
       "tier": "bronze",
       "type": "boss",
       "verification": "Grott Moon shows as cleared on the stage select screen.",
       "missable": false,
-      "secret": true,
+      "secret": false,
       "origin": "original"
     },
     {
@@ -162,18 +162,6 @@
     },
     {
       "id": "KSA-013",
-      "name": "A Planet of Possibilities",
-      "description": "Clear Ability Planet.",
-      "tier": "bronze",
-      "type": "postgame",
-      "verification": "Ability Planet shows as cleared on the stage select screen.",
-      "missable": false,
-      "secret": false,
-      "origin": "original",
-      "notes": "It opens after Story Mode."
-    },
-    {
-      "id": "KSA-014",
       "name": "Apprentice Lumberjack",
       "description": "Finish in 1st place in Chop Champs on Chop Amateur.",
       "tier": "bronze",
@@ -184,7 +172,7 @@
       "origin": "original"
     },
     {
-      "id": "KSA-015",
+      "id": "KSA-014",
       "name": "Top of the Woodpile",
       "description": "Finish in 3rd place or better in Chop Champs on Chop Champion.",
       "tier": "silver",
@@ -195,7 +183,7 @@
       "origin": "original"
     },
     {
-      "id": "KSA-016",
+      "id": "KSA-015",
       "name": "Batter Up, Meteor",
       "description": "Finish in 1st place in Star Slam Heroes on Town Crisis.",
       "tier": "bronze",
@@ -206,7 +194,7 @@
       "origin": "original"
     },
     {
-      "id": "KSA-017",
+      "id": "KSA-016",
       "name": "Out of the Galaxy",
       "description": "Finish in 3rd place or better in Star Slam Heroes on World Crisis.",
       "tier": "silver",
@@ -217,7 +205,7 @@
       "origin": "original"
     },
     {
-      "id": "KSA-018",
+      "id": "KSA-017",
       "name": "A Friend Takes the Stage",
       "description": "Clear Guest Star ???? Star Allies Go! with any Friend.",
       "tier": "silver",
@@ -228,7 +216,7 @@
       "origin": "original"
     },
     {
-      "id": "KSA-019",
+      "id": "KSA-018",
       "name": "Dream Casting",
       "description": "Clear Guest Star ???? Star Allies Go! with a Dream Friend.",
       "tier": "silver",
@@ -240,7 +228,7 @@
       "notes": "Dream Friends can be chosen once you have cleared the mode with a regular Friend."
     },
     {
-      "id": "KSA-020",
+      "id": "KSA-019",
       "name": "The First Choice",
       "description": "Clear The Ultimate Choice on any difficulty.",
       "tier": "bronze",
@@ -251,19 +239,19 @@
       "origin": "original"
     },
     {
-      "id": "KSA-021",
+      "id": "KSA-020",
       "name": "Trial by Inferno",
       "description": "Clear The Ultimate Choice on Infernal Crisis.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The results screen shows a clear on Infernal Crisis, and Soul Melter can be chosen.",
+      "verification": "The results screen after the run shows a clear on Infernal Crisis.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Infernal Crisis opens after you clear Guest Star ???? Star Allies Go! once."
+      "notes": "To open Infernal Crisis, clear Guest Star ???? Star Allies Go! once, and any of the first five difficulties if it is still locked."
     },
     {
-      "id": "KSA-022",
+      "id": "KSA-021",
       "name": "Soul Survivor",
       "description": "Clear The Ultimate Choice on Soul Melter.",
       "tier": "gold",
@@ -274,7 +262,7 @@
       "origin": "original"
     },
     {
-      "id": "KSA-023",
+      "id": "KSA-022",
       "name": "First Step Sideways",
       "description": "Clear Dimension I in Heroes in Another Dimension.",
       "tier": "bronze",
@@ -286,7 +274,7 @@
       "notes": "You cannot go back to a cleared dimension until you finish the Final Dimension, but nothing is lost for good."
     },
     {
-      "id": "KSA-024",
+      "id": "KSA-023",
       "name": "The Happiest Curtain Call",
       "description": "Get the Happy Ending in Heroes in Another Dimension.",
       "tier": "gold",
@@ -298,7 +286,7 @@
       "notes": "You need at least 100 of the 120 Friend Hearts. After the Final Dimension you can return to every dimension for the ones you missed."
     },
     {
-      "id": "KSA-025",
+      "id": "KSA-024",
       "name": "Friends to the End of the Universe",
       "description": "Earn every other trophy.",
       "tier": "platinum",
@@ -323,7 +311,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Regular pieces land on random spaces, so this fills up over time. Every mode gives pieces."
+          "notes": "Regular pieces land on random spaces, so this fills up over time. They come from stages, pressing a Big Switch again, Guest Star, 1st place in the Goal Game and treasure chests in The Ultimate Choice."
         },
         {
           "id": "KSAPG-002",
@@ -335,7 +323,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The Three Mage-Sisters need the Happy Ending of Heroes in Another Dimension."
+          "notes": "One of them needs the Happy Ending of Heroes in Another Dimension."
         },
         {
           "id": "KSAPG-003",
@@ -363,14 +351,15 @@
         },
         {
           "id": "KSAPG-005",
-          "name": "Nothing Left to Dream",
-          "description": "Reach 100% completion on your save file.",
+          "name": "Crown of the Star Allies",
+          "description": "Earn the crown on your save file.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "The file select screen shows 100% for your save file.",
+          "verification": "The file select screen shows a crown on your save file.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "Aim for 100% completion, all 120 Friend Hearts in Heroes in Another Dimension and a clear of The Ultimate Choice on Soul Melter EX. The game does not list the exact requirements."
         }
       ]
     }
