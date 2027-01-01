@@ -1,0 +1,422 @@
+{
+  "game": {
+    "title": "Mario Golf: Super Rush",
+    "slug": "mario-golf-super-rush",
+    "code": "MGSR",
+    "targetPlatform": "Nintendo Switch",
+    "mode": "genesis",
+    "developer": "Camelot Software Planning",
+    "publisher": "Nintendo",
+    "genres": [
+      "sports",
+      "golf"
+    ],
+    "themes": [],
+    "releaseYear": 2021,
+    "estimatedDifficulty": 5,
+    "estimatedHours": "20-30h",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.0, the last free update. The medals it added to the Main Menu are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no online or Ranked Match trophy, and the long completion in a separate block outside the base Platinum. Counters that were not confirmed (longest drive, chip-ins, wins against the CPU) are not used. Points to check in game: the conditions of the medals, which come only from community posts; how Play Stats shows Score Attack, Time Attack and One-On, One-Putt results; which modes accept CPU opponents. Estimated hours and difficulty are editorial guesses.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "draft"
+  },
+  "trophies": [
+    {
+      "id": "MGSR-001",
+      "name": "Member of the Club",
+      "description": "Earn the Chrome Badge in Golf Adventure.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "You receive the Chrome Badge after the Bonny Greens Open.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-002",
+      "name": "Out of the Rough",
+      "description": "Earn the Bronze Badge in Golf Adventure.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "You receive the Bronze Badge after the Ridgerock Lake Badge Qualifier.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-003",
+      "name": "Sand Trap Sprinter",
+      "description": "Earn the Silver Badge in Golf Adventure.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "You receive the Silver Badge after the Speed Golf qualifier at Balmy Dunes.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Your water runs out as you dash, so drink at the oases on the way."
+    },
+    {
+      "id": "MGSR-004",
+      "name": "Trial by Lightning",
+      "description": "Pass the three Great Trials in Wildweather Woods.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the Lightning Sword.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-005",
+      "name": "Beast of the Dunes",
+      "description": "Defeat the Sacred Flamebeast.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the Fire Gem.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-006",
+      "name": "Going for Gold",
+      "description": "Earn the Gold Badge in Golf Adventure.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "You receive the Gold Badge after the match against Luigi and Donkey Kong.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-007",
+      "name": "Ice in Your Veins",
+      "description": "Defeat the Snow King and finish Golf Adventure.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "You receive the Platinum Badge, and the credits play.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-008",
+      "name": "New Club in the Bag",
+      "description": "Buy a special club in a Pro Shop in Golf Adventure.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The club shows in your equipment in Golf Adventure.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-009",
+      "name": "Playing with Fire Bro",
+      "description": "Clear a Fire Bro challenge in Golf Adventure.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The Fire Bro rewards you with EXP at the end of the challenge.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You can find them in the practice areas."
+    },
+    {
+      "id": "MGSR-010",
+      "name": "Birdie Watching",
+      "description": "Score a birdie.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The scorecard shows one stroke under par on the hole.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-011",
+      "name": "Eagle Eye",
+      "description": "Score an eagle.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The scorecard shows two strokes under par on the hole.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Par 5 holes are the best place to try. Reach the green in two shots and sink the first putt."
+    },
+    {
+      "id": "MGSR-012",
+      "name": "No Putter Needed",
+      "description": "Sink the ball from outside the green.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The ball drops into the cup from a shot that you took outside the green.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-013",
+      "name": "One and Done",
+      "description": "Score a hole-in-one.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The scorecard shows one stroke on the hole.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Every hole in New Donk City and Shelltop Sanctuary is a par 3, so you get many tries there."
+    },
+    {
+      "id": "MGSR-014",
+      "name": "Under Par, Over the Moon",
+      "description": "Finish 18 holes under par in Score Attack.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The result for that course in Play Stats, Score Attack, is under par.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-015",
+      "name": "Clubhouse Leader",
+      "description": "Finish 18 holes at 10 under par or better in Score Attack.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The result for that course in Play Stats, Score Attack, is 10 under par or better.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Any course counts. Pick a character whose shots you can control, and learn where the wind changes."
+    },
+    {
+      "id": "MGSR-016",
+      "name": "Around the Greens",
+      "description": "Finish Score Attack on 5 different courses.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "Play Stats, Score Attack, shows a result for five courses.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-017",
+      "name": "Against the Clock",
+      "description": "Finish Time Attack on any course.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "Play Stats, Time Attack, shows a result for that course.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-018",
+      "name": "Need for Speed Golf",
+      "description": "Win a Speed Golf match against the CPU.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The results screen shows you in 1st place.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-019",
+      "name": "Three Flags Up",
+      "description": "Win a Battle Golf match in the Strategic stadium.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "You claim three flags, and the results screen shows you in 1st place.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You can play against the CPU."
+    },
+    {
+      "id": "MGSR-020",
+      "name": "Stadium Regular",
+      "description": "Win a Battle Golf match in the Technical stadium.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "You claim three flags, and the results screen shows you in 1st place.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You can play against the CPU. Watch out for the Whomps and the bananas on this one."
+    },
+    {
+      "id": "MGSR-021",
+      "name": "Tee Times for Everyone",
+      "description": "Unlock all 11 courses.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The course select screen shows no locked course.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Golf Adventure opens them. You can also play 18 holes on a course to open the next one. Update the game first, because five courses came with free updates."
+    },
+    {
+      "id": "MGSR-022",
+      "name": "Star Treatment",
+      "description": "Unlock the Star Club Set for a character.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "You can choose the Star Club Set for that character on the character select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It takes 1,000 Character Points, which you can see in Play Stats, Characters."
+    },
+    {
+      "id": "MGSR-023",
+      "name": "Superstar Caddie",
+      "description": "Unlock the Super Star Club Set for a character.",
+      "tier": "silver",
+      "type": "mechanic",
+      "verification": "You can choose the Super Star Club Set for that character on the character select screen.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "It takes 3,000 Character Points, so stay with your favorite character in Play Golf and Solo Challenge."
+    },
+    {
+      "id": "MGSR-024",
+      "name": "Straight A Shooter",
+      "description": "Score 800 points or more on a Target Golf course in Solo Challenge.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "The result at the end of the run shows 800 points or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "This mode came with the free update 4.0.0."
+    },
+    {
+      "id": "MGSR-025",
+      "name": "Bullseye Trilogy",
+      "description": "Score 800 points or more on all three Target Golf courses in Solo Challenge.",
+      "tier": "gold",
+      "type": "minigame",
+      "verification": "The medal for this shows on the Main Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Play with button controls, because the medal asks for them."
+    },
+    {
+      "id": "MGSR-026",
+      "name": "City Slicker",
+      "description": "Clear the Amateur course of New Donk City in One-On, One-Putt.",
+      "tier": "bronze",
+      "type": "challenge",
+      "verification": "The record for that course shows as cleared in Play Stats.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "This mode came with the free update 4.0.0. Reach the green with the first shot and sink the ball with the second. If you fail, you can continue from that hole up to 10 times."
+    },
+    {
+      "id": "MGSR-027",
+      "name": "Shell of a Round",
+      "description": "Clear the Amateur course of Shelltop Sanctuary in One-On, One-Putt.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The record for that course shows as cleared in Play Stats.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MGSR-028",
+      "name": "Two Strokes of Genius",
+      "description": "Clear all five One-On, One-Putt courses.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The medal for this shows on the Main Menu.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Play with button controls, because the medal asks for them. The Special course of Shelltop Sanctuary opens after you clear its Pro course."
+    },
+    {
+      "id": "MGSR-029",
+      "name": "Legend of the Links",
+      "description": "Earn every other trophy.",
+      "tier": "platinum",
+      "type": "challenge",
+      "verification": "Every other trophy in the base list is earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Full Completion (post-game)",
+      "trophies": [
+        {
+          "id": "MGSRPG-001",
+          "name": "Full Scorebook",
+          "description": "Finish Score Attack on all 11 courses.",
+          "tier": "silver",
+          "type": "postgame",
+          "verification": "Play Stats, Score Attack, shows a result for every course.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MGSRPG-002",
+          "name": "Beat Every Clock",
+          "description": "Finish Time Attack on all 11 courses.",
+          "tier": "silver",
+          "type": "postgame",
+          "verification": "Play Stats, Time Attack, shows a result for every course.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "MGSRPG-003",
+          "name": "Birdies as Far as You Can See",
+          "description": "Earn the Main Menu medal for a birdie or better on all holes.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The medal shows on the Main Menu.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Play with button controls, because the medal asks for them. Check its details on the Main Menu to see which holes count."
+        },
+        {
+          "id": "MGSRPG-004",
+          "name": "All-Star Roster",
+          "description": "Unlock the Super Star Club Set for every character.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The medal for this shows on the Main Menu.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Each character needs 3,000 Character Points. A local match with several players gives points to each character that is played."
+        },
+        {
+          "id": "MGSRPG-005",
+          "name": "Trophy Cabinet",
+          "description": "Earn all the medals on the Main Menu.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "Every medal shows as earned on the Main Menu.",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        }
+      ]
+    }
+  ]
+}
