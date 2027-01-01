@@ -17,7 +17,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 6,
     "estimatedHours": "25-35h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.1, the last free update (Cyclops, Colossus, the Phi rift and the Depot are free). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no limited-time event, the long completion and the paid Expansion Pass in separate blocks outside the base Platinum. No statistics page and no description of the results screens were found. Points to check in game: whether the save file shows the stars for Superior, Ultimate, the grid and the rifts; which outfits the Gamma stars give; the Gallery counter; what opens Superior and the Lambda rift. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the trophy for the first team was automatic with the first boss; Phoenix came together with the other X-Men); both fixed, and the minor findings applied: two chapter trophies removed, two ISO-8 crystals instead of three, level 150 instead of 300, broad genres added.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 4.0.1, the last free update (Cyclops, Colossus, the Phi rift and the Depot are free). Built with --auto, so the defaults were not confirmed by the player: solo and offline play, no limited-time event, the long completion and the paid Expansion Pass in separate blocks outside the base Platinum. No statistics page and no description of the results screens were found. Points to check in game: whether the save file shows the stars for Superior, Ultimate, the grid and the rifts; which outfits the Gamma stars give; the Gallery counter; what opens Superior and the Lambda rift. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (the trophy for the first team was automatic with the first boss; Phoenix came together with the other X-Men); both fixed, and the minor findings applied: two chapter trophies removed, two ISO-8 crystals instead of three, level 150 instead of 300, broad genres added. Audit round 2: revise (Hela is not a boss that the player can fight); replaced with Surtur, and a note was added about the grid nodes from updates.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -92,11 +92,11 @@
     },
     {
       "id": "MUA3-007",
-      "name": "Queen Without a Throne",
-      "description": "Defeat Hela in Asgard.",
+      "name": "Fire Extinguisher",
+      "description": "Defeat Surtur in Asgard.",
       "tier": "bronze",
       "type": "boss",
-      "verification": "Hela is defeated, and the story continues.",
+      "verification": "Surtur is defeated, and the story continues.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -470,7 +470,8 @@
           "verification": "The save file shows the star for the Alliance Enhancement grid.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "Updates added new nodes to the grid. Look at the save file as you go, because the star may appear before you open all of them."
         },
         {
           "id": "MUA3PG-007",
