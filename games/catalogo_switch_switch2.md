@@ -2631,7 +2631,7 @@
 | Flashback 2 | true | false | false | média | false | ? |
 | Flat Heroes | true | false | false | baixa | ? | - |
 | Flinthook | true | false | false | média | false | 80,00 |
-| Flip Wars | true | false | false | alta | true | 54,90 |
+| Flip Wars | true | false | true | alta | true | 54,90 |
 | Florence | true | false | false | alta | false | 24,99 |
 | Flynn: Son of Crimson | true | false | false | média | false | 82,50 |
 | Food Girls | true | false | false | baixa | ? | ? |

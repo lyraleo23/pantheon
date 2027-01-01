@@ -7,15 +7,18 @@
     "mode": "genesis",
     "developer": "Over Fence",
     "publisher": "Nintendo",
-    "genres": ["action", "party"],
+    "genres": [
+      "action",
+      "party"
+    ],
     "themes": [],
     "releaseYear": 2017,
     "estimatedDifficulty": 3,
     "estimatedHours": "3-5h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. The free update 1.1.0 added My Room, with records and an achievement list of its own, but the research found neither the list nor whether matches against the CPU count there. For this reason no trophy depends on My Room: each one is proven during a match or on its result screen. Designed with the --auto defaults, without a checkpoint with the player: solo and offline against the CPU, built only on facts the research confirmed. Online Battle, Class Matches, rankings and local wireless have no trophy, because they need other people or a server. The game has no campaign, no characters to unlock and no ending, so the list goes through the three rules, the four areas and the devices of the stages, up to the strongest CPU. The base needs version 1.2.0 (free), which added Red Colosseum and the Spinner. Names in English that were not confirmed (areas, items, layouts and CPU levels) are described in plain words. Trophies can be earned with other people in the room, but nothing asks for them.",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch, with no system achievements. The free update 1.1.0 added My Room, with records and an achievement list of its own, but the research found neither the list nor whether matches against the CPU count there. For this reason no trophy depends on My Room: each one is proven during a match or on its result screen. Designed with the --auto defaults, without a checkpoint with the player: solo and offline against the CPU, built only on facts the research confirmed. Online Battle, Class Matches, rankings and local wireless have no trophy, because they need other people or a server. The game has no campaign, no characters to unlock and no ending, so the list goes through the three rules, the four areas and the devices of the stages, up to the strongest CPU. The base needs version 1.2.0 (free), which added Red Colosseum and the Spinner. Names in English that were not confirmed (areas, items, layouts and CPU levels) are described in plain words. Trophies can be earned with other people in the room, but nothing asks for them. Audit: after two revision rounds without approval, a new full audit on 2027-01-01 approved the list (medium confidence), and its minor findings were applied. To check in game: which stages have the Spinner.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -50,7 +53,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The US store page calls this rule Time Battle. Score knockouts and avoid being knocked out until the time ends."
+      "notes": "The game can also call this rule Time Battle. Score knockouts and avoid being knocked out until the time ends."
     },
     {
       "id": "FLIP-004",
@@ -133,7 +136,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The Spinner is a top that moves around the stage. It came with the free update 1.2.0, so look for it from stage to stage."
+      "notes": "The Spinner is a top that moves around the stage. It came with the free update 1.2.0. Not every stage has one, so try different stages until you find it."
     },
     {
       "id": "FLIP-011",
@@ -246,7 +249,7 @@
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
       "type": "postgame",
-      "verification": "Every other base trophy on this list is marked complete in progress.md.",
+      "verification": "Every other trophy in the base list is marked as earned.",
       "missable": false,
       "secret": false,
       "origin": "original"
