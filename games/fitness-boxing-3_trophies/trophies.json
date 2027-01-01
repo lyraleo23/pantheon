@@ -7,15 +7,18 @@
     "mode": "genesis",
     "developer": "Imagineer",
     "publisher": "Nintendo",
-    "genres": ["health-and-fitness", "music-and-rhythm"],
+    "genres": [
+      "health-and-fitness",
+      "music-and-rhythm"
+    ],
     "themes": [],
     "releaseYear": 2024,
     "estimatedDifficulty": 3,
     "estimatedHours": "18-25h",
-    "notes": "Genesis Mode: the game was released only on Nintendo Switch and Nintendo Switch 2, with no system achievements. It has its own achievement list in My Data, but the research found no complete copy of it, so this list uses it as proof only for the few entries that were confirmed. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The list is for the Nintendo Switch version and also works in the Nintendo Switch 2 Edition of 2026; nothing in it needs the exclusive features of that edition (Boost Up, Advanced Judgment, camera play and GameShare). The game has no story mode with an ending, so the list follows the habit of training. The Platinum takes at least 30 days, which do not need to be in a row. These goals were left out: paid packs, two-player mode, the EX Achievements, the Box and Bond sessions of every instructor, seasonal items (they depend on the date), a complete list of open exercises (the game shows no total), streaks of days, body weight, the extra EX exercises (their conditions are not clear), and a target for the Fitness Age (the game does not explain how it is calculated). Records of the first two games can be moved to this one. They do not count here: count only the days you played this game. The play report lists the punches of each earlier game separately.",
+    "notes": "Genesis Mode: the game was released only on Nintendo Switch and Nintendo Switch 2, with no system achievements. It has its own achievement list in My Data, but the research found no complete copy of it, so this list uses it as proof only for the few entries that were confirmed. Designed with the --auto defaults, without a checkpoint with the player: solo and offline, built only on facts the research confirmed. The list is for the Nintendo Switch version and also works in the Nintendo Switch 2 Edition of 2026; nothing in it needs the exclusive features of that edition (Boost Up, Advanced Judgment, camera play and GameShare). The game has no story mode with an ending, so the list follows the habit of training. The Platinum takes at least 30 days, which do not need to be in a row. These goals were left out: paid packs, two-player mode, the EX Achievements, the Box and Bond sessions of every instructor, seasonal items (they depend on the date), a complete list of open exercises (the game shows no total), streaks of days, body weight, the extra EX exercises (their conditions are not clear), and a target for the Fitness Age (the game does not explain how it is calculated). Records of the first two games can be moved to this one. They do not count here: count only the days you played this game. The play report lists the punches of each earlier game separately. Audit: after two revision rounds without approval, a new full audit on 2027-01-01 approved the list (medium confidence), and its text findings were applied. It also suggested a bronze trophy for a GREAT COMBO; this was left out because the fact has medium confidence. To check in game: the English names of the report menus, and how many exercises the fifth Box and Bond session needs.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -169,7 +172,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The days do not need to be in a row. Stamps moved from the first two games do not count."
+      "notes": "The days do not need to be in a row. Stamps moved from the first two games do not count. The play status screen of each month also shows the days you played."
     },
     {
       "id": "FBX3-014",
@@ -204,7 +207,8 @@
       "verification": "The result screen shows the Advanced course and three stars.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "If you do not see an Advanced course yet, keep training and do the Weekly Missions. They add some exercises over time."
     },
     {
       "id": "FBX3-017",
@@ -252,7 +256,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "One player reports 90 to 99 exercises with the same instructor."
+      "notes": "The sessions open as you train with the same instructor. The fifth one can need about 90 exercises or more."
     },
     {
       "id": "FBX3-021",
@@ -264,7 +268,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The days do not need to be in a row. Stamps moved from the first two games do not count."
+      "notes": "The days do not need to be in a row. Stamps moved from the first two games do not count. The play status screen of each month also shows the days you played."
     },
     {
       "id": "FBX3-022",
@@ -272,7 +276,7 @@
       "description": "Throw 60,000 punches in total.",
       "tier": "gold",
       "type": "challenge",
-      "verification": "The monthly report shows the total of all time for this game: 60,000 punches or more.",
+      "verification": "The monthly report, in the play data, shows the total of all time for this game: 60,000 punches or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -284,7 +288,7 @@
       "description": "Earn every other trophy in the base list.",
       "tier": "platinum",
       "type": "postgame",
-      "verification": "Every other base trophy on this list is marked complete in progress.md.",
+      "verification": "Every other trophy in the base list is marked as earned.",
       "missable": false,
       "secret": false,
       "origin": "original"

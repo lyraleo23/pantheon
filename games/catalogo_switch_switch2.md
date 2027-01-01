@@ -2615,7 +2615,7 @@
 | F.I.S.T.: Forged In Shadow Torch | true | false | false | média | false | 79,99 |
 | Fitness Boxing | true | false | true | alta | true | - |
 | Fitness Boxing 2: Rhythm & Exercise | true | false | true | alta | true | - |
-| Fitness Boxing 3: Your Personal Trainer | true | true | false | alta | true | 279,90 |
+| Fitness Boxing 3: Your Personal Trainer | true | true | true | alta | true | 279,90 |
 | Fitness Boxing feat. Hatsune Miku: Isshoni Exercise | true | false | false | baixa | ? | ? |
 | Fitness Boxing Fist of the North Star | true | false | false | baixa | ? | 249,00 |
 | Five Dates | true | false | false | média | false | - |
