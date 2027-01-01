@@ -3453,7 +3453,7 @@
 | Marvel MaXimum Collection | true | false | false | média | false | 134,99 |
 | Marvel's Guardians of the Galaxy | true | false | false | alta | false | - |
 | Marvel's Guardians of the Galaxy: Encore Edition | false | true | false | alta | false | 199,00 |
-| Marvel Ultimate Alliance 3: The Black Order | true | false | false | alta | true | 329,90 |
+| Marvel Ultimate Alliance 3: The Black Order | true | false | true | alta | true | 329,90 |
 | Marvel vs. Capcom Fighting Collection: Arcade Classics | true | false | false | alta | false | 232,00 |
 | Mary Skelter 2 | true | false | false | baixa | ? | - |
 | Mary Skelter Finale | true | false | false | baixa | ? | - |
