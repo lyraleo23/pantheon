@@ -3201,7 +3201,7 @@
 | Kirby Air Riders | false | true | true | alta | true | 389,90 |
 | Kirby and the Forgotten Land | true | true | true | alta | true | 329,90 |
 | Kirby Fighters 2 | true | false | false | alta | true | 109,90 |
-| Kirby's Dream Buffet | true | false | false | alta | true | 82,90 |
+| Kirby's Dream Buffet | true | false | true | alta | true | 82,90 |
 | Kirby's Return to Dream Land Deluxe | true | false | false | alta | true | 329,90 |
 | Kirby Star Allies | true | false | true | alta | true | 329,90 |
 | Kishi Fujii Souta no Shogi Training | true | false | false | baixa | ? | ? |
