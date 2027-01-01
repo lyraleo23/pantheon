@@ -15,10 +15,10 @@
     "releaseYear": 2022,
     "estimatedDifficulty": 3,
     "estimatedHours": "6-10h",
-    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Small party game with no campaign, so the list is short. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against CPU opponents (online matches and Skill Lv. left out), and the repetitive completion (Gourmet Rank 99 and 135, 256 Character Treats) in a separate block outside the base Platinum. That block has only 3 trophies because the game has no other long-term goal. Courses and stages are picked at random, so no trophy asks for a specific one. No source shows saved wins, times or records, so match trophies are proved by the results screen. Points to check in game: how the Rewards Menu marks obtained rewards; how copy charges are shown. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (holding three charges of a Copy Food depended on a lucky box and was replaced by carrying one between events; the costume trophy went up to gold; the menu is now called Rewards Menu).",
+    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Small party game with no campaign, so the list is short. Built with --auto, so the defaults were not confirmed by the player: solo and offline play against CPU opponents (online matches and Skill Lv. left out), and the repetitive completion (Gourmet Rank 99 and 135, 256 Character Treats) in a separate block outside the base Platinum. That block has only 3 trophies because the game has no other long-term goal. Courses and stages are picked at random, so no trophy asks for a specific one. No source shows saved wins, times or records, so match trophies are proved by the results screen. Points to check in game: how the Rewards Menu marks obtained rewards; how copy charges are shown. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (holding three charges of a Copy Food depended on a lucky box and was replaced by carrying one between events; the costume trophy went up to gold; the menu is now called Rewards Menu). Audit round 2: approved, medium confidence; its four minor suggestions were applied. Validator warning about the 3-trophy block accepted.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -190,7 +190,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The treat at the very top also appears at your starting spot in races."
+      "notes": "Do it from the Character Treats Collection menu. The treat at the very top also appears at your starting spot in races."
     },
     {
       "id": "KDB-016",
@@ -198,11 +198,11 @@
       "description": "Find the three cookies shaped like the letters H, A and L in Free Rolling.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "Each letter cookie is on the Free Rolling board when you reach it.",
+      "verification": "You see the H, A and L cookies on screen during Free Rolling. The game does not seem to keep a record of them.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Look by the honey pancakes, inside a large cracked box in the strawberry pile area, and behind another cookie in the pudding parfait area. The game does not keep a record of them."
+      "notes": "H is to the left of the honey pancakes. Break the large cracked box in the strawberry pile area to get A out. L is behind another cookie in the pudding parfait area."
     },
     {
       "id": "KDB-017",
@@ -262,7 +262,7 @@
           "description": "Reach Gourmet Rank 135.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "The Rewards Menu shows Gourmet Rank 135.",
+          "verification": "The Rewards Menu shows Gourmet Rank 135, and the Afternoon Tea music plays when you return to the Home Table.",
           "missable": false,
           "secret": false,
           "origin": "original",
@@ -278,7 +278,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "When you earn two or more treats at once, at least one is new until the collection is complete."
+          "notes": "A Gourmet Grand Prix against Spicy or Extra Spicy opponents can give more than one treat at a time. When you earn two or more at once, at least one is new until the collection is complete."
         }
       ]
     }
