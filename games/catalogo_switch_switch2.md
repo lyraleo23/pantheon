@@ -3379,7 +3379,7 @@
 | Lovecraft's Untold Stories | true | false | false | média | false | - |
 | LoveKami: Divinity Stage | true | false | false | baixa | ? | 46,99 |
 | Love Letter from Thief X | true | false | false | baixa | ? | 124,99 |
-| Love Live! Nijigasaki High School Idol Club | true | false | false | alta | true | 107,99 |
+| Love Live! Nijigasaki High School Idol Club | true | false | false | alta | false | 107,99 |
 | LoveR Kiss | true | false | false | baixa | ? | ? |
 | LoveR Kiss: Endless Memories | true | true | false | baixa | ? | ? |
 | LoverPretend | true | false | false | baixa | ? | 254,95 |
