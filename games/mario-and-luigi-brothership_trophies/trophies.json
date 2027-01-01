@@ -15,7 +15,7 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 5,
     "estimatedHours": "45-60h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed. Audit round 2: revise (MLBRO-019 named the wrong quest for Petit Islet); replaced with A Vision in Pink, checked on the Super Mario Wiki, and the minor findings were applied (6 Expert challenges instead of 12 in the base list).",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed. Audit round 2: revise (MLBRO-019 named the wrong quest for Petit Islet); replaced with A Vision in Pink, checked on the Super Mario Wiki, and the minor findings were applied (6 Expert challenges instead of 12 in the base list). Audit: not approved after two revision rounds, so this list is a draft. The findings of the last audit (a side quest that can be missed without showing as expired, a block called post-game in a game with no post-game, and the warning about the last battle hidden in a secret trophy) were corrected afterwards, but nobody audited that version. To check: the total of 56 side quests is derived for the route with Maykit.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -30,7 +30,8 @@
       "verification": "The island is connected, and its entry has a check mark in Adventure Log, Main Story.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You cannot keep exploring after the last battle of the story. Keep a separate save from before it, so you can go back for side quests and collectibles."
     },
     {
       "id": "MLBRO-002",
@@ -418,67 +419,67 @@
   ],
   "dlc": [
     {
-      "name": "Full Completion (post-game)",
+      "name": "Full Completion (before the last battle)",
       "trophies": [
         {
           "id": "MLBROPG-001",
           "name": "No Request Left Behind",
           "description": "Complete all side quests available in one playthrough.",
           "tier": "gold",
-          "type": "postgame",
-          "verification": "Every quest shows as completed in the Side Quests list in the Adventure Log, with none expired.",
+          "type": "sidequest",
+          "verification": "The Side Quests list in the Adventure Log shows 56 completed quests and none expired: 40 regular ones, 5 of Monster Mania, 3 against Glohm bosses and 8 for the Workshop.",
           "missable": true,
           "secret": false,
           "origin": "original",
-          "notes": "Many quests disappear as the story goes on, some of them very early. Check the list for red marks before you visit a new island or Great Lighthouse."
+          "notes": "Many quests disappear as the story goes on, some of them very early, and most of the others disappear on your second visit to Fortress Zokket. Check the list for red marks before each new island. After you link Jellyfish Island, talk to Starlow on Wayaway Island, or the quest How's Bowser's Health? never shows in the list, not even as expired."
         },
         {
           "id": "MLBROPG-002",
           "name": "Brothers of All Trades",
           "description": "Clear all 29 challenges.",
           "tier": "gold",
-          "type": "postgame",
+          "type": "challenge",
           "verification": "Every entry shows as cleared in Adventure Log, Challenges.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Work on Zokket Buster and Minion Buster as you go, because it is unconfirmed whether those enemies stay easy to find late in the game. Do It Yourself is easier against weak enemies."
+          "notes": "Work on Zokket Buster and Minion Buster as you go, because it is unconfirmed whether those enemies stay easy to find late in the game. Do It Yourself is easier against weak enemies. You cannot keep exploring after the last battle, so do this before it."
         },
         {
           "id": "MLBROPG-003",
           "name": "Pest Control of Concordia",
           "description": "Clear the challenge Monster Buster.",
           "tier": "silver",
-          "type": "postgame",
+          "type": "challenge",
           "verification": "The challenge Monster Buster shows as cleared in Adventure Log, Challenges.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Defeat 999 enemies."
+          "notes": "Defeat 999 enemies. You cannot keep exploring after the last battle, so do this before it."
         },
         {
           "id": "MLBROPG-004",
           "name": "Fortune of Concordia",
           "description": "Clear the challenge Coin King.",
           "tier": "silver",
-          "type": "postgame",
+          "type": "challenge",
           "verification": "The challenge Coin King shows as cleared in Adventure Log, Challenges.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Receive 50,000 coins from battles. Look for Battle Plugs that raise the coins you get."
+          "notes": "Receive 50,000 coins from battles. Look for Battle Plugs that raise the coins you get. You cannot keep exploring after the last battle, so do this before it."
         },
         {
           "id": "MLBROPG-005",
           "name": "Hundred-Hit Brothers",
           "description": "Reach 100 hits in the Hammer-Rally Endless Challenge.",
           "tier": "gold",
-          "type": "postgame",
+          "type": "minigame",
           "verification": "The Hammer-Rally machine gives you a Luck Charm DX as the prize for 100 hits.",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "The number on the machine stops at 99, so keep going until you get the prize. The Luck Charm DX from the challenge Lucky Star does not count. Update the game first, because version 1.0.0 did not give the prize."
+          "notes": "The number on the machine stops at 99, so keep going until you get the prize. The Luck Charm DX from the challenge Lucky Star does not count. Update the game first, because version 1.0.0 did not give the prize. You cannot keep exploring after the last battle, so do this before it."
         }
       ]
     }
