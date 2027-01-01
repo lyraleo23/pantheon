@@ -14,7 +14,7 @@
     "releaseYear": 2019,
     "estimatedDifficulty": 4,
     "estimatedHours": "17-22h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game has its own list of 53 achievements, which is not a system list, so here it is used only as proof. Its entries of pure repetition, and the one that needs other players, are outside the base Platinum. Built with --auto, so the defaults were not confirmed by the player: solo and offline play. The paid Multiplayer Pack is multiplayer only and has no achievements of its own, so it has no block. Points to check in game: how the achievements list marks an earned entry and whether it shows progress; how the ending shows the rank; whether solo ScareScraper runs count; whether any Hotel achievement can be lost. Achievement texts come from fan guides. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game has its own list of 53 achievements, which is not a system list, so here it is used only as proof. Its entries of pure repetition, and the one that needs other players, are outside the base Platinum. Built with --auto, so the defaults were not confirmed by the player: solo and offline play. The paid Multiplayer Pack is multiplayer only and has no achievements of its own, so it has no block. Points to check in game: how the achievements list marks an earned entry and whether it shows progress; how the ending shows the rank; whether solo ScareScraper runs count; whether any Hotel achievement can be lost. Achievement texts come from fan guides. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (Super Suction is required for LM3-021, and LM3-018 did not warn that Golden Goobs can escape); all five findings addressed. LM3-018 and LM3PG-005 are marked missable as a precaution: no source says whether the 15F pair returns.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -71,7 +71,7 @@
       "description": "Capture Morty, the director ghost, in Paranormal Productions.",
       "tier": "bronze",
       "type": "sidequest",
-      "verification": "The achievement \"Captured the director ghost in Paranormal Productions\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Captured the director ghost in Paranormal Productions\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -140,7 +140,7 @@
       "description": "Clear the billiards table in the entertainment room on 2F.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "The achievement \"Cleared billiards table in the 2F entertainment room\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Cleared billiards table in the 2F entertainment room\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -151,7 +151,7 @@
       "description": "Find the royal coffers in Castle MacFrights.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "The achievement \"Found the royal coffers in Castle MacFrights\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Found the royal coffers in Castle MacFrights\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -162,7 +162,7 @@
       "description": "Find and pop the beach ball in the Tomb Suites.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "The achievement \"Found and popped the beach ball in Tomb Suites\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Found and popped the beach ball in Tomb Suites\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -173,7 +173,7 @@
       "description": "Shoot down the moon in The Spectral Catch.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "The achievement \"Shot down the moon from the Spectral Catch\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Shot down the moon from the Spectral Catch\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -184,7 +184,7 @@
       "description": "Sneak into the hidden vault in The Dance Hall.",
       "tier": "bronze",
       "type": "exploration",
-      "verification": "The achievement \"Snuck into the hidden vault in the dance hall\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Snuck into the hidden vault in the dance hall\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -195,7 +195,7 @@
       "description": "Use the Strobulb on every Strobe Flower in the Garden Suites.",
       "tier": "silver",
       "type": "exploration",
-      "verification": "The achievement \"Used the Strobulb on all Strobe Flowers in the Garden Suites\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Used the Strobulb on all Strobe Flowers in the Garden Suites\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -206,7 +206,7 @@
       "description": "Destroy every exhibit in the Unnatural History Museum.",
       "tier": "silver",
       "type": "exploration",
-      "verification": "The achievement \"Destroyed all exhibits in the Unnatural History Museum\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Destroyed all exhibits in the Unnatural History Museum\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -217,11 +217,11 @@
       "description": "Earn all 17 Hotel achievements in the game's own list.",
       "tier": "gold",
       "type": "exploration",
-      "verification": "Every entry in the Hotel section of the achievements list (E. Gadd Hotline, Log) shows as earned.",
-      "missable": false,
+      "verification": "Every entry in the Hotel section of the achievements list (E. Gadd Hotline, Log, then press R) shows as earned.",
+      "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "One of them asks for 50 elevator rides. Find the Golden Goobs in the master bathroom on 15F before you go to the last battle."
+      "notes": "One of them asks for 50 elevator rides. Another needs the Golden Goobs in the master bathroom on 15F. Golden Goobs run away for good if you are slow, and it is unconfirmed whether these two come back, so be ready before you fill the room with steam. Catch them before the last battle."
     },
     {
       "id": "LM3-019",
@@ -229,7 +229,7 @@
       "description": "Defeat a ghost by slamming another ghost into it.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The achievement \"Defeated a ghost by slamming it into another ghost\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Defeated a ghost by slamming it into another ghost\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -240,7 +240,7 @@
       "description": "Defeat a Hammer without letting it go once.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "The achievement \"Destroyed a Hammer using a single tether\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Destroyed a Hammer using a single tether\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -251,11 +251,11 @@
       "description": "Slam a ghost 7 times in a row.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The achievement \"Slammed a ghost 7 times in a row\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Slammed a ghost 7 times in a row\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "It is much easier once the Poltergust has the Super Suction upgrade. Press the button as each slam lands instead of mashing it."
+      "notes": "You need the Super Suction upgrade, which the story gives you on 12F. Press the button again as each slam lands instead of mashing it."
     },
     {
       "id": "LM3-022",
@@ -263,7 +263,7 @@
       "description": "Defeat 6 ghosts at once.",
       "tier": "silver",
       "type": "challenge",
-      "verification": "The achievement \"Defeated 6 ghosts at once\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Defeated 6 ghosts at once\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -279,7 +279,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "A Boo only hides on a floor after you get the elevator button from it. Leave the floor and come back."
+      "notes": "Boos start to appear after you clear the Mezzanine (2F) and return to the lab. Look on floors you have already cleared. If you find nothing, leave the floor and come back."
     },
     {
       "id": "LM3-024",
@@ -287,7 +287,7 @@
       "description": "Collect all 6 gems on any floor.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The achievement for the gems of that floor shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement for the gems of that floor shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -298,7 +298,7 @@
       "description": "Capture all 16 Boos.",
       "tier": "silver",
       "type": "collection",
-      "verification": "The achievement \"Captured all Boos in the hotel\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Captured all Boos in the hotel\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -310,7 +310,7 @@
       "description": "Collect all 102 gems.",
       "tier": "gold",
       "type": "collection",
-      "verification": "The achievement \"Collected all gems in the hotel\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Collected all gems in the hotel\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -322,7 +322,7 @@
       "description": "Clear the 5-floor ScareScraper.",
       "tier": "bronze",
       "type": "minigame",
-      "verification": "The achievement \"Cleared the 5-floor ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Cleared the 5-floor ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -334,7 +334,7 @@
       "description": "Clear the 10-floor ScareScraper.",
       "tier": "silver",
       "type": "minigame",
-      "verification": "The achievement \"Cleared the 10-floor ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+      "verification": "The achievement \"Cleared the 10-floor ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -362,7 +362,7 @@
           "description": "Earn all 7 Battle achievements in the game's own list.",
           "tier": "silver",
           "type": "postgame",
-          "verification": "Every entry in the Battle section of the achievements list (E. Gadd Hotline, Log) shows as earned.",
+          "verification": "Every entry in the Battle section of the achievements list (E. Gadd Hotline, Log, then press R) shows as earned.",
           "missable": false,
           "secret": false,
           "origin": "original",
@@ -374,7 +374,7 @@
           "description": "Earn all 23 Collection achievements in the game's own list.",
           "tier": "gold",
           "type": "postgame",
-          "verification": "Every entry in the Collection section of the achievements list (E. Gadd Hotline, Log) shows as earned.",
+          "verification": "Every entry in the Collection section of the achievements list (E. Gadd Hotline, Log, then press R) shows as earned.",
           "missable": false,
           "secret": false,
           "origin": "original",
@@ -386,11 +386,11 @@
           "description": "Defeat 40 rare ghosts in the ScareScraper.",
           "tier": "silver",
           "type": "postgame",
-          "verification": "The achievement \"Defeated 40 rare ghosts in ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+          "verification": "The achievement \"Defeated 40 rare ghosts in ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "They appear on every fifth floor of the longer runs, never in 5-floor runs."
+          "notes": "In a 10-floor run they only appear on floor 5. In a 20-floor run they appear on floors 5, 10 and 15. Runs of 5 floors have none."
         },
         {
           "id": "LM3PG-004",
@@ -398,7 +398,7 @@
           "description": "Complete a total of 100 floors in the ScareScraper.",
           "tier": "silver",
           "type": "postgame",
-          "verification": "The achievement \"Completed 100 total floors in ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log).",
+          "verification": "The achievement \"Completed 100 total floors in ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
           "missable": false,
           "secret": false,
           "origin": "original"
@@ -410,10 +410,10 @@
           "tier": "gold",
           "type": "postgame",
           "verification": "You can choose the Poltergust Type-G in E. Gadd's lab.",
-          "missable": false,
+          "missable": true,
           "secret": false,
           "origin": "original",
-          "notes": "This one needs other players, because you have to revive teammates 20 times in the ScareScraper. Online play needs a Nintendo Switch Online membership."
+          "notes": "This one needs other players, because you have to revive teammates 20 times in the ScareScraper. Online play needs a Nintendo Switch Online membership. It also includes the Golden Goobs on 15F, which may not come back if they get away."
         }
       ]
     }
