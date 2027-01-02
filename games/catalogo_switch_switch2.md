@@ -2802,7 +2802,7 @@
 | Gothic Classic | true | false | false | média | false | 194,10 |
 | Gothic II | true | false | false | alta | false | 194,10 |
 | Gothic Murder: Adventure That Changes Destiny | true | false | false | baixa | ? | - |
-| Go Vacation | true | false | false | alta | true | 279,90 |
+| Go Vacation | true | false | true | alta | true | 279,90 |
 | Grab the Bottle | true | false | false | média | ? | - |
 | Graceful Explosion Machine | true | false | false | média | false | - |
 | Granblue Fantasy: Relink - Endless Ragnarok | false | true | false | média | false | 269,99 |
