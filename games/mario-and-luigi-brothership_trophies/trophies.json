@@ -15,10 +15,10 @@
     "releaseYear": 2024,
     "estimatedDifficulty": 5,
     "estimatedHours": "45-60h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed. Audit round 2: revise (MLBRO-019 named the wrong quest for Petit Islet); replaced with A Vision in Pink, checked on the Super Mario Wiki, and the minor findings were applied (6 Expert challenges instead of 12 in the base list). Audit: not approved after two revision rounds, so this list is a draft. The findings of the last audit (a side quest that can be missed without showing as expired, a block called post-game in a game with no post-game, and the warning about the last battle hidden in a secret trophy) were corrected afterwards, but nobody audited that version. To check: the total of 56 side quests is derived for the route with Maykit.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game's own 29 challenges are used only as proof. Built with --auto, so the defaults were not confirmed by the player: solo and offline play, and the long completion (every side quest, every challenge) in a separate block outside the base Platinum. No number is used for Battle Plugs, Sprite Bulbs, blocks or beans, because no in-game counter was confirmed. The island check mark on the map is not used as proof. Points to check in game: how the Adventure Log marks cleared challenges and completed side quests; what the game allows after the last battle. Most facts come from the Super Mario Wiki, since other guides refused access. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (no proof for visited islets, missable flag absent on the 20 side quests, Seedle-ize is a hidden RNG grind); MLBRO-019 and MLBRO-020 were replaced and the other findings fixed. Audit round 2: revise (MLBRO-019 named the wrong quest for Petit Islet); replaced with A Vision in Pink, checked on the Super Mario Wiki, and the minor findings were applied (6 Expert challenges instead of 12 in the base list). To check: the total of 56 side quests is derived for the route with Maykit. Audit: after two revision rounds without approval, a new full audit on 2027-01-01 approved the list (medium confidence). MLBROPG-002 was then marked missable to be safe. The last battle alone does not make a trophy missable here, because an earlier save undoes it and the notes say so. Monster Buster and Coin King stay as steps inside the block of all the challenges.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -440,10 +440,10 @@
           "tier": "gold",
           "type": "challenge",
           "verification": "Every entry shows as cleared in Adventure Log, Challenges.",
-          "missable": false,
+          "missable": true,
           "secret": false,
           "origin": "original",
-          "notes": "Work on Zokket Buster and Minion Buster as you go, because it is unconfirmed whether those enemies stay easy to find late in the game. Do It Yourself is easier against weak enemies. You cannot keep exploring after the last battle, so do this before it."
+          "notes": "Work on Zokket Buster and Minion Buster as you go, because some places to fight those enemies close during the story. Do It Yourself is easier against weak enemies. You cannot keep exploring after the last battle, so do this before it."
         },
         {
           "id": "MLBROPG-003",
