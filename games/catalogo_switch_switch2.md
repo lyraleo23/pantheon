@@ -3506,7 +3506,7 @@
 | Metamorphosis | true | false | false | média | false | 124,83 |
 | Metaphor: ReFantazio | false | true | false | alta | false | 167,90 |
 | Metro 2033 Redux | true | false | false | alta | false | 99,00 |
-| Metroid Dread | true | false | false | alta | true | 329,90 |
+| Metroid Dread | true | false | true | alta | true | 329,90 |
 | Metroid Prime 4: Beyond | true | true | true | alta | true | 329,90 |
 | Metroid Prime Remastered | true | false | false | alta | true | 219,90 |
 | Metro: Last Light Redux | true | false | false | alta | false | 99,00 |

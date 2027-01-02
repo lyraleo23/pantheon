@@ -18,10 +18,10 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 7,
     "estimatedHours": "14-20h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 2.1.0, the last free update; files started before version 2.0.0 do not show the new results screen details. Built with --auto, so the defaults were not confirmed by the player: Hard, Dread Mode, the 4-hour clears and Dread Rush are in a separate block outside the base Platinum. No boss log and no counter for Melee Counters or E.M.M.I. escapes were found, so those trophies are proved by what happens on the screen. Points to check in game: whether a Rookie clear gives the Ending Rewards; whether the gold Robot Chozo Soldiers in Burenia stay available (marked missable to be safe); how the map shows the percentage of each area. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (three E.M.M.I. trophies not marked missable; the early Kraid trophy did not say that it is a sequence break; the Gallery opens only after a clear). The findings were checked on the web and corrected.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 2.1.0, the last free update; files started before version 2.0.0 do not show the new results screen details. Built with --auto, so the defaults were not confirmed by the player: Hard, Dread Mode, the 4-hour clears and Dread Rush are in a separate block outside the base Platinum. No boss log and no counter for Melee Counters or E.M.M.I. escapes were found, so those trophies are proved by what happens on the screen. Points to check in game: whether a Rookie clear gives the Ending Rewards; whether the gold Robot Chozo Soldiers in Burenia stay available (marked missable to be safe); how the map shows the percentage of each area. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (three E.M.M.I. trophies not marked missable; the early Kraid trophy did not say that it is a sequence break; the Gallery opens only after a clear). The findings were checked on the web and corrected. Audit round 2: approve, medium confidence; its minor findings were applied. Also to check in game: whether items collected after the credits unlock the Chozo Archive images at once.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -65,7 +65,7 @@
       "type": "boss",
       "verification": "Kraid is defeated, and the way out of his room is open.",
       "missable": false,
-      "secret": false,
+      "secret": true,
       "origin": "original"
     },
     {
@@ -168,7 +168,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You can open the Gallery only after you finish the game: choose your save file, then Extras. Each image needs 100% of the items in one area."
+      "notes": "You can open the Gallery only after you finish the game: choose your save file, then Extras. Each image needs 100% of the items in one area. If a new image does not appear, finish the game again with that file."
     },
     {
       "id": "MDRD-014",
@@ -180,7 +180,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "You can open the Gallery only after you finish the game: choose your save file, then Extras. Eight images are for the areas, and the last one is for all the items on ZDR. Use the Power Bomb and the Pulse Radar to find hidden blocks."
+      "notes": "You can open the Gallery only after you finish the game: choose your save file, then Extras. Eight images are for the areas, and the last one is for all the items on ZDR. Use the Power Bomb and the Pulse Radar to find hidden blocks. If a new image does not appear, finish the game again with that file."
     },
     {
       "id": "MDRD-015",
@@ -356,7 +356,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Boss Rush opens after you finish the game. Press R on the Samus Files screen. You can practice each boss alone."
+      "notes": "Boss Rush opens after you finish the game. Press R on the Samus Files screen. You can practice a boss alone after you reach it in Boss Rush."
     },
     {
       "id": "MDRD-030",
@@ -408,7 +408,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Use the same save file, because each file has its own Gallery. Plan for a clear in less than 4 hours on Normal and another on Hard. It is unconfirmed whether a Hard clear also gives the Normal images."
+          "notes": "Start a New Game over your finished file, because each file has its own Gallery. The images stay, but the progress of that run is replaced, so copy the file first if you want to keep it. Plan for a clear in less than 4 hours on Normal and another on Hard. It is unconfirmed whether a Hard clear also gives the Normal images."
         },
         {
           "id": "MDRDPG-004",
@@ -418,7 +418,7 @@
           "type": "challenge",
           "verification": "Samus enters Kraid's belly and destroys him with Bombs.",
           "missable": true,
-          "secret": false,
+          "secret": true,
           "origin": "original",
           "notes": "This needs an advanced shortcut, because the normal route gives you the Bombs after Kraid. After you get the Varia Suit, do not go to Kraid. Get the Grapple Beam in Artaria, then the Bombs in Dairon. In the second part of the battle, use a Bomb on the hidden block low on the left wall, go in, and keep dropping Bombs. Samus takes damage inside, so have enough energy."
         },
