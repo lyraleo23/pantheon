@@ -1,0 +1,419 @@
+{
+  "game": {
+    "title": "Metroid Prime Remastered",
+    "slug": "metroid-prime-remastered",
+    "code": "MPRM",
+    "targetPlatform": "Nintendo Switch",
+    "mode": "genesis",
+    "developer": "Retro Studios",
+    "publisher": "Nintendo",
+    "genres": [
+      "action-adventure",
+      "metroidvania",
+      "shooter",
+      "first-person-shooter"
+    ],
+    "themes": [
+      "science-fiction"
+    ],
+    "releaseYear": 2023,
+    "estimatedDifficulty": 5,
+    "estimatedHours": "15-20h",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Built with --auto, so the defaults were not confirmed by the player: the complete Logbook, other missable scans and Hard are in a separate block outside the base Platinum. No trophy uses the galleries, because their conditions were not confirmed for this version, and the conditions of the GameCube version do not apply. Points to check in game: where the item and scan percentages are shown; whether finished files keep the Logbook in a new game; whether a Casual clear opens Hard; whether a file shows its difficulty. Estimated hours and difficulty are editorial guesses.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "draft"
+  },
+  "trophies": [
+    {
+      "id": "MPRM-001",
+      "name": "Abandon Ship",
+      "description": "Escape from the Frigate Orpheon.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "Samus lands her gunship on Tallon IV.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Scan everything before you leave, because you cannot return to this part of the frigate."
+    },
+    {
+      "id": "MPRM-002",
+      "name": "Live Ammunition",
+      "description": "Defeat the Hive Mecha in the Chozo Ruins.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "The Hive Mecha is destroyed, and Samus gets the Missile Launcher.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-003",
+      "name": "Pruning Season",
+      "description": "Defeat Flaahgra in the Chozo Ruins.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "Flaahgra is defeated, and Samus gets the Varia Suit.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Turn the sun dishes away, then put a Morph Ball Bomb in the tunnel at its roots."
+    },
+    {
+      "id": "MPRM-004",
+      "name": "Cold Reception",
+      "description": "Get the Wave Beam in Phendrana Drifts.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "Samus gets the Wave Beam, and it is in the Inventory.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "An Adult Sheegoth guards it."
+    },
+    {
+      "id": "MPRM-005",
+      "name": "Heart of Stone",
+      "description": "Defeat Thardus in Phendrana Drifts.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Thardus is defeated, and Samus gets the Spider Ball.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Use the Thermal Visor to find the weak rock."
+    },
+    {
+      "id": "MPRM-006",
+      "name": "No Longer Sinking",
+      "description": "Get the Gravity Suit.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "Samus wears the Gravity Suit and moves freely under water.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-007",
+      "name": "Familiar Wreckage",
+      "description": "Enter the wreck of the frigate in Tallon Overworld.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The map shows Samus in the rooms of the crashed frigate.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-008",
+      "name": "Swing Shift",
+      "description": "Swing across a gap with the Grapple Beam.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Samus holds a Grapple Point with the beam and lands on the other side.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-009",
+      "name": "Elite Recruitment",
+      "description": "Defeat the Phazon Elite in the Phazon Mines.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The Phazon Elite is defeated, and Samus gets the Artifact of Warrior.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-010",
+      "name": "The Omega Solution",
+      "description": "Defeat the Omega Pirate in the Phazon Mines.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "The Omega Pirate is defeated, and Samus gets the Phazon Suit.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-011",
+      "name": "Scrap Metal",
+      "description": "Defeat Meta Ridley.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Meta Ridley is defeated at the Artifact Temple.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-012",
+      "name": "Prime Target",
+      "description": "Defeat Metroid Prime and finish the game.",
+      "tier": "gold",
+      "type": "story",
+      "verification": "The credits roll after the last battle.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Keep a save from before the last battle if you still want to look for items or scans."
+    },
+    {
+      "id": "MPRM-013",
+      "name": "First Piece of the Puzzle",
+      "description": "Get a Chozo Artifact.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The artifact is in the Artifacts list of the Logbook as collected.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-014",
+      "name": "Twelve Keys to the Crater",
+      "description": "Get all 12 Chozo Artifacts.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "All 12 are collected in the Artifacts list of the Logbook.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Scan the pillars in the Artifact Temple to get a hint for each one."
+    },
+    {
+      "id": "MPRM-015",
+      "name": "Seeing Through It",
+      "description": "Get the Artifact of Chozo in Life Grove.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The Artifacts list of the Logbook shows the Artifact of Chozo as collected.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You need the X-Ray Visor, Power Bombs and Morph Ball Bombs."
+    },
+    {
+      "id": "MPRM-016",
+      "name": "Half a Dozen Spares",
+      "description": "Collect 6 Energy Tanks.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The energy display on the screen shows 6 Energy Tanks.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-017",
+      "name": "Armed to the Teeth",
+      "description": "Reach a maximum of 150 missiles.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The missile counter on the screen shows a maximum of 150 or more.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Each Missile Expansion adds 5."
+    },
+    {
+      "id": "MPRM-018",
+      "name": "Handle with Care",
+      "description": "Reach a maximum of 8 Power Bombs.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The Power Bomb counter on the screen shows a maximum of 8.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "There are four Power Bomb Expansions: one in the Chozo Ruins, one in Magmoor Caverns and two in Phendrana Drifts."
+    },
+    {
+      "id": "MPRM-019",
+      "name": "Helmet Off",
+      "description": "Finish the game with at least 75% of the items.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "Samus takes off her helmet in the ending.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "Only items count for the ending. Scans and time do not change it. Look at your item percentage before the last battle."
+    },
+    {
+      "id": "MPRM-020",
+      "name": "Nothing Left Behind",
+      "description": "Finish the game with 100% of the items.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "An extra scene plays at the end, after the credits.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "You need every expansion, every artifact and the three optional beam combos. Only items count; scans do not."
+    },
+    {
+      "id": "MPRM-021",
+      "name": "Supercharged",
+      "description": "Hit an enemy with a Super Missile.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The charged shot fires a Super Missile, and it hits the enemy.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Charge the Power Beam and press the missile button. Each shot uses 5 missiles."
+    },
+    {
+      "id": "MPRM-022",
+      "name": "Full Combo",
+      "description": "Get the Wavebuster, the Ice Spreader and the Flamethrower.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The three beam combos are in the Inventory.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "They are optional. Look in the Chozo Ruins for the Wavebuster, in Magmoor Caverns for the Ice Spreader, and in the Phazon Mines for the Flamethrower."
+    },
+    {
+      "id": "MPRM-023",
+      "name": "Cold Snap",
+      "description": "Freeze an enemy with the Ice Beam and shatter it with a missile.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The frozen enemy breaks into pieces.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-024",
+      "name": "Half-Pipe Dream",
+      "description": "Reach a high ledge in a half-pipe with the Boost Ball.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "Samus rolls up the half-pipe and lands on the ledge.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Release each boost when the ball starts to go down the slope."
+    },
+    {
+      "id": "MPRM-025",
+      "name": "Ghost Story",
+      "description": "Defeat a Chozo Ghost.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The Chozo Ghost is defeated in the Chozo Ruins.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-026",
+      "name": "Reading Their Mail",
+      "description": "Scan 10 Pirate Data entries.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The Pirate Data list of the Logbook shows 10 entries.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "MPRM-027",
+      "name": "Words of the Ancients",
+      "description": "Scan all the Chozo Lore.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The Chozo Lore list of the Logbook shows 16 entries.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "The texts are on walls and statues. Use the Scan Visor in every new room."
+    },
+    {
+      "id": "MPRM-028",
+      "name": "Field Biologist",
+      "description": "Scan 40 creatures.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The Creatures list of the Logbook shows 40 entries.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Scan each new enemy and each boss before you shoot."
+    },
+    {
+      "id": "MPRM-029",
+      "name": "Hunter of Tallon IV",
+      "description": "Earn every other trophy in the base list.",
+      "tier": "platinum",
+      "type": "challenge",
+      "verification": "Every other trophy in the base list is marked as earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Full Completion (post-game)",
+      "trophies": [
+        {
+          "id": "MPRMPG-001",
+          "name": "First Contact",
+          "description": "Scan the Parasite Queen and the Pirate Data \"Fall of Zebes\" before you leave the frigate.",
+          "tier": "bronze",
+          "type": "collection",
+          "verification": "Both entries are in the Logbook when Samus lands on Tallon IV.",
+          "missable": true,
+          "secret": false,
+          "origin": "original",
+          "notes": "Both are only on the Frigate Orpheon, at the start of the game. Scan the Parasite Queen before you defeat her."
+        },
+        {
+          "id": "MPRMPG-002",
+          "name": "Know Your Enemy",
+          "description": "Scan Flaahgra, Thardus, the Omega Pirate and Meta Ridley.",
+          "tier": "silver",
+          "type": "collection",
+          "verification": "The four bosses are in the Creatures list of the Logbook.",
+          "missable": true,
+          "secret": false,
+          "origin": "original",
+          "notes": "Scan each boss at the start of the battle. You cannot scan it after you defeat it."
+        },
+        {
+          "id": "MPRMPG-003",
+          "name": "Living Library",
+          "description": "Complete the Logbook.",
+          "tier": "gold",
+          "type": "collection",
+          "verification": "The scan percentage in the Logbook shows 100%.",
+          "missable": true,
+          "secret": false,
+          "origin": "original",
+          "notes": "More than 20 entries can be lost for good: bosses, creatures that leave an area, and objects such as the Map Station, the Stalactite and the door locks that you break with missiles. Use a list of them from the start, and keep more than one save."
+        },
+        {
+          "id": "MPRMPG-004",
+          "name": "The Hard Way",
+          "description": "Finish the game on Hard.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "The credits roll on a file that you started on Hard.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Finish the game on Normal to open Hard."
+        }
+      ]
+    }
+  ]
+}
