@@ -1,0 +1,92 @@
+{
+  "beat": "campaign",
+  "game": "Mario & Luigi: Brothership",
+  "platform": "Nintendo Switch",
+  "sourceKey": {
+    "MW": "https://www.mariowiki.com/Mario_%26_Luigi:_Brothership",
+    "MW-story": "https://www.mariowiki.com/List_of_Mario_%26_Luigi:_Brothership_story_summaries",
+    "MW-missable": "https://www.mariowiki.com/Missable_content",
+    "MW-solitree": "https://www.mariowiki.com/Soli-Tree",
+    "WP": "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Brothership"
+  },
+  "findings": [
+    {"category": "release", "name": "Developer / publisher / date", "detail": "Developer Acquire (additional work by Racjin), publisher Nintendo, released November 7, 2024 on Nintendo Switch.", "trackable": "Out of game (store page).", "confidence": "high", "sources": ["WP", "https://www.nintendo.com/us/store/products/mario-and-luigi-brothership-switch/", "MW"]},
+    {"category": "platform", "name": "No version with native achievements found", "detail": "Only a Nintendo Switch release is listed. No PC, Xbox or PlayStation version, and no Switch 2 Edition found. Switch has no native achievement system (general knowledge).", "trackable": "Not applicable.", "confidence": "high", "sources": ["WP", "MW"]},
+
+    {"category": "story_structure", "name": "Adventure Log > Main Story", "detail": "The main menu's Adventure Log lists every main story entry with recommended level, summary, next step and a checkmark when cleared. MW lists about 150 entry titles across branch variants, so the number seen in one playthrough is lower and was not counted.", "trackable": "Checkmarks in Adventure Log > Main Story. This is the main way to confirm every story milestone below.", "confidence": "medium", "sources": ["MW-story"]},
+
+    {"category": "area_order", "name": "1. Opening and Lushgreen Sea", "detail": "Arrival and reunion; Shipshape Island (hub); Rumbla Island (first island link); Raynforst Island and Twistee Island in either order (find Billdit and Maykit); back to Rumbla Island (Gorumbla); Florall Island; Lushgreen Sea Great Lighthouse Island (Gobblick).", "trackable": "Adventure Log entries such as 'The First Island Link!', 'Oh No—Gorumbla!', 'Flowers on Florall Island', 'The Second Great Lighthouse'. Ocean Map (- button) shows the seas and islands.", "confidence": "medium", "sources": ["MW-story", "MW"]},
+    {"category": "area_order", "name": "2. Color-Full Sea", "detail": "Desolatt Island (IDLE, Ten); Merrygo Island (Peach, Technikki); decoy operation; Lottacoins Island (Mega Snaptor); Allsand Island (Stickem Oil); Color-Full Sea Great Lighthouse Island (Sharpcask).", "trackable": "Adventure Log: 'Enter...IDLE!', 'The Search for Peach', 'Operation: Decoy', 'Sharkbone Desert', 'To the Brrrning Sea!'.", "confidence": "medium", "sources": ["MW-story", "MW"]},
+    {"category": "area_order", "name": "3. Brrrning Sea", "detail": "Bulbfish Island; Heatfreeze Island; Skorcheen Island and Slippenglide Island in either order; wedding on Heatfreeze Island; Brrrning Sea Great Lighthouse Island (Pipegunk).", "trackable": "Adventure Log: 'Royal Couple on Shipshape', 'Wedding on Heatfreeze Island', 'Light the Third Great Lighthouse', 'At Last, the Gulchrock Sea'.", "confidence": "medium", "sources": ["MW-story", "MW"]},
+    {"category": "area_order", "name": "4. Gulchrock Sea", "detail": "Offandon Island (Bowser's forces, Buddy); relink Twistee Island and Heatfreeze Island (Fire & Ice); infiltrate Offandon; Wayaway Island (Bowser's Castle, Bowser, Ampberries; Bowser Jr. abducted); Gulchrock Sea Great Lighthouse Island; Fortress Zokket first visit (Glohm Bowser).", "trackable": "Adventure Log: 'Escape the Ambush', 'Bowser's Isolated Castle', 'Gulchrock Great Lighthouse', 'Battle at Fortress Zokket'.", "confidence": "medium", "sources": ["MW-story", "MW"]},
+    {"category": "area_order", "name": "5. Stormstar Sea and finale", "detail": "Conductor Island (Great Conductor); Jellyfish Island (Adaphne); Fortress Zokket second visit (Extension Corps, Zokket; Reclusa appears); gathering Bonds (includes Glohm Gorumbla on Rumbla Island); Soli-Tree (Reclusa).", "trackable": "Adventure Log: 'Under the Mask', 'Adaphne Appears', 'Stop Zokket's Plans!', 'Gather the Bonds', 'Stronghold of Loneliness', 'The Light of Brothership'.", "confidence": "medium", "sources": ["MW-story", "MW"]},
+
+    {"category": "lighthouse", "name": "Four Great Lighthouse Islands", "detail": "One each in Lushgreen, Color-Full, Brrrning and Gulchrock Sea. The first three have a story boss; no boss is listed for the Gulchrock one (story: 'Relight the lighthouse', 'Defeat the forces and reveal a new sea'). No Stormstar Sea lighthouse is listed.", "trackable": "Adventure Log Main Story entries for each lighthouse.", "confidence": "medium", "sources": ["MW", "https://www.mariowiki.com/Great_Lighthouse_Island", "MW-story"]},
+
+    {"category": "boss", "name": "Gorumbla", "detail": "Story. Rumbla Island. LV 7.", "trackable": "'Oh No—Gorumbla!' checkmark.", "missable": false, "confidence": "high", "sources": ["MW", "https://www.mariowiki.com/Category:Mario_%26_Luigi:_Brothership_bosses"]},
+    {"category": "boss", "name": "Gobblick", "detail": "Story. Lushgreen Sea Great Lighthouse Island. LV 12.", "trackable": "Lighthouse story entry.", "missable": false, "confidence": "high", "sources": ["MW", "web search summary of Game8/Neoseeker"]},
+    {"category": "boss", "name": "Ten", "detail": "Story. Desolatt Island (LV 14). A second fight there serves as the Battle Plug tutorial and Ten flees early.", "trackable": "Color-Full Sea story entries.", "missable": false, "confidence": "medium", "sources": ["MW", "https://www.mariowiki.com/Extension_Corps"]},
+    {"category": "boss", "name": "Mega Snaptor", "detail": "Story. Lottacoins Island. LV 16.", "trackable": "Lottacoins story entries.", "missable": false, "confidence": "medium", "sources": ["MW"]},
+    {"category": "boss", "name": "Sharpcask", "detail": "Story. Color-Full Sea Great Lighthouse Island, summoned by Ecks. LV 19.", "trackable": "'To the Brrrning Sea!' follows it.", "missable": false, "confidence": "high", "sources": ["MW", "https://www.mariowiki.com/Extension_Corps"]},
+    {"category": "boss", "name": "Pipegunk", "detail": "Story. Brrrning Sea Great Lighthouse Island, summoned by Shun. LV 27.", "trackable": "Lighthouse story entry.", "missable": false, "confidence": "high", "sources": ["MW", "https://www.mariowiki.com/Extension_Corps"]},
+    {"category": "boss", "name": "Bowser", "detail": "Story. Bowser's Castle on Wayaway Island. LV 33.", "trackable": "Wayaway story entries.", "missable": false, "confidence": "medium", "sources": ["MW"]},
+    {"category": "boss", "name": "Glohm Bowser", "detail": "Story. Fortress Zokket, first visit. LV 36. Supported by Shy Guy Airtub. The plot (WP) describes the brothers being defeated and forced to retreat; whether the battle itself must be won was not confirmed.", "trackable": "'Battle at Fortress Zokket' / 'Small Island—Big Secret'.", "missable": false, "confidence": "medium", "sources": ["MW", "WP"]},
+    {"category": "boss", "name": "Great Conductor", "detail": "Story. Conductor Island. LV 36 per MW (one search summary said 37). Supported by Conductor Cup.", "trackable": "'Under the Mask'.", "missable": false, "confidence": "medium", "sources": ["MW"]},
+    {"category": "boss", "name": "Extension Corps (Ecks, Ten, Shun)", "detail": "Story. Fortress Zokket second visit, second floor, all three together. LV 39.", "trackable": "'The Extension Corps's Plan' and following entries.", "missable": false, "confidence": "high", "sources": ["MW", "https://www.mariowiki.com/Extension_Corps"]},
+    {"category": "boss", "name": "Zokket", "detail": "Story. Fortress Zokket second visit. LV 40. Zokket is Cozette, Connie's mentor, controlled by Reclusa.", "trackable": "'Final Showdown with Zokket' / 'The Birth of Reclusa'.", "missable": false, "confidence": "high", "sources": ["MW", "WP"]},
+    {"category": "boss", "name": "Glohm Gorumbla", "detail": "Story, required, not optional. Rumbla Island, LV 41, after Zokket. MW calls it the penultimate required boss.", "trackable": "Probably under 'Gather the Bonds' (inference, not confirmed).", "missable": false, "confidence": "medium", "sources": ["MW", "https://www.mariowiki.com/Glohm_Gorumbla"]},
+    {"category": "final_boss", "name": "Reclusa (then Weeping Reclusa / Weeping Core)", "detail": "Soli-Tree. Several phases: Reclusa LV 45; Weeping Reclusa; Weeping Core and Reclusa LV 46. Supported by Doom Bloom.", "trackable": "'The Light of Brothership' then 'Endings in the Land of Bonds'.", "missable": false, "confidence": "high", "sources": ["MW", "WP"]},
+
+    {"category": "optional_boss", "name": "Glohm Gobblick", "detail": "Optional, LV 35. Lushgreen Sea Great Lighthouse Island. Appears only after accepting the side quest 'Glohm Gobblick' from Dewey Fightem on Shipshape Island, after Burnadette and Chilliam's wedding.", "trackable": "Side Quests menu (R button) / Adventure Log > Side Quests.", "missable": true, "confidence": "medium", "sources": ["https://www.mariowiki.com/Glohm_Gobblick", "MW"]},
+    {"category": "optional_boss", "name": "Glohm Sharpcask", "detail": "Optional, LV 39. Color-Full Sea Great Lighthouse Island. Quest giver and unlock point not verified.", "trackable": "Assumed side quest like Glohm Gobblick; not verified.", "missable": true, "confidence": "medium", "sources": ["MW"]},
+    {"category": "optional_boss", "name": "Glohm Pipegunk", "detail": "Optional, LV 43. Brrrning Sea Great Lighthouse Island. Quest giver and unlock point not verified.", "trackable": "Assumed side quest like Glohm Gobblick; not verified.", "missable": true, "confidence": "medium", "sources": ["MW"]},
+
+    {"category": "milestone", "name": "Shipshape Island and Connectar", "detail": "Shipshape Island is the ship-shaped hub that sails the seas; islands are reconnected to it through Great Lighthouse plugs/island links, rebuilding the Uni-Tree with Connie. Connectar is the energy that once united Concordia with the Uni-Tree. Ocean Map (- button) sets currents, ship speed and fast travel.", "trackable": "Ocean Map; Adventure Log island-link entries.", "confidence": "high", "sources": ["WP", "MW"]},
+    {"category": "milestone", "name": "Bros. Moves (story unlocks)", "detail": "UFO Spin (Florall Island); Bro Ball (Lottacoins Island); UFO Vacuum (Skorcheen Island); Ball Blitz (Slippenglide Island); Fire & Ice (Heatfreeze Island, second visit); Bro Bomb (Conductor Island, second visit).", "trackable": "Radial field-move menu in the overworld.", "missable": false, "confidence": "medium", "sources": ["MW"]},
+    {"category": "milestone", "name": "Bros. Attacks (story-granted, 10 total)", "detail": "Mario: Red Shell, Hatch Me if You Can, Bomb Derby, Clockout Blow, Conductor Connector. Luigi: Green Shell, Zapperator, Jump Helmet, Yoo Who Cannon, Max-Mix Vortex. Given at fixed story points, not collected piece by piece.", "trackable": "Battle Bros. Attack list.", "missable": false, "confidence": "medium", "sources": ["MW"]},
+
+    {"category": "story_choice", "name": "Billdit or Maykit first", "detail": "Whichever sibling is found first runs the Shipshape workshop for the rest of the game; gear made by the other is unobtainable. Also changes which related side quests exist.", "trackable": "Workshop NPC on Shipshape Island; Adventure Log entry order.", "missable": true, "confidence": "high", "sources": ["MW-missable", "MW-story", "https://nintendoeverything.com/mario-luigi-brothership-100-completion-checklist/"]},
+    {"category": "story_choice", "name": "Decoy: Peach or Luigi", "detail": "Route choice before Lottacoins Island. The Luigi route has extra story entries. No ending change found.", "trackable": "Adventure Log entry 'Peach the Decoy' or 'Luigi the Decoy'.", "missable": true, "confidence": "medium", "sources": ["MW-story"]},
+    {"category": "story_choice", "name": "Skorcheen or Slippenglide first", "detail": "Order choice only; both are visited.", "trackable": "Adventure Log order.", "missable": false, "confidence": "medium", "sources": ["MW-story"]},
+    {"category": "story_choice", "name": "Technikki or Adaphne engine upgrade", "detail": "'Two Geniuses, One Engine': choose who upgrades Shipshape for the assault (Technikki flying, Adaphne underwater). Both lead to Zokket.", "trackable": "Adventure Log 'Stop Zokket's Plans!' variant.", "missable": true, "confidence": "medium", "sources": ["MW-story"]},
+
+    {"category": "ending", "name": "Single ending", "detail": "Uni-Tree restored, Great Conductor sends the brothers home, Connie gives Mario a Uni-Tree sapling, Bowser attacks Peach's castle and the brothers jump back into action. No alternate or early ending found. Inside the Soli-Tree illusion, answering the fake Peach 'no' three times advances; 'yes' only returns you to the fake plaza, so it is not an ending.", "trackable": "'Endings in the Land of Bonds' / credits.", "confidence": "medium", "sources": ["WP", "MW-solitree", "MW-story"]},
+
+    {"category": "point_of_no_return", "name": "Second visit to Fortress Zokket: side quest cutoff", "detail": "Most side quests become unavailable after it; a few late ones stay until the final boss is beaten. Expiring quests get a red speech/thought bubble. Some quests are also time-limited earlier.", "trackable": "Red bubble in the Side Quests menu.", "missable": true, "confidence": "medium", "sources": ["MW-missable", "https://screenrant.com/mario-luigi-brothership-keep-playing-after-beating-game/"]},
+    {"category": "point_of_no_return", "name": "Soli-Tree before the final boss is still reversible", "detail": "A Save Block, Heart Block and Warp Pipe precede the boss; the pipe leads to the entrance and a cannon returns to Shipshape Island. The illusory Mushroom Kingdom cannot be revisited (9 missable blocks).", "trackable": "In the area itself.", "confidence": "medium", "sources": ["MW-solitree"]},
+    {"category": "point_of_no_return", "name": "No post-game", "detail": "After the final battle you cannot continue in Concordia and there is no New Game Plus. Further play needs a save made before the final boss or a new file. Finish all completion before Reclusa.", "trackable": "Not applicable.", "missable": true, "confidence": "medium", "sources": ["https://screenrant.com/mario-luigi-brothership-keep-playing-after-beating-game/", "GameFAQs and GBAtemp user posts via search summaries"]},
+
+    {"category": "missable_area", "name": "Other permanently lost content relevant to the campaign", "detail": "Collectibles in the passageways of the Lushgreen and Color-Full Great Lighthouses (after both plugs go into the big gate sockets); cave battles on Heatfreeze Island once relinked; main area of Bowser's Castle; Fortress Zokket; Soli-Tree illusion.", "trackable": "Side-content beat should check counters.", "missable": true, "confidence": "medium", "sources": ["MW-missable"]}
+  ],
+  "trackableStats": [
+    {"stat": "Main story progress (checkmark per entry)", "where": "Main menu > Adventure Log > Main Story", "confidence": "medium"},
+    {"stat": "Side quests (list, expiry warning; optional bosses)", "where": "Side Quests menu (R button) / Adventure Log > Side Quests. Whether a total such as X/56 is shown is not confirmed.", "confidence": "medium"},
+    {"stat": "Challenges (29 per a third-party checklist)", "where": "Adventure Log > Challenges. On-screen total not confirmed.", "confidence": "medium"},
+    {"stat": "Level and rank (Mushroom, Shell L8, Boomerang L15, Flower L22, Leaf L29, Star L36, Rainbow L43)", "where": "Character status screen (screen name not verified)", "confidence": "medium"},
+    {"stat": "Island-wide or overall completion percentage", "where": "None found. Do not assume one exists.", "confidence": "low"}
+  ],
+  "classification": [
+    {"source": "Wikipedia infobox", "genres": ["Role-playing"], "themes": [], "url": "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Brothership"},
+    {"source": "Nintendo US store page", "genres": ["Action", "Role playing"], "tags": ["Raise your stats"], "themes": [], "contentDescriptor": "Mild Fantasy Violence", "url": "https://www.nintendo.com/us/store/products/mario-and-luigi-brothership-switch/"},
+    {"source": "Super Mario Wiki infobox", "genres": ["RPG"], "themes": [], "url": "https://www.mariowiki.com/Mario_%26_Luigi:_Brothership"},
+    {"source": "Developer statement (via Wikipedia)", "genres": [], "themes": ["connection"], "url": "https://en.wikipedia.org/wiki/Mario_%26_Luigi:_Brothership"},
+    {"source": "Nintendo Life eShop page (search summary, page not opened)", "genres": ["Action", "Adventure", "RPG"], "themes": [], "url": "https://www.nintendolife.com/eshop/mario_and_luigi_brothership"}
+  ],
+  "versionNotes": [
+    {"note": "Ver. 1.0.1 (February 18, 2025) is a bug-fix patch: includes Lucky Charm DX being unobtainable, no XP from a Mega Snaptor kill with Coinpiler, a Countdown to Crush/Challenge reward softlock, fifth Power Tap obtainable early, Sharpcask appearing in the wrong location, and a Desolatt Island IDLE progression block.", "confidence": "medium"},
+    {"note": "Single platform (Nintendo Switch). No Switch 2 Edition or upgrade found.", "confidence": "medium"}
+  ],
+  "gaps": [
+    "Game8, Neoseeker and GameFAQs refused access (403). Structure relies mainly on Super Mario Wiki, so it is largely single-source (medium).",
+    "TrueAchievements/TrueTrophies have no applicable page expected for a Switch-only game; none was found. Nintendo UK genre field could not be read.",
+    "Whether the Adventure Log shows totals or percentages (story, side quests, challenges).",
+    "Whether there is an in-game bestiary or boss record that confirms defeated bosses, including optional ones. Not verified.",
+    "Whether bosses can be refought. One forum summary says no; unverified.",
+    "Quest names, givers, unlock timing and expiry of Glohm Sharpcask and Glohm Pipegunk, and the exact cutoff of the three Glohm quests.",
+    "Whether the game writes a post-clear save, a star on the file, or any marker after the credits.",
+    "Whether the Glohm Bowser battle must be won or is a scripted loss before the retreat.",
+    "No source stated outright that there is no alternate ending; absence is based on the sources read.",
+    "Exact number of main story entries seen in one playthrough.",
+    "Name of the first isle where Mario wakes."
+  ]
+}
