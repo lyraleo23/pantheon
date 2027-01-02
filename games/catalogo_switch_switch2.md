@@ -3387,7 +3387,7 @@
 | Lucah: Born of a Dream | true | false | false | baixa | ? | 26,99 |
 | Luck Be a Landlord | true | false | false | média | false | 64,99 |
 | Luigi's Mansion 2 HD | true | false | true | alta | true | 329,90 |
-| Luigi's Mansion 3 | true | false | false | alta | true | 329,90 |
+| Luigi's Mansion 3 | true | false | true | alta | true | 329,90 |
 | LumenTale: Memories of Trey | true | false | false | média | false | 67,99 |
 | Lumines Remastered | true | false | false | alta | false | 76,45 |
 | Lumione | true | false | false | baixa | ? | 66,25 |

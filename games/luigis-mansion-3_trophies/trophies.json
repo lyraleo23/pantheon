@@ -1,0 +1,421 @@
+{
+  "game": {
+    "title": "Luigi's Mansion 3",
+    "slug": "luigis-mansion-3",
+    "code": "LM3",
+    "targetPlatform": "Nintendo Switch",
+    "mode": "genesis",
+    "developer": "Next Level Games",
+    "publisher": "Nintendo",
+    "genres": [
+      "action-adventure"
+    ],
+    "themes": [],
+    "releaseYear": 2019,
+    "estimatedDifficulty": 4,
+    "estimatedHours": "17-22h",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. The game has its own list of 53 achievements, which is not a system list, so here it is used only as proof. Its long repetition entries, and the one that needs other players, are outside the base Platinum; the 50 elevator rides stay in LM3-018 on purpose, because the story covers much of them. Built with --auto, so the defaults were not confirmed by the player: solo and offline play. The paid Multiplayer Pack is multiplayer only and has no achievements of its own, so it has no block. Points to check in game: how the achievements list marks an earned entry and whether it shows progress; how the ending shows the rank; whether solo ScareScraper runs count; whether any Hotel achievement can be lost. Achievement texts come from fan guides. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (Super Suction is required for LM3-021, and LM3-018 did not warn that Golden Goobs can escape); all five findings addressed. LM3-018 and LM3PG-005 are marked missable as a precaution: no source says whether the 15F pair returns. Audit round 2: approved, medium confidence; its three minor findings were applied. Validator warning accepted: the Poltergust Type-G is the proof of the 53 achievements.",
+    "listVersion": "1.0",
+    "rulesetVersion": "2.1",
+    "status": "approved"
+  },
+  "trophies": [
+    {
+      "id": "LM3-001",
+      "name": "Checkout Time",
+      "description": "Defeat the Steward in the Basement.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the elevator buttons for 1F and 5F.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-002",
+      "name": "Green Around the Edges",
+      "description": "Unlock Gooigi.",
+      "tier": "bronze",
+      "type": "story",
+      "verification": "You can switch between Luigi and Gooigi.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Chambrea has E. Gadd's briefcase on 5F."
+    },
+    {
+      "id": "LM3-003",
+      "name": "Final Curtain",
+      "description": "Defeat Amadeus Wolfgeist in The Great Stage.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the elevator button for 6F, and the floor lights up on the elevator panel.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-004",
+      "name": "Dethroned",
+      "description": "Defeat King MacFrights in Castle MacFrights.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the elevator button for 7F, and the floor lights up on the elevator panel.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-005",
+      "name": "That's a Wrap",
+      "description": "Capture Morty, the director ghost, in Paranormal Productions.",
+      "tier": "bronze",
+      "type": "sidequest",
+      "verification": "The achievement \"Captured the director ghost in Paranormal Productions\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "He stays in the Editing Room after his movie is done. If you want to watch the movie, do that before you capture him."
+    },
+    {
+      "id": "LM3-006",
+      "name": "Curse of the Tomb Suites",
+      "description": "Defeat Serpci in the Tomb Suites.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the elevator button for 11F, and the floor lights up on the elevator panel.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-007",
+      "name": "Off the Hook",
+      "description": "Defeat Captain Fishook in The Spectral Catch.",
+      "tier": "bronze",
+      "type": "boss",
+      "verification": "You receive the elevator button for 13F, and the floor lights up on the elevator panel.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-008",
+      "name": "Eviction Notice",
+      "description": "Defeat Hellen Gravely in the Master Suite.",
+      "tier": "silver",
+      "type": "boss",
+      "verification": "Hellen Gravely is captured, and Luigi frees Mario.",
+      "missable": false,
+      "secret": true,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-009",
+      "name": "The Last Resort",
+      "description": "Defeat King Boo and see the ending.",
+      "tier": "silver",
+      "type": "story",
+      "verification": "The ending and the credits play.",
+      "missable": false,
+      "secret": true,
+      "origin": "original",
+      "notes": "The game does not save after the credits. Load the checkpoint from before the last battle to keep exploring."
+    },
+    {
+      "id": "LM3-010",
+      "name": "Five-Star Hotel",
+      "description": "Finish the story with rank A.",
+      "tier": "gold",
+      "type": "challenge",
+      "verification": "The ending shows the new hotel rebuilt in full, with rank A.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You need about 70,000 G by the end of the final battle, and shop purchases may count against it. Look at the ending closely, because the game does not save afterwards. If you fall short, load the checkpoint from before the last battle and collect more money."
+    },
+    {
+      "id": "LM3-011",
+      "name": "Corner Pocket",
+      "description": "Clear the billiards table in the entertainment room on 2F.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The achievement \"Cleared billiards table in the 2F entertainment room\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-012",
+      "name": "Royal Treatment",
+      "description": "Find the royal coffers in Castle MacFrights.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The achievement \"Found the royal coffers in Castle MacFrights\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-013",
+      "name": "Beach Day Is Over",
+      "description": "Find and pop the beach ball in the Tomb Suites.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The achievement \"Found and popped the beach ball in Tomb Suites\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-014",
+      "name": "Shoot for the Moon",
+      "description": "Shoot down the moon in The Spectral Catch.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The achievement \"Shot down the moon from the Spectral Catch\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-015",
+      "name": "Behind the Music",
+      "description": "Sneak into the hidden vault in The Dance Hall.",
+      "tier": "bronze",
+      "type": "exploration",
+      "verification": "The achievement \"Snuck into the hidden vault in the dance hall\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-016",
+      "name": "Lights in Bloom",
+      "description": "Use the Strobulb on every Strobe Flower in the Garden Suites.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The achievement \"Used the Strobulb on all Strobe Flowers in the Garden Suites\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-017",
+      "name": "Please Do Not Touch",
+      "description": "Destroy every exhibit in the Unnatural History Museum.",
+      "tier": "silver",
+      "type": "exploration",
+      "verification": "The achievement \"Destroyed all exhibits in the Unnatural History Museum\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-018",
+      "name": "Full Inspection",
+      "description": "Earn all 17 Hotel achievements in the game's own list.",
+      "tier": "gold",
+      "type": "exploration",
+      "verification": "Every entry in the Hotel section of the achievements list (E. Gadd Hotline, Log, then press R) shows as earned.",
+      "missable": true,
+      "secret": false,
+      "origin": "original",
+      "notes": "One of them asks for 50 elevator rides. Another needs the Golden Goobs in the master bathroom on 15F. Golden Goobs run away for good if you are slow, and it is unconfirmed whether these two come back, so be ready before you fill the room with steam. Catch them before the last battle."
+    },
+    {
+      "id": "LM3-019",
+      "name": "Ghost on Ghost",
+      "description": "Defeat a ghost by slamming another ghost into it.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The achievement \"Defeated a ghost by slamming it into another ghost\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-020",
+      "name": "Hammer Time",
+      "description": "Defeat a Hammer without letting it go once.",
+      "tier": "bronze",
+      "type": "mechanic",
+      "verification": "The achievement \"Destroyed a Hammer using a single tether\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-021",
+      "name": "Seven-Hit Slam",
+      "description": "Slam a ghost 7 times in a row.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The achievement \"Slammed a ghost 7 times in a row\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You need the Super Suction upgrade, which you get as part of the story while you deal with 12F. Press the button again as each slam lands instead of mashing it."
+    },
+    {
+      "id": "LM3-022",
+      "name": "Room Service for Six",
+      "description": "Defeat 6 ghosts at once.",
+      "tier": "silver",
+      "type": "challenge",
+      "verification": "The achievement \"Defeated 6 ghosts at once\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Stun the group with a charged Strobulb, then vacuum them all in one pull."
+    },
+    {
+      "id": "LM3-023",
+      "name": "Boo!",
+      "description": "Capture a Boo.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "Luigi pulls the Boo into the Poltergust G-00, and it is gone from that floor.",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "Boos start to appear after you clear the Mezzanine (2F) and return to the lab. Look on floors you have already cleared. If you find nothing, leave the floor and come back."
+    },
+    {
+      "id": "LM3-024",
+      "name": "Floor Sweep",
+      "description": "Collect all 6 gems on any floor.",
+      "tier": "bronze",
+      "type": "collection",
+      "verification": "The achievement for the gems of that floor shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    },
+    {
+      "id": "LM3-025",
+      "name": "No Boos in the Building",
+      "description": "Capture all 16 Boos.",
+      "tier": "silver",
+      "type": "collection",
+      "verification": "The achievement \"Captured all Boos in the hotel\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "There is one on each floor from B2 to 14F. E. Gadd sells a Boo Finder if one is hard to track down."
+    },
+    {
+      "id": "LM3-026",
+      "name": "Crown Jewels of the Last Resort",
+      "description": "Collect all 102 gems.",
+      "tier": "gold",
+      "type": "collection",
+      "verification": "The achievement \"Collected all gems in the hotel\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "There are 6 on each of the 17 floors, and many of them need Gooigi. E. Gadd sells a Gem Finder."
+    },
+    {
+      "id": "LM3-027",
+      "name": "Tower Tourist",
+      "description": "Clear the 5-floor ScareScraper.",
+      "tier": "bronze",
+      "type": "minigame",
+      "verification": "The achievement \"Cleared the 5-floor ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You can play alone by choosing Local Play."
+    },
+    {
+      "id": "LM3-028",
+      "name": "Top Floor, Please",
+      "description": "Clear the 10-floor ScareScraper.",
+      "tier": "silver",
+      "type": "minigame",
+      "verification": "The achievement \"Cleared the 10-floor ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+      "missable": false,
+      "secret": false,
+      "origin": "original",
+      "notes": "You can play alone by choosing Local Play, but one knockout ends a solo run."
+    },
+    {
+      "id": "LM3-029",
+      "name": "Employee of the Century",
+      "description": "Earn every other trophy.",
+      "tier": "platinum",
+      "type": "challenge",
+      "verification": "Every other trophy in the base list is earned.",
+      "missable": false,
+      "secret": false,
+      "origin": "original"
+    }
+  ],
+  "dlc": [
+    {
+      "name": "Full Completion (post-game)",
+      "trophies": [
+        {
+          "id": "LM3PG-001",
+          "name": "Battle Hardened",
+          "description": "Earn all 7 Battle achievements in the game's own list.",
+          "tier": "silver",
+          "type": "postgame",
+          "verification": "Every entry in the Battle section of the achievements list (E. Gadd Hotline, Log, then press R) shows as earned.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "The long ones are 999 ghosts, 500 Mini Ghosts and 500 pests."
+        },
+        {
+          "id": "LM3PG-002",
+          "name": "Collector of the Last Resort",
+          "description": "Earn all 23 Collection achievements in the game's own list.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "Every entry in the Collection section of the achievements list (E. Gadd Hotline, Log, then press R) shows as earned.",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "Besides the gems and Boos, it asks for a large total of coins, bills, gold bars and pearls."
+        },
+        {
+          "id": "LM3PG-003",
+          "name": "Rare Company",
+          "description": "Defeat 40 rare ghosts in the ScareScraper.",
+          "tier": "silver",
+          "type": "postgame",
+          "verification": "The achievement \"Defeated 40 rare ghosts in ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+          "missable": false,
+          "secret": false,
+          "origin": "original",
+          "notes": "In a 10-floor run they only appear on floor 5. In a 20-floor run they appear on floors 5, 10 and 15. Runs of 5 floors have none."
+        },
+        {
+          "id": "LM3PG-004",
+          "name": "Frequent Climber",
+          "description": "Complete a total of 100 floors in the ScareScraper.",
+          "tier": "silver",
+          "type": "postgame",
+          "verification": "The achievement \"Completed 100 total floors in ScareScraper\" shows as earned in the achievements list (E. Gadd Hotline, Log, then press R).",
+          "missable": false,
+          "secret": false,
+          "origin": "original"
+        },
+        {
+          "id": "LM3PG-005",
+          "name": "Poltergust Type-G",
+          "description": "Earn all 53 achievements in the game's own list.",
+          "tier": "gold",
+          "type": "postgame",
+          "verification": "You can choose the Poltergust Type-G in E. Gadd's lab.",
+          "missable": true,
+          "secret": false,
+          "origin": "original",
+          "notes": "This one needs other players, because you have to revive teammates 20 times in the ScareScraper. Online play needs a Nintendo Switch Online membership. It also includes the Golden Goobs on 15F, which may not come back if they get away."
+        }
+      ]
+    }
+  ]
+}
