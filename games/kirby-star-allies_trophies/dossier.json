@@ -1,0 +1,1481 @@
+{
+  "game": "Kirby Star Allies",
+  "platform": "Nintendo Switch",
+  "mode": "genesis",
+  "conflicts": [
+    "Big Switches: 14 rows in the WiKirby table, but the one in Extra Planet δ unlocks nothing and the percentage counts 13. Resolved as 13.",
+    "Save file crown: WiKirby asks for 120 Friend Hearts and Soul Melter EX (plus 100%); a TV Tropes summary adds all Dream Friends in Guest Star and all pictures.",
+    "Ultimate Choice share of 100%: three tiers (1+1+2, WiKirby) vs Soul Melter only (Exion Vault).",
+    "Minigames for 100%: 3rd place or better on the top difficulty (WiKirby, Exion Vault) vs 1st place or beating the CPU (forum post, Japanese guide).",
+    "Guest Star characters: 24 Friends + 13 Dream Friends = 37 (scouts A and C) vs 16 base-game Friends (scout B)."
+  ],
+  "findings": [
+    {
+      "category": "structure",
+      "name": "Story Mode overall",
+      "detail": "Four levels subdivided into stages (30 regular stages and 10 Extra stages = 40), plus Ability Planet (a post-story EX stage not counted in the 40), plus a fifth final level 'Kirby Star Allies' that is not subdivided. Regular/EX per level: L1 5+1, L2 5+2, L3 6+3, L4 14+4 (+ Ability Planet). Level 4's six initial planets can be played in any order; otherwise stages unlock in succession.",
+      "trackable": "See trackableStats.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Stage",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "World of Peace: Dream Land (Level 1)",
+      "detail": "Stages in order: Green Gardens, Donut Dome, Honey Hill, Fruity Forest, Clash at Castle Dedede. Extra stage: Extra Eclair.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Stage",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "World of Miracles: Planet Popstar (Level 2)",
+      "detail": "Stages: Friendly Field, Reef Resort, Echo's Edge, Nature's Navel, Sacred Square. Extra stages: Inside Islands, Duplex Dream.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Stage"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Fortress of Shadows: Jambastion (Level 3)",
+      "detail": "Stages: Gatehouse Road, Eastern Wall, Longview Corridor, Western Outer Wall, Inner Sanctum, Heavenly Hall. Extra stages: Sector A, Sector B, Sector C.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Stage"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "level",
+      "name": "Far-Flung Starlight Heroes (Level 4)",
+      "detail": "Stages as listed: Planet Earthfall, Falluna Moon, Planet Misteen, Mareen Moon, Planet Caverna, Grott Moon, Planet Frostak, Blizzno Moon, Planet Towara, Gabbel Moon, Star Lavadom, Sizzlai Moon, Jambandra Base, The Divine Terminus. Extra stages: Extra Planet α, Extra Planet β, Extra Planet γ, Extra Planet δ, Ability Planet. Extra Planet δ and Ability Planet unlock after Story Mode is cleared.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Stage",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Whispy Woods",
+      "detail": "Level 1, Fruity Forest. Reprised on Falluna Moon before Yggy Woods.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Yggy_Woods"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "King Dedede",
+      "detail": "Level 1, Clash at Castle Dedede.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Meta Knight",
+      "detail": "Level 2, Sacred Square.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://gameranx.com/features/id/142876/article/kirby-star-allies-how-to-beat-every-boss-all-boss-fights-guide/",
+        "stage assignment partly recollection"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Pon & Con",
+      "detail": "Level 3, Gatehouse Road.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Pon_%26_Con"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Francisca",
+      "detail": "Level 3, Longview Corridor. Fought again on Blizzno Moon.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Flamberge",
+      "detail": "Level 3, Inner Sanctum. Fought again on Sizzlai Moon.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Zan Partizanne",
+      "detail": "Level 3, Heavenly Hall. Fought again at The Divine Terminus.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Yggy Woods",
+      "detail": "Level 4, Falluna Moon. Also appears in Extra Planet δ.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Yggy_Woods"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Goldon & Silvox",
+      "detail": "Level 4, Mareen Moon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Goldon_%26_Silvox"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Grand Mam",
+      "detail": "Level 4, Grott Moon, fought with the Friend Star. Story Mode only (absent from Guest Star).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Grand_Mam",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Kracko / Twin Kracko",
+      "detail": "Level 4, Gabbel Moon. Kracko splits into Twin Kracko.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kracko"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Hyness",
+      "detail": "Level 4, The Divine Terminus.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://wikirby.com/wiki/The_Ultimate_Choice"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "Void Termina",
+      "detail": "Final level 'Kirby Star Allies'. Five phases alternating between attacking with the Star Allies Sparkler and fighting inside its body; the fifth is a pushing contest with the Sparkler beam.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies_(level)",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "midboss",
+      "name": "Mid-boss roster",
+      "detail": "Bonkers, Bugzzy, Chef Kawasaki, Mr. Frosty, Vividria (five; six counting Big Bouncy, which never appears in Story Mode). Each has a normal and a stronger black-and-white variant. Mr. Frosty cannot be recruited.",
+      "trackable": "No bestiary or mid-boss counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "ending",
+      "name": "Final sequence",
+      "detail": "Beat Hyness at The Divine Terminus, which unlocks the level 'Kirby Star Allies'; Hyness sacrifices himself and the Three Mage-Sisters to release Void Termina; destroying Void Termina completes Story Mode; Kirby and friends escape and wave goodbye. The credits include a minigame that scores points. Only one story ending found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies_(level)",
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "unlock",
+      "name": "Story Mode clear rewards",
+      "detail": "Unlocks Guest Star ???? Star Allies Go!, The Ultimate Choice (difficulties below Fiery Showdown), Heroes in Another Dimension, Extra Planet δ and Ability Planet.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://gamepedia.jp/kirby-starallies/archives/1596"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible-story",
+      "name": "Big Switches",
+      "detail": "WiKirby table: Donut Dome (Dream Palace), Honey Hill (Extra Eclair), Friendly Field (Dream Palace), Reef Resort (Inside Islands), Nature's Navel (Duplex Dream), Eastern Wall (Sector A), Longview Corridor (Dream Palace), Western Outer Wall (Sector B), Inner Sanctum (Sector C), Planet Earthfall (Dream Palace), Planet Misteen (Extra Planet α), Planet Frostak (Extra Planet β), Star Lavadom (Extra Planet γ), Extra Planet δ (unlocks nothing, raises a statue). That is 14 rows, while the 100% breakdown counts 13 switches. The 13 most likely exclude the δ one, but this is an inference. Do not state a total without checking.",
+      "trackable": "Stage title card shows a small oval indicator next to the Picture Piece; empty means the switch is not yet pressed. Each switch also counts in the file percentage (0.4% each, +0.8% for all).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://gameranx.com/features/id/142874/article/kirby-star-allies-all-big-button-locations-extra-stages-guide/"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "collectible-story",
+      "name": "Rare Picture Pieces",
+      "detail": "40 rainbow pieces count toward 100% (0.4% each): one per stage across the 30 regular and 10 Extra stages (the one-per-stage mapping is consistent with counts; Ability Planet excluded).",
+      "trackable": "World map / stage select shows whether a stage's rainbow piece is obtained; pressing Y on the world map shows a list view.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://gamewith.jp/starallies/article/show/95653"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Guest Star ???? Star Allies Go! - structure",
+      "detail": "Unlocked by clearing Story Mode. Play one Friend or Dream Friend through five separately timed levels with checkpoints (a condensed Story Mode). Power-Up Hearts raise stats to a max of 5 and reset each level. Ally layouts differ; Dream Friends revisit areas from their source games. Level 5 clear is the run clear.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!",
+        "https://gamewith.jp/starallies/article/show/95653"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Guest Star - bosses",
+      "detail": "All Story Mode bosses except Grand Mam and Void Termina. Final boss is Morpho Knight, fought at The Divine Terminus. No soul-type final boss in this mode was found; Void Soul belongs to The Ultimate Choice (Soul Melter).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!",
+        "https://wikirby.com/wiki/Category:Bosses_in_Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Guest Star - playable characters (37)",
+      "detail": "24 Friends: Blade Knight, Sir Kibble, Poppy Bros. Jr., Rocky, Wester, Bonkers, Bio Spark, Gim, Jammerjab, Burning Leo, Chilly, Waddle Doo, Plugg, Driblee, NESP, Birdon, Broom Hatter, Knuckle Joe, Bugzzy, Beetley, Como, Parasol Waddle Dee, Vividria, Chef Kawasaki. 13 Dream Friends: King Dedede, Meta Knight, Bandana Waddle Dee, Rick & Kine & Coo, Marx, Gooey, Adeleine & Ribbon, Dark Meta Knight, Daroach, Magolor, Taranza, Susie, The Three Mage-Sisters. A hidden Guest Star Kirby with its own scoreboard is reachable by a handheld touch trick (reported on a glitch page).",
+      "trackable": "Crown on each completed character's icon.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!",
+        "https://wikirby.com/wiki/Glitches_in_Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Guest Star - records and rewards",
+      "detail": "Per character: crown on the icon once cleared, a separate high score, and total time for levels 1-5 (a 'Best Time' entry exists in the mode's main menu). One clear with any character satisfies 100%. 100% value: 2% for each of levels 1-4, 7% for level 5 (15% total). Clearing with every character changes the title theme and shows a special message. A clear also unlocks Fiery Showdown and Infernal Crisis in The Ultimate Choice.",
+      "trackable": "Character select crown; records via Best Time.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!",
+        "https://wikirby.com/wiki/100%25_completion",
+        "Japanese search results (kirby.fandom.com/ja) for total time per character"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "The Ultimate Choice - difficulties and fight counts",
+      "detail": "In order: Sweet Breeze (4 fights, final Meta Knight), Mild Stroll (6, Meta Knight), Zesty Expedition (7, Francisca), Spicy Adventure (8, Flamberge), Sizzling Threat (9, Hyness), Fiery Showdown (10, Morpho Knight), Infernal Crisis (13, Void Termina without its fifth phase), Soul Melter (13, ends with Void Soul), Soul Melter EX (14, ends with Void). The 'fight' count includes ambush waves as single encounters.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "The Ultimate Choice - unlock order",
+      "detail": "The first five are available once the mode opens (after Story Mode). Fiery Showdown and Infernal Crisis need a Guest Star clear (WiKirby's mode page also says 'and any of the first five difficulties'). Soul Melter needs Fiery Showdown or Infernal Crisis cleared. Soul Melter EX needs Soul Melter plus Heroes in Another Dimension cleared (v4.0.0+), and is selected by highlighting Soul Melter and pressing Up + A + Minus.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "The Ultimate Choice - records and rewards",
+      "detail": "Best score per difficulty and per ability/character; time is recorded only on a clear (score is kept even on a loss); solo and multiplayer are recorded separately; a Ranking screen shows the top three scores with difficulty and party. Character select crowns: yellow (difficulties 1-7), red (Soul Melter), green (Soul Melter EX). Special message when every character has cleared it. amiibo food marks a score as amiibo-assisted. 100% value: 1% for any of the first five, 1% for Fiery Showdown or Infernal Crisis, 2% for Soul Melter.",
+      "trackable": "Crowns on character select; Ranking screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://www.crescent-closet.com/entry/2018/04/05/%E3%80%8C%E6%98%9F%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%93%E3%82%A3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA%E3%80%8DThe_%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "boss",
+      "name": "The Ultimate Choice exclusive bosses: Morpho Knight, Void Soul, Void (and Morpho Knight EX)",
+      "detail": "Void Soul closes Soul Melter. Soul Melter EX order: Parallel Woods, ambush, Goldon & Silvox, Parallel Twin Kracko, Parallel Big Kracko, ambush, Francisca/Flamberge/Zan Partizanne (EX versions), Parallel Meta Knight, Parallel Dedede, Corrupt Hyness, The Three Mage-Sisters, Morpho Knight EX, Void Termina, Void. Beating Void unlocks the Dream Button.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Void"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Heroes in Another Dimension - structure and bosses",
+      "detail": "Added in v4.0.0. Dimension I (boss Parallel Woods), Dimension II (Parallel Twin Kracko then Parallel Big Kracko), Dimension III (Parallel Meta Knight), Dimension IV (Parallel Dedede), Final Dimension (Corrupt Hyness then The Three Mage-Sisters). II-IV can be cleared in any order; the Final Dimension unlocks after the first four.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension",
+        "https://wikirby.com/wiki/Kirby_Star_Allies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "mode",
+      "name": "Heroes in Another Dimension - Friend Hearts, endings, ranks",
+      "detail": "120 Friend Hearts: 30 in each of Dimensions I-IV, none in the Final Dimension. 99 or fewer gives the 'The End?' bad ending (ranks F 4-19, E 20-49, D 50-79, C 80-89, B 90-99); 100 or more gives the Happy Ending (A 100-109, S 110-120); 120 is Perfect. Happy Ending unlocks The Three Mage-Sisters as a Dream Friend, the last three Celebration Pictures, and Marx as a surprise boss in 'The Happiest Curtain Call'. After one Final Dimension clear, all five dimensions can be revisited for missing hearts, so nothing is permanently missable.",
+      "trackable": "Heart counter on screen during play; rank awarded at the end.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension_-_Dimension_I"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion",
+      "name": "100% breakdown",
+      "detail": "Story 75% (start 1, rare pieces 16, switches 6, Castle Dedede 5, Sacred Square 5, Heavenly Hall 6, Divine Terminus 14, final level 12, 10 Extra stages 10); Guest Star 15%; The Ultimate Choice 4%; Chop Champs 3% and Star Slam Heroes 3% (3rd place or better on the top difficulty). Heroes in Another Dimension and Soul Melter EX do not count toward the percentage.",
+      "trackable": "File percentage.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "completion",
+      "name": "Save file crown",
+      "detail": "WiKirby: requires all 120 Friend Hearts in Heroes in Another Dimension and a Soul Melter EX clear. A Japanese player blog confirms the crown did not appear at 100% until Soul Melter EX/Dream Button. A TV Tropes-derived summary adds all Guest Star Dream Friends and all puzzle images for a 'platinum crown'. Conflict unresolved.",
+      "trackable": "Crown on the file at file select.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://ameblo.jp/chikaradaifuku/entry-12393568524.html",
+        "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/KirbyStarAllies"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "difficulty",
+      "name": "Story Mode difficulty",
+      "detail": "No selectable difficulty in Story Mode or Guest Star; selectable difficulty belongs to The Ultimate Choice (and the minigames). From recollection plus absence of any mention in sources.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "recollection"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "missable",
+      "name": "Missable content",
+      "detail": "No permanently missable content found: stages and modes are replayable. Not explicitly confirmed by any source.",
+      "missable": false,
+      "confidence": "low",
+      "sources": [
+        "recollection",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension"
+      ],
+      "scout": "a"
+    },
+    {
+      "category": "big_switch",
+      "name": "Big Switches (Story Mode total: 13)",
+      "detail": "13 switches unlock things: 4 Dream Palaces and 9 extra stages. By level: Dream Land 2, Planet Popstar 3, Jambastion 4, Far-Flung Starlight Heroes 4. WiKirby gives 0.4% each plus 0.8% for all (6% total), which matches 13. Extra Planet δ also contains a switch-like button that only raises a statue; it unlocks nothing and should not be counted (the WiKirby table lists it as a 14th row). Pressing a switch fully heals the team; pressing it again drops items.",
+      "trackable": "Feeds the completion percentage. No dedicated 13/13 counter was confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://gamepedia.jp/kirby-starallies/archives/1785"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "big_switch",
+      "name": "Dream Land: Donut Dome (Dream Palace); Honey Hill (Extra Eclair)",
+      "detail": "Donut Dome switch is on the main path.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://gamepedia.jp/kirby-starallies/archives/1785"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "big_switch",
+      "name": "Planet Popstar: Friendly Field (Dream Palace); Reef Resort (Inside Islands); Nature's Navel (Duplex Dream)",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://gamepedia.jp/kirby-starallies/archives/1785"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "big_switch",
+      "name": "Jambastion: Eastern Wall (Sector A); Longview Corridor (Dream Palace); Western Outer Wall (Sector B); Inner Sanctum (Sector C)",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://gamepedia.jp/kirby-starallies/archives/1785"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "big_switch",
+      "name": "Far-Flung Starlight Heroes: Planet Earthfall (Dream Palace); Planet Misteen (Extra Planet α); Planet Frostak (Extra Planet β); Star Lavadom (Extra Planet γ)",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://gamepedia.jp/kirby-starallies/archives/1785"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "extra_stage",
+      "name": "Extra Stages (10)",
+      "detail": "Extra Eclair, Inside Islands, Duplex Dream, Sector A, Sector B, Sector C, Extra Planet α, Extra Planet β, Extra Planet γ, Extra Planet δ. Each worth 1% (10% total). Extra Planet δ has no switch: it needs Story Mode completed and all prior non-extra stages cleared.",
+      "trackable": "Clears count toward completion percentage.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/EX_Stage",
+        "https://wikirby.com/wiki/Extra_Planet_%CE%B4",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "extra_stage",
+      "name": "Ability Planet",
+      "detail": "Post-story stage, not one of the 10 extra stages. Has no rare Picture Piece.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://wikirby.com/wiki/Picture_Piece"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Rare (rainbow) Picture Pieces: 40",
+      "detail": "One per Story Mode stage except Dream Palaces, Ability Planet and the final level. WiKirby split: Dream Land 6, Planet Popstar 7, Jambastion 9, Far-Flung Starlight Heroes 18. Placement is fixed. They fill predetermined pink spaces (1 to 3 each), determined by how many you have collected, not by which stage. A duplicate turns into 3 normal pieces. All 40 are required for 100% (0.4% each, 16% total).",
+      "trackable": "Feeds completion percentage. A per-stage indicator for an obtained rare piece was NOT confirmed by any source.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Picture_Piece",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://ja.wikipedia.org/wiki/星のカービィ_スターアライズ"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "collectible",
+      "name": "Normal (blue) Picture Pieces",
+      "detail": "Each lands on a random blue space of a picture; it may land on an already filled space and be wasted. Sources: stages, Guest Star, The Ultimate Choice chests, amiibo. No fixed total.",
+      "trackable": "Visible only as filled spaces on the Celebration Pictures.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Picture_Piece",
+        "https://wikirby.com/wiki/The_Ultimate_Choice"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "celebration_picture",
+      "name": "Celebration Pictures: 18 in the current version, 80 spaces each",
+      "detail": "Base (8, require rare pieces): The First Rival; A Dream Above the Clouds; Super Ultra Battle!; A Delicious Picnic; The Great Labyrinth Battle; FIGHT FOR THE CROWN!; A Miracle Sent to the Skies; Robobot Memories. Ver.2.0.0 (1): Crazy Mischief in the Stars. Ver.3.0.0 (3): Friends' Getaway; Chasing Our Dreams; Shadowy Partners. Ver.4.0.0 (6): The Shape of a Heart; Rockabilly And Blues; Break Time Breakdown; Let Them Know We're Happy; Bad Boss Brothers; A Farewell to Kirby. The last three are tied to the Heroes in Another Dimension Happy Ending. Update pictures need no rare pieces. NOT required for 100% or the crown, and there is no reward beyond the pictures, their music and Jukebox tracks. Filling them relies heavily on random pieces.",
+      "trackable": "Viewable in the in-game Celebration Pictures screen, showing filled spaces. Whether it shows an X/18 or percentage counter is unconfirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Celebration_Picture",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://wikirby.com/wiki/Kirby_Star_Allies/Update_History"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Chop Champs",
+      "detail": "3 difficulties: Chop Amateur, Chop Chief, Chop Champion. Only Amateur is available at first. Up to 4 players (CPU fills). Listed perfect scores: 3200 / 5500 / 9150. 3rd place or better on Chop Champion gives 3% completion.",
+      "trackable": "Counts toward completion percentage. Where and whether high scores are saved on screen was not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Chop_Champs",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "minigame",
+      "name": "Star Slam Heroes",
+      "detail": "3 difficulties: Town Crisis, Country Crisis, World Crisis. Only Town Crisis is available at first. Listed perfect scores: 3000 / 7000 / 9999 (distance in light years). 3rd place or better on World Crisis gives 3% completion.",
+      "trackable": "Counts toward completion percentage. Record screen not confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Star_Slam_Heroes",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Guest Star ???? Star Allies Go!",
+      "detail": "Unlocked after Story Mode. Time-attack run of 5 levels with one chosen Friend (16 base-game Friend characters). Dream Friends become selectable after completing it once. Completing it once is enough for 100% (first four levels 2% each, final level 7%, 15% total). Finishing with every ally gives no crown.",
+      "trackable": "Each ally that has completed a run gets a crown on its icon; separate high score and time per character.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!",
+        "https://exionvault.com/kirby-star-allies-100-completion/",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_friend_rooms",
+      "name": "Dream Friend exclusive areas (Guest Star)",
+      "detail": "When playing as a Dream Friend, levels 1, 3 and 5 include areas modelled on that character's source game. The Three Mage-Sisters mostly reuse other Dream Friends' sections.",
+      "trackable": "No counter found.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "The Ultimate Choice",
+      "detail": "Unlocked after Story Mode. Difficulties: Sweet Breeze, Mild Stroll, Zesty Expedition, Spicy Adventure, Sizzling Threat, Fiery Showdown, Infernal Crisis, Soul Melter (unlocked by clearing Fiery Showdown or Infernal Crisis), Soul Melter EX (needs Soul Melter and Heroes in Another Dimension cleared, Ver.4.0.0). Fiery Showdown and Infernal Crisis require clearing Guest Star with a Friend. Completion: 1% for any of the first five, 1% for Fiery or Infernal, 2% for Soul Melter. Soul Melter EX is required for the crown only.",
+      "trackable": "Crowns on the character select: yellow for difficulties 1-7, red for Soul Melter, green for Soul Melter EX. A score and time are shown per run.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F_Star_Allies_Go!"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "reward",
+      "name": "Dream Button",
+      "detail": "Unlocked by clearing Soul Melter EX; switches Kirby between modern and classic looks.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_friend",
+      "name": "Base game: Bandana Waddle Dee, King Dedede, Meta Knight",
+      "detail": "Bandana Waddle Dee: once the first Dream Palace is unlocked. King Dedede: defeat him in Clash at Castle Dedede. Meta Knight: defeat him in Sacred Square. Summoned with the Dream Rod in Dream Palaces.",
+      "trackable": "No Dream Friend checklist confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Dream_Friend"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_friend",
+      "name": "Wave 1 (Ver.2.0.0, March 2018): Rick & Kine & Coo, Marx, Gooey",
+      "detail": "Available via Dream Rod once the first Dream Palace is available. Offline free update.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Dream_Friend",
+        "https://wikirby.com/wiki/Kirby_Star_Allies/Update_History"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_friend",
+      "name": "Wave 2 (Ver.3.0.0, July 27 2018): Adeleine & Ribbon, Dark Meta Knight, Daroach",
+      "detail": "Story Mode: available after defeating King Dedede at the end of Dream Land.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Dream_Friend",
+        "https://wikirby.com/wiki/Kirby_Star_Allies/Update_History"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_friend",
+      "name": "Wave 3 (Ver.4.0.0, November 30 2018): Magolor, Taranza, Susie, The Three Mage-Sisters",
+      "detail": "Magolor, Taranza, Susie: Story Mode, after defeating Meta Knight in Sacred Square. The Three Mage-Sisters (one unit): Heroes in Another Dimension Happy Ending (100+ Friend Hearts).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Dream_Friend",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_palace",
+      "name": "4 Dream Palaces",
+      "detail": "One per main level, opened by the switches in Donut Dome, Friendly Field, Longview Corridor, Planet Earthfall. One Dream Friend per visit; revisiting requires clearing another stage first. Duplicates allowed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Dream_Palace"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "mode",
+      "name": "Heroes in Another Dimension",
+      "detail": "Added in Ver.4.0.0; unlocked after Story Mode. Dimension I, II, III, IV and Final Dimension. 30 Friend Hearts in each of I-IV, 0 in Final, 120 total. Some hearts are mandatory to progress. Failed puzzles can lock hearts for that attempt (restart the level). Cleared dimensions cannot be revisited until the Final Dimension is cleared; after that all are replayable. Endings: 0-99 'The End?' (ranks F to B), 100+ Happy Ending (A 100-109, S 110-120, Perfect at 120). Happy Ending gives The Three Mage-Sisters and the last 3 Celebration Pictures. 120 hearts also gives an extra ending illustration and Jukebox track 197, and is one crown requirement. Does not count toward the 100% percentage.",
+      "trackable": "Final rank screen reflects the total. A per-dimension or HUD heart counter was not confirmed by a source.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension",
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://wikirby.com/wiki/Jukebox/Kirby_Star_Allies",
+        "https://ja.wikipedia.org/wiki/星のカービィ_スターアライズ"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "dream_friend_rooms",
+      "name": "Dream Friend rooms in Heroes in Another Dimension",
+      "detail": "Doors marked with a Dream Friend turn the player into that character for a room (Dimension I has Bandana Waddle Dee Room, King Dedede Room, Meta Knight Room 1 and 2).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension_-_Dimension_I",
+        "https://wikirby.com/wiki/Hero_Door"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "jukebox",
+      "name": "Jukebox: 233 tracks (Ver.4.0.0)",
+      "detail": "Menu unlocks after clearing Guest Star. Conditional tracks: 141 and 169 (obtain Mage-Sisters); 150-156 and 229-231 (view certain Celebration Pictures); 174-183 (certain Dream Friends clear Guest Star); 186-196 (clear Heroes in Another Dimension once), 197 (120 hearts); 208-213, 227, 228 (clear Soul Melter EX).",
+      "trackable": "Track list in the Jukebox menu. Whether locked slots are shown or a count is displayed is unconfirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Jukebox/Kirby_Star_Allies"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "theater",
+      "name": "Theater: 9 cutscenes",
+      "detail": "Unlocks on starting Story Mode; cutscenes unlock as seen. List: Credits; Let's Be Friends♡; Starfall: A Rude Awakening; A Friend Heart Appears; Star Allies: Return from Afar; Kirby's Curtain Call; Friends' Curtain Call; The Happiest (?) Curtain Call (bad ending); The Happiest Curtain Call (happy ending).",
+      "trackable": "List in Theater menu; no counter confirmed. The two Heroes in Another Dimension curtain calls are outcome-dependent; since the mode is replayable, both should be obtainable (not confirmed).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Theater"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo item drops",
+      "detail": "Scan during a stage: Kirby gives Maxim Tomato + 2 Picture Pieces + 2 Point Stars; Meta Knight / King Dedede / Waddle Dee give Energy Drink + 2 pieces + 2 stars; Qbby gives Milk + 2 pieces + 2 stars; other amiibo give Cherries + 1 piece + 2 stars. Up to 7 scans per stage. In The Ultimate Choice, using one marks the result as amiibo-assisted. No exclusive content. (The WiKirby amiibo page omits Dedede and Waddle Dee; the main game page includes them.)",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://wikirby.com/wiki/Amiibo"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion",
+      "name": "100% completion breakdown",
+      "detail": "Story Mode 75% (start 1, rare pieces 16, Big Switches 6, Clash at Castle Dedede 5, Sacred Square 5, Heavenly Hall 6, The Divine Terminus 14, level 'Kirby Star Allies' 12, extra stages 10); Guest Star 15%; Chop Champs 3%; Star Slam Heroes 3%; The Ultimate Choice 4%. Reward: completion screen/fanfare and minor music changes.",
+      "trackable": "Completion percentage on the save file.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://exionvault.com/kirby-star-allies-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "completion",
+      "name": "Save file crown",
+      "detail": "Requires 100% + Heroes in Another Dimension cleared with all 120 Friend Hearts + The Ultimate Choice cleared on Soul Melter EX. Does not require Celebration Pictures or Guest Star with every character.",
+      "trackable": "Crown icon on the save file.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://exionvault.com/kirby-star-allies-100-completion/"
+      ],
+      "scout": "b"
+    },
+    {
+      "category": "copy-ability",
+      "name": "Copy Abilities: 28 in total",
+      "detail": "New (4): Artist, Festival, Spider, Staff. Returning (24): Beam, Beetle, Bomb, Cleaning, Cook, Crash, Cutter, ESP, Fighter, Fire, Hammer, Ice, Mike, Ninja, Parasol, Plasma, Sleep, Stone, Suplex, Sword, Water, Whip, Wing, Yo-Yo.",
+      "trackable": "No in-game ability checklist or counter could be confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "https://nintendoeverything.com/kirby-star-allies-director-shares-secrets-from-the-last-update/ (search snippet: director's tally of 28 abilities, 24 friends, 13 Dream Friends)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "friend",
+      "name": "Standard Friends (Friend Helpers): 24",
+      "detail": "Beetley (Beetle), Gim (Yo-Yo), Bio Spark (Ninja), Jammerjab (Staff), Birdon (Wing), Knuckle Joe (Fighter), Blade Knight (Sword), NESP (ESP), Bonkers (Hammer), Parasol Waddle Dee (Parasol), Broom Hatter (Cleaning), Plugg (Plasma), Bugzzy (Suplex), Poppy Bros. Jr. (Bomb), Burning Leo (Fire), Rocky (Stone), Chef Kawasaki (Cook), Sir Kibble (Cutter), Chilly (Ice), Vividria (Artist), Como (Spider), Waddle Doo (Beam), Driblee (Water), Wester (Whip).",
+      "trackable": "No in-game recruitment log could be confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Friend"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "friend",
+      "name": "Dream Friends: 13 as of 4.0.0",
+      "detail": "Base game (3): Bandana Waddle Dee, King Dedede, Meta Knight. 2.0.0 (3): Rick & Kine & Coo, Marx, Gooey. 3.0.0 (3): Adeleine & Ribbon, Dark Meta Knight, Daroach. 4.0.0 (4): Magolor, Taranza, Susie, The Three Mage-Sisters (the last requires the Heroes in Another Dimension Happy Ending). Summoned with a Dream Rod at Dream Palaces.",
+      "trackable": "Selectable roster; no numeric counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Dream_Friend",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mechanic",
+      "name": "Friend Heart recruiting",
+      "detail": "Thrown with X (hold X to aim). Works on enemies/mid-bosses that give a Copy Ability and on certain bosses after defeating them; Rocky is recruited by using one on a Copy Essence. Kirby can have up to 3 friends at once. Joining players control Friends; with no CPU Friend present, a joining player forces Kirby to turn his ability into a Friend.",
+      "trackable": "Not counted (no recruit statistic confirmed).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Friend_Heart",
+        "https://wikirby.com/wiki/Friend"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "co-op",
+      "name": "Co-op and CPU allies",
+      "detail": "1-4 players, drop-in/drop-out. Unused friends are CPU-controlled. Kirby can ride on a CPU friend's back and control it. A KO'd friend is revived by holding X near it (Up with sideways Joy-Con). No setting for CPU ally level was found. Multiplayer supports TV and Tabletop modes (pre-release material).",
+      "trackable": "Not applicable. The Ultimate Choice records 1-player and multiplayer scores/times separately (Japanese wiki).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Friend",
+        "https://en.wikipedia.org/wiki/Kirby_Star_Allies",
+        "https://gonintendo.com/stories/302094-kirby-star-allies-details-on-story-characters-copy-abilities"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "friend-ability",
+      "name": "Power Effects (elements): Sizzle, Splash, Blizzard, Zap, Bluster",
+      "detail": "Sizzle = fire, Splash = water, Blizzard = ice, Zap = electricity, Bluster = wind. Granted by: Blizzard - Ice, Francisca, Ice Dragon (Adeleine & Ribbon), Daroach, Ice Kine; Sizzle - Fire, Fighter (Giga Force Blast), Gooey, Daroach, Magolor, Flamberge, Fire Rick; Splash - Water, Cleaning (some attacks), Francisca, others; Zap - Beam, Plasma, ESP, Zan Partizanne, others; Bluster - Wing, Cleaning, Coo, Magolor.",
+      "trackable": "No in-game checklist of combos confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.wikirby.com/wiki/Zap",
+        "https://www.wikirby.com/wiki/Friend_Action",
+        "https://gameranx.com/features/id/142877/article/kirby-star-allies-all-friend-abilities-complete-combo-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "friend-ability",
+      "name": "Elemental weapon combos",
+      "detail": "Abilities/characters that can receive a Power Effect: Bomb, Cutter, Hammer, Ninja, Staff, Sword, Whip, Yo-Yo, plus Bandana Waddle Dee's spear, Marx and Susie. Resulting names follow the pattern '<Element> <Ability>', e.g. Blizzard Sword, Sizzle Hammer. The effect lasts while the ability is held or until another element overwrites it. The exact in-game string for every combination was not checked; pre-release material used other wording ('Burning Sword', 'Splash Ninja').",
+      "trackable": "No combo log confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://www.wikirby.com/wiki/Zap",
+        "https://gameranx.com/features/id/142877/article/kirby-star-allies-all-friend-abilities-complete-combo-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "friend-ability",
+      "name": "Other Friend Abilities (named)",
+      "detail": "Friend Super-Vac (Cleaning + ally); Friend Throw (Beetle, Fighter, Suplex, Gooey + ally); Magoloran Launch (Magolor); Chumbrella (Parasol); Friend Bounce (Spider/Como/Taranza); Cook Potluck and Supper Party (Cook/Chef Kawasaki); Crash Rush (Crash); Fatal Chorus (Mike); Festival Dance (Festival); Friend Wake-Up Call (Sleep); Geokinesis (ESP + Stone); Rock Painter (Artist + Stone); Still Life (Artist); Al Fresco (Adeleine & Ribbon); Icicle Lance (Water + Blizzard); Rising Sizzler (Fire + Bluster); Thundersplash (Plasma + Splash); Zap Splasher (Water + Zap); Curling (Stone + ice/water; variants Clean, Ice and Splash Curling).",
+      "trackable": "No list with completion state confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.wikirby.com/wiki/Friend_Action"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "friend-action",
+      "name": "Friend Actions: Friend Bridge, Friend Circle, Friend Star, Friend Train, Star Allies Sparkler",
+      "detail": "Triggered at specific points and need four allies together. Friend Bridge guides Key Dees; Friend Circle rolls; Friend Train runs up walls and ceilings; Friend Star is a shooter section (absent from Guest Star, where Friend Train sections replace it); Star Allies Sparkler is used against Void Termina. Friend Throw is classed as a Friend Ability, not a Friend Action. No 'Friend Wheel' in final naming per WiKirby (pre-release material used 'Friend Wheel').",
+      "trackable": "No counter confirmed.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://www.wikirby.com/wiki/Friend_Action",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F:_Star_Allies_Go!"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Completion percentage: maximum 100%",
+      "detail": "Story Mode 75%: start Story Mode 1; 40 Rare Picture Pieces at 0.4 each = 16; Big Switches 6 (0.4 each + 0.8 for all, which implies 13 counted switches); Clash at Castle Dedede 5; Sacred Square 5; Heavenly Hall 6; The Divine Terminus 14; Kirby Star Allies (final level) 12; 10 Extra Stages at 1 each = 10. Guest Star 15% (levels 1-4: 2 each; level 5: 7; one character is enough). Chop Champs 3% (Chop Champion difficulty, 3rd place or better). Star Slam Heroes 3% (World Crisis, 3rd or better). The Ultimate Choice 4% (1 for any of Sweet Breeze to Sizzling Threat; 1 for Fiery Showdown or Infernal Crisis; 2 for Soul Melter).",
+      "trackable": "Percentage shown on the file select screen and the title screen (Japanese guide).",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://gamepedia.jp/kirby-starallies/archives/1596",
+        "https://gamewith.jp/starallies/article/show/95653",
+        "https://exionvault.com/kirby-star-allies-100-completion/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "completion",
+      "name": "Updates did not change the 100% requirements; 4.0.0 added a separate file crown",
+      "detail": "The percentage stays capped at 100%. Heroes in Another Dimension and Soul Melter EX do not count toward it. The crown on the save file needs 100% + Heroes in Another Dimension with all 120 Friend Hearts + a Soul Melter EX clear. Celebration Pictures are not required. Guest Star or Ultimate Choice with every character is NOT required.",
+      "trackable": "Crown on the file at file select (TV Tropes snippet calls it platinum).",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/100%25_completion",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension",
+        "https://exionvault.com/kirby-star-allies-100-completion/",
+        "TV Tropes (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Rare Picture Pieces: 40",
+      "detail": "One per regular Story Mode stage (not Dream Palaces, Ability Planet or the final level). Re-collecting one gives 3 standard pieces. They fill pink slots; progress by total number, not by which stage. In Guest Star some are replaced by Power-Up Hearts.",
+      "trackable": "Stage title card / stage-select list shows whether the piece was obtained; one Japanese guide says a list opens with Y.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Picture_Piece",
+        "https://gamewith.jp/starallies/article/show/95653",
+        "https://gameranx.com/features/id/142875/article/kirby-star-allies-all-picture-piece-locations-collectibles-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Big Switches: 14 physical, 13 that unlock something",
+      "detail": "13 unlock Dream Palaces or Extra Stages: Donut Dome, Honey Hill, Friendly Field, Reef Resort, Nature's Navel, Eastern Wall, Longview Corridor, Western Outer Wall, Inner Sanctum, Planet Earthfall, Planet Misteen, Planet Frostak, Star Lavadom. A 14th in Extra Planet δ only raises a statue. Percentage math covers 13.",
+      "trackable": "Empty/filled marker next to the Picture Piece on the bottom-left of the stage title card.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://gameranx.com/features/id/142874/article/kirby-star-allies-all-big-button-locations-extra-stages-guide/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "stage",
+      "name": "Extra Stages: 10",
+      "detail": "Extra Eclair, Inside Islands, Duplex Dream, Sector A, Sector B, Sector C, Extra Planet α, Extra Planet β, Extra Planet γ, Extra Planet δ. δ appears after Story Mode with all prior non-extra stages cleared.",
+      "trackable": "Appear on the stage selection; worth 1% each.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Big_Switch",
+        "https://wikirby.com/wiki/100%25_completion"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "collectible",
+      "name": "Celebration Pictures: 18 as of 4.0.0, 80 pieces each",
+      "detail": "Base (8): The First Rival; A Dream Above the Clouds; Super Ultra Battle!; A Delicious Picnic; The Great Labyrinth Battle; FIGHT FOR THE CROWN!; A Miracle Sent to the Skies; Robobot Memories. 2.0.0 (1): Crazy Mischief in the Stars. 3.0.0 (3): Friends' Getaway; Chasing Our Dreams; Shadowy Partners. 4.0.0 (6): The Shape of a Heart; Rockabilly And Blues; Break Time Breakdown; Let Them Know We're Happy; Bad Boss Brothers; A Farewell to Kirby. The last three need the Happy Ending.",
+      "trackable": "The picture itself shows filled and empty slots; no numeric counter confirmed. Not part of the 100% or the crown.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Celebration_Picture",
+        "https://wikirby.com/wiki/Kirby_Star_Allies/Update_History"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "rng",
+      "name": "Standard Picture Piece placement is random",
+      "detail": "A standard piece lands in a random section and can land on an already filled one (wasted), so completing all pictures is a heavy RNG grind. Sources: stage pickups, re-pressing Big Switches, Guest Star switches, 1st place in the Goal Game, Ultimate Choice treasure chests, amiibo. Drop rates unknown.",
+      "trackable": "Only by looking at the pictures.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Picture_Piece"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Guest Star ???? Star Allies Go!",
+      "detail": "Unlocked after Story Mode. Time attack over 5 levels as a Friend or Dream Friend, without Kirby. Dream Friends become selectable after one clear. Start at 80% max health, no Friend Stars. Since 3.0.0 a separate suspended run can be kept per character; saves at level transitions and checkpoints. Roster is presumably 24 Friends + 13 Dream Friends = 37 (derived, not stated by a source).",
+      "trackable": "Completed characters get a crown on their icon; best times are kept per character and per level. Completing with every ally changes the title theme.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F:_Star_Allies_Go!",
+        "https://gamepedia.jp/kirby-starallies/archives/1393",
+        "https://gnavi5.com/game/kirby-starallies-star-friends/"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "power-up",
+      "name": "Power-Up Hearts (Guest Star and Heroes in Another Dimension)",
+      "detail": "Attack (red), Health (green), Speed (blue), All-Up (rainbow). Apply to the whole team, max level 5 per stat, all reset on entering a new level. A Health heart taken at max still fully refills health.",
+      "trackable": "Stat levels shown top-left of the screen during the level only; not a lifetime statistic.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Power-Up_Heart",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F:_Star_Allies_Go!"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "The Ultimate Choice: 9 difficulty levels",
+      "detail": "Sweet Breeze, Mild Stroll, Zesty Expedition, Spicy Adventure, Sizzling Threat, Fiery Showdown, Infernal Crisis, Soul Melter, Soul Melter EX. Mode unlocks after Story Mode. Fiery Showdown and Infernal Crisis require a Guest Star clear; Soul Melter requires clearing one of those two; Soul Melter EX (4.0.0+) requires Soul Melter and Heroes in Another Dimension, and is chosen by highlighting Soul Melter and pressing Up + A + minus. First clear of Soul Melter EX unlocks the Dream Button (classic Kirby look). Healing items are limited per level.",
+      "trackable": "See the records entries below.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Guest_Star_%3F%3F%3F%3F:_Star_Allies_Go!"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "The Ultimate Choice ranking, scores and times",
+      "detail": "A ranking keeps the top 3 scores with difficulty and team members; clear time is recorded only on a completed run. 1-player and multiplayer are recorded separately. Scores are kept per character/ability. In multiplayer each 1P KO costs 1000 points. Scores and times can be deleted only all at once. 4.0.0 changed the timer to start only when the boss can be attacked.",
+      "trackable": "In-game ranking screen.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wiki3.jp/kirby/page/70",
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wikirby.com/wiki/Kirby_Star_Allies/Update_History"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "records",
+      "name": "The Ultimate Choice clear crowns per character",
+      "detail": "Clear on levels 1-7: yellow crown on the character's icon. Soul Melter: a fancier (red) crown. Soul Melter EX: green crown. Completing with all characters on any difficulty shows a congratulatory message. Crowns survive score deletion.",
+      "trackable": "Character select screen.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "https://wiki3.jp/kirby/page/70"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "mode",
+      "name": "Heroes in Another Dimension (4.0.0)",
+      "detail": "Requires Story Mode. Dimensions I-IV hold 30 Friend Hearts each (120 total; the first in each is mandatory), plus a Final Dimension with none. II-IV can be done in any order. Under 100 hearts gives the bad ending ('The End?'); 100+ the Happy Ending. Ranks: F 4-19, E 20-49, D 50-79, C 80-89, B 90-99, A 100-109, S 110-120, Perfect 120. All dimensions can be revisited after clearing the Final Dimension once.",
+      "trackable": "Friend Heart count and rank within the mode; Kirby icon on the save file is crowned with Perfect.",
+      "missable": false,
+      "confidence": "high",
+      "sources": [
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "minigame",
+      "name": "Chop Champs",
+      "detail": "Chop Amateur, Chop Chief, Chop Champion. Perfect high scores 3200 / 5500 / 9150. Only Chop Champion (3rd or better) counts for 100%.",
+      "trackable": "Score and placement on the results screen. Whether a persistent high-score table exists was not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Chop_Champs",
+        "https://gamewith.jp/starallies/article/show/95653"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "minigame",
+      "name": "Star Slam Heroes",
+      "detail": "Town Crisis, Country Crisis, World Crisis. Perfect high scores 3000 / 7000 / 9999. Country and World need Town Crisis cleared. Only World Crisis (3rd or better) counts for 100%. Distance is measured in light years.",
+      "trackable": "Score/distance on the results screen. Persistent record storage not confirmed.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Star_Slam_Heroes"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "difficulty",
+      "name": "Selectable difficulty only in sub-modes",
+      "detail": "The Ultimate Choice (9), Chop Champs (3), Star Slam Heroes (3). No Story Mode difficulty setting or assist mode was found.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/The_Ultimate_Choice",
+        "search results found no Story Mode difficulty option"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "amiibo",
+      "name": "amiibo grant items",
+      "detail": "Kirby: Maxim Tomato + 2 Picture Pieces + 2 Point Stars. Meta Knight, King Dedede, Waddle Dee: Energy Drink + 2 pieces + 2 stars. Qbby: Milk + 2 pieces + 2 stars. Any other amiibo: Cherries + 1 piece + 2 stars. No exclusive content.",
+      "trackable": "Not counted.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://wikirby.com/wiki/Kirby_Star_Allies",
+        "Nintendo UK store page (search snippet)"
+      ],
+      "scout": "c"
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "Stages and dimensions are replayable, and missed pieces can be collected later. Outside of save deletion, no source reports a permanent lockout.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "medium",
+      "sources": [
+        "https://angry-mhm.com/post-33742/",
+        "https://wikirby.com/wiki/Heroes_in_Another_Dimension",
+        "https://wikirby.com/wiki/Big_Switch"
+      ],
+      "scout": "c"
+    }
+  ],
+  "trackableStats": [
+    {
+      "stat": "Completion percentage (0-100%)",
+      "where": "Save file select screen and title screen",
+      "confidence": "medium",
+      "sources": [
+        "https://gamepedia.jp/kirby-starallies/archives/1596",
+        "https://ameblo.jp/chikaradaifuku/entry-12393568524.html"
+      ],
+      "scout": "a"
+    },
+    {
+      "stat": "Save file crown",
+      "where": "File select screen",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "stat": "Rare (rainbow) Picture Piece obtained per stage",
+      "where": "World map stage select; Y opens a list view",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "Big Switch pressed per stage",
+      "where": "Oval indicator on the stage title card, next to the Picture Piece",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "All stages of a mode/level cleared mark",
+      "where": "A yellow heart mark on a selection screen (single blog report; exact screen unclear)",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Guest Star: clear crown, high score and total time per character",
+      "where": "Guest Star character select (crown) and Best Time / records",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "The Ultimate Choice: clear crown per character, by tier (yellow/red/green)",
+      "where": "Character select",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "stat": "The Ultimate Choice: best scores (top 3) with difficulty and party, times on clears",
+      "where": "Ranking screen",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Heroes in Another Dimension: Friend Hearts collected (of 120) and rank F-S/Perfect",
+      "where": "In-game counter and end result; where the best result persists afterwards is unconfirmed",
+      "confidence": "low",
+      "scout": "a"
+    },
+    {
+      "stat": "Completion percentage (0-100%)",
+      "where": "Save file (file select)",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Crown for full completion",
+      "where": "Save file icon",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Guest Star clear per ally (crown), with per-character high score/time",
+      "where": "Guest Star character select / records",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "The Ultimate Choice clears per character (yellow/red/green crown)",
+      "where": "The Ultimate Choice character select",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Celebration Picture fill state",
+      "where": "Celebration Pictures screen",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "stat": "Unlocked Jukebox tracks and Theater movies",
+      "where": "Their menus",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "stat": "Heroes in Another Dimension rank/Friend Heart total",
+      "where": "Mode results; exact display elsewhere unconfirmed",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Per-stage marks for rare piece and Big Switch on the level hub",
+      "where": "Unconfirmed. Recollection only that stage doors carry collectible icons; verify in-game before relying on it",
+      "confidence": "low",
+      "scout": "b"
+    },
+    {
+      "stat": "Completion percentage (max 100%)",
+      "where": "File select screen and title screen",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "File crown (post-100% goal)",
+      "where": "File select screen",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Rare Picture Piece and Big Switch status per stage",
+      "where": "Stage title card / stage select (bottom-left)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Celebration Picture fill state (18 pictures x 80 pieces)",
+      "where": "Picture screen, visual only",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Guest Star crown per character",
+      "where": "Guest Star character icons",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "Guest Star best time per character and level",
+      "where": "Guest Star records/leaderboard (exact screen unconfirmed)",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "The Ultimate Choice top-3 scores with clear times, difficulty and members (1P and multiplayer separate)",
+      "where": "The Ultimate Choice ranking",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "stat": "The Ultimate Choice crown per character (tiered by difficulty)",
+      "where": "Character select",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "stat": "Heroes in Another Dimension Friend Hearts (of 120) and rank",
+      "where": "Within the mode",
+      "confidence": "high",
+      "scout": "c"
+    }
+  ],
+  "classification": [
+    {
+      "source": "Wikipedia infobox",
+      "genres": [
+        "Platformer"
+      ],
+      "themes": [],
+      "url": "https://en.wikipedia.org/wiki/Kirby_Star_Allies",
+      "scout": "a"
+    },
+    {
+      "source": "Nintendo US store page",
+      "genres": [
+        "Action",
+        "Platformer (page tags reported as 'action and platforming'; exact label strings not verified)"
+      ],
+      "themes": [],
+      "url": "https://www.nintendo.com/us/store/products/kirby-star-allies-switch/",
+      "scout": "a"
+    },
+    {
+      "source": "Japanese Wikipedia (lead text)",
+      "genres": [
+        "アクションゲーム (action game)"
+      ],
+      "themes": [],
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%93%E3%82%A3_%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%A2%E3%83%A9%E3%82%A4%E3%82%BA",
+      "scout": "a"
+    }
+  ],
+  "versionNotes": [
+    {
+      "note": "Nintendo Switch exclusive (released 16 March 2018); no other platform version found. Listed as playable on Nintendo Switch 2.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Latest update is Ver. 4.0.0a (3 June 2025, Switch 2 related; title screen still shows 4.0.0). No Switch 2 Edition or later content update found.",
+      "confidence": "medium",
+      "scout": "a"
+    },
+    {
+      "note": "Free updates added Dream Friends; Heroes in Another Dimension and Soul Melter EX require Ver. 4.0.0.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "No native achievement or trophy system: Switch has none and no other platform version exists, so there is no official list anywhere.",
+      "confidence": "high",
+      "scout": "a"
+    },
+    {
+      "note": "Switch exclusive. Current content is Ver.4.0.0; all three free content waves (2.0.0, 3.0.0, 4.0.0) are part of it. Updates must be downloaded; a cartridge may ship with an older version (e.g. 1.1.0).",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "Ver.4.0.0a (June 2025) only adjusts Nintendo Switch 2 play; the title screen still reads 4.0.0. No content change found.",
+      "confidence": "high",
+      "scout": "b"
+    },
+    {
+      "note": "No time-limited content or online events found. The content appears fully offline (no source mentions an online requirement beyond downloading updates).",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "Amiibo drops are optional and give no exclusive content.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "A demo (March 2018) with two stages existed; not part of the full game.",
+      "confidence": "medium",
+      "scout": "b"
+    },
+    {
+      "note": "2.0.0 (27/28 March 2018): Rick & Kine & Coo, Marx, Gooey; 1 new Celebration Picture.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "3.0.0 (27 July 2018): Adeleine & Ribbon, Dark Meta Knight, Daroach; 3 new pictures; Guest Star levels shortened and one suspended run per character allowed.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "4.0.0 (30 November 2018; some sources give 29 November for North America): Magolor, Taranza, Susie, Three Mage-Sisters; Heroes in Another Dimension; Soul Melter EX; 6 new pictures; new bosses; Guest Star levels shortened again; Ultimate Choice timer change. Last content update.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "4.0.0a (June 2025): Switch 2 compatibility adjustments only; HOME menu shows 4.0.0a, title screen shows 4.0.0.",
+      "confidence": "high",
+      "scout": "c"
+    },
+    {
+      "note": "The 100% percentage requirements are the same before and after updates; new 4.0.0 content is reflected by the file crown instead. The conclusion rests on WiKirby's table plus launch-era Japanese guides listing the same requirements.",
+      "confidence": "medium",
+      "scout": "c"
+    },
+    {
+      "note": "Updates altered Guest Star level layouts and The Ultimate Choice timing, so times from older versions (guides, speedruns) are not comparable with 4.0.0.",
+      "confidence": "medium",
+      "scout": "c"
+    }
+  ],
+  "gaps": [
+    "Exact in-game stage numbering (e.g. 4-x for planets and moons) was not confirmed; only names and order.",
+    "Big Switch total: WiKirby table has 14 entries (including Extra Planet δ) while the percentage breakdown counts 13.",
+    "Exact appearance of cleared-stage markers on the world map/stage select was not confirmed.",
+    "Whether Guest Star per-level times (not just the total) are shown, and the exact layout of the Best Time screen.",
+    "Whether The Ultimate Choice shows a per-difficulty cleared mark on the difficulty select screen. Crown colour indicates tier per character, not every difficulty cleared.",
+    "Whether Heroes in Another Dimension keeps the best rank or heart total visible on a menu after the run, and whether it shows per-dimension hearts (x/30).",
+    "No sourced evidence of a counter for total bosses or enemies defeated, and no bestiary.",
+    "Conflict on save file crown requirements (WiKirby: 120 hearts + Soul Melter EX; other claim adds all Guest Star Dream Friends and all puzzle images).",
+    "Whether Guest Star must also be paired with one of the first five Ultimate Choice clears to unlock Fiery Showdown.",
+    "Stage location of Meta Knight (Sacred Square) and several boss-to-stage mappings rest on a single source or level-structure inference.",
+    "TrueAchievements/TrueTrophies do not apply (Switch only). No themes are given by the classification sources.",
+    "kirby.fandom.com, strategywiki, GameFAQs, Nintendo Life, TV Tropes and NamuWiki refused direct fetches; their information, where used, comes from search summaries.",
+    "Whether the game shows, per stage or per level, which rare Picture Pieces and Big Switches have been collected (hub door icons or similar). No source confirmed it. This is the most important item to verify.",
+    "No confirmed in-game counter for 13 Big Switches or 40 rare Picture Pieces.",
+    "Whether Heroes in Another Dimension shows a Friend Heart counter per dimension (HUD, pause or dimension select), and whether best totals are kept across runs or per character/Dream Friend.",
+    "Whether the Celebration Pictures screen shows an X/18 count or percentage.",
+    "Whether Chop Champs and Star Slam Heroes save and display high scores.",
+    "Conflict on The Ultimate Choice for 100%: WiKirby lists separate 1% + 1% + 2% tiers; Exion Vault lists only Soul Melter. Unknown whether a Soul Melter clear also credits the lower tiers.",
+    "Conflict on minigame placement: WiKirby and Exion Vault say 3rd or better on the top difficulty; one forum post said 1st. The former is better supported.",
+    "Whether clearing Chop Chief / Country Crisis is needed to access the top minigame difficulty (sources only say a lower clear unlocks both).",
+    "Dream Friend exclusive rooms: no counter or exact room count found. 'Friend Star' rooms were not confirmed as a named concept.",
+    "Jukebox: which Celebration Pictures and which Dream Friends map to which tracks (174-183 is ten tracks, presumably one per post-launch Dream Friend; unconfirmed).",
+    "Exact unlock condition for Infernal Crisis was not stated separately (assumed same as Fiery Showdown).",
+    "Classification data was not collected (campaign beat).",
+    "Fandom (402), GameFAQs guide, Nintendo Life and some Japanese wikis (403) refused fetches.",
+    "Could not confirm that any percentage is displayed after a Guest Star clear, or what it would measure. Do not build a trophy on a Guest Star percentage.",
+    "Exact screen where Guest Star best times are shown, and whether the total time or only per-level times are stored, not confirmed. Japanese guide says per level per character; WiKirby mentions a final time leaderboard per character.",
+    "Guest Star character total (37) is derived from 24 + 13, not stated by a source.",
+    "The exact Ultimate Choice ranking layout is from a single Japanese wiki: whether best score per ability is viewable beyond the top-3 ranking is unclear (WiKirby says scores are kept per character and difficulty).",
+    "Crown colors for levels 1-7 and Soul Melter (yellow/red) come from WiKirby only.",
+    "No evidence of in-game lifetime statistics (play time on file, enemies defeated, friends recruited, abilities used, Friend Abilities performed, deaths, bestiary). Treat them as not existing unless verified in-game.",
+    "Whether Chop Champs and Star Slam Heroes save high scores is not confirmed.",
+    "Whether the percentage displays decimals or a rounded integer (weights of 0.4 suggest rounding) is not confirmed.",
+    "Minigame 100% threshold: WiKirby and Exion say 3rd place or better (not last); a Japanese guide says beat the CPU. Treat the exact placement as medium confidence.",
+    "Whether all 13 Big Switch stages can be re-entered to press a missed switch is assumed from stage replayability; no source states it per switch.",
+    "Exact in-game names of every element + weapon combination were not individually verified.",
+    "Celebration Pictures: WiKirby's description of which pictures accept Rare Pieces is internally inconsistent (10 pictures reportedly have none).",
+    "kirby.fandom.com, StrategyWiki, GameFAQs, Nintendo Life and TV Tropes refused direct fetches; anything attributed to them comes from search snippets only.",
+    "Genre/theme classification was not collected (campaign scout's beat)."
+  ]
+}

@@ -3199,11 +3199,11 @@
 | Kings of Paradise | true | false | false | baixa | ? | 129,99 |
 | Kinki Spiritual Affairs Bureau | false | true | false | baixa | ? | 72,45 |
 | Kirby Air Riders | false | true | true | alta | true | 389,90 |
-| Kirby and the Forgotten Land | true | true | false | alta | true | 329,90 |
+| Kirby and the Forgotten Land | true | true | true | alta | true | 329,90 |
 | Kirby Fighters 2 | true | false | false | alta | true | 109,90 |
-| Kirby's Dream Buffet | true | false | false | alta | true | 82,90 |
+| Kirby's Dream Buffet | true | false | true | alta | true | 82,90 |
 | Kirby's Return to Dream Land Deluxe | true | false | false | alta | true | 329,90 |
-| Kirby Star Allies | true | false | false | alta | true | 329,90 |
+| Kirby Star Allies | true | false | true | alta | true | 329,90 |
 | Kishi Fujii Souta no Shogi Training | true | false | false | baixa | ? | ? |
 | Kissed by the Baddest Bidder | true | false | false | baixa | ? | 124,99 |
 | Kitaria Fables | true | false | false | média | false | 101,95 |
@@ -3379,14 +3379,14 @@
 | Lovecraft's Untold Stories | true | false | false | média | false | - |
 | LoveKami: Divinity Stage | true | false | false | baixa | ? | 46,99 |
 | Love Letter from Thief X | true | false | false | baixa | ? | 124,99 |
-| Love Live! Nijigasaki High School Idol Club | true | false | false | alta | true | 107,99 |
+| Love Live! Nijigasaki High School Idol Club | true | false | false | alta | false | 107,99 |
 | LoveR Kiss | true | false | false | baixa | ? | ? |
 | LoveR Kiss: Endless Memories | true | true | false | baixa | ? | ? |
 | LoverPretend | true | false | false | baixa | ? | 254,95 |
 | Lovers in a Dangerous Spacetime | true | false | false | média | false | 49,90 |
 | Lucah: Born of a Dream | true | false | false | baixa | ? | 26,99 |
 | Luck Be a Landlord | true | false | false | média | false | 64,99 |
-| Luigi's Mansion 2 HD | true | false | false | alta | true | 329,90 |
+| Luigi's Mansion 2 HD | true | false | true | alta | true | 329,90 |
 | Luigi's Mansion 3 | true | false | false | alta | true | 329,90 |
 | LumenTale: Memories of Trey | true | false | false | média | false | 67,99 |
 | Lumines Remastered | true | false | false | alta | false | 76,45 |
@@ -3432,18 +3432,18 @@
 | Marble It Up! Ultra | true | false | false | média | false | 112,45 |
 | Märchen Forest: Mylne and the Forest Gift | true | false | false | baixa | ? | ? |
 | Maria the Witch | true | false | false | baixa | ? | - |
-| Mario Golf: Super Rush | true | false | false | alta | true | 329,90 |
+| Mario Golf: Super Rush | true | false | true | alta | true | 329,90 |
 | Mario Kart 8 Deluxe | true | false | false | alta | true | 329,90 |
 | Mario Kart Live: Home Circuit | true | false | false | alta | true | 0,00 |
 | Mario Kart World | false | true | true | alta | true | 439,90 |
 | Mario & Luigi: Brothership | true | false | false | alta | true | 329,90 |
-| Mario Party Superstars | true | false | false | alta | true | 329,90 |
+| Mario Party Superstars | true | false | true | alta | true | 329,90 |
 | Mario + Rabbids Kingdom Battle | true | false | true | alta | true | 199,90 |
 | Mario + Rabbids Sparks of Hope | true | false | true | alta | true | 299,99 |
 | Mario & Sonic at the Olympic Games Tokyo 2020 | true | false | false | média | false | - |
-| Mario Strikers: Battle League | true | false | false | alta | true | 329,90 |
+| Mario Strikers: Battle League | true | false | true | alta | true | 329,90 |
 | Mario Tennis Aces | true | false | true | alta | true | 329,90 |
-| Mario Tennis Fever | false | true | false | alta | true | 389,90 |
+| Mario Tennis Fever | false | true | true | alta | true | 389,90 |
 | Mario vs. Donkey Kong | true | false | false | alta | true | 279,90 |
 | Marisa and Alice's Trap Tower | true | false | false | baixa | ? | ? |
 | Mark of the Ninja | true | false | false | alta | false | 79,90 |
@@ -3453,7 +3453,7 @@
 | Marvel MaXimum Collection | true | false | false | média | false | 134,99 |
 | Marvel's Guardians of the Galaxy | true | false | false | alta | false | - |
 | Marvel's Guardians of the Galaxy: Encore Edition | false | true | false | alta | false | 199,00 |
-| Marvel Ultimate Alliance 3: The Black Order | true | false | false | alta | true | 329,90 |
+| Marvel Ultimate Alliance 3: The Black Order | true | false | true | alta | true | 329,90 |
 | Marvel vs. Capcom Fighting Collection: Arcade Classics | true | false | false | alta | false | 232,00 |
 | Mary Skelter 2 | true | false | false | baixa | ? | - |
 | Mary Skelter Finale | true | false | false | baixa | ? | - |
