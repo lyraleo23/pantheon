@@ -7,15 +7,21 @@
     "mode": "genesis",
     "developer": "Nintendo Software Technology",
     "publisher": "Nintendo",
-    "genres": ["racing", "arcade-racing", "battle-royale"],
-    "themes": ["science-fiction"],
+    "genres": [
+      "racing",
+      "arcade-racing",
+      "battle-royale"
+    ],
+    "themes": [
+      "science-fiction"
+    ],
     "releaseYear": 2023,
     "estimatedDifficulty": 7,
     "estimatedHours": "30-50h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, which has no system achievements. The game has its own badges and unlockable items, used here as proof and not copied one by one. Designed with the --auto defaults, without a checkpoint with the player, and built only on facts the research confirmed. The whole game is online and needs Nintendo Switch Online, so there was no offline option (Rule 13). In December 2026 no notice of the end of the service was found, but the list becomes impossible if the servers close. A public race is any race that is not in a Private Lobby. The race trophies ask for public races, because a Private Lobby can be filled with computer pilots and the game does not record its results or count them for badges. Only the level can also grow in a Private Lobby, with less experience. Left out: every reward from limited-time events, Lucky Ranks, World Tours, weekly rankings and the Elite season, because they depend on dates, luck or other players' scores. The Grand Prix asks for a top 10 in any league, not for a win, on purpose: a win needs five races in a row against the best players, and the list already asks for a win in F-ZERO 99, in Classic and in a Mini Prix (Rule 10). Pro Tracks, Team Battle, Classic, Mini Prix and Grand Prix are not always open: they take turns, so check the schedule in the main menu. The conditions of the badges come from fan pages that agree with each other. Audit: not approved after two revision rounds, so this list is a draft. The findings of the last audit (no Practice trophy, and the exact skill rating) were corrected afterwards, but nobody audited that version. To check in game: the target times of Practice, which come from fan pages, the badge conditions in the Workshop and how often Secret Tracks appear. Nothing here is missable while the service is open.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, which has no system achievements. The game has its own badges and unlockable items, used here as proof and not copied one by one. Designed with the --auto defaults, without a checkpoint with the player, and built only on facts the research confirmed. The whole game is online and needs Nintendo Switch Online, so there was no offline option (Rule 13). In December 2026 no notice of the end of the service was found, but the list becomes impossible if the servers close. A public race is any race that is not in a Private Lobby. The race trophies ask for public races, because a Private Lobby can be filled with computer pilots and the game does not record its results or count them for badges. Only the level can also grow in a Private Lobby, with less experience. Left out: every reward from limited-time events, Lucky Ranks, World Tours, weekly rankings and the Elite season, because they depend on dates, luck or other players' scores. The Grand Prix asks for a top 10 in any league, not for a win, on purpose: a win needs five races in a row against the best players, and the list already asks for a win in F-ZERO 99, in Classic and in a Mini Prix (Rule 10). Pro Tracks, Team Battle, Classic, Mini Prix and Grand Prix are not always open: they take turns, so check the schedule in the main menu. The conditions of the badges come from fan pages that agree with each other. To check in game: the target times of Practice, which come from fan pages, the badge conditions in the Workshop and how often Secret Tracks appear. Nothing here is missable while the service is open. Audit: after two revision rounds without approval, a new full audit on 2027-01-01 approved the list (medium confidence), and its text findings were applied. Finishing race five and the Grand Prix top 10 are close to each other on purpose: one is the step before the other. Also to check in game: whether a letter rank can go down.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -27,7 +33,8 @@
       "verification": "The result screen shows your final rank.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "A public race is any race outside a Private Lobby. Results in a Private Lobby do not count for records or badges."
     },
     {
       "id": "FZ99-002",
@@ -269,7 +276,7 @@
     },
     {
       "id": "FZ99-023",
-      "name": "Grand Prix Elite",
+      "name": "Fast Company",
       "description": "Finish a public Grand Prix in the top 10.",
       "tier": "gold",
       "type": "challenge",
@@ -296,7 +303,7 @@
       "description": "Earn every other trophy.",
       "tier": "platinum",
       "type": "postgame",
-      "verification": "Every other trophy on this list is marked complete in progress.md.",
+      "verification": "Every other trophy on this list is marked as earned.",
       "missable": false,
       "secret": false,
       "origin": "original"

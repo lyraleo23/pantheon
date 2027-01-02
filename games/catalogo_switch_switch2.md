@@ -2338,7 +2338,7 @@
 | Dragon's Lair Trilogy | true | false | false | alta | false | - |
 | Dragon Spira | true | true | false | baixa | ? | 119,95 |
 | Dragon Star Varnir | true | false | false | média | false | - |
-| Drag x Drive | false | true | false | alta | true | 109,90 |
+| Drag x Drive | false | true | true | alta | true | 109,90 |
 | Drainus | true | false | false | média | false | 59,99 |
 | Drawful 2 | true | false | false | alta | ? | 54,99 |
 | Draw King | false | true | false | baixa | ? | 30,70 |
@@ -2481,7 +2481,7 @@
 | Everhood 2 | true | false | false | média | false | 59,99 |
 | Everspace | true | false | false | média | false | ? |
 | Everspace 2 - Galactic Edition | false | true | false | média | false | 199,00 |
-| Everybody 1-2-Switch! | true | false | false | alta | true | 164,90 |
+| Everybody 1-2-Switch! | true | false | true | alta | true | 164,90 |
 | Everybody’s Golf: Hot Shots | true | false | false | baixa | ? | 199,50 |
 | Everyday Today's Menu for the Emiya Family | true | false | false | baixa | ? | - |
 | Everything | true | false | false | média | false | - |
@@ -2600,8 +2600,8 @@
 | Final Vendetta | true | false | false | baixa | ? | 47,49 |
 | Final Zone | true | false | false | média | false | 36,99 |
 | Fire Emblem Engage | true | false | true | alta | true | 329,90 |
-| Fire Emblem: Fortune's Weave | false | true | false | alta | true | 389,90 |
-| Fire Emblem: Shadow Dragon and the Blade of Light | true | false | false | alta | true | - |
+| Fire Emblem: Fortune's Weave | false | true | true | alta | true | 389,90 |
+| Fire Emblem: Shadow Dragon and the Blade of Light | true | false | true | alta | true | - |
 | Fire Emblem: Three Houses | true | false | true | alta | true | 329,90 |
 | Fire Emblem Warriors | true | false | true | alta | true | 329,90 |
 | Fire Emblem Warriors: Three Hopes | true | false | true | alta | true | 329,90 |
@@ -2615,7 +2615,7 @@
 | F.I.S.T.: Forged In Shadow Torch | true | false | false | média | false | 79,99 |
 | Fitness Boxing | true | false | true | alta | true | - |
 | Fitness Boxing 2: Rhythm & Exercise | true | false | true | alta | true | - |
-| Fitness Boxing 3: Your Personal Trainer | true | true | false | alta | true | 279,90 |
+| Fitness Boxing 3: Your Personal Trainer | true | true | true | alta | true | 279,90 |
 | Fitness Boxing feat. Hatsune Miku: Isshoni Exercise | true | false | false | baixa | ? | ? |
 | Fitness Boxing Fist of the North Star | true | false | false | baixa | ? | 249,00 |
 | Five Dates | true | false | false | média | false | - |
@@ -2631,7 +2631,7 @@
 | Flashback 2 | true | false | false | média | false | ? |
 | Flat Heroes | true | false | false | baixa | ? | - |
 | Flinthook | true | false | false | média | false | 80,00 |
-| Flip Wars | true | false | false | alta | true | 54,90 |
+| Flip Wars | true | false | true | alta | true | 54,90 |
 | Florence | true | false | false | alta | false | 24,99 |
 | Flynn: Son of Crimson | true | false | false | média | false | 82,50 |
 | Food Girls | true | false | false | baixa | ? | ? |
@@ -2697,7 +2697,7 @@
 | Futago Usagi no Gokinjo Turismo | true | false | false | baixa | ? | ? |
 | Fuyu Kiss | true | false | false | baixa | ? | ? |
 | Fuyuzono Sacrifice | true | false | false | baixa | ? | ? |
-| F-Zero 99 | true | false | false | alta | true | 0,00 |
+| F-Zero 99 | true | false | true | alta | true | 0,00 |
 | FZ: Formation Z | false | true | false | média | false | 149,00 |
 | Galak-Z: Variant S | true | false | false | baixa | ? | - |
 | Galaxy of Pen & Paper +1 Edition | true | false | false | média | false | - |
@@ -2706,7 +2706,7 @@
 | Gal Gun: Double Peace | true | false | false | média | false | 203,95 |
 | Gal Gun Returns | true | false | false | média | false | 250,00 |
 | Gal Metal | true | false | false | baixa | ? | - |
-| Game Builder Garage | true | false | false | alta | true | 164,90 |
+| Game Builder Garage | true | false | true | alta | true | 164,90 |
 | Gamedec | true | false | false | baixa | ? | 149,00 |
 | Game Dev Story | true | true | false | média | false | 70,00 |
 | Game Dev Tycoon | true | false | false | média | false | - |
@@ -2802,7 +2802,7 @@
 | Gothic Classic | true | false | false | média | false | 194,10 |
 | Gothic II | true | false | false | alta | false | 194,10 |
 | Gothic Murder: Adventure That Changes Destiny | true | false | false | baixa | ? | - |
-| Go Vacation | true | false | false | alta | true | 279,90 |
+| Go Vacation | true | false | true | alta | true | 279,90 |
 | Grab the Bottle | true | false | false | média | ? | - |
 | Graceful Explosion Machine | true | false | false | média | false | - |
 | Granblue Fantasy: Relink - Endless Ragnarok | false | true | false | média | false | 269,99 |
@@ -3142,7 +3142,7 @@
 | Jydge | true | false | false | média | false | - |
 | Kaleidoscope of Phantom Prison | true | false | false | média | false | ? |
 | Kamaitachi no Yoru ×3 | true | false | false | média | false | ? |
-| Kamen Rider: Climax Scramble Zi-O | true | false | false | alta | true | ? |
+| Kamen Rider: Climax Scramble Zi-O | true | false | true | alta | true | ? |
 | Kamen Rider: Memory of Heroez | true | false | false | média | false | ? |
 | Kamiko | true | false | false | média | false | 25,45 |
 | Kaminazo: Mirai kara no Omoi de | true | false | false | baixa | ? | ? |

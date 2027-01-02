@@ -7,15 +7,19 @@
     "mode": "genesis",
     "developer": "Lancarse",
     "publisher": "Bandai Namco Entertainment",
-    "genres": ["fighting"],
-    "themes": ["science-fiction"],
+    "genres": [
+      "fighting"
+    ],
+    "themes": [
+      "science-fiction"
+    ],
     "releaseYear": 2018,
     "estimatedDifficulty": 4,
     "estimatedHours": "12-20h",
-    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (co-op Scramble Blast and local multiplayer left out), only confirmed facts used, no DLC block because no paid DLC exists. Chapter titles and episode numbers are left out because they come from a single community source; story milestones use Rider unlocks, visible as padlocks. That Riders unlock through the story is confirmed by the manual; the order comes from one unlock list. Points to check in game: the 22 figures and 36 posters come from launch-era manual screenshots and may have changed with updates; what counts towards the 100% clear rate; whether Woz needs unlocking; English menu labels of the Asian release were not seen. Estimated hours and difficulty are editorial guesses based on a 4-5 hour story. Audit round 1: revise (upgrade levels start at 0, result screen also shown on defeat, Free Battle settings); all findings addressed. Audit round 2: revise (Free Battle wins could be claimed on a time-up, upgrade cap trophy was possible grind); settings now force a knockout win, the upgrade cap trophy was cut, the two first-item trophies were merged. Audit round 3: revise (Free Battle placing goes by score, not by who won); fixed afterwards but not audited again, so the list stays a draft.",
+    "notes": "Genesis Mode: Switch exclusive, no native list anywhere. Built with --auto, so the defaults were not confirmed by the player: solo and offline play only (co-op Scramble Blast and local multiplayer left out), only confirmed facts used, no DLC block because no paid DLC exists. Chapter titles and episode numbers are left out because they come from a single community source; story milestones use Rider unlocks, visible as padlocks. That Riders unlock through the story is confirmed by the manual; the order comes from one unlock list. Points to check in game: the 22 figures and 36 posters come from launch-era manual screenshots and may have changed with updates; what counts towards the 100% clear rate; whether Woz needs unlocking; English menu labels of the Asian release were not seen. Estimated hours and difficulty are editorial guesses based on a 4-5 hour story. Audit round 1: revise (upgrade levels start at 0, result screen also shown on defeat, Free Battle settings); all findings addressed. Audit round 2: revise (Free Battle wins could be claimed on a time-up, upgrade cap trophy was possible grind); settings now force a knockout win, the upgrade cap trophy was cut, the two first-item trophies were merged. Audit round 3: revise (Free Battle placing goes by score, not by who won); fixed afterwards. A new full audit on 2027-01-01 checked that fix and approved the list (medium confidence); its minor findings were applied (at least 3 lives in the two hardest Free Battles). Also to check in game: whether FINISH appears after one lesson or after all of them.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -290,7 +294,7 @@
       "description": "Complete a tutorial lesson.",
       "tier": "bronze",
       "type": "mechanic",
-      "verification": "FINISH appears when every step of the lesson is done.",
+      "verification": "FINISH appears, and the game returns to the list of lessons.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -345,26 +349,26 @@
     {
       "id": "KRCS-029",
       "name": "King of the Hill",
-      "description": "Win a solo Free Battle alone against a team of three COMs at the highest level.",
+      "description": "Win a solo Free Battle against a team of three COMs at the highest level, with at least 3 lives for each side.",
       "tier": "silver",
       "type": "challenge",
       "verification": "With no time limit and a fixed number of lives, the match ends because the opposing side ran out of lives: your knocked-out count on the result screen is no higher than your lives setting. Placing on that screen goes by score, so it does not matter.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Put yourself on team A and all three COMs on team B. Set the time limit to infinite and lives to a fixed number, so that only knockouts can decide the match. Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
+      "notes": "Put yourself on team A and all three COMs on team B. Set the time limit to infinite and lives to 3 or more, so that only knockouts can decide the match. The three COMs share their lives. Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
     },
     {
       "id": "KRCS-030",
       "name": "Not Even Once",
-      "description": "Win a solo Free Battle against a COM at the highest level without being knocked out.",
+      "description": "Win a solo Free Battle against a COM at the highest level, with at least 3 lives for each side, without being knocked out.",
       "tier": "silver",
       "type": "challenge",
       "verification": "With no time limit and a fixed number of lives, you win, and the Free Battle result screen shows 0 times knocked out for you.",
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Set the time limit to infinite and lives to a fixed number, so that only knockouts can decide the match. Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
+      "notes": "Set the time limit to infinite and lives to 3 or more, so that only knockouts can decide the match. Use normal stamina and gauges, your own handicap at none or lower, and the COM handicap at none or higher."
     },
     {
       "id": "KRCS-031",

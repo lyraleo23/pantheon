@@ -7,15 +7,19 @@
     "mode": "genesis",
     "developer": "Nintendo EPD, NDcube",
     "publisher": "Nintendo",
-    "genres": ["party"],
-    "themes": ["comedy"],
+    "genres": [
+      "party"
+    ],
+    "themes": [
+      "comedy"
+    ],
     "releaseYear": 2023,
     "estimatedDifficulty": 3,
     "estimatedHours": "6-10h",
-    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player, and built only on facts the research confirmed. The game has no single-player mode, so local multiplayer is its core (Rule 13): the base list needs at least 2 people and only the Joy-Con, and it works offline. 'Win' means that your team wins. The Phone Party block is not DLC, because the game has none. It is kept out of the Platinum because Smart Device Mode needs phones, internet and a web page of Nintendo that can close one day. Quiz Party is in that block because the sources do not agree: some say that it needs phones, and others say that it also works with the Joy-Con. The base list has Quiz Show, the same kind of quiz as a minigame. No trophy depends on saved records, wins or play counts, because no reliable source says that the game keeps any (Rules 1 and 2). Each one is confirmed on the screen when it happens. A minigame opens for individual play after you play it once in a Team Contest, which picks them at random. There is no trophy for that, because the 13 wins already ask for it. To check in game: whether Quiz Party works with the Joy-Con, whether Chance Time can be turned off, what opens the Pro option, which appears after a few sessions, and the English names of the menus. Audit: not approved after two revision rounds, so this list is a draft. The findings of the last audit (Bingo minigame missing, and two minor ones) were corrected afterwards, but nobody audited that version. Nothing is known to be missable.",
+    "notes": "Genesis Mode: released only on Nintendo Switch, with no native achievement list. Designed with the --auto defaults, without a checkpoint with the player, and built only on facts the research confirmed. The game has no single-player mode, so local multiplayer is its core (Rule 13): the base list needs at least 2 people and only the Joy-Con, and it works offline. 'Win' means that your team wins. The Phone Party block is not DLC, because the game has none. It is kept out of the Platinum because Smart Device Mode needs phones, internet and a web page of Nintendo that can close one day. Quiz Party is in that block because the sources do not agree: some say that it needs phones, and others say that it also works with the Joy-Con. The base list has Quiz Show, the same kind of quiz as a minigame. No trophy depends on saved records, wins or play counts, because no reliable source says that the game keeps any (Rules 1 and 2). Each one is confirmed on the screen when it happens. A minigame opens for individual play after you play it once in a Team Contest, which picks them at random. There is no trophy for that, because the 13 wins already ask for it. To check in game: whether Quiz Party works with the Joy-Con, whether Chance Time can be turned off, what opens the Pro option, which appears after a few sessions, and the English names of the menus. Nothing is known to be missable. Audit: after two revision rounds without approval, a new full audit on 2027-01-01 approved the list (medium confidence), and its minor findings were applied. Also to check in game: whether the option to write questions is open from the start.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -27,7 +31,8 @@
       "verification": "Your team gets a point on the score of the Team Contest.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You need at least 2 people, with one Joy-Con each. A win counts when your team wins. Keep the movement and noise options on, so every minigame can appear. After a minigame appears in a Team Contest, you can choose it on its own."
     },
     {
       "id": "E12S-002",
@@ -228,7 +233,7 @@
       "description": "Earn every other trophy.",
       "tier": "platinum",
       "type": "postgame",
-      "verification": "Every other trophy on this list is marked complete in progress.md.",
+      "verification": "Every other trophy in the base list is marked as earned.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -247,7 +252,8 @@
           "verification": "The game gives the win to your team at the end of the minigame.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "The trophies of this block use Smart Device Mode. You need a phone for each player, internet, and a Nintendo Account on the console."
         },
         {
           "id": "E12S-021",
@@ -314,7 +320,8 @@
           "verification": "Your questions appear on the screen during the quiz.",
           "missable": false,
           "secret": false,
-          "origin": "original"
+          "origin": "original",
+          "notes": "If you do not see the option to write questions, play more Quiz Parties first."
         }
       ]
     }
