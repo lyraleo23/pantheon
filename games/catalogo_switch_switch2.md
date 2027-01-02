@@ -3433,7 +3433,7 @@
 | Märchen Forest: Mylne and the Forest Gift | true | false | false | baixa | ? | ? |
 | Maria the Witch | true | false | false | baixa | ? | - |
 | Mario Golf: Super Rush | true | false | true | alta | true | 329,90 |
-| Mario Kart 8 Deluxe | true | false | false | alta | true | 329,90 |
+| Mario Kart 8 Deluxe | true | false | true | alta | true | 329,90 |
 | Mario Kart Live: Home Circuit | true | false | false | alta | true | 0,00 |
 | Mario Kart World | false | true | true | alta | true | 439,90 |
 | Mario & Luigi: Brothership | true | false | false | alta | true | 329,90 |
