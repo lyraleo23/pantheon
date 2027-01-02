@@ -9,7 +9,8 @@
     "publisher": "Nintendo",
     "genres": [
       "action-adventure",
-      "metroidvania"
+      "metroidvania",
+      "platformer"
     ],
     "themes": [
       "science-fiction"
@@ -17,7 +18,7 @@
     "releaseYear": 2021,
     "estimatedDifficulty": 7,
     "estimatedHours": "14-20h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 2.1.0, the last free update; files started before version 2.0.0 do not show the new results screen details. Built with --auto, so the defaults were not confirmed by the player: Hard, Dread Mode, the 4-hour clears and Dread Rush are in a separate block outside the base Platinum. No boss log and no counter for Melee Counters or E.M.M.I. escapes were found, so those trophies are proved by what happens on the screen. Points to check in game: whether a Rookie clear gives the Ending Rewards; whether the gold Robot Chozo Soldiers in Burenia stay available (marked missable to be safe); how the map shows the percentage of each area. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Assumes version 2.1.0, the last free update; files started before version 2.0.0 do not show the new results screen details. Built with --auto, so the defaults were not confirmed by the player: Hard, Dread Mode, the 4-hour clears and Dread Rush are in a separate block outside the base Platinum. No boss log and no counter for Melee Counters or E.M.M.I. escapes were found, so those trophies are proved by what happens on the screen. Points to check in game: whether a Rookie clear gives the Ending Rewards; whether the gold Robot Chozo Soldiers in Burenia stay available (marked missable to be safe); how the map shows the percentage of each area. Estimated hours and difficulty are editorial guesses. Audit round 1: revise (three E.M.M.I. trophies not marked missable; the early Kraid trophy did not say that it is a sequence break; the Gallery opens only after a clear). The findings were checked on the web and corrected.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
     "status": "draft"
@@ -151,7 +152,7 @@
       "description": "Collect every item in one area.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The map shows 100% for the area, and the Gallery has a new Chozo Archive image.",
+      "verification": "The map shows 100% of the items for the area.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -167,7 +168,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Open the Gallery from Extras on your save file. Each image needs 100% of the items in one area."
+      "notes": "You can open the Gallery only after you finish the game: choose your save file, then Extras. Each image needs 100% of the items in one area."
     },
     {
       "id": "MDRD-014",
@@ -179,7 +180,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Eight images are for the areas, and the last one is for all the items on ZDR. Use the Power Bomb and the Pulse Radar to find hidden blocks."
+      "notes": "You can open the Gallery only after you finish the game: choose your save file, then Extras. Eight images are for the areas, and the last one is for all the items on ZDR. Use the Power Bomb and the Pulse Radar to find hidden blocks."
     },
     {
       "id": "MDRD-015",
@@ -198,10 +199,11 @@
       "description": "Collect a Power Bomb Tank.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The maximum number of Power Bombs on the screen goes up.",
+      "verification": "The maximum number of Power Bombs on the screen goes up after you have the Power Bomb.",
       "missable": false,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "You can find some of these tanks before you have the Power Bomb. Until then, the game shows them as an unknown item."
     },
     {
       "id": "MDRD-017",
@@ -257,10 +259,10 @@
       "tier": "silver",
       "type": "mechanic",
       "verification": "The E.M.M.I. is stunned after your Melee Counter, and Samus is free.",
-      "missable": false,
+      "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "The moment to press X is very short. If you fail, you start again just outside the zone, so you can try many times."
+      "notes": "The moment to press X is very short. If you fail, you start again just outside the zone, so you can try many times. Do this while E.M.M.I. are still active. They are destroyed one by one during the story, and they do not come back."
     },
     {
       "id": "MDRD-022",
@@ -269,10 +271,10 @@
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The E.M.M.I. comes near Samus and goes away without seeing her.",
-      "missable": false,
+      "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "Stand still, because movement uses more of the Aeion gauge."
+      "notes": "You get the Phantom Cloak from Corpius. Stand still, because movement uses more of the Aeion gauge. Do this while E.M.M.I. are still active. They are destroyed one by one during the story, and they do not come back."
     },
     {
       "id": "MDRD-023",
@@ -281,9 +283,10 @@
       "tier": "bronze",
       "type": "mechanic",
       "verification": "The light of the E.M.M.I. is no longer red, and the zone doors open again.",
-      "missable": false,
+      "missable": true,
       "secret": false,
-      "origin": "original"
+      "origin": "original",
+      "notes": "Run to a part of the zone where it cannot see you, or use the Phantom Cloak out of its view. Do this while E.M.M.I. are still active. They are destroyed one by one during the story, and they do not come back."
     },
     {
       "id": "MDRD-024",
@@ -329,7 +332,7 @@
       "missable": true,
       "secret": false,
       "origin": "original",
-      "notes": "This battle is optional. Look for it in Burenia after you get the Screw Attack, and do it before you go to the last boss."
+      "notes": "This battle is optional. Look for it in Burenia after you get the Screw Attack. It is unconfirmed whether it stays available until the end, so do it before you go to the last boss."
     },
     {
       "id": "MDRD-028",
@@ -341,7 +344,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "The clock stops on the map screen, and failed attempts after a Game Over do not count."
+      "notes": "The clock stops on the map screen, and failed attempts after a Game Over do not count. If your file already passed the time limit, you need a new game."
     },
     {
       "id": "MDRD-029",
@@ -393,7 +396,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Skip the items that you do not need. They do not change the reward."
+          "notes": "Skip the items that you do not need. They do not change the reward. If your file already passed the time limit, you need a new game."
         },
         {
           "id": "MDRDPG-003",
@@ -405,19 +408,19 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Use the same save file, because each file has its own Gallery. You need a clear in less than 4 hours on Normal and another on Hard."
+          "notes": "Use the same save file, because each file has its own Gallery. Plan for a clear in less than 4 hours on Normal and another on Hard. It is unconfirmed whether a Hard clear also gives the Normal images."
         },
         {
           "id": "MDRDPG-004",
           "name": "Inside Job",
           "description": "Defeat Kraid from the inside with Bombs.",
-          "tier": "silver",
+          "tier": "gold",
           "type": "challenge",
           "verification": "Samus enters Kraid's belly and destroys him with Bombs.",
           "missable": true,
           "secret": false,
           "origin": "original",
-          "notes": "Get the Bombs in Dairon before you fight Kraid. In the second part of the battle, enter the small opening low on the left wall."
+          "notes": "This needs an advanced shortcut, because the normal route gives you the Bombs after Kraid. After you get the Varia Suit, do not go to Kraid. Get the Grapple Beam in Artaria, then the Bombs in Dairon. In the second part of the battle, use a Bomb on the hidden block low on the left wall, go in, and keep dropping Bombs. Samus takes damage inside, so have enough energy."
         },
         {
           "id": "MDRDPG-005",
