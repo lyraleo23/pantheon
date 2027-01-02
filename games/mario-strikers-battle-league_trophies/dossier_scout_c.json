@@ -1,0 +1,284 @@
+{
+  "beat": "systems",
+  "game": "Mario Strikers: Battle League (Europe: Mario Strikers: Battle League Football)",
+  "platform": "Nintendo Switch",
+  "latestVersion": "1.3.2 (8 March 2023 NA / 9 March 2023 EU, JP)",
+  "findings": [
+    {
+      "category": "records",
+      "name": "No career statistics or records screen found",
+      "detail": "No source searched describes a lifetime tally of matches, wins, goals, tackles or per-character usage, or a profile, records or trophy gallery menu. This is NOT proof that none exists. Do not build any cumulative trophy (X goals, X wins, X matches) without an in-game check.",
+      "trackable": "Unverified. Treat as not displayed until confirmed in game.",
+      "confidence": "low",
+      "sources": ["absence across searches", "https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "results screen",
+      "name": "Post-match statistics for both teams",
+      "detail": "Categories reported: shots on goal, Hyper Strikes, items used, tackles, passes, interceptions, assists, possession. Perfect passes, perfect tackles and perfect dodges were not listed. The list came from a search summary of one Game8 page; the page itself returned 403, so exact labels and definitions are unconfirmed. Per team, not known to be per character.",
+      "trackable": "Results screen after a match (documented for Quick Battle; assumed for other modes, unverified). Per match only, no accumulation.",
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Mario-Strikers-Battle-League/archives/378888"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Strike Orb",
+      "detail": "Appears occasionally on the pitch. The team that collects it can use a Hyper Strike with any outfield character, once that player has the ball on the opponent's half. Orb spawn timing is random. Orb duration/expiry not confirmed.",
+      "trackable": "Visible on the pitch during play only.",
+      "confidence": "high",
+      "sources": ["https://mariowiki.com/Hyper_Strike", "https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://en.wikipedia.org/wiki/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Hyper Strike (counts as 2 goals)",
+      "detail": "Charged with A; a Hyper Meter appears and a needle is stopped. A Hyper Strike that scores is worth 2 points. It can be interrupted while charging.",
+      "trackable": "Score on HUD rises by 2. Hyper Strikes listed on results screen (see that entry).",
+      "confidence": "high",
+      "sources": ["https://mariowiki.com/Hyper_Strike", "https://en.wikipedia.org/wiki/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Hyper Strike timing (unstoppable)",
+      "detail": "Stopping the needle in the blue (wiki: teal) zones on both sides makes the goal guaranteed. Otherwise the goalkeeper (Boom Boom) gets a save attempt resolved by repeated A presses; the source summary was ambiguous about which side mashes.",
+      "trackable": "Meter zones and the Hyper Strike cutscene on screen. No dedicated counter found for perfect ones.",
+      "confidence": "medium",
+      "sources": ["https://mariowiki.com/Hyper_Strike", "https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Hyper Strike names per character",
+      "detail": "Mario Fire Cyclone, Luigi Spin Tornado, Bowser Flame Cannon, Peach Dance of Hearts, Rosalina Orbital Burst, Toad Drill Smash, Yoshi Egg Stomp, Donkey Kong Banana Blast, Wario Electric Ricochet, Waluigi Thorn Barrier, Shy Guy Propeller Dive, Daisy Flower Spiral, Pauline Swing Solo, Diddy Kong Barrel Boom, Bowser Jr. Twisting Knuckleball, Birdo Jewel Dance (16 characters).",
+      "trackable": "No per-character Hyper Strike counter found.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Pass / Perfect Lob Pass",
+      "detail": "Start a pass (B or Y), press and hold the same button while the ball travels, release as it reaches the teammate. Gives a bright trail in the team's colour; opponents cannot intercept and stumble if they touch it. Can be chained. Wider timing window with higher Technique.",
+      "trackable": "Glowing team-coloured trail. No counter found (results screen lists passes, not perfect passes).",
+      "confidence": "medium",
+      "sources": ["https://screenrant.com/mario-strikers-bl-how-to-do-perfect-pass-guide/", "https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Shot (charged) and direct shot off a pass",
+      "detail": "Charged shot with timed release; a variant charges while an incoming pass arrives (one-timer, called Perfect Direct Shot by one guide). Sources disagree on exact input and cue. Charged shots can be cancelled with R/ZR.",
+      "trackable": "On-screen charge gauge/circle under the player. Exact visual and text for 'perfect' unconfirmed. No counter found.",
+      "confidence": "low",
+      "sources": ["search summary: retrododo, attackofthefanboy, game8, goombastomp guides", "https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Tackle (charged tackle)",
+      "detail": "Charge with Y and release when the gauge is full; B cancels. A full tackle can take the ball even from maximum-Strength characters. Sources disagree on the cue colour (blue flash, glow, or red).",
+      "trackable": "Charge gauge/arrows on the character. Results screen lists tackles, not perfect ones.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "search summary: twinfinite, game8, goombastomp guides"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Perfect Dodge",
+      "detail": "Dodging a tackle with exact timing gives a short speed boost. A dodge can also leave the tackler running into the electric fence.",
+      "trackable": "Speed boost visual only. No counter found.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Team tackle (tackling a teammate)",
+      "detail": "Press Y toward a teammate to launch them forward at speed; used to steal or to advance.",
+      "trackable": "Visible movement only. No counter found.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "search summary: Twinfinite/gamerant tackle guides"]
+    },
+    {
+      "category": "mechanic",
+      "name": "Electric fence",
+      "detail": "Surrounds the pitch and shocks players. Tackling an opponent into it stuns them. Apart from the fence, stadiums are cosmetic with no hazards.",
+      "trackable": "Shock animation only. No counter found.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "search summary: tackle guides"]
+    },
+    {
+      "category": "items",
+      "name": "? Blocks and items",
+      "detail": "Items: Mushroom, Bob-omb, Banana, Red Shell, Green Shell, Star. Max two held per team. Team-coloured blocks are thrown when a player without the ball is tackled and only that team can use them; rainbow blocks can be taken by either team. Contents are random; comeback logic affects the drops (Star odds and kickoff block count were patched).",
+      "trackable": "Held items on HUD. 'Items used' reported on results screen; no per-item counter found.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/"]
+    },
+    {
+      "category": "rules",
+      "name": "Golden Goal overtime",
+      "detail": "A tied match goes to Golden Goal, which lasts two minutes whatever the match length. First goal wins; if none is scored the match is a draw. How a drawn Cup Battle match is resolved was not confirmed.",
+      "trackable": "Golden Goal period on the match HUD. No counter found.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Sudden_Death", "https://game8.co/games/Mario-Strikers-Battle-League/archives/379430"]
+    },
+    {
+      "category": "random",
+      "name": "Random elements",
+      "detail": "Strike Orb appearance, ? Block appearance and item contents; CPU opposition in Cups; online matchmaking. 'Free ball' as a named mechanic was not found in any source.",
+      "trackable": "n/a",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "coins",
+      "name": "Match coin rewards (repeatable)",
+      "detail": "Offline Quick Battle 10 win / 2 loss; online Quick Battle 20 / 5; Strikers Club 30 / 15; repeat Normal Cup win 50; repeat Galactic Cup about 100 per match win and about 300 per cup. Version 1.2.0 INCREASED match coin rewards, and some of these figures may predate it. Do not quote amounts in trophy text.",
+      "trackable": "Coin reward shown after matches and a coin balance in menus (exact screens unverified).",
+      "confidence": "low",
+      "sources": ["https://www.thegamer.com/mario-strikers-battle-league-football-coin-farming-tips-tricks-guide/", "https://game8.co/games/Mario-Strikers-Battle-League/archives/378888", "https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/"]
+    },
+    {
+      "category": "coins",
+      "name": "One-time coin bonuses",
+      "detail": "Winning the final Training Mode lesson (Training Match) 800; first visit to Gear Settings 400; first win of each Normal Cup 400; all Normal Cups 500; first win of each Galactic Cup 1,000; all Galactic Cups 1,000.",
+      "trackable": "Awarded once. Whether any menu marks them as claimed is unconfirmed.",
+      "confidence": "medium",
+      "sources": ["https://gamerant.com/how-to-earn-and-farm-coins-in-mario-strikers-battle-league/", "https://www.thegamer.com/mario-strikers-battle-league-football-coin-farming-tips-tricks-guide/", "https://mariopartylegacy.com/guides/mario-strikers-battle-league/characters-stadiums-gear-unlockables"]
+    },
+    {
+      "category": "coins",
+      "name": "Gear prices",
+      "detail": "Muscle, Turbo, Cannon, Chain and Trick pieces 100 coins each per character; Bushido, Knight and Barrel pieces 300 each. Shellfish price not confirmed. Bushido requires all Normal Cups. Launch total was about 32,000 coins for 10 characters; the current total for 16 characters and all sets is much higher and was not confirmed by any source.",
+      "trackable": "Gear Settings menu shows what is bought per character (no global percentage or counter confirmed).",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://mariopartylegacy.com/guides/mario-strikers-battle-league/characters-stadiums-gear-unlockables", "search summary: gamepur/gear guides for 32,000"]
+    },
+    {
+      "category": "coins",
+      "name": "Other coin sinks",
+      "detail": "Cup Battle rematches after a loss cost coins, rising with each use. Fireworks and confetti match celebrations (1.2.0) cost coins, under Strikers Club > Club Management > Match Celebration.",
+      "trackable": "Rematch prompt; Match Celebration menu.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/"]
+    },
+    {
+      "category": "mode",
+      "name": "Cup Battles and Galactic Mode",
+      "detail": "Double-elimination cups: Cannon, Chain, Turbo, Muscle, Trick, then Championship; Galactic Mode unlocks after all six and repeats them harder. Cup matches reported as fixed at 4 minutes.",
+      "trackable": "Cup select screen presumably marks won cups; the marker is unverified (campaign scout should confirm).",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://mariopartylegacy.com/guides/mario-strikers-battle-league/characters-stadiums-gear-unlockables"]
+    },
+    {
+      "category": "mode",
+      "name": "Training Mode (nine lessons, ending in Training Match)",
+      "detail": "Lessons can be done in any order. Includes a Hyper Strike practice lesson. The Training Match must be won for the 800 coins.",
+      "trackable": "Training lesson menu; completion checkmarks unconfirmed.",
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Mario-Strikers-Battle-League/archives/379097", "https://gamerant.com/how-to-earn-and-farm-coins-in-mario-strikers-battle-league/"]
+    },
+    {
+      "category": "options",
+      "name": "Match settings, difficulty, assists",
+      "detail": "Offline Quick Battle: match length (3, 4, 5 or 10 minutes), CPU difficulty, items on/off, Hyper Strikes on/off, time of day; 1.3.0 added a team-coloured-blocks-only rule. Cups have Normal and Galactic tiers. No assist or accessibility option was found, and nothing reported as blocked by settings. Note that items/Hyper Strikes off and CPU difficulty can trivialise or alter Quick Battle feats.",
+      "trackable": "Match Settings screen before a Quick Battle.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/", "search summary: game8 Quick Battle pages"]
+    },
+    {
+      "category": "online-only",
+      "name": "Strikers Club",
+      "detail": "Requires Nintendo Switch Online. Clubs of up to 20; divisions; points per match (win 6, draw 2, loss 1, single-source); tokens buy stadium upgrades (reported 100,000 for each of the first three levels and 2,500,000 for the fourth on one source, while another quotes 50,000 and 250,000 for themes: conflicting, do not use). Whether seasons are still running in 2027 was not confirmed.",
+      "trackable": "Strikers Club menu: club division, season standings, tokens. Exact stats shown per member unconfirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://www.thegamer.com/mario-strikers-battle-league-strikers-club-guide/"]
+    },
+    {
+      "category": "online-only",
+      "name": "Season achievements",
+      "detail": "Optional objectives inside Strikers Club (examples: use Hyper Strikes N times, win N matches) that pay coins, reset each season and are unavailable in the off-season. One guide gave 800 coins for completing a season's set. Time-limited and dependent on online service.",
+      "trackable": "Strikers Club menu during a season.",
+      "confidence": "medium",
+      "sources": ["https://game8.co/games/Mario-Strikers-Battle-League/archives/379584", "https://gameinformer.com/preview/2022/05/27/just-for-kicks"]
+    },
+    {
+      "category": "online-only",
+      "name": "Striker Rankings",
+      "detail": "Added in 1.2.0, Main Menu entry. Skill Score ranking per period; needs at least five online matches (Quick Battle or Strikers Club); Battle Friends matches excluded.",
+      "trackable": "Striker Rankings screen on the Main Menu. Depends on other players and online service.",
+      "confidence": "high",
+      "sources": ["https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/", "https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "updates",
+      "name": "1.1.0 (21/22 July 2022)",
+      "detail": "Daisy, Shy Guy, Desert Ruin stadium, Knight gear; CPU behaviour and Cup opponent changes; fewer Stars when losing by 1-2.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League", "https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/"]
+    },
+    {
+      "category": "updates",
+      "name": "1.1.1 (15/16 August 2022)",
+      "detail": "Goalkeeper reaction bug fix.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "updates",
+      "name": "1.2.0 (21/22 September 2022)",
+      "detail": "Pauline, Diddy Kong, Planetoid stadium, Barrel gear, Striker Rankings, supporter customisation, match celebrations bought with coins, higher coin/token rewards, balance and matchmaking changes, inactivity rule 90 to 30 days.",
+      "confidence": "high",
+      "sources": ["https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/", "https://www.mariowiki.com/Mario_Strikers:_Battle_League"]
+    },
+    {
+      "category": "updates",
+      "name": "1.3.0 (13/14 December 2022)",
+      "detail": "Bowser Jr., Birdo, Urban Rooftop stadium, Shellfish gear, Quick Chat, team-coloured ? Block rule. Last content update.",
+      "confidence": "high",
+      "sources": ["https://www.nintendolife.com/news/2022/12/mario-strikers-battle-league-version-1-3-0-is-now-live-here-are-the-full-patch-notes", "https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/"]
+    },
+    {
+      "category": "updates",
+      "name": "1.3.1 (24/25 January 2023) and 1.3.2 (8/9 March 2023)",
+      "detail": "1.3.1 fixed rainbow ? Blocks missing in Season Matches; 1.3.2 fixed crashes with some stadium/character combinations. No later version found.",
+      "confidence": "high",
+      "sources": ["https://www.perfectly-nintendo.com/mario-strikers-battle-league-switch-software-updates/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/59233/~/how-to-update-mario-strikers:-battle-league"]
+    },
+    {
+      "category": "time to beat",
+      "name": "HowLongToBeat figures (via DekuDeals)",
+      "detail": "Main 4 h, Main + Extra 9 h, Completionist 15.5 h (a search summary of the same site showed 16.5 h). howlongtobeat.com itself could not be accessed.",
+      "trackable": "n/a",
+      "confidence": "low",
+      "sources": ["https://www.dekudeals.com/items/mario-strikers-battle-league"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Per-match team stats: shots on goal, Hyper Strikes, items used, tackles, passes, interceptions, assists, possession", "where": "Post-match results screen", "confidence": "medium" },
+    { "stat": "Match score and timer (Hyper Strike adds 2)", "where": "Match HUD", "confidence": "high" },
+    { "stat": "Coin balance", "where": "Menus such as Gear Settings (exact location from general knowledge, not confirmed)", "confidence": "low" },
+    { "stat": "Gear owned per character", "where": "Gear Settings menu; no global counter confirmed", "confidence": "medium" },
+    { "stat": "Club tokens, division and season standing", "where": "Strikers Club menu (online)", "confidence": "medium" },
+    { "stat": "Season achievement progress", "where": "Strikers Club menu during an active season (online; progress display format unconfirmed)", "confidence": "low" },
+    { "stat": "Skill Score / rank", "where": "Striker Rankings on the Main Menu (online)", "confidence": "high" }
+  ],
+  "classification": [
+    { "source": "Wikipedia infobox", "genres": ["Sports"], "themes": [], "url": "https://en.wikipedia.org/wiki/Mario_Strikers:_Battle_League" },
+    { "source": "Nintendo US store tags", "genres": ["Action", "Sports"], "themes": [], "url": "https://www.nintendo.com/us/store/products/mario-strikers-battle-league-switch/" },
+    { "source": "DekuDeals", "genres": ["Action", "Sports"], "themes": [], "url": "https://www.dekudeals.com/items/mario-strikers-battle-league" }
+  ],
+  "versionNotes": [
+    { "note": "Switch exclusive; only one platform. Latest version 1.3.2; no Switch 2 specific update found. Nintendo's update help page lists both Switch and Switch 2 as supported.", "confidence": "medium" },
+    { "note": "Characters, stadiums and gear added in 1.1.0 to 1.3.0 are free updates and need the game updated.", "confidence": "high" },
+    { "note": "A limited demo (First Kick) existed around launch; not relevant to trophies.", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Whether ANY cumulative statistics, records, profile or trophy/cup gallery screen exists. Highest-priority in-game check (Main Menu, Options, Cup Battle select, Strikers Club profile).",
+    "Exact labels and full list of results screen stats; whether it names a scorer/MVP or breaks stats down per character; whether it appears in Cup Battles.",
+    "Whether perfect passes, perfect shots, perfect tackles or perfect dodges are counted anywhere (none found).",
+    "Exact on-screen cue or text for Perfect Shot, Perfect Tackle and Perfect Dodge.",
+    "'Free ball' mechanic: no source found.",
+    "Strike Orb duration/expiry; whether Hyper Strikes can be scored with a timing miss and who mashes in the save minigame.",
+    "How a drawn Golden Goal is resolved in Cup Battles.",
+    "Whether cup select marks won cups and whether training lessons show completion marks.",
+    "Post-1.2.0 exact coin rewards; Shellfish price; current total coins for all gear with 16 characters.",
+    "Whether Strikers Club seasons and season achievements are still running as of 2027-01.",
+    "Any assist/accessibility options, and whether custom match settings (CPU level, items off) affect rewards. Easy CPU level names not confirmed.",
+    "Game8 and Nintendo Life pages refused access (403); HowLongToBeat not accessible. TrueAchievements/TrueTrophies not applicable (Switch only)."
+  ]
+}
