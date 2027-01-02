@@ -1,0 +1,226 @@
+{
+  "beat": "systems and availability",
+  "game": "Mario Kart Live: Home Circuit",
+  "platform": "Nintendo Switch",
+  "researchDate": "2027-01-01",
+  "findings": [
+    {
+      "category": "availability",
+      "name": "Playable today: yes, if you own a kart set",
+      "detail": "The free software still has a Nintendo US store listing (Digital, $0.00 purchase link), there are no online features, and Nintendo lists Switch 2 as supported. A physical Mario or Luigi kart is required. Deku Deals shows it as 'not currently available at any store' it tracks, which conflicts with the official listing; the official page is preferred. No download was tested.",
+      "trackable": "Nintendo eShop listing; kart pairing screen in game.",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/mario-kart-live-home-circuit-switch/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/50494/", "https://www.dekudeals.com/items/mario-kart-live-home-circuit"]
+    },
+    {
+      "category": "availability",
+      "name": "Kart sets: production status",
+      "detail": "No official Nintendo discontinuation announcement was found. A search summary said a Nintendo page for the Mario Set reads 'This item is no longer available'; a direct fetch of the US Mario Set page showed only a 'Find retailers' button with no stock status. Blogs (2025) say Nintendo quietly phased out production and stock is mostly resale. Treat sets as hard to buy new; do not state 'officially discontinued'. Luigi Set status not checked on an official page.",
+      "trackable": "Not applicable (retail).",
+      "confidence": "low",
+      "sources": ["https://www.nintendo.com/us/store/products/mario-kart-live-home-circuit-mario-set/", "https://itsthejoker.github.io/posts/mario-kart-live/", "https://www.emeraldrangers.com/2025/01/10-great-things-nintendo-seemingly.html"]
+    },
+    {
+      "category": "availability",
+      "name": "Nintendo Switch 2 compatibility",
+      "detail": "Store page: 'Supported - Game behavior is consistent with Nintendo Switch.' Official support covers pairing the kart to Switch 2 and TV play on Switch 2. Only microSD Express cards work on Switch 2. No user reports of problems were found, and none confirming long-term use either.",
+      "trackable": "Nintendo store page; in-game QR code pairing with the kart camera.",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/us/store/products/mario-kart-live-home-circuit-switch/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/53121/", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/50494/"]
+    },
+    {
+      "category": "availability",
+      "name": "No online features",
+      "detail": "Nintendo FAQ: 'There are no online features in this game.' Internet is only needed to download/update software (inference). Multiplayer is local: split screen (2 karts, 1 console) or local wireless (each player needs console, software and kart). Cloud save backup is listed as requiring Nintendo Switch Online.",
+      "trackable": "Not applicable.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/50494/", "https://ec.nintendo.com/AU/en/titles/70010000012350"]
+    },
+    {
+      "category": "course creation",
+      "name": "Four gates, all mandatory",
+      "detail": "All four gates must be used and no more can be added. The course may pass through the same gate more than once. Pass gates 1-4 in order and return to Gate 1 to finish. Face Gate 1 and press X to begin; + then Restart to redo. Two arrow signs included; more can be printed, up to 8 on screen. Each gate must be passed from the side showing its number and art. The game does not detect elevation changes (wiki).",
+      "trackable": "Course creation screen (Lakitu paints the tyres, you drive the line).",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53131/p/989/c/120", "https://www.nintendo.com/en-gb/Support/Purchases-Subscriptions/Games/How-to-Create-a-Course-in-Mario-Kart-Live-Home-Circuit-1859581.html", "https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "course creation",
+      "name": "Space and surface",
+      "detail": "Recommended flat indoor area about 12 ft x 10 ft (US) / 3.5 m x 3 m (UK). Keep the kart within about 15 ft / 5 m of the console. Hard flat floor recommended; avoid long-fibre or heavily textured carpet. No minimum distance between gates found.",
+      "trackable": "Not applicable.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53131/p/989/c/120", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/50494/"]
+    },
+    {
+      "category": "modes",
+      "name": "Grand Prix, Time Trial, Custom Race, Explore, Relay Race, Split Screen",
+      "detail": "GP cups: Mushroom, Flower, Shell, Star, Banana, Leaf, Lightning, Special, Mario (1.1.0), Luigi (2.0.0), plus a Random Cup. GP races are 5 laps, points 15/11/8/5/3. Time Trial: choose speed, 3/5/7 laps, music, environment; only Mushrooms can be collected. Custom Race: own rules versus four Koopalings. Classes start at 50cc and 100cc.",
+      "trackable": "Main menu and cup selection. Whether cup selection shows a trophy per cup and per class was not confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "unlock",
+      "name": "150cc, 200cc, Mirror Mode",
+      "detail": "150cc: trophies on 5 cups. 200cc: trophies on 10 cups. Mirror Mode: trophies on 15 cups. Counts appear to be cup/class combinations.",
+      "trackable": "Unlocked options appear in speed selection; a running counter was not confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "GameFAQs cheats page (seen only as a search summary; direct fetch refused)"]
+    },
+    {
+      "category": "unlock",
+      "name": "Coin rewards are random in order",
+      "detail": "Official: collecting coins during races unlocks outfits, karts and horn sounds; rewards are random, so players get items in different order. Rewards go to the character matching the synced kart and carry over if another kart is synced.",
+      "trackable": "Customization menu shows unlocked items. A coin total counter and the next-reward threshold were not confirmed.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53130/~/how-to-unlock-outfits,-karts,-and-more-in-mario-kart-live:-home-circuit"]
+    },
+    {
+      "category": "unlock",
+      "name": "Coin figures (weak)",
+      "detail": "One review: up to 20 coins per race, counted in all modes except Explore, reward interval starts at 20 and rises to 60 or more. Total to unlock everything reported as about 3,000 (forum) or 3,100 (unsourced FAQ site). Do not build a numeric target on these.",
+      "trackable": "Not confirmed.",
+      "confidence": "low",
+      "sources": ["https://miketendo64.com/2020/10/24/review-mario-kart-live-switch/", "https://gamefaqs.gamespot.com/boards/299722-mario-kart-live-home-circuit/79046871 (search summary only)", "https://orbispatches.com/gaming-faq/how-do-you-unlock-everything-in-mario-kart-home-circuit"]
+    },
+    {
+      "category": "unlock",
+      "name": "Fixed-condition cosmetics",
+      "detail": "Silver Suit: gold trophy on all 100cc cups. Gold Suit: gold trophy on all 150cc cups. Super Yoshi kart and Yoshi Horn: Mario Cup (Yoshi Horn: top 3). Poltergust G-00 (also spelled Pultergust on the wiki) and Spooky Horn: Luigi Cup (Spooky Horn: top 3).",
+      "trackable": "Customization menu.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/53298/~/how-to-update-mario-kart-live:-home-circuit"]
+    },
+    {
+      "category": "unlock",
+      "name": "Cosmetic counts (wiki)",
+      "detail": "15 costume types per character (Explorer Outfit, Swimwear, Space Suit, Santa Outfit, Builder Outfit, Chef Suit, Painter Outfit, Baseball Uniform, Football Uniform, Snow Suit, Doctor Outfit, Knight Armor, Pumpkin Costume, Silver Suit, Gold Suit). Horns listed as 18 or 19 in two readings of the same page (includes Standard Horn). Kart design count not reliable; Koopa Clown is CPU-only. Counts were extracted by a summarizing tool and should be recounted by hand.",
+      "trackable": "Customization menu; no completion counter confirmed.",
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "licence stickers",
+      "name": "Driver's licence stickers: 10 listed by Super Mario Wiki",
+      "detail": "Power Drifter (200 power-drift boosts at maximum charge); Course Constructor (build 50 unique tracks); Weather Collector (unlock 9 or more additional environments); High Frequency (unlock 8 or more additional MK Radio stations); Be the Bullet (use 50 Bullet Bills); Shell Shooter (hit opponents with 100 Red Shells); Bob-omb Blaster (hit 10 opponents with Bob-ombs); Mushroom Maniac (use 500 Mushrooms); Well Travelled (complete 100 races); Over the Rainbow (1st on Rainbow Road at any cc). Single source. GameFAQs/GameSpot cheat pages describe a different set of conditions (all gate features, all radio stations, bronze on all cups, unlock 150cc/200cc/Mirror, all environments, gold on all cups), with sticker-to-condition pairing inconsistent between summaries. The total number of stickers is therefore not settled.",
+      "trackable": "Stickers go on the driver's licence (licence photo taken at first start). Whether the game shows progress toward any sticker (e.g. 137/200) or a locked-sticker list is NOT confirmed.",
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://www.gamespot.com/games/mario-kart-live-home-circuit/cheats/ (search summary only)", "https://www.vooks.net/mario-kart-live-home-circuit-review/"]
+    },
+    {
+      "category": "records",
+      "name": "Time Trial times and ghost are temporary",
+      "detail": "A ghost is made from your time. Rebuilding or changing the course erases or invalidates times and ghost data (an option to clear ghost data is offered). One review says all recorded laps are deleted when the game is turned off. No permanent records screen was found.",
+      "trackable": "Time Trial screen during the session only.",
+      "confidence": "medium",
+      "sources": ["https://www.vooks.net/mario-kart-live-home-circuit-review/", "https://miketendo64.com/2020/10/24/review-mario-kart-live-switch/", "https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "driving mechanic",
+      "name": "Drift and mini-turbo",
+      "detail": "Drift is started with R while turning; the on-screen kart hops, the physical kart does not. Drift gives a boost that grows with charge. Nintendo Life (seen via search summary) describes three stages. Spark colours not confirmed. The Power Drifter sticker counts maximum-charge boosts, so the game counts them internally.",
+      "trackable": "Boost visible on screen; no visible drift counter confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.gamerevolution.com/guides/662783-how-to-drift-and-turbo-boost-in-mario-kart-live", "https://www.nintendolife.com/reviews/nintendo-switch/mario_kart_live_home_circuit"]
+    },
+    {
+      "category": "driving mechanic",
+      "name": "Rocket Start",
+      "detail": "Exists. Input: A, Y or right stick up (dual Joy-Con / Pro), right face button (sideways Joy-Con). Timing reported as when the '2' fully appears, with a stall if mistimed.",
+      "trackable": "Only the on-screen boost; no counter found.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Rocket_Start", "https://nintendo.miraheze.org/wiki/Rocket_Start (search summary only; timing is low confidence)"]
+    },
+    {
+      "category": "driving mechanic",
+      "name": "Slipstream and jump trick",
+      "detail": "No reliable source confirms a slipstream/draft in this game (one search summary attributed 'drafting' to a fan wiki that could not be opened). No trick action found; reviews say the physical kart cannot jump. Do not design on either.",
+      "trackable": "None found.",
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Slipstream", "https://www.forbes.com/sites/erikkain/2020/10/14/mario-kart-live-home-circuit-review-off-to-the-races/ (search summary only)"]
+    },
+    {
+      "category": "assist",
+      "name": "Steering assist (store page calls it Smart Steering)",
+      "detail": "Automatically turns the wheel so the kart follows the course. Toggle: pause with + during a race, Options menu, press Y when the icon shows it is on. No source says it blocks drifting, mini-turbo tiers, unlocks or stickers; that is unknown, not confirmed as no restriction.",
+      "trackable": "Steering assist icon in the Options menu.",
+      "confidence": "high",
+      "sources": ["https://www.nintendo.com/au/support/articles/the-kart-moves-very-slowly-suddenly-stops-moving-or-does-not-run-very-well/", "https://www.nintendo.com/us/store/products/mario-kart-live-home-circuit-mario-set/"]
+    },
+    {
+      "category": "items",
+      "name": "Item list",
+      "detail": "Mushroom, Triple Mushrooms, Golden Mushroom, Star, Coin (gives 5), Banana, Triple Bananas, Red Shell, Spiny Shell, Lightning, Bullet Bill (brake cancels), Bob-omb, Blooper, Boomerang Flower, Chain Chomp (hold B to resist). More coins make the kart faster. Time Trial only gives Mushrooms; Explore only Mushroom types or Stars.",
+      "trackable": "Item slot and coin count on the race screen. Lifetime item counts are not confirmed to be displayed, although stickers count Bullet Bills, Red Shell hits, Bob-omb hits and Mushrooms.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "gates and environments",
+      "name": "Gate features and environment hazards",
+      "detail": "Gate features listed: Item Box, Boost, Magnet, P Switch, Piranha Plant, Amp, Item Pipe, Chain Chomp, Music Note, Magikoopa (toggles Mirror), Fire Bar, Thwomp, Dino Roar, Windmill, Music Bash, King Boo. Environment effects include Rain, Snow (Freezies), Sandstorm (gusts), Spooky (Boos), Underwater (Cheep Cheeps), Rainbow, Lava, Jungle, Blizzard, Retro (Goombas), Oil, Barrels, Geysers, Meadows, Xylophone. Some gates and environments unlock through Grand Prix. Completeness of both lists not verified.",
+      "trackable": "Press X facing a gate in course creation/Explore to see available gate types. No unlock counter confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://en-americas-support.nintendo.com/app/answers/detail/a_id/53131/p/989/c/120"]
+    },
+    {
+      "category": "random elements",
+      "name": "Randomness",
+      "detail": "Coin reward order is random (official). Item boxes give random items. Random Cup has three courses with randomized environments and gate features. Relay Race swaps characters after each lap. Environment hazards add variation.",
+      "trackable": "Random Cup in Grand Prix cup selection.",
+      "confidence": "medium",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53130/~/how-to-unlock-outfits,-karts,-and-more-in-mario-kart-live:-home-circuit", "https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "missable",
+      "name": "No permanently missable content found",
+      "detail": "No source mentions time-limited or missable content. Session Time Trial records are lost (see records). This is absence of evidence.",
+      "trackable": "Not applicable.",
+      "missable": false,
+      "confidence": "low",
+      "sources": ["research across sources above"]
+    },
+    {
+      "category": "time to beat",
+      "name": "HowLongToBeat figures relayed by Deku Deals",
+      "detail": "Main story about 4 h, Main + Extra about 7 h, Completionist about 17 h. HowLongToBeat itself was not opened; sample size unknown. Kart battery gives about 90 minutes per charge at 150cc (iMore, search summary).",
+      "trackable": "Not applicable.",
+      "confidence": "medium",
+      "sources": ["https://www.dekudeals.com/items/mario-kart-live-home-circuit", "https://www.imore.com/mario-kart-live-home-circuit-how-long-does-battery-last"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Unlocked cosmetics (karts, costumes, horns)", "where": "Customization menu; no numeric completion counter confirmed", "confidence": "medium" },
+    { "stat": "Driver's licence stickers", "where": "Driver's licence; display of locked stickers and progress not confirmed", "confidence": "low" },
+    { "stat": "Grand Prix trophies", "where": "Awarded after each cup; per-cup/per-class display presumed, not confirmed", "confidence": "low" },
+    { "stat": "Time Trial time and ghost", "where": "Time Trial mode, temporary (lost on course change; reportedly on closing the game)", "confidence": "medium" },
+    { "stat": "Coins in the current race", "where": "Race screen", "confidence": "low" },
+    { "stat": "Lifetime coin total", "where": "Not confirmed to be shown anywhere", "confidence": "low" }
+  ],
+  "classification": [
+    { "source": "Wikipedia infobox", "genres": ["Kart racing", "augmented reality"], "themes": [], "url": "https://en.wikipedia.org/wiki/Mario_Kart_Live:_Home_Circuit" },
+    { "source": "Nintendo US store", "genres": ["Racing"], "themes": [], "url": "https://www.nintendo.com/us/store/products/mario-kart-live-home-circuit-switch/" }
+  ],
+  "versionNotes": [
+    { "note": "Latest version found: 2.0.0 (17 Nov 2021 NA). Added Luigi Cup (2 environments, 3 gate types), POLTERGUST G-00, SPOOKY HORN, Relay Race (up to 4 players, one kart) and Split Screen (2 karts, 1 console).", "confidence": "high" },
+    { "note": "1.1.0 (1 Jul 2021): added Mario Cup (3 environments, 1 gate), Super Yoshi, Yoshi Horn.", "confidence": "high" },
+    { "note": "1.0.1 (27 Oct 2020): camera adjustment for bright indoor light; karts update when connected after the software is updated.", "confidence": "high" },
+    { "note": "All players must use the same software version to play together. Update history: https://en-americas-support.nintendo.com/app/answers/detail/a_id/53298/", "confidence": "medium" }
+  ],
+  "gaps": [
+    "Whether the game shows a lifetime coin total or progress to the next coin reward, and on which screen.",
+    "Whether the licence shows locked stickers, their conditions, or progress counters (drift boosts, tracks built, items used, races completed).",
+    "Total number of licence stickers, and the conflict between the Super Mario Wiki list (10) and the GameFAQs/GameSpot conditions. A screenshot or video of the licence sticker screen would settle it.",
+    "Exact total of coin unlocks and the coin total needed to unlock everything.",
+    "Exact counts of karts, horns, environments, gate types and radio stations.",
+    "Whether the cup selection screen displays trophies per engine class and Mirror.",
+    "Whether any best time or record persists after closing the game (single review says no).",
+    "Whether steering assist blocks or changes drifting, mini-turbo, unlocks or stickers; also its default state.",
+    "Slipstream: not confirmed to exist. Mini-turbo spark colours and exact tier count rest on one review.",
+    "No official discontinuation statement or end-of-production date for either kart set; current official Luigi Set page not checked.",
+    "Brazilian eShop listing not checked; download of the free software not tested on a console.",
+    "Hands-on Switch 2 user reports not found.",
+    "Blocked sources (403/402): Nintendo Life, GameFAQs, GameSpot cheats, Mario Kart and Nintendo Fandom wikis; their facts here come only from search summaries where noted."
+  ]
+}

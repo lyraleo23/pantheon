@@ -1,0 +1,224 @@
+{
+  "beat": "modes-other-than-grand-prix-and-unlockables",
+  "game": "Mario Kart Live: Home Circuit",
+  "platform": "Nintendo Switch",
+  "findings": [
+    {
+      "category": "version",
+      "name": "Latest version 2.0.0 (17 November 2021)",
+      "detail": "Updates: 1.0.1 (27 Oct 2020, kart camera in bright light), 1.1.0 (1-2 July 2021: Mario Cup, Super Yoshi kart, Yoshi Horn, 3 environments, 1 gate), 2.0.0 (Luigi Cup, Relay Race, Split Screen, POLTERGUST G-00, Spooky Horn, 2 environments, 3 gate types). No later update was found. The software is a free eShop download.",
+      "trackable": "Version number via HOME Menu software info (standard Switch feature, not separately verified).",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://nintendoeverything.com/?p=720196", "https://www.nintendolife.com/news/2021/11/mario-kart-live-home-circuit-version-2-0-0-is-now-available-adds-split-screen-multiplayer-and-more"]
+    },
+    {
+      "category": "mode",
+      "name": "Explore Mode",
+      "detail": "Free driving. It is the mode the game starts in. The player places the four gates and drives through them in order to define a course. Gate features and radio station can be changed here. Needs 1 kart and 1 console.",
+      "trackable": "No counter known. One community source says coins picked up in Explore Mode do NOT count towards unlocks (low confidence).",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "mode",
+      "name": "Time Trial",
+      "detail": "Fastest time on a course you built. Options: speed class, laps, music, environment; custom gate features apply; only Mushrooms can be collected. A ghost of the best time appears after the first run. Changing the course makes times and ghost data invalid, and the player can clear them. Playable with 1 kart and 1 console. Players can take turns by passing the controller. Coins earned count towards customization.",
+      "trackable": "Best time and ghost are shown in Time Trial for the current course only. No persistent record list was found. Times depend on a home-made course, so no time threshold is comparable between players.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Mario-Kart-Live-Home-Circuit-1832413.html"]
+    },
+    {
+      "category": "mode",
+      "name": "Custom Race",
+      "detail": "Race on your own course against four CPU Koopalings (chosen at random). Options: speed class, laps (3, 5 or 7), music, environment, gate features. Coins count towards customization. Playable with 1 kart and 1 console; also in Split Screen and Local Wireless. No option for number or difficulty of CPUs, or items on/off, was confirmed.",
+      "trackable": "No custom race win counter known.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "mode",
+      "name": "Mirror Mode",
+      "detail": "Flips the screen image (course and home) horizontally. Unlocked with a trophy in 15 cups (cups counted across speed classes, since there are only 10 named cups; this reading is an inference). 150cc needs a trophy in 5 cups and 200cc in 10. One wiki says Mirror can be combined with any engine class. Whether it is selectable in Time Trial or Custom Race was not confirmed. Playable with 1 kart and 1 console.",
+      "trackable": "Availability in the speed class selection (inferred).",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://www.marioswitch.nl/en/switch-game-information.php?t=Mario_Kart_Live_Home_Circuit"]
+    },
+    {
+      "category": "multiplayer",
+      "name": "Relay Race",
+      "detail": "Added in 2.0.0. Co-op for 2-4 players (Nintendo support says 'up to four') taking turns driving ONE kart against the Koopalings, swapping each lap; the non-drivers use items. Needs 1 console, 1 kart and 1 controller (Joy-Con or Pro Controller) per player. Secondary reporting says the player characters are Peach, Toad, Yoshi and Mario/Luigi. Main menu > Multiplayer > Relay Race.",
+      "trackable": "No counter known.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53129/~/how-to-start-a-multiplayer-race-in-mario-kart-live:-home-circuit", "https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "multiplayer",
+      "name": "Split Screen",
+      "detail": "Added in 2.0.0. Two players, 1 console, 2 karts (Mario or Luigi), 1 controller each. Main menu > Multiplayer > Split Screen; Y pairs the second kart. Grand Prix or Custom Race.",
+      "trackable": "No counter known.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53129/~/how-to-start-a-multiplayer-race-in-mario-kart-live:-home-circuit"]
+    },
+    {
+      "category": "multiplayer",
+      "name": "Local Wireless (Host Game)",
+      "detail": "Up to 4 players, each with their own console, kart and copy of the free software. Grand Prix or Custom Race. No online play. The Multiplayer menu is only accessible after completing one single player race.",
+      "trackable": "Secondary reporting mentions a friends match history (a Nov 2021 reset fix); not verified.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53129/~/how-to-start-a-multiplayer-race-in-mario-kart-live:-home-circuit", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Mario-Kart-Live-Home-Circuit-1832413.html"]
+    },
+    {
+      "category": "character",
+      "name": "Mario or Luigi determined by the synced kart",
+      "detail": "The two retail sets differ in which racer appears. Unlocks are for whichever character matches the synced kart, and unlocked items also work with another synced kart. No mode or content exclusive to either set was found.",
+      "trackable": "Character visible on screen.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53130/~/how-to-unlock-outfits,-karts,-and-more-in-mario-kart-live:-home-circuit", "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Mario-Kart-Live-Home-Circuit-1832413.html"]
+    },
+    {
+      "category": "unlock-system",
+      "name": "Coin unlocks",
+      "detail": "Coins collected in races (Grand Prix, Time Trial, Custom Race) unlock outfits, karts and horns. Rewards are random. A 2020 guide: cost per reward starts at 20 and rises to 100; about 2,300 coins unlock everything coin-based (2,300 also repeated by Japanese sources seen only via search summary). This predates 1.1.0/2.0.0, whose kart and horn are cup rewards, not coin rewards. A Japanese site lists early milestones 5, 10, 15, 30, 50, 70, 100, which conflicts with the 20 start. A community source says max 20 coins per race (low).",
+      "trackable": "Whether a total coin count or progress to the next reward is displayed, and where, was NOT confirmed.",
+      "confidence": "medium",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53130/~/how-to-unlock-outfits,-karts,-and-more-in-mario-kart-live:-home-circuit", "https://miketendo64.com/2020/11/01/guide-mario-kart-live-kart-unlockables/"]
+    },
+    {
+      "category": "outfit",
+      "name": "18 outfits",
+      "detail": "Classic (default), Cowboy, Pirate, Explorer, Swimwear, Space Suit, Santa, Builder, Chef, Painter, Baseball Uniform, Football Uniform, Snow Suit, Doctor, Knight Armor, Pumpkin Costume, Silver Suit, Gold Suit. The count includes the default. 16 are coin unlocks (15 plus default) and 2 are cup unlocks.",
+      "trackable": "Seen in the customization selection; whether locked slots or an X/18 count are shown was not confirmed.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://miketendo64.com/2020/11/01/guide-mario-kart-live-kart-unlockables/"]
+    },
+    {
+      "category": "outfit",
+      "name": "Silver Suit",
+      "detail": "Gold trophy in all 100cc cups. Does 'all' include Mario Cup and Luigi Cup (10 cups)? Not stated.",
+      "trackable": "Grand Prix trophies on cup select (inferred).",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "outfit",
+      "name": "Gold Suit",
+      "detail": "Gold trophy in all 150cc cups (Super Mario Wiki). CONFLICT: a Nov 2020 guide says 30 Grand Prix trophies and is unsure whether they must be gold.",
+      "trackable": "Grand Prix trophies on cup select (inferred).",
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://miketendo64.com/2020/11/01/guide-mario-kart-live-kart-unlockables/"]
+    },
+    {
+      "category": "kart",
+      "name": "18 player kart designs",
+      "detail": "Standard Kart (default), Cattle Cruiser, Landship, Adventure Buggy, Scuba Driver, Rocket Kart, Candy-Cane Cruiser, Big Scoop, Sweet Ride, Box Kart, Fastball, Quarterback, Snow Drifter, Rescue Wagon, Noble Rider, Haunt Rod (16, default plus coin unlocks), Super Yoshi (Mario Cup), POLTERGUST G-00 (Luigi Cup, top 3). Koopa Clown is CPU only. Cosmetic only. One community site counts 17.",
+      "trackable": "Customization selection; no count display confirmed.",
+      "confidence": "high",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://miketendo64.com/2020/11/01/guide-mario-kart-live-kart-unlockables/"]
+    },
+    {
+      "category": "horn",
+      "name": "18 horns",
+      "detail": "Standard (default), Cowbell, Conch Shell, Safari Horn, Dive Alarm, Cosmic Clamor, Jingle Bells, Construction Horn, Bike Bell, Clown Horn, Rallying Cry, Air Horn, Sled/Sledge Horn, Siren, Battle Horn, Pumpkin Organ (16, default plus coin unlocks), Yoshi Horn (Mario Cup top 3), Spooky Horn (Luigi Cup top 3). Exact in-game spelling of Sled/Sledge and Cosmic Clamor/Clamour varies by source or region. One community site counts 11, which looks wrong.",
+      "trackable": "Customization selection; no count display confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://miketendo64.com/2020/11/01/guide-mario-kart-live-kart-unlockables/"]
+    },
+    {
+      "category": "environment",
+      "name": "16 environments",
+      "detail": "Sunshine (default), Rain, Snow, Sandstorm, Spooky, Underwater, Rainbow, Lava, Jungle, Blizzard, Retro, Oil Slicks, Barrels, Geysers, Meadows, Xylophone Keys. Unlocked through Grand Prix; 3 come from Mario Cup and 2 from Luigi Cup (which names is not stated). Per-cup mapping for the others is unknown. Each changes how the course plays.",
+      "trackable": "Environment selection in Custom Race / Time Trial; no count display confirmed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "gate",
+      "name": "16 gate features",
+      "detail": "Item Box, Boost, Magnet, P Switch, Piranha Plant, Amp, Item Pipe, Chain Chomp, Music Note, Magikoopa, Fire Bar, Thwomp, Dino Roar, Windmill, Music Bash, King Boo. 1 comes from Mario Cup and 3 from Luigi Cup (which names is not stated). How many are available from the start is unknown.",
+      "trackable": "Gate customization in Explore Mode / course setup.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://nintendoeverything.com/?p=720196"]
+    },
+    {
+      "category": "music",
+      "name": "MK Radio stations",
+      "detail": "Selectable background music stations, unlocked through play. Total count and names unknown; a sticker asks for 8 or more additional stations. Sources conflict on how they unlock: Grand Prix podiums (community guides) or coins (a review, per search summary).",
+      "trackable": "Radio station selector (Explore Mode); no count confirmed.",
+      "confidence": "low",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit", "https://www.gameshedge.com/mario-kart-live-home-circuit-guide/"]
+    },
+    {
+      "category": "collection",
+      "name": "Driver's license and stickers",
+      "detail": "The game creates a driver's license (with a photo taken by the kart camera) and awards stickers for milestones. This is the closest thing found to an in-game achievement list. Where exactly the stickers are viewed, whether locked ones and their conditions are shown, and the total number are NOT confirmed.",
+      "trackable": "Driver's license / profile screen (screen location inferred from a GameFAQs board title and reviews).",
+      "confidence": "medium",
+      "sources": ["https://gamefaqs.gamespot.com/boards/299722-mario-kart-live-home-circuit/79046871", "https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "sticker",
+      "name": "Stickers with named challenges (Super Mario Wiki table)",
+      "detail": "Power Drifter: 200 power-drift boosts at maximum charge. Course Constructor: build 50 unique tracks. Weather Collector: unlock 9 or more additional environments. High Frequency: unlock 8 or more additional MK Radio stations. Be the Bullet: use 50 Bullet Bills. Shell Shooter: hit opponents with 100 Red Shells. Bob-omb Blaster: hit 10 opponents with Bob-ombs. Mushroom Maniac: use 500 Mushrooms. Well Travelled: complete 100 races. Over the Rainbow: finish Rainbow Road 1st at any cc. Extraction was by a summarizing tool; the table may have more rows.",
+      "trackable": "Stickers appear on the license when earned. Running counters (drifts, tracks built, shells, races) were not confirmed to be displayed.",
+      "confidence": "medium",
+      "sources": ["https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    },
+    {
+      "category": "sticker",
+      "name": "Completion stickers (GameSpot / MarioSwitch)",
+      "detail": "Bob-omb sticker: unlock all Gate Features. Headphones sticker: unlock all Radio Stations. Mini-Turbo sticker: at least bronze in all cups. Rainbow Road sticker: unlock 150cc, 200cc and Mirror Mode. Rainy Weather sticker: unlock all Environments. Starting Boost sticker: gold in all cups. These are descriptive labels, not confirmed official names. Whether 'all cups' means every speed class is unclear.",
+      "trackable": "Stickers appear on the license when earned.",
+      "confidence": "medium",
+      "sources": ["https://www.marioswitch.nl/en/switch-game-information.php?t=Mario_Kart_Live_Home_Circuit", "https://www.gamespot.com/games/mario-kart-live-home-circuit/cheats/"]
+    },
+    {
+      "category": "paid-or-external",
+      "name": "amiibo and paid content",
+      "detail": "No amiibo support and no paid DLC were found in any source consulted (absence of evidence). The only extra found is a printable/physical course decoration kit (Play Nintendo printables; My Nintendo reward in Europe), which is not in-game content.",
+      "trackable": "None.",
+      "confidence": "low",
+      "sources": ["https://www.nintendolife.com/news/2021/01/mario_kart_live_home_circuit_decorations_are_now_redeemable_on_my_nintendo_europe", "https://play.nintendo.com/printables/print-and-play/mario-kart-live-home-circuit-print-play/"]
+    },
+    {
+      "category": "one-kart-summary",
+      "name": "Playable with 1 kart and 1 console",
+      "detail": "Yes: Explore, Grand Prix, Time Trial, Custom Race, Mirror, Relay Race (also needs 1 controller per player). No: Split Screen (2 karts, 1 console), Local Wireless (a kart and console per player). All unlocks listed here appear attainable solo; no multiplayer-only unlock was found.",
+      "trackable": "Main menu.",
+      "confidence": "high",
+      "sources": ["https://en-americas-support.nintendo.com/app/answers/detail/a_id/53129/~/how-to-start-a-multiplayer-race-in-mario-kart-live:-home-circuit", "https://www.mariowiki.com/Mario_Kart_Live:_Home_Circuit"]
+    }
+  ],
+  "trackableStats": [
+    { "stat": "Stickers earned", "where": "Driver's license / profile (exact screen unverified)", "confidence": "medium" },
+    { "stat": "Grand Prix trophies per cup and speed class (drives Silver/Gold Suit, 150cc, 200cc, Mirror)", "where": "Grand Prix cup selection (inferred, not verified)", "confidence": "low" },
+    { "stat": "Time Trial best time and ghost for the current course", "where": "Time Trial; lost or invalid when the course changes", "confidence": "medium" },
+    { "stat": "Unlocked outfits, karts, horns", "where": "Customization selection; no X/Y counter confirmed", "confidence": "medium" },
+    { "stat": "Unlocked environments, gate features, radio stations", "where": "Course setup / radio selectors; no X/Y counter confirmed", "confidence": "low" },
+    { "stat": "Total coins", "where": "Unknown; existence of a displayed total not confirmed", "confidence": "low" },
+    { "stat": "Overall completion percentage", "where": "None found", "confidence": "low" }
+  ],
+  "classification": [
+    { "source": "Wikipedia infobox", "genres": ["Kart racing", "augmented reality"], "themes": [], "url": "https://en.wikipedia.org/wiki/Mario_Kart_Live:_Home_Circuit" },
+    { "source": "Nintendo UK store page", "genres": ["Party", "Racing"], "themes": [], "url": "https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/Mario-Kart-Live-Home-Circuit-1832413.html" }
+  ],
+  "versionNotes": [
+    { "note": "Guides and reviews from 2020 predate Mario Cup (1.1.0), Luigi Cup, Relay Race and Split Screen (2.0.0). Their totals and 'all cups' conditions may be out of date.", "confidence": "high" },
+    { "note": "Nintendo support now lists Nintendo Switch 2 alongside Nintendo Switch as a console for this game's multiplayer; Switch 2 compatibility behaviour was not checked.", "confidence": "low" },
+    { "note": "Nintendo Switch Lite works only in handheld or tabletop mode (tabletop needs separate Joy-Con).", "confidence": "high" }
+  ],
+  "gaps": [
+    "Total number of stickers, their official names, where they are viewed, and whether locked stickers and progress are visible. The two sticker lists (named challenges vs completion stickers) have not been reconciled into one complete table. This should be checked on the console's license screen.",
+    "Whether any coin total or 'next reward at' counter is displayed anywhere.",
+    "Whether customization screens show locked slots or an unlocked/total count.",
+    "Gold Suit condition: gold in all 150cc cups versus 30 trophies.",
+    "Whether 'all 100cc cups' / 'all 150cc cups' includes Mario Cup and Luigi Cup.",
+    "Which environments and gate features each cup unlocks, including the Mario Cup and Luigi Cup ones, and how many are available at the start. (Names suggest which are Mario/Luigi Cup ones, but that is speculation and not reported.)",
+    "MK Radio station names, total and unlock method.",
+    "Whether the Mario Cup reward (Super Yoshi, environments, gate) requires top 3 for every item; top 3 is reported for the kart and horn.",
+    "Whether outfits have per-kart/per-character separate unlock pools; Nintendo text suggests unlocks are shared.",
+    "Custom Race: CPU count/difficulty options and item settings; whether Mirror is selectable in Custom Race and Time Trial.",
+    "Whether Relay Race and multiplayer results award coins, trophies or stickers to the save.",
+    "TrueAchievements/TrueTrophies: not applicable (Switch only). No source gave themes.",
+    "Super Mario Wiki was read through a summarizing fetch tool; Fandom, GameFAQs, GameSpot and Nintendo Life pages refused direct access (GameSpot content seen only via search summaries)."
+  ]
+}
