@@ -19,10 +19,10 @@
     "releaseYear": 2023,
     "estimatedDifficulty": 5,
     "estimatedHours": "15-20h",
-    "notes": "Genesis Mode: Switch exclusive, no system achievements. Built with --auto, so the defaults were not confirmed by the player: the complete Logbook, other missable scans and Hard are in a separate block outside the base Platinum. No trophy uses the galleries, because their conditions were not confirmed for this version, and the conditions of the GameCube version do not apply. Points to check in game: where the item and scan percentages are shown; whether finished files keep the Logbook in a new game; whether a Casual clear opens Hard; whether a file shows its difficulty. Estimated hours and difficulty are editorial guesses.",
+    "notes": "Genesis Mode: Switch exclusive, no system achievements. Built with --auto, so the defaults were not confirmed by the player: the complete Logbook, other missable scans and Hard are in a separate block outside the base Platinum. No trophy uses the galleries, because their conditions were not confirmed for this version, and the conditions of the GameCube version do not apply. Points to check in game: where the item and scan percentages are shown; whether finished files keep the Logbook in a new game; whether a file shows its difficulty. Estimated hours and difficulty are editorial guesses. Audit round 1: approve, medium confidence; its minor findings were applied. That a Casual clear also opens Hard comes from player reports.",
     "listVersion": "1.0",
     "rulesetVersion": "2.1",
-    "status": "draft"
+    "status": "approved"
   },
   "trophies": [
     {
@@ -160,7 +160,7 @@
       "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "Keep a save from before the last battle if you still want to look for items or scans."
+      "notes": "Before the last battle, make a copy of your save. If you save after the credits, the file is complete and it only starts a new game, without your items."
     },
     {
       "id": "MPRM-013",
@@ -183,7 +183,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Scan the pillars in the Artifact Temple to get a hint for each one."
+      "notes": "Scan the pillars in the Artifact Temple to get a hint for each one. The last battles open after you have all 12, so first make a copy of your save if you still want items or scans."
     },
     {
       "id": "MPRM-015",
@@ -254,7 +254,7 @@
       "missable": false,
       "secret": true,
       "origin": "original",
-      "notes": "You need every expansion, every artifact and the three optional beam combos. Only items count; scans do not."
+      "notes": "You need every expansion, every artifact and the three optional beam combos. Only items count; scans do not. Before the last battle, make a copy of your save. If you save after the credits, the file is complete and it only starts a new game, without your items."
     },
     {
       "id": "MPRM-021",
@@ -301,7 +301,7 @@
       "missable": false,
       "secret": false,
       "origin": "original",
-      "notes": "Release each boost when the ball starts to go down the slope."
+      "notes": "Hold the boost as you roll down, and release it at the bottom, just before you climb the other side."
     },
     {
       "id": "MPRM-025",
@@ -320,7 +320,7 @@
       "description": "Scan 10 Pirate Data entries.",
       "tier": "bronze",
       "type": "collection",
-      "verification": "The Pirate Data list of the Logbook shows 10 entries.",
+      "verification": "Count the entries in the Pirate Data list of the Logbook: there are 10 or more.",
       "missable": false,
       "secret": false,
       "origin": "original"
@@ -343,7 +343,7 @@
       "description": "Scan 40 creatures.",
       "tier": "silver",
       "type": "collection",
-      "verification": "The Creatures list of the Logbook shows 40 entries.",
+      "verification": "Count the entries in the Creatures list of the Logbook: there are 40 or more.",
       "missable": false,
       "secret": false,
       "origin": "original",
@@ -385,7 +385,7 @@
           "type": "collection",
           "verification": "The four bosses are in the Creatures list of the Logbook.",
           "missable": true,
-          "secret": false,
+          "secret": true,
           "origin": "original",
           "notes": "Scan each boss at the start of the battle. You cannot scan it after you defeat it."
         },
@@ -399,7 +399,7 @@
           "missable": true,
           "secret": false,
           "origin": "original",
-          "notes": "More than 20 entries can be lost for good: bosses, creatures that leave an area, and objects such as the Map Station, the Stalactite and the door locks that you break with missiles. Use a list of them from the start, and keep more than one save."
+          "notes": "More than 20 entries can be lost for good: bosses, creatures that leave an area, and objects such as the Map Station, the Stalactite and the door locks that you break with missiles. Use a list of them from the start, and keep more than one save. The last entries are in the final battle, so open the Logbook and check for 100% before you win it."
         },
         {
           "id": "MPRMPG-004",
@@ -411,7 +411,7 @@
           "missable": false,
           "secret": false,
           "origin": "original",
-          "notes": "Finish the game on Normal to open Hard."
+          "notes": "Finish the game once, on Casual or Normal, to open Hard."
         }
       ]
     }
