@@ -3444,7 +3444,7 @@
 | Mario Strikers: Battle League | true | false | true | alta | true | 329,90 |
 | Mario Tennis Aces | true | false | true | alta | true | 329,90 |
 | Mario Tennis Fever | false | true | true | alta | true | 389,90 |
-| Mario vs. Donkey Kong | true | false | false | alta | true | 279,90 |
+| Mario vs. Donkey Kong | true | false | true | alta | true | 279,90 |
 | Marisa and Alice's Trap Tower | true | false | false | baixa | ? | ? |
 | Mark of the Ninja | true | false | false | alta | false | 79,90 |
 | Mars Horizon | true | false | false | média | ? | - |
