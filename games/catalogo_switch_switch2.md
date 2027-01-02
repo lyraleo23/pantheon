@@ -3142,7 +3142,7 @@
 | Jydge | true | false | false | média | false | - |
 | Kaleidoscope of Phantom Prison | true | false | false | média | false | ? |
 | Kamaitachi no Yoru ×3 | true | false | false | média | false | ? |
-| Kamen Rider: Climax Scramble Zi-O | true | false | false | alta | true | ? |
+| Kamen Rider: Climax Scramble Zi-O | true | false | true | alta | true | ? |
 | Kamen Rider: Memory of Heroez | true | false | false | média | false | ? |
 | Kamiko | true | false | false | média | false | 25,45 |
 | Kaminazo: Mirai kara no Omoi de | true | false | false | baixa | ? | ? |

@@ -7,5 +7,4 @@ O `/pantheon-next` não pega estes jogos. Para devolver um à fila, apague a lin
 | Super Mario Bros. 35 | Encerrado em 2021, não dá mais para jogar |
 | Go Vacation | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento sério (como comprovar todos os campos de minigolfe) e os menores foram corrigidos, falta auditar de novo |
 | Jump Rope Challenge | Sem estrutura para uma lista verificável: só há uma sessão diária de pulos, sem campanha, desbloqueios nem total geral na tela; o único marco longo é jogar 100 dias. A pesquisa ficou guardada na pasta |
-| Kamen Rider: Climax Scramble Zi-O | Lista em rascunho: não aprovada depois de duas rodadas de revisão. O último apontamento (como comprovar vitória no Free Battle, já que a tela final ordena por pontuação) foi corrigido, falta auditar de novo |
 | Love Live! Nijigasaki High School Idol Club | Não é exclusivo Nintendo: TOKIMEKI Roadmap to Future saiu também no Steam, no mesmo dia da versão de Switch (abril de 2025) |
